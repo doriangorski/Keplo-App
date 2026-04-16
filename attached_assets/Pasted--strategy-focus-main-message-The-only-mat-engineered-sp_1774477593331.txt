@@ -1,0 +1,197 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "The only mat engineered specifically for rowing machines — protecting your floors, silencing your strokes, and anchoring your training.",
+      "top_3_benefits": [
+        "6mm professional-grade thickness distributes heavy equipment weight to prevent scratches, dents, and moisture damage on hardwood and carpet",
+        "Extra-long 102-inch by 36-inch footprint provides complete coverage for rowing machines, ellipticals, and treadmills with zero overhang",
+        "Dual-surface grip technology locks mat to floor and equipment to mat — no sliding, no bunching, no repositioning mid-workout"
+      ],
+      "addresses_concerns": [
+        "Will this mat actually stay in place on my hardwood or tile floor during hard rowing intervals",
+        "Is 102 inches long enough for my specific rower model — Concept2, Hydrow, Peloton Row, NordicTrack",
+        "Will this mat smell like chemicals when I unbox it and how long before it lays completely flat",
+        "Can I use this in my apartment without noise complaints from downstairs neighbors",
+        "Is the thickness actually enough to protect expensive hardwood floors from a 200-pound machine"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Pure white background hero shot of the unrolled black Powr Labs mat at a gentle 15-degree angle, showing its full 102-inch length and the embossed Powr Labs logo in the lower corner. A Concept2 RowErg is positioned naturally on the mat to immediately communicate purpose and scale — the rower fits perfectly with visible mat border on all sides, proving generous coverage. The mat's surface texture catches studio light to communicate thickness and quality. No text, no graphics, no lifestyle elements. The pairing of premium rower on premium mat tells the entire value story in one glance.",
+        "requirements": "Pure white background (#ffffff), product centered with 5% padding on all edges, minimum 1500x1500px, no text overlays or graphics, Concept2 rower shown as contextual prop to communicate fit, Powr Labs logo visible through natural embossing only, professional studio lighting with soft shadow beneath mat for grounding, accurate black color representation"
+      },
+      {
+        "image": 2,
+        "title": "The 102-Inch Advantage",
+        "type": "Benefit — Primary USP / Differentiator",
+        "photography": "Top-down overhead photograph of the full mat laid out on light hardwood flooring with a Concept2 rower positioned at full extension on it. The key visual moment: visible mat extending several inches beyond both ends of the rower, proving the 102-inch length provides complete coverage with room to spare. A person's feet are visible on the foot stretchers mid-stroke, adding human scale and action context. Natural directional window light rakes across from camera-left, catching the mat's texture and creating soft shadows that communicate the 6mm thickness against the hardwood. The surrounding hardwood floor is pristine and beautiful — expensive flooring the viewer wants to protect. Camera mounted directly overhead at 90 degrees for architectural clarity. The benefit is shown entirely through the photograph: this mat is visibly, undeniably long enough.",
+        "layout": "The mat and rower fill the frame diagonally from lower-left to upper-right, occupying 65% of the composition. The diagonal creates dynamic energy and naturally reveals two triangular negative space zones — upper-left and lower-right corners where the light hardwood floor is visible. Headline placed in the upper-left negative space zone over the clean hardwood, anchored to the top-left grid intersection. Three supporting points stack below the headline with generous 24px spacing between each. The lower-right corner remains empty, providing breathing room and asymmetric editorial balance. No callout lines, no dimension arrows, no overlay boxes — the photography communicates the fit visually.",
+        "typography": "Bold condensed sans-serif headline '102 INCHES OF COVERAGE' at dominant scale — approximately 4x the size of the supporting points, creating unmistakable hierarchy. Headline in white with subtle drop shadow for hardwood legibility. Three supporting points in regular weight, also white, left-aligned beneath the headline with comfortable line-height. Only two hierarchy levels: headline and points. Text cluster occupies no more than 25% of the frame. Generous breathing room between text block and frame edge — minimum 8% padding.",
+        "text_overlay": {
+          "headline": "102 INCHES OF COVERAGE",
+          "points": [
+            "Fits Concept2 End to End",
+            "Hydrow Full Protection",
+            "Peloton Row Compatible"
+          ]
+        },
+        "addresses": "Uncertainty about whether the mat actually fits specific premium rowing machines — the overhead photo proves the fit visually without relying on dimension graphics or ruler overlays"
+      },
+      {
+        "image": 3,
+        "title": "Hardwood Floor Defense",
+        "type": "Benefit — Floor Protection",
+        "photography": "Close-up environmental photograph shot at a very low angle — camera positioned almost at floor level, shooting across the surface of gorgeous dark walnut hardwood flooring. The mat's edge is prominently visible in the foreground, showing its substantial 6mm cross-section thickness as a protective barrier between the heavy rowing machine foot and the pristine wood. A rowing machine's rubber foot sits on the mat, pressing into it with visible compression that communicates cushioning and protection. The hardwood beneath and around the mat gleams — warm, honey-toned afternoon light streams in from a nearby window, highlighting the wood grain and making it look expensive, worth protecting. Shallow depth of field keeps the mat edge and machine foot tack-sharp while the hardwood floor stretches into soft bokeh behind. The benefit is communicated entirely through the image: a thick, substantial barrier standing between heavy equipment and beautiful flooring.",
+        "layout": "Cinematic wide-format composition with the low-angle floor shot filling the full frame. The mat edge and machine foot create a strong focal point positioned on the right-third vertical grid line. The left third of the frame shows the clean expanse of protected hardwood floor stretching away — this is where the headline and supporting text are placed, floating over the naturally lighter, bokeh-softened hardwood. Text anchored to the upper-left quadrant. The right two-thirds belong to the product story. No split-screen, no before-and-after comparison — just one powerful moment of protection in action.",
+        "typography": "Heavyweight sans-serif headline 'PROTECTS EVERY FLOOR' at 50pt equivalent scale, rendered in dark charcoal for contrast against the light bokeh hardwood zone. Three supporting points in 14pt regular weight, left-aligned below with 20px spacing. Scale ratio approximately 3.5:1 between headline and detail text. Text positioned with minimum 10% padding from the left and top frame edges. Clean, minimal — the photography does the heavy lifting.",
+        "text_overlay": {
+          "headline": "PROTECTS EVERY FLOOR",
+          "points": [
+            "6mm Thick Cushion Barrier",
+            "Hardwood & Tile Safe",
+            "Stops Scratches & Dents"
+          ]
+        },
+        "addresses": "Skepticism about whether a mat can truly prevent damage from 60+ pound rowing machines on expensive hardwood, luxury vinyl, or tile flooring — the low-angle cross-section shot visually proves the thickness and compression protection"
+      },
+      {
+        "image": 4,
+        "title": "Locked-In Stability",
+        "type": "Benefit — Non-Slip Performance",
+        "photography": "Dynamic mid-action photograph of a fit person at the catch position of a rowing stroke — body compressed forward, hands gripping the handle with intensity, legs coiled. The camera is positioned at a low three-quarter angle from the side-front, capturing the full rowing machine on the mat against a clean, modern home gym environment with concrete or light walls. The critical visual detail: the mat sits perfectly flat and unmoved on light hardwood flooring — no bunching, no curling, no sliding. Dramatic side lighting from camera-left creates strong texture on the mat surface, revealing the tactile grip pattern that communicates non-slip performance. A slight motion blur on the rower's chain and handle contrasts with the absolute stillness of the mat beneath. The environment is aspirational — clean, minimal, well-lit. The benefit is shown through the contrast: intense human movement above, total mat stability below.",
+        "layout": "The rower and person occupy the right 60% of the frame in dynamic action, with the mat clearly visible as the stable foundation beneath. The left 40% features the clean wall and floor environment, creating a natural negative space zone for text placement. Headline anchored in the upper-left quadrant. Supporting points stack below. The composition reads left-to-right: message, then proof. Product and mat maintain hero status through their dominant frame presence. No graphic overlays — the textured mat surface and flat-lay performance speak for themselves.",
+        "typography": "Bold sans-serif headline 'ZERO SLIP. FULL SEND.' at commanding 48pt scale in dark charcoal or white depending on wall tone. The period creates a confident, declarative rhythm. Three supporting points in 13pt regular weight with generous spacing. Scale relationship of 3.7:1 creates decisive hierarchy. Left-aligned, upper-left quadrant placement with 10% frame padding. Two hierarchy levels only — headline and supporting detail.",
+        "text_overlay": {
+          "headline": "ZERO SLIP. FULL SEND.",
+          "points": [
+            "Grips Hardwood & Tile",
+            "Stable Through Every Stroke",
+            "No Bunching or Curling"
+          ]
+        },
+        "addresses": "Major concern about mats sliding on hard floors during vigorous rowing — the action photograph shows peak workout intensity with a visibly stationary, perfectly flat mat"
+      },
+      {
+        "image": 5,
+        "title": "Quiet Rowing, Any Hour",
+        "type": "Benefit — Noise & Vibration Reduction",
+        "photography": "Early morning lifestyle photograph shot in a modern apartment with warm, golden dawn light filtering through floor-to-ceiling windows. A person rows peacefully on the mat — the scene is calm, controlled, meditative. The key environmental storytelling: visible apartment architecture cues — a concrete ceiling above, a sleek multi-story window view, modern fixtures — that immediately communicate urban apartment living. On a side table nearby, a steaming coffee mug and a sleeping dog or cat on a nearby couch reinforce the 'so quiet, life continues undisturbed' narrative. Camera positioned at eye level from a three-quarter angle, capturing both the rowing setup and the apartment context. Soft, diffused lighting creates a tranquil mood. The benefit is shown through the atmosphere: early morning rowing in an apartment with zero disruption to the surrounding calm.",
+        "layout": "Full-bleed lifestyle photograph with the rowing setup centered in the frame, occupying 55% of the composition. The apartment environment fills the remaining frame, providing context. Text positioned in the upper-left corner over a naturally darker area near the ceiling or window frame, where contrast supports readability. Three supporting points stack below the headline. The composition feels like a magazine editorial spread — aspirational, environmental, story-driven. No sound wave graphics, no infographic elements — the peaceful atmosphere communicates noise reduction.",
+        "typography": "Clean, refined sans-serif headline 'ROW WITHOUT WAKING ANYONE' at 44pt — conversational and benefit-driven rather than aggressive. White text with subtle shadow for legibility over the lifestyle photography. Supporting points in 12pt light weight, maintaining the calm, understated tone. Scale ratio of 3.5:1. Text cluster confined to upper-left 20% of frame, providing generous breathing room that mirrors the peaceful scene.",
+        "text_overlay": {
+          "headline": "ROW WITHOUT WAKING ANYONE",
+          "points": [
+            "6mm Vibration Absorption",
+            "Apartment Approved",
+            "Early Morning Ready"
+          ]
+        },
+        "addresses": "Noise and vibration concerns for apartment and condo dwellers who want to row at early hours without disturbing neighbors below — the serene apartment scene communicates quiet performance through atmosphere rather than graphics"
+      },
+      {
+        "image": 6,
+        "title": "Built to Last, Easy to Maintain",
+        "type": "Feature — Material Quality & Practicality",
+        "photography": "Two-part visual story captured in one frame through careful art direction. The main focus: a dramatic macro-style close-up of the mat surface with water droplets beading on top — real water, real droplets catching studio light as sharp bright highlights against the dark mat texture. The droplets prove waterproof performance without any text needed. The secondary detail: the mat's edge is visible at an angle, revealing the substantial 6mm cross-section — the thickness reads as quality engineering. A hand enters the frame with a clean white towel, mid-wipe across the wet surface — demonstrating the effortless cleaning story. Hard, directional studio lighting from above-right creates dramatic specular highlights on the water droplets and strong texture contrast on the mat surface. Shot at f/2.8 for shallow depth of field that keeps the water droplet zone tack-sharp while the background falls away. The benefit is shown through tangible material interaction: water beads, doesn't absorb. Wipe clean, done.",
+        "layout": "Tight product-dominant composition with the mat surface and water droplets filling 70% of the frame. The mat edge and thickness visible in the lower portion. The cleaning hand and towel enter from the right edge, occupying about 20% of the frame. Text positioned in the upper-left corner over a naturally dark zone of the mat surface where there's clean negative space. Editorial, magazine-quality product photography — the kind you'd see in a gear review feature. No overlay boxes, no callout arrows pointing to the thickness.",
+        "typography": "Precise, confident headline 'WIPE CLEAN. TRAIN AGAIN.' at 44pt bold sans-serif in white, creating strong contrast against the dark mat surface. The dual-sentence structure communicates simplicity. Three supporting points in 12pt regular weight, white, with generous line spacing. Scale ratio of 3.7:1. Upper-left placement with 8% padding from frame edges. The typography matches the precision of the macro photography — clean, sharp, purposeful.",
+        "text_overlay": {
+          "headline": "WIPE CLEAN. TRAIN AGAIN.",
+          "points": [
+            "Waterproof PVC Surface",
+            "Odor-Free Material",
+            "No-Curl Flat Lay"
+          ]
+        },
+        "addresses": "Concerns about mat maintenance, chemical odors from new PVC products, and whether the mat will curl or refuse to lay flat — the water beading photograph and cleaning action prove the claims visually"
+      },
+      {
+        "image": 7,
+        "title": "What's Included & Multi-Use Versatility",
+        "type": "Package Contents + Versatility",
+        "photography": "Clean studio photograph on light grey seamless background showing the mat in two states: the main mat is laid flat and occupying the majority of the frame, with a second mat shown rolled up with the included strap/tie beside it — demonstrating both the full product and its compact storage form. Positioned on the flat mat are subtle silhouette suggestions of multiple equipment types — a rowing machine occupies the center, while a pair of dumbbells sit near one end and a yoga block near the other, communicating multi-use versatility without cluttering the frame. Clean, even studio lighting with soft directional key light from above-left creates gentle shadows that give dimension. The Powr Labs logo is visible on the mat surface. Camera positioned at a gentle 30-degree overhead angle for clarity. The benefit is communicated through the arrangement: one mat, many uses, easy storage.",
+        "layout": "The flat mat stretches diagonally across the frame, occupying 60% of the composition. The rolled mat with strap is positioned in the lower-right corner as a secondary element. Equipment props are arranged naturally on the mat surface without crowding. Text occupies the upper-right quadrant in clean negative space created by the light grey background above the mat's diagonal. Three supporting points stack below the headline. The composition reads as a magazine product spread — comprehensive yet uncluttered. No connector lines between items, no numbered callouts.",
+        "typography": "Confident, comprehensive headline 'ONE MAT. EVERY MACHINE.' at 46pt bold sans-serif in dark charcoal against the light background. The period-separated structure mirrors the previous image's pattern for visual consistency across the listing. Three supporting points in 13pt regular weight with comfortable spacing. Scale ratio of 3.5:1. Right-aligned text creates intentional variety from the left-aligned earlier images. Positioned with generous padding — minimum 10% from frame edges.",
+        "text_overlay": {
+          "headline": "ONE MAT. EVERY MACHINE.",
+          "points": [
+            "Rowers, Treadmills, Ellipticals",
+            "36\" x 102\" Full Coverage",
+            "USA Athlete Designed"
+          ]
+        },
+        "addresses": "Questions about versatility beyond just rowing machines, what exactly comes in the package, storage practicality, and overall value proposition — the multi-equipment arrangement and storage display answer these visually"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "Built for the Machine That Demands the Most",
+        "subheadline": "102 inches of professional floor protection — engineered for rowing.",
+        "content": "Rowing machines are the most demanding equipment in any home gym. Long footprint, dynamic load shifts, sweat pooling at the base, and constant mechanical vibration — no standard mat was built for this. The Powr Labs Rowing Machine Mat was. At 6mm thick and 102 inches long, it covers every inch of your machine while absorbing the forces that damage hardwood and disturb everyone below. One mat. Complete protection.",
+        "photography": "Low camera angle, approximately 8 inches off the hardwood floor, positioned at the rear foot of a Concept2 Model D rower. The mat stretches deep into frame with the rower anchored on top, its monorail rail disappearing toward a soft bokeh background. Late afternoon window light rakes across the mat surface from the left side, catching the textured grip pattern and revealing the substantial 6mm profile edge in crisp focus. The floor's wood grain is visible at the mat's perimeter — expensive, warm-toned hardwood — which visually tells the protection story without a single word. The scene feels athletic, premium, and real. No white background. No callout lines. The benefit — serious protection for serious equipment on real floors — is told entirely through the image geometry, light, and environmental context.",
+        "layout": "Full-width hero module. Image bleeds edge to edge with zero padding borders. The product horizon line sits at the lower 40 percent of the frame, allowing generous negative space in the upper region where headline and subheadline float left-aligned against the bokeh upper zone of the image. No overlay boxes. No graphic frames. Text sits in a naturally dark or light zone of the photograph — the upper ambient-lit area — creating a clean typographic zone that feels composed rather than placed. The rower and mat are the undisputed heroes. The composition reads immediately on mobile as a single powerful statement.",
+        "typography": "Headline set in a geometric sans-serif at maximum weight — bold or black cut — at a scale that commands the upper third of the module. Subheadline set at approximately 28 percent of headline size in regular or medium weight, with a full line of vertical space separating it from the headline above and the body copy below. Body copy set in a clean, readable weight at roughly 18 to 20 percent of headline scale. Left alignment throughout. No centered text. Letter-spacing on headline slightly loosened at 2 to 5 percent to give premium air. The type hierarchy is immediately scannable: headline in under one second, subheadline in the next, body for those who want depth.",
+        "addresses": "Establishes immediate product relevance for rowing machine owners, communicates scale and thickness, and frames the Powr Labs mat as purpose-built rather than generic — overcoming the concern that this is just another exercise mat repurposed for rowers."
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Every Rower. Every Stroke. Fully Covered.",
+        "subheadline": "36 x 102 inches fits Concept2, Hydrow, Peloton Row, NordicTrack, and more.",
+        "content": "Most gym mats stop at 72 or 84 inches — leaving the front legs of your rowing machine hanging on bare floor. At 102 inches, the Powr Labs mat covers the full length of the longest rowing machines sold today, plus generous buffer space at both ends. The 36-inch width captures the complete footprint including flywheel housing and side rails. Designed so your equipment never touches your floor — front to back, side to side.",
+        "photography": "Overhead drone-style or elevated ladder shot looking straight down at a rowing machine centered on the Powr Labs mat, shot on a warm-toned hardwood floor in a real home gym space. The entire machine footprint is visible — front legs, rear legs, rail — all comfortably within the mat boundary. The mat's perimeter edge is clearly visible on all four sides showing generous coverage margin, especially at the front and rear. The hardwood floor surrounding the mat is in sharp focus, reinforcing the contrast between protected and unprotected surface. Natural light from a window to the upper left creates a slight shadow gradient that gives the scene dimensionality. No rulers, no measurement arrows, no graphic overlays — the coverage story is told by negative space between machine legs and mat edge.",
+        "layout": "Three-panel Features module. Center panel dominates with the overhead coverage shot at approximately 60 percent of total module width. Left and right flanking panels each carry a single close-up detail — left panel shows the mat's front edge with a rower foot barely clearing onto bare floor beside it (contrast moment), right panel shows a clean side-profile edge shot emphasizing 6mm thickness against the hardwood. All three panels share equal vertical height. Thin hairline dividers or generous whitespace gutters between panels — no graphic boxes. Text block sits cleanly below the three images in a single column, centered, with headline above and body copy beneath.",
+        "typography": "Headline at dominant scale — approximately 52 to 60pt equivalent — in bold weight, centered above the three-panel image row. Subheadline in medium weight at roughly 30 percent of headline scale, with generous line height. Equipment brand names within body copy set in medium weight to create subtle emphasis without bold overuse. Body copy at comfortable reading size with increased line height of 1.6 to 1.7 for scan-friendly rhythm. No text inside any image panel — all typography lives in clean zones above or below the photography.",
+        "addresses": "Directly resolves the most common pre-purchase hesitation — will this mat actually fit my specific rowing machine — by showing total coverage visually and naming the major compatible brands explicitly in copy."
+      },
+      "module_3": {
+        "type": "Features",
+        "headline": "The Floor Beneath Doesn't Move. Neither Does This.",
+        "subheadline": "Dual-grip surfaces lock mat to floor and equipment to mat simultaneously.",
+        "content": "Two different grip surfaces work in tandem. The textured bottom layer grips hardwood, tile, laminate, and low-pile carpet — preventing the mat from walking across the floor during hard pulls. The smooth, firm top surface prevents your rowing machine's rubber feet from slipping or rocking during the drive phase. Both surfaces are waterproof and sweat-resistant, so performance stays consistent from the first stroke to the last. Wipe clean in seconds.",
+        "photography": "A tight macro shot split into a diptych — left side captures the bottom grip texture of the mat with extreme close-up detail, the textured pattern filling the frame with crisp depth-of-field showing the three-dimensional grip geometry against a sliver of hardwood floor below. Right side captures a person mid-rowing stroke — shot from knee height, slightly behind the machine — where the mat remains ruler-flat and motionless beneath the rower's seat carriage while the chain is caught in slight motion blur. The contrast between the two images tells a complete mechanical story: engineered grip on the bottom creates visible stability on top. Lighting is controlled and directional — slight side light on the macro for maximum texture revelation, natural ambient light in the action frame for authenticity.",
+        "layout": "Split-image Features module with equal 50-50 horizontal division. Left panel is the macro texture close-up. Right panel is the action stability shot. Images share a common horizon line to feel compositionally unified despite showing different scales. Text headline and subheadline sit above both panels spanning full module width. Body copy positioned below both images in a clean single-column zone. No lines, no arrows, no callout connectors between panels — the visual relationship between texture and stability is communicated through sequencing alone.",
+        "typography": "Headline in heavy weight at commanding scale — the phrase 'Neither Does This' carrying the emphasis weight. Subheadline in regular weight with the word 'simultaneously' doing meaningful work — set in medium or italic to give it slight differentiation. Body copy in clean regular weight at readable scale with clear paragraph break between the grip description and the easy-clean closer. The type has room to breathe — generous margin on left and right sides, 24px minimum padding from image edges. No text is trapped against a photo boundary.",
+        "addresses": "Resolves the primary anxiety about mat migration on hardwood and slick floors during high-intensity rowing intervals — the single most common negative review driver in the gym mat category."
+      },
+      "module_4": {
+        "type": "Features",
+        "headline": "Train at 6 AM. Let Everyone Sleep.",
+        "subheadline": "6mm dense PVC absorbs impact and vibration before it reaches the floor.",
+        "content": "Rowing machines generate rhythmic mechanical vibration — the seat carriage, the chain return, the flywheel spin. In apartments and condos, that vibration travels through flooring and becomes noise complaints. The Powr Labs mat's dense 6mm PVC construction intercepts that vibration at the source, absorbing it before it can transmit downward. Early mornings and late-night sessions stay between you and your workout.",
+        "photography": "Environmental lifestyle scene set in a modern apartment home gym — early morning light, roughly golden hour quality, streaming through floor-to-ceiling windows onto a rowing machine set on the Powr Labs mat. The room is clean, minimal, and premium — the mat sits on light wood flooring. A small detail in the background tells the apartment story without being literal: a shared-building hallway visible through a partially open door, or simply architectural elements that read as multi-unit residential. The focus is on the rower and mat in warm, calm morning light. The mood is quiet confidence — the feeling of training freely without social consequence. No split-screen neighbor gimmick. No graphic sound wave overlays. The story is told through atmosphere, time of day, and environmental context.",
+        "layout": "Full-width lifestyle image occupying approximately 65 percent of module height. The scene is photographed with intentional negative space in the upper left quadrant — perhaps a light wall or window sky — where the headline sits cleanly in a naturally uncluttered zone of the image. Subheadline and body copy sit below the image in a clean off-white or light background text zone, left-aligned, with generous left margin. The module reads as editorial — the kind of composition you'd see in a premium fitness lifestyle publication, not a product listing.",
+        "typography": "Headline structured with line break between 'Train at 6 AM.' and 'Let Everyone Sleep.' — two short punchy lines that read like a conversation. Set in bold weight with the period after '6 AM' doing intentional punctuation work. Subheadline in regular weight explains the mechanism cleanly. Body copy with slightly increased line height of 1.65 for calm, readable rhythm that matches the quiet-confidence tone of the photography. No bold emphasis within body copy — the message is confident enough without it.",
+        "addresses": "Speaks directly to apartment and condo dwellers who want to row early or late without generating neighbor conflicts — a highly specific and emotionally resonant purchase driver in urban home gym markets."
+      },
+      "module_5": {
+        "type": "Features",
+        "headline": "Unbox It. Roll It Out. Train.",
+        "subheadline": "No chemical smell. Lays flat fast. Cleans in seconds.",
+        "content": "Cheap mats arrive with a sharp chemical odor that lingers for weeks and a memory-foam curl that takes just as long to flatten. The Powr Labs mat uses professional-grade PVC that arrives odor-minimal and relaxes flat quickly — ready for your first workout sooner than you expect. After training, the waterproof surface wipes down completely with a damp cloth. No soaking, no scrubbing, no mat-specific cleaners. Premium materials that behave the way premium materials should.",
+        "photography": "Studio product shot with environmental context — the mat unrolled and laying flat on a light hardwood floor, photographed from a 30-degree elevated angle to show the full 102-inch length receding into the frame. A single clean white microfiber towel is placed casually at the near end of the mat with a small bead of water resting on the surface in sharp macro focus — demonstrating the waterproof property through a real physical moment rather than a text claim. The mat surface catches controlled overhead studio lighting that reveals the material quality and finish without harsh specular glare. The scene reads as clean, functional, and premium. Background is a neutral lifestyle environment — light wall, simple flooring — not a white cyc studio backdrop.",
+        "layout": "Single dominant image occupying the left 60 percent of the module with text occupying the right 40 percent in a clean vertical text column. The image is cropped to show the near end of the mat in close detail — including the water bead and towel — while the mat stretches into soft focus toward the background, implying the full length. Text column has generous internal padding. Headline at top of text column, subheadline directly beneath, body copy below with adequate vertical spacing between each element. The layout has the quality of a premium product spread — image does the sensory work, text handles the rational reassurance.",
+        "typography": "Headline in bold with a staccato three-part rhythm — 'Unbox It. Roll It Out. Train.' — period punctuation creating a confident, clipped cadence. Each phrase carries equal weight, set on a single line if space allows or broken into three short lines for mobile. Subheadline in regular weight lists three objection-killers cleanly. Body copy in regular weight with em-dashes and short sentences that mirror the headline's directness. The typography throughout this module has the personality of a brand that is confident without being loud.",
+        "addresses": "Pre-empts the two most common reasons for returns in the gym mat category — chemical off-gassing odor and mats that won't lay flat — turning potential post-purchase regrets into pre-purchase reassurances."
+      },
+      "module_6": {
+        "type": "Hero",
+        "headline": "Your Gym. Your Floor. Both Protected.",
+        "subheadline": "Designed by athletes for the equipment they actually use at home.",
+        "content": "The Powr Labs Rowing Machine Mat exists because the people who built it were frustrated with the same products you've been looking at. Mats too short for real rowing machines. Mats that slide. Mats that smell. Mats built for yoga studios pretending to work for 200-pound rowing machines. This one was designed from the specific requirements of home gym athletes — 102 inches long, 6mm thick, dual-grip surfaces, waterproof construction — and it delivers on every one of them. For your Concept2. Your Hydrow. Your Peloton Row. Your floor.",
+        "photography": "Wide editorial lifestyle shot of a complete, aspirational home gym space at golden hour — natural light filling the room from large windows on the left side, casting long warm shadows across the hardwood floor. A rowing machine sits anchored on the Powr Labs mat as the visual centerpiece, but the room tells a larger story: there is a sense of intentionality and investment in the space — clean walls, organized equipment, a water bottle on a small shelf. The mat is not the star of this image in an isolated sense — it is the foundation of a premium home gym environment. Shot from a standing eye-level angle with a slightly wide lens to capture the full room context. The image should feel like an aspirational editorial spread from a premium wellness or architecture magazine — lived-in but immaculate, athletic but designed.",
+        "layout": "Full-width closing hero module. Image fills the full width with the text positioned in the lower-left quadrant within a naturally darker or visually calmer zone of the scene — perhaps where the mat meets the floor with less ambient glare. Headline and subheadline overlay the image in this clean zone with sufficient contrast — no opacity box, no gradient overlay unless the image organically provides a clean typographic landing zone. Body copy sits in a separate off-image text band directly below the full-width photograph — white or near-white background, generous padding, comfortable reading width capped at approximately 65 characters per line. The module closes the A+ content story with the same editorial confidence it opened with.",
+        "typography": "Headline in bold at commanding scale — two short lines with a natural pause between them created by the period after 'Your Gym.' The rhythm is personal and direct. 'Both Protected.' lands with finality. Subheadline in regular weight, italic treatment optional to give it a slightly editorial, human voice quality. Body copy in regular weight at comfortable scale with sentence-length variation — some short declarative sentences, one longer rhythmic sentence listing the compatible machines — creating a closing copy block that reads like a confident brand statement rather than a bullet-point summary. The typography signs off on the brand with clarity and earned authority.",
+        "addresses": "Reinforces the complete value system — floor protection, equipment stability, noise reduction, material quality, and genuine athlete-origin design credibility — while making the brand feel human, specific, and trustworthy at the exact moment the customer is making a purchase decision."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

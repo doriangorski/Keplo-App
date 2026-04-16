@@ -1,0 +1,157 @@
+[
+  {
+    "key_patterns": [
+      {
+        "issue": "Dropper functionality/inclusion unclear",
+        "found_in": [
+          "Reviews",
+          "Rufus"
+        ],
+        "impact": "Critical",
+        "frequency": 20
+      },
+      {
+        "issue": "No flavor information in listing",
+        "found_in": [
+          "Rufus",
+          "Reviews"
+        ],
+        "impact": "High",
+        "frequency": 24
+      },
+      {
+        "issue": "5000mcg dosage safety concerns",
+        "found_in": [
+          "FAQs",
+          "Reviews"
+        ],
+        "impact": "High",
+        "frequency": 19
+      },
+      {
+        "issue": "Sublingual vs pills absorption unclear",
+        "found_in": [
+          "FAQs",
+          "Reviews"
+        ],
+        "impact": "High",
+        "frequency": 16
+      },
+      {
+        "issue": "Missing size/scale reference",
+        "found_in": [
+          "Images",
+          "FAQs"
+        ],
+        "impact": "High",
+        "frequency": 10
+      }
+    ],
+    "top_5_improvements": [
+      {
+        "rank": 1,
+        "title": "Add Citrus Flavor to Title",
+        "impact_score": 9.5,
+        "problem": {
+          "what": "Rufus can't answer flavor questions - critical customer query",
+          "why_matters": "24 customers asked about taste/flavor, blocking purchases",
+          "evidence": "Rufus scraping errors + 18 positive reviews mention taste"
+        },
+        "solution": {
+          "action": "Add flavor to product title",
+          "where": "Title",
+          "content": "Citrus Flavor - Vegan Vitamin B12 Sublingual Liquid Drops"
+        },
+        "expected_result": "Rufus answers enabled, 15-20% fewer abandons from flavor uncertainty"
+      },
+      {
+        "rank": 2,
+        "title": "Clarify Dropper Inclusion",
+        "impact_score": 9,
+        "problem": {
+          "what": "Customers unsure if dropper comes with bottle",
+          "why_matters": "20 reviews complain about dropper, Rufus can't confirm inclusion",
+          "evidence": "12 negative reviews about dropper + Rufus error on inclusion"
+        },
+        "solution": {
+          "action": "Update bullet point with dropper confirmation",
+          "where": "Bullet 1",
+          "content": "INCLUDES CALIBRATED DROPPER - Easy 1ml dosing under tongue"
+        },
+        "expected_result": "Eliminate purchase hesitation, reduce 12% of negative reviews"
+      },
+      {
+        "rank": 3,
+        "title": "Address 5000mcg Safety Concerns",
+        "impact_score": 8.5,
+        "problem": {
+          "what": "High dosage creates trust barrier for new customers",
+          "why_matters": "#1 customer question, blocks vegans needing higher doses",
+          "evidence": "Top FAQ + purchase barrier research shows high impact"
+        },
+        "solution": {
+          "action": "Add safety assurance to image overlay",
+          "where": "Image 2",
+          "content": "SAFE DAILY DOSE - B12 water-soluble, no toxicity"
+        },
+        "expected_result": "Remove primary trust barrier, increase vegan segment conversion 20%"
+      },
+      {
+        "rank": 4,
+        "title": "Show Absorption Superiority",
+        "impact_score": 8,
+        "problem": {
+          "what": "Unclear why sublingual costs more than pills",
+          "why_matters": "Top 2 customer question, justifies premium pricing",
+          "evidence": "FAQs + 16 reviews mention absorption benefits"
+        },
+        "solution": {
+          "action": "Add absorption comparison to image",
+          "where": "Image 4",
+          "content": "3X BETTER ABSORPTION vs Pills - Bypasses Digestion"
+        },
+        "expected_result": "Justify price premium, increase perceived value 25%"
+      },
+      {
+        "rank": 5,
+        "title": "Add Size Reference",
+        "impact_score": 7.5,
+        "problem": {
+          "what": "No visual size reference for 2oz bottle",
+          "why_matters": "Customers can't judge value, affects purchase confidence",
+          "evidence": "Missing from all 9 images, common customer question"
+        },
+        "solution": {
+          "action": "Show bottle next to common object",
+          "where": "Image 3",
+          "content": "Add hand holding bottle or credit card for scale"
+        },
+        "expected_result": "Reduce size-related returns 10%, increase purchase confidence"
+      }
+    ],
+    "quick_wins": [
+      {
+        "fix": "Add 'Citrus Flavor' to title",
+        "location": "Product Title",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Update Bullet 1: 'INCLUDES CALIBRATED DROPPER'",
+        "location": "Bullet Points",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Add '2 FL OZ (60ML)' to title for size clarity",
+        "location": "Product Title",
+        "effort": "Minutes"
+      }
+    ],
+    "implementation_order": [
+      "1. Update title with Citrus Flavor (immediate)",
+      "2. Modify Bullet 1 for dropper inclusion (immediate)",
+      "3. Add safety overlay to Image 2 (same day)",
+      "4. Update Image 4 with absorption comparison (1-2 days)",
+      "5. Reshoot Image 3 with size reference (3-5 days)"
+    ]
+  }
+]

@@ -1,0 +1,1570 @@
+# Product Requirements Document (PRD)
+
+## Amazon Main Image AI Optimization Tool
+
+### Document Version: 1.0
+
+### Date: January 2025
+
+### Platform: Replit App
+
+-----
+
+## TABLE OF CONTENTS
+
+1. [Executive Summary](#1-executive-summary)
+1. [User Stories & Requirements](#2-user-stories--requirements)
+1. [Functional Requirements](#3-functional-requirements)
+1. [Technical Architecture](#4-technical-architecture)
+1. [API Integration Specifications](#5-api-integration-specifications)
+1. [Database Schema](#6-database-schema)
+1. [UI/UX Specifications](#7-uiux-specifications)
+1. [Development Guide](#8-development-guide)
+1. [Testing & Quality Assurance](#9-testing--quality-assurance)
+1. [Deployment & Operations](#10-deployment--operations)
+
+-----
+
+## 1. EXECUTIVE SUMMARY
+
+### 1.1 Product Vision
+
+Build an AI-powered tool that automatically analyzes and optimizes Amazon product main images by learning from top-performing competitors, generating improved variations, and providing actionable insights for sellers to increase their product visibility and conversion rates.
+
+### 1.2 Key Objectives
+
+- Democratize access to professional product photography optimization
+- Provide data-driven image improvements based on competitor analysis
+- Enable iterative AI-powered image generation with user feedback
+- Create transparent, educational optimization process
+- Deliver measurable improvements in product performance
+
+### 1.3 Target Users
+
+- Amazon FBA sellers (Primary)
+- E-commerce agencies
+- Brand managers
+- Amazon consultants
+- Private label sellers
+
+-----
+
+## 2. USER STORIES & REQUIREMENTS
+
+### 2.1 Core User Stories
+
+```
+As an Amazon seller, I want to:
+1. Input my product URL and instantly see how my main image compares to top competitors
+2. Understand specific weaknesses in my current main image
+3. Generate improved variations based on proven competitor strategies
+4. Provide feedback to refine generated images through iterations
+5. See clear explanations for each optimization decision
+6. Track performance improvements after implementing changes
+7. Monitor competitor image changes in real-time
+```
+
+### 2.2 User Personas
+
+**Primary Persona: Sarah, FBA Seller**
+
+- Sells 5-10 products on Amazon
+- $50K-$500K annual revenue
+- Limited photography budget
+- Wants data-driven decisions
+- Needs clear ROI justification
+
+**Secondary Persona: Mike, Agency Owner**
+
+- Manages 50+ client products
+- Needs bulk optimization tools
+- Requires white-label options
+- Values automation and efficiency
+
+-----
+
+## 3. FUNCTIONAL REQUIREMENTS
+
+### 3.1 Core Features
+
+#### 3.1.1 Product Analysis Module
+
+```javascript
+{
+  "input": {
+    "method": "URL paste or ASIN",
+    "validation": "Amazon URL regex check",
+    "marketplaces": ["US", "UK", "CA", "DE", "FR", "IT", "ES", "JP"]
+  },
+  
+  "analysis": {
+    "currentProduct": {
+      "mainImage": "Extract and display",
+      "productDetails": ["Title", "Price", "Rank", "Category", "Reviews"],
+      "imageMetrics": ["Resolution", "Size", "Format", "Aspect ratio"]
+    },
+    
+    "competitorIdentification": {
+      "count": 20,
+      "criteria": ["Same category", "Similar price range", "Top 100 BSR"],
+      "data": ["Images", "Rank", "Reviews", "Recent changes"]
+    }
+  }
+}
+```
+
+#### 3.1.2 AI Analysis Engine
+
+```javascript
+{
+  "claudeAnalysis": {
+    "marketInsights": {
+      "competitorPatterns": "Identify winning visual strategies",
+      "categoryTrends": "Extract category-specific requirements",
+      "differentiationOpportunities": "Find unique positioning"
+    },
+    
+    "gapAnalysis": {
+      "missingElements": "List specific improvements needed",
+      "qualityIssues": "Technical image problems",
+      "mobileOptimization": "Mobile visibility score"
+    },
+    
+    "strategy": {
+      "variants": 3,
+      "hypotheses": "Clear reasoning for each variant",
+      "prioritization": "Rank by potential impact"
+    }
+  }
+}
+```
+
+#### 3.1.3 Image Generation System
+
+```javascript
+{
+  "iterations": 5,
+  "perIteration": {
+    "generation": {
+      "model": "gpt-image-1",
+      "inputs": ["Current image", "Top 3 competitor references", "Strategy"],
+      "outputs": ["1024x1024 JPEG", "Quality: high", "Compression: 85%"]
+    },
+    
+    "feedback": {
+      "quickOptions": ["Love it", "Needs work", "Wrong direction"],
+      "specificIssues": ["Angle", "Lighting", "Size", "Background", "Props"],
+      "textFeedback": "Optional detailed comments"
+    },
+    
+    "refinement": {
+      "incorporateFeedback": true,
+      "maintainProductAccuracy": true,
+      "progressiveImprovement": true
+    }
+  }
+}
+```
+
+### 3.2 User Interface Requirements
+
+#### 3.2.1 Dashboard Layout
+
+```jsx
+// Main Dashboard Structure
+<Dashboard>
+  <Header>
+    <Logo />
+    <Navigation>
+      <NavItem>New Analysis</NavItem>
+      <NavItem>My Products</NavItem>
+      <NavItem>Competitors</NavItem>
+      <NavItem>Reports</NavItem>
+    </Navigation>
+    <UserAccount />
+  </Header>
+  
+  <MainContent>
+    <AnalysisFlow>
+      <StepIndicator currentStep={currentStep} />
+      <ContentArea>
+        {/* Dynamic content based on step */}
+      </ContentArea>
+    </AnalysisFlow>
+  </MainContent>
+  
+  <Sidebar>
+    <QuickStats />
+    <RecentActivity />
+    <UpgradePrompt />
+  </Sidebar>
+</Dashboard>
+```
+
+#### 3.2.2 Analysis Flow Screens
+
+**Screen 1: Input & Verification**
+
+```jsx
+const InputScreen = {
+  elements: [
+    "URL input field with validation",
+    "Marketplace selector",
+    "Product preview card",
+    "Competitor preview grid (6 visible + count)",
+    "Confirm button with loading state"
+  ],
+  
+  validations: [
+    "Valid Amazon URL",
+    "Product exists",
+    "Image available",
+    "Sufficient competitors"
+  ]
+};
+```
+
+**Screen 2: Live Analysis**
+
+```jsx
+const AnalysisScreen = {
+  layout: "Three-column",
+  
+  leftColumn: {
+    "Competitor Grid": "Scrollable list with images",
+    "Market Insights": "Key findings as they emerge"
+  },
+  
+  centerColumn: {
+    "Progress Indicator": "4-stage visual progress",
+    "Live Activity Feed": "Real-time analysis updates",
+    "Current Findings": "Bullet points of discoveries"
+  },
+  
+  rightColumn: {
+    "Your Product": "Current image and metrics",
+    "Improvement Opportunities": "Ranked list updating live"
+  }
+};
+```
+
+**Screen 3: Generation Interface**
+
+```jsx
+const GenerationScreen = {
+  layout: "Split view with timeline",
+  
+  timeline: {
+    "iterations": [0, 1, 2, 3, 4],
+    "navigation": "Click to jump between iterations",
+    "status": ["completed", "current", "pending"]
+  },
+  
+  comparison: {
+    "original": {
+      "image": "Current main image",
+      "metrics": ["Mobile Score", "Differentiation", "Quality"]
+    },
+    "generated": {
+      "image": "AI-generated variation",
+      "improvements": "Highlighted changes",
+      "explanation": "Why these changes matter"
+    }
+  },
+  
+  feedback: {
+    "quick": ["😍", "🤔", "❌"],
+    "detailed": "Chip selection + text area",
+    "action": "Generate Next Iteration button"
+  }
+};
+```
+
+### 3.3 Data Models
+
+```javascript
+// User Model
+const User = {
+  id: "uuid",
+  email: "string",
+  plan: "starter|professional|enterprise",
+  createdAt: "timestamp",
+  products: ["Product"],
+  credits: {
+    analyses: "number",
+    generations: "number"
+  }
+};
+
+// Product Model
+const Product = {
+  id: "uuid",
+  userId: "uuid",
+  asin: "string",
+  marketplace: "string",
+  url: "string",
+  currentImage: {
+    url: "string",
+    analyzedAt: "timestamp",
+    metrics: {}
+  },
+  analyses: ["Analysis"],
+  optimizations: ["Optimization"]
+};
+
+// Analysis Model
+const Analysis = {
+  id: "uuid",
+  productId: "uuid",
+  createdAt: "timestamp",
+  competitors: [{
+    asin: "string",
+    rank: "number",
+    image: "string",
+    metrics: {}
+  }],
+  insights: {
+    gaps: ["string"],
+    opportunities: ["string"],
+    strategy: {}
+  }
+};
+
+// Optimization Model
+const Optimization = {
+  id: "uuid",
+  analysisId: "uuid",
+  iterations: [{
+    number: "number",
+    image: "string",
+    feedback: {
+      rating: "string",
+      issues: ["string"],
+      comments: "string"
+    },
+    metrics: {},
+    generatedAt: "timestamp"
+  }],
+  selected: "number",
+  implemented: "boolean"
+};
+```
+
+-----
+
+## 4. TECHNICAL ARCHITECTURE
+
+### 4.1 Tech Stack
+
+```javascript
+{
+  "frontend": {
+    "framework": "Next.js 14",
+    "ui": "Tailwind CSS + Shadcn/ui",
+    "state": "Zustand",
+    "charts": "Recharts",
+    "animations": "Framer Motion"
+  },
+  
+  "backend": {
+    "runtime": "Node.js",
+    "framework": "Express.js",
+    "database": "PostgreSQL (Replit DB)",
+    "cache": "Redis",
+    "queues": "Bull"
+  },
+  
+  "integrations": {
+    "sellerApp": "REST API",
+    "anthropic": "Claude Opus 4 API",
+    "openai": "GPT Image 1 API"
+  },
+  
+  "infrastructure": {
+    "hosting": "Replit",
+    "storage": "Replit Object Storage",
+    "cdn": "Cloudflare"
+  }
+}
+```
+
+### 4.2 API Structure
+
+```javascript
+// API Endpoints
+const API = {
+  // Analysis
+  "POST /api/analysis/start": "Initialize new analysis",
+  "GET /api/analysis/:id/status": "Get analysis progress",
+  "GET /api/analysis/:id/results": "Get complete results",
+  
+  // Generation
+  "POST /api/generation/iterate": "Generate next iteration",
+  "POST /api/generation/feedback": "Submit iteration feedback",
+  "GET /api/generation/:id/history": "Get all iterations",
+  
+  // Products
+  "GET /api/products": "List user products",
+  "GET /api/products/:id": "Get product details",
+  "DELETE /api/products/:id": "Remove product",
+  
+  // Competitors
+  "GET /api/competitors/:productId": "Get competitor data",
+  "POST /api/competitors/track": "Add competitor tracking"
+};
+```
+
+### 4.3 Security & Compliance
+
+```javascript
+{
+  "authentication": {
+    "method": "JWT with refresh tokens",
+    "oauth": ["Google", "Amazon Seller Central"],
+    "2fa": "Optional TOTP"
+  },
+  
+  "authorization": {
+    "rbac": "Role-based access control",
+    "apiKeys": "For programmatic access",
+    "rateLimiting": "Per user and tier"
+  },
+  
+  "dataProtection": {
+    "encryption": "AES-256 at rest, TLS in transit",
+    "pii": "Minimal collection, encrypted storage",
+    "retention": "90 days for free, 1 year for paid"
+  },
+  
+  "compliance": {
+    "gdpr": "Data export and deletion",
+    "amazonTos": "No price scraping, respect robots.txt",
+    "imageRights": "User owns generated images"
+  }
+}
+```
+
+-----
+
+## 5. API INTEGRATION SPECIFICATIONS
+
+### 5.1 SellerApp API Integration
+
+```javascript
+// File: /src/lib/apis/sellerapp.js
+
+const SELLERAPP_CONFIG = {
+  baseURL: 'https://api.sellerapp.com/sellmetricsv2',
+  headers: {
+    'client-id': process.env.SELLERAPP_CLIENT_ID, // 'wrsav-keplo'
+    'token': process.env.SELLERAPP_TOKEN // '4792f837-95a2-4cf6-8d99-386437c78956'
+  }
+};
+
+class SellerAppAPI {
+  constructor() {
+    this.client = axios.create({
+      baseURL: SELLERAPP_CONFIG.baseURL,
+      headers: SELLERAPP_CONFIG.headers,
+      timeout: 30000
+    });
+  }
+
+  // Extract ASIN from Amazon URL
+  extractASIN(url) {
+    const patterns = [
+      /\/dp\/([A-Z0-9]{10})/,
+      /\/gp\/product\/([A-Z0-9]{10})/,
+      /\/exec\/obidos\/ASIN\/([A-Z0-9]{10})/
+    ];
+    
+    for (const pattern of patterns) {
+      const match = url.match(pattern);
+      if (match) return match[1];
+    }
+    throw new Error('Invalid Amazon URL');
+  }
+
+  // Get product details with images
+  async getProductDetails(asin, marketplace = 'us') {
+    const response = await this.client.get('/products', {
+      params: {
+        productIds: asin,
+        GEO: marketplace,
+        product_specifications: 1,
+        realtime_data: 1,
+        additional_attributes: 1,
+        images: 1 // Important: This returns all product images
+      }
+    });
+    
+    return {
+      asin: response.data.product_attributes.asin,
+      title: response.data.product_attributes.title,
+      price: response.data.product_attributes.price,
+      rank: response.data.product_attributes.rank,
+      category: response.data.product_attributes.category,
+      categoryId: response.data.product_attributes.category_id,
+      images: response.data.product_attributes.image_urls,
+      mainImage: response.data.product_attributes.image_urls[0],
+      reviews: response.data.product_attributes.reviews_count,
+      rating: response.data.product_attributes.rating
+    };
+  }
+
+  // Find top competitors
+  async getCompetitors(categoryId, marketplace, priceRange) {
+    const response = await this.client.get('/categories/bestsellers', {
+      params: {
+        category_id: categoryId,
+        GEO: marketplace,
+        limit: 50,
+        subcategory_depth: 2
+      }
+    });
+    
+    // Filter by price range (±30% of target price)
+    const filtered = response.data.products.filter(product => {
+      const price = parseFloat(product.price);
+      return price >= priceRange.min && price <= priceRange.max;
+    });
+    
+    // Get detailed data for top 20
+    const topCompetitors = filtered.slice(0, 20);
+    const competitorDetails = await this.getMultipleProducts(
+      topCompetitors.map(c => c.asin),
+      marketplace
+    );
+    
+    return competitorDetails;
+  }
+
+  // Get multiple products in one call
+  async getMultipleProducts(asins, marketplace) {
+    const response = await this.client.get('/products', {
+      params: {
+        productIds: asins.join(','),
+        GEO: marketplace,
+        product_specifications: 1,
+        images: 1
+      }
+    });
+    
+    return response.data.products;
+  }
+
+  // Get recent changes (for monitoring)
+  async getProductChanges(asins, since) {
+    const response = await this.client.get('/products/changes', {
+      params: {
+        productIds: asins.join(','),
+        GEO: 'us',
+        change_types: ['images', 'rank', 'price'],
+        since_date: since.toISOString()
+      }
+    });
+    
+    return response.data.changes;
+  }
+
+  // Get sales estimates (for performance correlation)
+  async getSalesEstimates(asins, marketplace) {
+    const response = await this.client.get('/products/sales_estimates', {
+      params: {
+        productIds: asins.join(','),
+        GEO: marketplace,
+        period: '30days'
+      }
+    });
+    
+    return response.data.sales_data;
+  }
+}
+
+export default SellerAppAPI;
+```
+
+### 5.2 Claude Opus 4 API Integration
+
+```javascript
+// File: /src/lib/apis/claude.js
+
+import Anthropic from 'anthropic';
+
+class ClaudeAPI {
+  constructor() {
+    this.client = new Anthropic({
+      apiKey: process.env.ANTHROPIC_API_KEY
+    });
+  }
+
+  // Analyze market and competitors
+  async analyzeMarket(productData, competitorData) {
+    const response = await this.client.messages.create({
+      model: 'claude-opus-4-20250514',
+      max_tokens: 4000,
+      temperature: 0.7,
+      messages: [{
+        role: 'user',
+        content: `You are an expert e-commerce analyst specializing in Amazon product photography.
+        
+        Analyze this market data and provide strategic insights for image optimization.
+        
+        My Product:
+        ${JSON.stringify(productData, null, 2)}
+        
+        Top 20 Competitors:
+        ${JSON.stringify(competitorData, null, 2)}
+        
+        Provide a structured JSON response with:
+        {
+          "marketInsights": {
+            "dominantImageStyles": [],
+            "commonElements": [],
+            "differentiationOpportunities": [],
+            "categoryRequirements": []
+          },
+          "competitorAnalysis": {
+            "topPerformers": [],
+            "risingStars": [],
+            "decliningProducts": [],
+            "successPatterns": []
+          },
+          "gapAnalysis": {
+            "missingElements": [],
+            "qualityIssues": [],
+            "mobileOptimizationScore": 0-10,
+            "improvementPriorities": []
+          },
+          "imageStrategy": {
+            "variant1": {
+              "name": "string",
+              "hypothesis": "string",
+              "changes": [],
+              "expectedImpact": "string",
+              "technicalRequirements": {}
+            },
+            "variant2": {...},
+            "variant3": {...}
+          }
+        }`
+      }]
+    });
+    
+    return JSON.parse(response.content[0].text);
+  }
+
+  // Analyze test results
+  async analyzeTestResults(testData, marketContext) {
+    const response = await this.client.messages.create({
+      model: 'claude-opus-4-20250514',
+      max_tokens: 2000,
+      messages: [{
+        role: 'user',
+        content: `Analyze these A/B test results for image optimization:
+        
+        Test Data: ${JSON.stringify(testData)}
+        Market Context: ${JSON.stringify(marketContext)}
+        
+        Provide insights on:
+        1. Which variant performed best and why
+        2. Unexpected findings
+        3. Recommendations for next iteration
+        4. Long-term optimization strategy`
+      }]
+    });
+    
+    return response.content[0].text;
+  }
+
+  // Generate iteration strategy based on feedback
+  async generateIterationStrategy(currentImage, feedback, iteration) {
+    const response = await this.client.messages.create({
+      model: 'claude-opus-4-20250514',
+      max_tokens: 1000,
+      messages: [{
+        role: 'user',
+        content: `Based on user feedback, create an improved image generation strategy.
+        
+        Current Iteration: ${iteration}
+        User Feedback: ${JSON.stringify(feedback)}
+        
+        Provide specific instructions for the next image generation:
+        {
+          "improvements": [],
+          "technicalSpecs": {
+            "angle": "degrees",
+            "lighting": "description",
+            "props": [],
+            "background": "description"
+          },
+          "emphasis": [],
+          "avoid": []
+        }`
+      }]
+    });
+    
+    return JSON.parse(response.content[0].text);
+  }
+}
+
+export default ClaudeAPI;
+```
+
+### 5.3 OpenAI GPT Image 1 API Integration
+
+```javascript
+// File: /src/lib/apis/openai-images.js
+
+import OpenAI from 'openai';
+import fs from 'fs';
+import sharp from 'sharp';
+
+class OpenAIImageAPI {
+  constructor() {
+    this.client = new OpenAI({
+      apiKey: process.env.OPENAI_API_KEY
+    });
+  }
+
+  // Upload image to OpenAI
+  async uploadImage(imageUrl) {
+    try {
+      // Download image
+      const response = await axios.get(imageUrl, {
+        responseType: 'arraybuffer'
+      });
+      
+      // Convert to buffer
+      const buffer = Buffer.from(response.data);
+      
+      // Create file for upload
+      const file = await this.client.files.create({
+        file: new File([buffer], 'image.jpg', { type: 'image/jpeg' }),
+        purpose: 'vision'
+      });
+      
+      return file.id;
+    } catch (error) {
+      console.error('Image upload error:', error);
+      throw error;
+    }
+  }
+
+  // Generate image variation
+  async generateVariation(strategy, referenceImages, iteration) {
+    const response = await this.client.responses.create({
+      model: 'gpt-4.1',
+      input: [
+        {
+          role: 'user',
+          content: [
+            {
+              type: 'input_text',
+              text: `Generate an optimized Amazon main product image.
+              
+              Iteration: ${iteration}
+              Strategy: ${strategy.name}
+              
+              Requirements:
+              ${strategy.requirements.map(r => `- ${r}`).join('\n')}
+              
+              Technical Specifications:
+              - Angle: ${strategy.technicalSpecs.angle}
+              - Lighting: ${strategy.technicalSpecs.lighting}
+              - Background: Pure white (#FFFFFF)
+              - Product fill: ${strategy.technicalSpecs.productFill}%
+              - Props: ${strategy.technicalSpecs.props.join(', ') || 'None'}
+              
+              Key Improvements:
+              ${strategy.improvements.map(i => `- ${i}`).join('\n')}
+              
+              CRITICAL: Maintain exact product accuracy from the reference image.`
+            },
+            // Current product image (reference)
+            {
+              type: 'input_image',
+              file_id: referenceImages.current
+            },
+            // Top competitor references
+            ...referenceImages.competitors.slice(0, 3).map(id => ({
+              type: 'input_image',
+              file_id: id
+            }))
+          ]
+        }
+      ],
+      tools: [{
+        type: 'image_generation',
+        size: '1024x1024',
+        quality: 'high',
+        output_format: 'jpeg',
+        output_compression: 85,
+        background: 'white'
+      }]
+    });
+    
+    // Extract generated image
+    const imageData = response.output
+      .filter(output => output.type === 'image_generation_call')
+      .map(output => output.result)[0];
+    
+    return {
+      imageBase64: imageData,
+      responseId: response.id,
+      metadata: {
+        iteration,
+        strategy: strategy.name,
+        timestamp: new Date()
+      }
+    };
+  }
+
+  // Refine based on feedback
+  async refineImage(previousResponseId, feedback) {
+    const refinementPrompt = this.buildRefinementPrompt(feedback);
+    
+    const response = await this.client.responses.create({
+      model: 'gpt-4.1',
+      previous_response_id: previousResponseId,
+      input: refinementPrompt,
+      tools: [{
+        type: 'image_generation',
+        quality: 'high'
+      }]
+    });
+    
+    const imageData = response.output
+      .filter(output => output.type === 'image_generation_call')
+      .map(output => output.result)[0];
+    
+    return {
+      imageBase64: imageData,
+      responseId: response.id
+    };
+  }
+
+  // Build refinement prompt from feedback
+  buildRefinementPrompt(feedback) {
+    const prompts = {
+      angle: 'Adjust the product angle to be more flattering and show key features better',
+      lighting: 'Improve lighting to be brighter and more professional with better shadows',
+      size: 'Make the product larger in frame, aim for 85-90% fill',
+      background: 'Ensure pure white background with no gradients or shadows on edges',
+      props: 'Adjust or remove props to not distract from the main product',
+      premium: 'Enhance to look more premium and high-quality',
+      mobile: 'Optimize for mobile viewing - ensure product details are clear at small size'
+    };
+    
+    let refinementText = 'Refine the image based on feedback:\n';
+    
+    if (feedback.issues && feedback.issues.length > 0) {
+      feedback.issues.forEach(issue => {
+        if (prompts[issue]) {
+          refinementText += `- ${prompts[issue]}\n`;
+        }
+      });
+    }
+    
+    if (feedback.customFeedback) {
+      refinementText += `\nAdditional requirements: ${feedback.customFeedback}`;
+    }
+    
+    return refinementText;
+  }
+
+  // Process and optimize final image
+  async processForAmazon(imageBase64) {
+    const buffer = Buffer.from(imageBase64, 'base64');
+    
+    // Ensure exact dimensions and format for Amazon
+    const processed = await sharp(buffer)
+      .resize(1500, 1500, {
+        fit: 'contain',
+        background: { r: 255, g: 255, b: 255, alpha: 1 }
+      })
+      .jpeg({ quality: 90 })
+      .toBuffer();
+    
+    return processed;
+  }
+}
+
+export default OpenAIImageAPI;
+```
+
+-----
+
+## 6. DATABASE SCHEMA
+
+```sql
+-- File: /prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String    @id @default(cuid())
+  email         String    @unique
+  name          String?
+  password      String
+  plan          Plan      @default(TRIAL)
+  credits       Json      @default("{\"analyses\": 10, \"generations\": 50}")
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  products      Product[]
+  analyses      Analysis[]
+  subscription  Subscription?
+}
+
+model Product {
+  id            String    @id @default(cuid())
+  userId        String
+  asin          String
+  marketplace   String    @default("us")
+  url           String
+  title         String
+  category      String
+  categoryId    String
+  currentImage  String
+  imageMetadata Json
+  lastChecked   DateTime  @default(now())
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  
+  user          User      @relation(fields: [userId], references: [id])
+  analyses      Analysis[]
+  competitors   Competitor[]
+  
+  @@unique([userId, asin, marketplace])
+}
+
+model Analysis {
+  id            String    @id @default(cuid())
+  userId        String
+  productId     String
+  status        AnalysisStatus @default(PENDING)
+  insights      Json
+  strategy      Json
+  createdAt     DateTime  @default(now())
+  completedAt   DateTime?
+  
+  user          User      @relation(fields: [userId], references: [id])
+  product       Product   @relation(fields: [productId], references: [id])
+  optimizations Optimization[]
+}
+
+model Optimization {
+  id            String    @id @default(cuid())
+  analysisId    String
+  currentIteration Int    @default(0)
+  maxIterations Int      @default(5)
+  selectedVariant Int?
+  implemented   Boolean   @default(false)
+  createdAt     DateTime  @default(now())
+  
+  analysis      Analysis  @relation(fields: [analysisId], references: [id])
+  iterations    Iteration[]
+}
+
+model Iteration {
+  id            String    @id @default(cuid())
+  optimizationId String
+  iterationNumber Int
+  imageUrl      String
+  imageData     Json
+  strategy      Json
+  feedback      Json?
+  metrics       Json
+  createdAt     DateTime  @default(now())
+  
+  optimization  Optimization @relation(fields: [optimizationId], references: [id])
+}
+
+model Competitor {
+  id            String    @id @default(cuid())
+  productId     String
+  asin          String
+  rank          Int
+  imageUrl      String
+  metrics       Json
+  lastUpdated   DateTime  @default(now())
+  
+  product       Product   @relation(fields: [productId], references: [id])
+}
+
+model Subscription {
+  id            String    @id @default(cuid())
+  userId        String    @unique
+  plan          Plan
+  status        SubscriptionStatus
+  startDate     DateTime
+  endDate       DateTime?
+  stripeId      String?
+  
+  user          User      @relation(fields: [userId], references: [id])
+}
+
+enum Plan {
+  TRIAL
+  STARTER
+  PROFESSIONAL
+  ENTERPRISE
+}
+
+enum AnalysisStatus {
+  PENDING
+  ANALYZING
+  GENERATING
+  COMPLETED
+  FAILED
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  CANCELLED
+  EXPIRED
+}
+```
+
+-----
+
+## 7. UI/UX SPECIFICATIONS
+
+### 7.1 Component Library
+
+```jsx
+// File: /src/components/ui/index.js
+
+// Core Layout Components
+export { Dashboard } from './layout/Dashboard';
+export { Header } from './layout/Header';
+export { Sidebar } from './layout/Sidebar';
+
+// Analysis Flow Components
+export { URLInput } from './analysis/URLInput';
+export { ProductVerification } from './analysis/ProductVerification';
+export { CompetitorGrid } from './analysis/CompetitorGrid';
+export { ProgressIndicator } from './analysis/ProgressIndicator';
+export { LiveActivityFeed } from './analysis/LiveActivityFeed';
+
+// Generation Components
+export { IterationTimeline } from './generation/IterationTimeline';
+export { ImageComparison } from './generation/ImageComparison';
+export { FeedbackPanel } from './generation/FeedbackPanel';
+export { MetricCard } from './generation/MetricCard';
+
+// Common Components
+export { Button } from './common/Button';
+export { Card } from './common/Card';
+export { Modal } from './common/Modal';
+export { Tooltip } from './common/Tooltip';
+export { Alert } from './common/Alert';
+```
+
+### 7.2 Page Templates
+
+```jsx
+// File: /src/pages/analysis/[id].js
+
+import { useState, useEffect } from 'react';
+import { useRouter } from 'next/router';
+import { 
+  Dashboard, 
+  ProgressIndicator, 
+  CompetitorGrid,
+  LiveActivityFeed,
+  ImageComparison 
+} from '@/components/ui';
+
+export default function AnalysisPage() {
+  const router = useRouter();
+  const { id } = router.query;
+  const [analysis, setAnalysis] = useState(null);
+  const [stage, setStage] = useState('collecting');
+  
+  useEffect(() => {
+    if (!id) return;
+    
+    // Set up WebSocket for live updates
+    const ws = new WebSocket(`${process.env.NEXT_PUBLIC_WS_URL}/analysis/${id}`);
+    
+    ws.onmessage = (event) => {
+      const data = JSON.parse(event.data);
+      setAnalysis(data.analysis);
+      setStage(data.stage);
+    };
+    
+    return () => ws.close();
+  }, [id]);
+  
+  return (
+    <Dashboard>
+      <div className="analysis-page">
+        <ProgressIndicator stage={stage} />
+        
+        <div className="grid grid-cols-3 gap-6 mt-8">
+          <div className="col-span-1">
+            <CompetitorGrid competitors={analysis?.competitors || []} />
+          </div>
+          
+          <div className="col-span-1">
+            <LiveActivityFeed analysisId={id} />
+          </div>
+          
+          <div className="col-span-1">
+            <Card title="Your Product">
+              {analysis?.product && (
+                <ProductDetails product={analysis.product} />
+              )}
+            </Card>
+          </div>
+        </div>
+        
+        {stage === 'generating' && (
+          <GenerationInterface analysis={analysis} />
+        )}
+      </div>
+    </Dashboard>
+  );
+}
+```
+
+-----
+
+## 8. DEVELOPMENT GUIDE
+
+### 8.1 Project Structure
+
+```
+amazon-image-optimizer/
+├── src/
+│   ├── app/                    # Next.js 14 app directory
+│   │   ├── api/               # API routes
+│   │   ├── (auth)/           # Auth pages
+│   │   ├── dashboard/        # Dashboard pages
+│   │   └── layout.tsx        # Root layout
+│   ├── components/           # React components
+│   │   ├── ui/              # UI components
+│   │   ├── analysis/        # Analysis components
+│   │   └── generation/      # Generation components
+│   ├── lib/                 # Utility functions
+│   │   ├── apis/           # API integrations
+│   │   ├── db/             # Database utilities
+│   │   └── utils/          # Helper functions
+│   ├── hooks/              # Custom React hooks
+│   ├── stores/             # Zustand stores
+│   └── types/              # TypeScript types
+├── prisma/
+│   └── schema.prisma       # Database schema
+├── public/                 # Static assets
+├── tests/                  # Test files
+├── .env.local             # Environment variables
+├── next.config.js         # Next.js config
+├── tailwind.config.js     # Tailwind config
+└── package.json           # Dependencies
+```
+
+### 8.2 Environment Variables
+
+```bash
+# File: /.env.local
+
+# Database
+DATABASE_URL="postgresql://user:password@localhost:5432/amazon_optimizer"
+
+# APIs
+SELLERAPP_CLIENT_ID="wrsav-keplo"
+SELLERAPP_TOKEN="4792f837-95a2-4cf6-8d99-386437c78956"
+ANTHROPIC_API_KEY="your-claude-api-key"
+OPENAI_API_KEY="your-openai-api-key"
+
+# Auth
+NEXTAUTH_URL="http://localhost:3000"
+NEXTAUTH_SECRET="your-secret-key"
+
+# Stripe
+STRIPE_PUBLIC_KEY="pk_test_..."
+STRIPE_SECRET_KEY="sk_test_..."
+
+# Redis
+REDIS_URL="redis://localhost:6379"
+
+# WebSocket
+NEXT_PUBLIC_WS_URL="ws://localhost:3001"
+```
+
+### 8.3 API Route Examples
+
+```javascript
+// File: /src/app/api/analysis/start/route.js
+
+import { NextResponse } from 'next/server';
+import { getServerSession } from 'next-auth';
+import { prisma } from '@/lib/db';
+import SellerAppAPI from '@/lib/apis/sellerapp';
+import { analysisQueue } from '@/lib/queues';
+
+export async function POST(request) {
+  try {
+    // Check authentication
+    const session = await getServerSession();
+    if (!session) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+    
+    // Parse request
+    const { url, marketplace = 'us' } = await request.json();
+    
+    // Validate URL and extract ASIN
+    const sellerApp = new SellerAppAPI();
+    const asin = sellerApp.extractASIN(url);
+    
+    // Create or update product
+    const product = await prisma.product.upsert({
+      where: {
+        userId_asin_marketplace: {
+          userId: session.user.id,
+          asin,
+          marketplace
+        }
+      },
+      update: {
+        url,
+        lastChecked: new Date()
+      },
+      create: {
+        userId: session.user.id,
+        asin,
+        marketplace,
+        url,
+        title: '', // Will be updated by queue
+        category: '',
+        categoryId: '',
+        currentImage: ''
+      }
+    });
+    
+    // Create analysis record
+    const analysis = await prisma.analysis.create({
+      data: {
+        userId: session.user.id,
+        productId: product.id,
+        status: 'PENDING'
+      }
+    });
+    
+    // Queue the analysis job
+    await analysisQueue.add('analyze', {
+      analysisId: analysis.id,
+      productId: product.id,
+      asin,
+      marketplace
+    });
+    
+    return NextResponse.json({
+      analysisId: analysis.id,
+      redirectUrl: `/analysis/${analysis.id}`
+    });
+    
+  } catch (error) {
+    console.error('Analysis start error:', error);
+    return NextResponse.json(
+      { error: error.message },
+      { status: 400 }
+    );
+  }
+}
+```
+
+-----
+
+## 9. TESTING & QUALITY ASSURANCE
+
+### 9.1 Test Suites
+
+```javascript
+// File: /tests/api/analysis.test.js
+
+import { describe, it, expect, beforeAll } from '@jest/globals';
+import { createMocks } from 'node-mocks-http';
+import handler from '@/app/api/analysis/start/route';
+
+describe('/api/analysis/start', () => {
+  beforeAll(async () => {
+    // Setup test database
+    await setupTestDatabase();
+  });
+  
+  it('should extract ASIN from valid Amazon URL', async () => {
+    const { req, res } = createMocks({
+      method: 'POST',
+      body: {
+        url: 'https://www.amazon.com/dp/B08XYZ1234',
+        marketplace: 'us'
+      }
+    });
+    
+    await handler(req, res);
+    
+    expect(res._getStatusCode()).toBe(200);
+    const json = JSON.parse(res._getData());
+    expect(json.analysisId).toBeDefined();
+  });
+  
+  it('should reject invalid URLs', async () => {
+    const { req, res } = createMocks({
+      method: 'POST',
+      body: {
+        url: 'https://example.com',
+        marketplace: 'us'
+      }
+    });
+    
+    await handler(req, res);
+    
+    expect(res._getStatusCode()).toBe(400);
+  });
+});
+```
+
+-----
+
+## 10. DEPLOYMENT & OPERATIONS
+
+### 10.1 Replit Deployment Configuration
+
+```yaml
+# File: /.replit
+
+run = "npm run dev"
+entrypoint = "src/app/page.tsx"
+
+[env]
+REPL_OWNER = "your-username"
+REPL_SLUG = "amazon-image-optimizer"
+
+[nix]
+channel = "stable-22_11"
+
+[packager]
+language = "nodejs"
+
+[[ports]]
+localPort = 3000
+externalPort = 80
+
+[[ports]]
+localPort = 5432
+externalPort = 5432
+
+[[ports]]
+localPort = 6379
+externalPort = 6379
+```
+
+### 10.2 Production Deployment Checklist
+
+```markdown
+## Pre-Launch Checklist
+
+### Security
+- [ ] Environment variables secured
+- [ ] API keys rotated
+- [ ] Rate limiting implemented
+- [ ] Input validation on all endpoints
+- [ ] CORS properly configured
+- [ ] Authentication required on all protected routes
+
+### Performance
+- [ ] Database indexed properly
+- [ ] Image optimization pipeline tested
+- [ ] Caching strategy implemented
+- [ ] Queue system stress tested
+- [ ] CDN configured for images
+
+### Monitoring
+- [ ] Error tracking (Sentry) configured
+- [ ] Analytics (Mixpanel/GA) implemented
+- [ ] Server monitoring active
+- [ ] API usage tracking
+- [ ] Cost monitoring for AI APIs
+
+### Legal
+- [ ] Terms of Service drafted
+- [ ] Privacy Policy published
+- [ ] GDPR compliance verified
+- [ ] Amazon TOS compliance checked
+- [ ] Image rights documented
+
+### Business
+- [ ] Payment processing tested
+- [ ] Email notifications working
+- [ ] Support system ready
+- [ ] Documentation complete
+- [ ] Marketing site live
+```
+
+-----
+
+## 11. NON-FUNCTIONAL REQUIREMENTS
+
+### 11.1 Performance
+
+- Page load time: < 2 seconds
+- Analysis completion: < 60 seconds
+- Image generation: < 30 seconds per iteration
+- API response time: < 200ms (excluding AI calls)
+
+### 11.2 Scalability
+
+- Support 10,000 concurrent users
+- Process 100,000 analyses/month
+- Store 1M images
+- Queue system for heavy operations
+
+### 11.3 Reliability
+
+- 99.9% uptime SLA
+- Automatic failover for AI services
+- Daily backups
+- Error recovery mechanisms
+
+-----
+
+## 12. DEVELOPMENT PHASES
+
+### Phase 1: MVP (Weeks 1-4)
+
+```javascript
+{
+  "week1": [
+    "Project setup on Replit",
+    "Basic UI framework",
+    "Authentication system",
+    "Database schema"
+  ],
+  
+  "week2": [
+    "SellerApp API integration",
+    "Product analysis flow",
+    "Competitor identification",
+    "Basic dashboard"
+  ],
+  
+  "week3": [
+    "Claude integration for analysis",
+    "OpenAI integration for images",
+    "Generation workflow",
+    "Feedback system"
+  ],
+  
+  "week4": [
+    "Testing and debugging",
+    "Basic deployment",
+    "Documentation",
+    "Beta user onboarding"
+  ]
+}
+```
+
+### Phase 2: Enhancement (Weeks 5-8)
+
+- Advanced analytics dashboard
+- Bulk product management
+- Automated competitor monitoring
+- A/B testing setup guide
+- Email notifications
+
+### Phase 3: Scale (Weeks 9-12)
+
+- Multi-marketplace support
+- Team collaboration features
+- API for external access
+- White-label options
+- Advanced automation
+
+-----
+
+## 13. SUCCESS METRICS
+
+### 13.1 User Metrics
+
+- User acquisition: 1,000 users in 3 months
+- Activation rate: 60% complete first analysis
+- Retention: 40% monthly active users
+- NPS score: > 50
+
+### 13.2 Product Metrics
+
+- Analyses completed: 10,000/month
+- Images generated: 50,000/month
+- Average iterations: 3.5 per optimization
+- Implementation rate: 30% of generated images
+
+### 13.3 Business Metrics
+
+- MRR: $30,000 by month 6
+- CAC: < $100
+- LTV: > $1,000
+- Churn: < 5% monthly
+
+-----
+
+## 14. PRICING STRATEGY
+
+```javascript
+const pricing = {
+  freeTrial: {
+    duration: "7 days",
+    features: "Full access",
+    creditCard: "Not required"
+  },
+  
+  starter: {
+    price: "$97/month",
+    analyses: "10/month",
+    products: "5 active",
+    iterations: "5 per analysis",
+    support: "Email"
+  },
+  
+  professional: {
+    price: "$297/month",
+    analyses: "50/month",
+    products: "25 active",
+    iterations: "Unlimited",
+    support: "Priority + Chat",
+    features: ["API access", "Bulk operations", "Advanced analytics"]
+  },
+  
+  enterprise: {
+    price: "Custom",
+    everything: "Unlimited",
+    features: ["White label", "Custom AI training", "Dedicated support"]
+  }
+};
+```
+
+-----
+
+## 15. RISKS & MITIGATION
+
+|Risk                |Impact|Mitigation                             |
+|--------------------|------|---------------------------------------|
+|API rate limits     |High  |Implement caching, queue system        |
+|AI costs            |High  |Optimize prompts, tier usage           |
+|Image quality issues|Medium|Human review option, quality checks    |
+|Competitor blocking |Medium|Multiple data sources, legal compliance|
+|User adoption       |High  |Strong onboarding, education content   |
+
+-----
+
+This PRD provides a comprehensive blueprint for building the Amazon Main Image AI Optimization Tool on Replit. The focus is on creating a user-friendly, data-driven tool that delivers real value through transparent AI-powered optimization.​​​​​​​​​​​​​​​​

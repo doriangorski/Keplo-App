@@ -1,0 +1,202 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "17558",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.173.136.89",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "95f8662fa08ae828-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.173.136.89, 172.71.255.78",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-kgsrg",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.173.136.89"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "briefId": "421",
+      "webhookId": "Z5pM53wfJ1fkK_eYyEkt5",
+      "userId": "42850877",
+      "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+      "asin": "B08CY92YHP",
+      "marketplace": "us",
+      "briefTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+      "images": [
+        {
+          "imageId": "5135",
+          "imageType": "hero",
+          "imageTitle": "Hero Image",
+          "currentCreativeDirection": "HERO IMAGE DIRECTION - CONTENT PLAN SYNC:\nProfessional hero image for (2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz\n\nCONTENT PLAN SPECIFICATIONS:\nPrimary customer value: Easier than swallowing pills\nMain message: Superior liquid absorption for maximum vitamin D effectiveness\n\n\nVISUAL DIRECTION:\nCreate premium hero image emphasizing \"Superior liquid absorption for maximum vitamin D effectiveness\". Professional studio lighting with clean background positioning product at dynamic angle.\n\nPRODUCT FOCUS:\n• Primary benefit: Easier than swallowing pills\n• Secondary benefit: Better absorption than capsules\n• Target appeal: quality-conscious consumers\n• Quality emphasis and craftsmanship details\n\nCOMPOSITION GUIDELINES:\n• Product prominence with strategic messaging space\n• Professional lighting and clean background\n• High-resolution detail showcasing quality\n• Trust-building elements and quality indicators\n\nBRAND POSITIONING: Superior liquid absorption for maximum vitamin D effectiveness",
+          "originalContentPlan": "Main product hero image for listing",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5136",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 2",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 2 - Feature\n\nVisual: Close-up of single bottle with certificate of analysis document background\n\nAddresses: Batch quality consistency fears\nLab Tested Quality\n\nCONTENT PLAN SYNC:\n• Image Type: Feature\n• Visual Direction: Close-up of single bottle with certificate of analysis document background\n• Strategic Purpose: Batch quality consistency fears\n• Requirements: \n\nVISUAL EXECUTION:\nClose-up of single bottle with certificate of analysis document background\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Batch quality consistency fears\nPositioning: Feature image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 2 using content plan image 2 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5144",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 3",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 3 - Comparison\n\nVisual: Split screen: liquid drops vs capsules with absorption timeline\n\nAddresses: Liquid form value justification\nAbsorption Speed\n\nCONTENT PLAN SYNC:\n• Image Type: Comparison\n• Visual Direction: Split screen: liquid drops vs capsules with absorption timeline\n• Strategic Purpose: Liquid form value justification\n• Requirements: \n\nVISUAL EXECUTION:\nSplit screen: liquid drops vs capsules with absorption timeline\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Liquid form value justification\nPositioning: Comparison image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 3 using content plan image 3 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5147",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 4",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 4 - Feature\n\nVisual: Doctor consultation scene with dosage chart\n\nAddresses: High-dose vitamin safety concerns\nSafety Information\n\nCONTENT PLAN SYNC:\n• Image Type: Feature\n• Visual Direction: Doctor consultation scene with dosage chart\n• Strategic Purpose: High-dose vitamin safety concerns\n• Requirements: \n\nVISUAL EXECUTION:\nDoctor consultation scene with dosage chart\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: High-dose vitamin safety concerns\nPositioning: Feature image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 4 using content plan image 4 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5140",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 5",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 5 - Feature\n\nVisual: Four ingredient icons with single dropper bottle\n\nAddresses: Multi-supplement convenience\n4-in-1 Formula\n\nCONTENT PLAN SYNC:\n• Image Type: Feature\n• Visual Direction: Four ingredient icons with single dropper bottle\n• Strategic Purpose: Multi-supplement convenience\n• Requirements: \n\nVISUAL EXECUTION:\nFour ingredient icons with single dropper bottle\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Multi-supplement convenience\nPositioning: Feature image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 5 using content plan image 5 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5142",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 6",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 6 - Lifestyle\n\nVisual: Person adding drops to morning coffee with measuring spoon for scale\n\nAddresses: Ease of use for pill-averse customers\nEasy Usage\n\nCONTENT PLAN SYNC:\n• Image Type: Lifestyle\n• Visual Direction: Person adding drops to morning coffee with measuring spoon for scale\n• Strategic Purpose: Ease of use for pill-averse customers\n• Requirements: \n\nVISUAL EXECUTION:\nPerson adding drops to morning coffee with measuring spoon for scale\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Ease of use for pill-averse customers\nPositioning: Lifestyle image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 6 using content plan image 6 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5143",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 7",
+          "currentCreativeDirection": "Listing Images Strategy\n\nImage 7 - Size\n\nVisual: Two bottles with 60-day supply calendar\n\nAddresses: Long-term value proposition\nValue Pack\n\nCONTENT PLAN SYNC:\n• Image Type: Size\n• Visual Direction: Two bottles with 60-day supply calendar\n• Strategic Purpose: Long-term value proposition\n• Requirements: \n\nVISUAL EXECUTION:\nTwo bottles with 60-day supply calendar\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Long-term value proposition\nPositioning: Size image for maximum conversion impact",
+          "originalContentPlan": "Secondary product image 7 using content plan image 7 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5141",
+          "imageType": "aplus_module",
+          "imageTitle": "Superior Liquid Absorption for Maximum Results",
+          "currentCreativeDirection": "A+ CONTENT MODULE 1 - Hero\n\nSuperior Liquid Absorption for Maximum Results\n\nClinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.\n\nCONTENT PLAN SYNC:\n• Module Number: 1\n• Module Type: Hero\n• Original Structure: aplus_focus.module_1\n\nVISUAL DIRECTION:\nClinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.\n\nMODULE SPECIFICATIONS:\n• Module Type: Hero\n• Position: Module 1\n• Content: Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5145",
+          "imageType": "aplus_module",
+          "imageTitle": "4-in-1 Complete Wellness Formula",
+          "currentCreativeDirection": "A+ CONTENT MODULE 2 - Features\n\n4-in-1 Complete Wellness Formula\n\nEach drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.\n\nCONTENT PLAN SYNC:\n• Module Number: 2\n• Module Type: Features\n• Original Structure: aplus_focus.module_2\n\nVISUAL DIRECTION:\nEach drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.\n\nMODULE SPECIFICATIONS:\n• Module Type: Features\n• Position: Module 2\n• Content: Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5146",
+          "imageType": "aplus_module",
+          "imageTitle": "Why Choose Liquid Over Capsules?",
+          "currentCreativeDirection": "A+ CONTENT MODULE 3 - Comparison\n\nWhy Choose Liquid Over Capsules?\n\nLiquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.\n\nCONTENT PLAN SYNC:\n• Module Number: 3\n• Module Type: Comparison\n• Original Structure: aplus_focus.module_3\n\nVISUAL DIRECTION:\nLiquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.\n\nMODULE SPECIFICATIONS:\n• Module Type: Comparison\n• Position: Module 3\n• Content: Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5137",
+          "imageType": "aplus_module",
+          "imageTitle": "Third-Party Lab Tested Quality",
+          "currentCreativeDirection": "A+ CONTENT MODULE 4 - Features\n\nThird-Party Lab Tested Quality\n\nEvery batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.\n\nCONTENT PLAN SYNC:\n• Module Number: 4\n• Module Type: Features\n• Original Structure: aplus_focus.module_4\n\nVISUAL DIRECTION:\nEvery batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.\n\nMODULE SPECIFICATIONS:\n• Module Type: Features\n• Position: Module 4\n• Content: Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5138",
+          "imageType": "aplus_module",
+          "imageTitle": "Organic Ingredients You Can Trust",
+          "currentCreativeDirection": "A+ CONTENT MODULE 5 - Features\n\nOrganic Ingredients You Can Trust\n\nUSDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.\n\nCONTENT PLAN SYNC:\n• Module Number: 5\n• Module Type: Features\n• Original Structure: aplus_focus.module_5\n\nVISUAL DIRECTION:\nUSDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.\n\nMODULE SPECIFICATIONS:\n• Module Type: Features\n• Position: Module 5\n• Content: USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5139",
+          "imageType": "aplus_module",
+          "imageTitle": "Easy Daily Integration",
+          "currentCreativeDirection": "A+ CONTENT MODULE 6 - Features\n\nEasy Daily Integration\n\nTasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.\n\nCONTENT PLAN SYNC:\n• Module Number: 6\n• Module Type: Features\n• Original Structure: aplus_focus.module_6\n\nVISUAL DIRECTION:\nTasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.\n\nMODULE SPECIFICATIONS:\n• Module Type: Features\n• Position: Module 6\n• Content: Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "originalContentPlan": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        }
+      ],
+      "totalImages": 13,
+      "imagesWithDirections": 13,
+      "imagesNeedingDirections": 0,
+      "revisionFeedback": "Feedbac: Make It Funny",
+      "elementsToAvoid": "Avoid: Medical Tersm",
+      "featuresBenefitsFocus": "Focus on: Greate Taste",
+      "brandingRequirements": {
+        "fonts": {
+          "primary": "Arial",
+          "secondary": "Helvetica",
+          "styleNotes": "ALL CAPS FONTS"
+        },
+        "colors": {
+          "accent": "",
+          "primary": "#b51a00",
+          "secondary": "#d95000"
+        }
+      },
+      "referenceFiles": [
+        {
+          "key": "users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+          "url": "/uploads/users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+          "size": 15357,
+          "originalName": "Untitled document.pdf"
+        }
+      ],
+      "submissionTimestamp": "2025-07-15T09:58:03.154Z",
+      "revisionId": 3,
+      "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/revision-completed",
+      "dataIntegrity": {
+        "sourceMethod": "storage.getBriefElements",
+        "elementsCount": 13,
+        "directionsCount": 13,
+        "dataValidated": true,
+        "timestamp": "2025-07-15T09:58:03.154Z"
+      },
+      "briefContext": {
+        "title": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+        "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+        "asin": "B08CY92YHP",
+        "marketplace": "us"
+      }
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/525e27be-076e-4dc0-944b-1c1f6bbef29e",
+    "executionMode": "production"
+  }
+]

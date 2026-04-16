@@ -1,0 +1,36 @@
+[
+  {
+    "headers": {
+      "host": "n8n.keplo.dev",
+      "user-agent": "node-fetch",
+      "content-length": "2354",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "cdn-loop": "cloudflare; loops=1",
+      "cf-connecting-ip": "35.209.167.159",
+      "cf-ipcountry": "US",
+      "cf-ray": "9e570fc16b493c9c-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-warp-tag-id": "9284d930-6612-4ac7-abe3-8ea8a69b16c5",
+      "connection": "keep-alive",
+      "content-type": "application/json",
+      "x-forwarded-for": "35.209.167.159",
+      "x-forwarded-proto": "https"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "requestId": "preview_3_1775040926833_55wsnb",
+      "prompt": "PHOTOGRAPHY\nA high-angle shot looking into the base and at the inverted bell lid side-by-side. The shot highlights the 'Precision Water Line' etched inside the base and the deep reservoir of the bell filled with a full stick of soft butter. This shows exactly how to use the product: fill to the line, pack the bell. The lighting is warm and natural, suggesting a morning kitchen ritual. The surface is a dark, polished wood, which provides a high-contrast background for the white ceramic.\n\nLAYOUT\nAn asymmetric 'Rule of Thirds' composition. The two parts of the crock are placed on the right-hand side, one in the foreground (base) and one in the background (bell). The left-hand side is a clean vertical strip of white space where the text lives, creating a sophisticated balance of negative space and detail.\n\nTYPOGRAPHY\nHeadline: 'Built-in Precision' in Inter Bold, 42pt, left-aligned. Supporting text: 'The internal water line ensures a perfect seal, while the bell holds one full stick of butter.' in Lora Regular, 18pt, left-aligned. The text is vertically centered in the white space for an editorial feel.\n\nPROMPT\nHigh-angle shot of a white ceramic butter crock's two parts side-by-side. The base shows the internal etched 'Water Line'. The bell lid is inverted, filled with soft yellow butter. Set on a dark wood table with warm side-lighting. Asymmetric composition with product on the right and text on the left white space. Typography: 'Built-in Precision' in bold Inter; 'The internal water line ensures a perfect seal, while the bell holds one full stick of butter.' in Lora serif. No arrows, no graphics. High-end editorial style, 8k.\n\nBRAND GUIDELINES\n{\"fonts\":[\"Lora\",\"Inter\"],\"brandingStyle\":\"Modern\",\"colors\":{\"accent\":\"#8B4513\",\"primary\":\"#FFFFFF\",\"secondary\":\"#E8E8E8\"},\"logoUrl\":null,\"guidelineFileUrl\":null,\"notes\":\"Positions the butter crock as a timeless, functional, and elegant kitchen essential...\"}\n\nFORMAT\nSquare 1:1 aspect ratio. 2000x2000px. sRGB. JPEG. Mobile-optimized.",
+      "ideaId": 3,
+      "productImageUrl": "https://m.media-amazon.com/images/I/71K6QoUgT0L.jpg",
+      "elementType": "listing_image",
+      "elementId": 24116,
+      "briefId": 1902,
+      "userId": "42850877",
+      "callbackUrl": "https://keploscraper.com/api/webhook/preview-image-completed"
+    },
+    "webhookUrl": "http://localhost:5678/webhook/220bf0f9-e65c-4c3e-806d-bd4a9f15161f",
+    "executionMode": "production"
+  }
+]

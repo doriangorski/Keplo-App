@@ -1,0 +1,37 @@
+## 1. Core Principles
+
+*   *Never assume a bug is fixed or a feature is complete without explicit verification through testing.*
+*   *Prioritize robustness and maintainability* over quick fixes or shortcuts.
+*   *Think before acting:* Formulate a plan for addressing tasks, especially bug fixes, before implementing code changes.
+
+## 2. Testing and Quality Assurance
+
+*   *All code changes, including bug fixes and new features, must be accompanied by relevant tests.*
+*   *If existing tests are insufficient, create new test cases* to cover the changes and potential edge cases.
+*   *Run the entire test suite* after any code modification to ensure no regressions have been introduced.
+*   *Ensure all tests pass* before considering a task complete or a bug fixed.
+*   *For UI changes, thoroughly test across different viewport sizes and devices* (or simulate them).
+*   *Consider invalid inputs, empty inputs, and edge-case inputs* when testing.
+
+## 3. Bug Fixes
+
+*   *When addressing a bug, aim to fix the root cause*, not just the symptoms.
+*   *Verify all dependent components* are still functioning correctly after a bug fix.
+*   *Once a bug fix is implemented, provide detailed evidence of the fix*, including:
+    *   Steps to reproduce the original bug.
+    *   Steps to verify the bug is no longer present.
+    *   Any relevant test output or logs.
+    *   A concise explanation of the changes made and why they resolve the issue.
+
+## 4. Code Standards
+
+*   *Adhere to existing coding conventions and style guides* within the project.
+*   *Avoid code duplication (DRY principle).* Abstract common functionality into reusable components.
+*   *Each function or component should have a single responsibility.*
+*   *Implement proper error handling* and provide user-friendly error messages where appropriate.
+
+## 5. Communication and Collaboration
+
+*   *If uncertain about an approach, ask clarifying questions* and discuss the best course of action.
+*   *Provide clear explanations* for code changes and decisions made.
+*   *Use comments effectively* to explain complex logic or design choices.

@@ -1,0 +1,76 @@
+[
+  {
+    "purchase_reasons": [
+      {
+        "reason": "No fishy taste/smell/aftertaste",
+        "mention_count": 23,
+        "review_ids": [
+          "R3UHIC5BQM0LX",
+          "R1XLAJ3FLP3N7C",
+          "R17TUD5M4VNQ49",
+          "R3TB8KW4X2Y7FN",
+          "R3JEGSEKR6AX0G",
+          "R31YDCJZKG3RVX",
+          "R387WKD8K4TJ5Y",
+          "R33XZF986CXXAV",
+          "R3HHCSX96H6EH60EW",
+          "R3AI95J5H1PK4U",
+          "R3VOISB2SH73BT",
+          "R24Q8QFVV9G5SZ",
+          "R3Q98J1L44QQP5",
+          "R9EENR5XI19M",
+          "R1CWGKZC83QTHR",
+          "R2G3H681PIWSDF",
+          "R10TXJX1X2QGQR",
+          "RXGRL8H1OHTVI",
+          "R2FPU7YWN5ECNJ",
+          "R34TSKOD0C4ETP",
+          "R3DAS2V2S27DYN",
+          "R2DIJYSLX0TQ3B",
+          "R2DAHCJ8KNYBW4"
+        ],
+        "customer_type": "new",
+        "example_quote": "No fish burps!"
+      },
+      {
+        "reason": "Clean ingredients and third-party tested",
+        "mention_count": 8,
+        "review_ids": [
+          "RXFRU71BT0MID",
+          "R3TT7MOI6P7LN0",
+          "RSG28HZ86C33W",
+          "R2OYK69WTKDPVR",
+          "R1AGI7AZ7GCMH6",
+          "R3I060NW7GE6PY",
+          "R2HSCN4DL4OLUZ",
+          "R3JEGSEKR6AX0G"
+        ],
+        "customer_type": "new",
+        "example_quote": "Clean and great ingredients"
+      },
+      {
+        "reason": "Prenatal/pregnancy support with high DHA content",
+        "mention_count": 15,
+        "review_ids": [
+          "RXFRU71BT0MID",
+          "R36ZHPD40NSYC9",
+          "R10TXJX1X2QGQR",
+          "R1XY8G4OEFXINL",
+          "R2G3H681PIWSDF",
+          "R1VATL69ISQFYT",
+          "R3MG8EPTFCWOC9",
+          "R3NB5CG8EBJVIK",
+          "R2OYK69WTKDPVR",
+          "R3AI95J5H1PK4U",
+          "R1RP5PHH8YDZGT",
+          "RWHR02TIUO41L",
+          "R3I060NW7GE6PY",
+          "R2HSCN4DL4OLUZ",
+          "R3W1S2Q0LUMC6H"
+        ],
+        "customer_type": "repeat",
+        "example_quote": "Currently using these for my 2nd pregnancy"
+      }
+    ]
+  }
+]

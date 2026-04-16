@@ -1,0 +1,118 @@
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+❌ Failed to load resource: the server responded with a status of 403 ()
+⚠️ ▶ Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+❌ Failed to load resource: net::ERR_TIMED_OUT
+ℹ️ ⚡ WebSocket disconnected 1006
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+```
+
+### Image 2 (Screenshot_2025-10-22_at_16_12_56.png):
+```
+🔒 Sending WebSocket authentication for user: 1757072908487
+Design Brief Dashboard user data: ▶ Object
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+```
+
+### Image 3 (Screenshot_2025-10-22_at_16_12_47.png):
+```
+🔒 Sending WebSocket authentication for user: 1757072908487
+Design Brief Dashboard user data: ▶ Object
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+🔄 Attempting to reconnect WebSocket...
+⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+```
+
+### Image 4 (Screenshot_2025-10-22_at_16_12_35.png):
+```
+Error
+Failed to create conversation
+```
+
+### Image 5 (Screenshot_2025-10-22_at_16_12_13.png):
+```
+⚡ WebSocket disconnected 1000
+Using endpoint: /api/briefs/1067/custom-images for user: 1757072908487
+❌ Failed to load resource: net::ERR_TIMED_OUT
+❌ ▶ Upload error for Photo of MillibunLite box.jpeg: TypeError: Failed to fetch
+    at window.fetch (index-BoqbSqrZ.js:1109:194474)
+    at m (index-BoqbSqrZ.js:781:139632)
+    at Object.YE (index-BoqbSqrZ.js:37:9864)
+    at ZE (index-BoqbSqrZ.js:37:10018)
+    at XE (index-BoqbSqrZ.js:37:10075)
+    at $b (index-BoqbSqrZ.js:37:31462)
+    at L2 (index-BoqbSqrZ.js:37:31879)
+    at index-BoqbSqrZ.js:37:36792
+    at hy (index-BoqbSqrZ.js:40:36957)
+    at o2 (index-BoqbSqrZ.js:37:8999)
+Design Brief Dashboard user data: ▶ Object
+🔄 Attempting to reconnect WebSocket...
+```
+
+### Image 6 (Screenshot_2025-10-22_at_16_11_24.png):
+```
+🔒 Sending WebSocket authentication for user: 1757072908487
+❌ Failed to load resource: net::ERR_TIMED_OUT
+❌ ▶ Upload error: TypeError: Failed to fetch
+    at window.fetch (index-BoqbSqrZ.js:1109:194474)
+    at C (index-BoqbSqrZ.js:781:146866)
+    at A (index-BoqbSqrZ.js:781:147707)
+    at Object.YE (index-BoqbSqrZ.js:37:9864)
+    at ZE (index-BoqbSqrZ.js:37:10018)
+    at XE (index-BoqbSqrZ.js:37:10075)
+    at $b (index-BoqbSqrZ.js:37:31462)
+    at L2 (index-BoqbSqrZ.js:37:31879)
+    at index-BoqbSqrZ.js:37:36792
+    at hy (index-BoqbSqrZ.js:40:36957)
+Design Brief Dashboard user data: ▶ Object
+Design Brief Dashboard user data: ▶ Object
+Using endpoint: /api/briefs/1067/custom-images for user: 1757072908487
+❌ Failed to load resource: net::ERR_TIMED_OUT
+❌ ▶ Upload error for Photo of MillibunLite box.jpeg: TypeError: Failed to fetch
+    at window.fetch (index-BoqbSqrZ.js:1109:194474)
+    at m (index-BoqbSqrZ.js:781:139632)
+    at Object.YE (index-BoqbSqrZ.js:37:9864)
+    at ZE (index-BoqbSqrZ.js:37:10018)
+    at XE (index-BoqbSqrZ.js:37:10075)
+    at $b (index-BoqbSqrZ.js:37:31462)
+    at L2 (index-BoqbSqrZ.js:37:31879)
+    at index-BoqbSqrZ.js:37:36792
+    at hy (index-BoqbSqrZ.js:40:36957)
+```
+
+### Image 7 (Screenshot_2025-10-22_at_16_11_06.png):
+```
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+❌ Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Design Brief Dashboard user data: ▶ Object
+2 ⚡ Connecting to WebSocket: wss://keploscraper.com/ws
+⚡ WebSocket disconnected 1000 Component unmount
+✅ WebSocket connected
+🔒 Sending WebSocket authentication for user: 1757072908487
+❌ Failed to load resource: the server responded with a status of 403 ()
+❌ Failed to load resource: the server responded with a status of 403 ()
+✅ WebSocket connected

@@ -1,0 +1,4481 @@
+[
+  {
+    "title": "ELLA BELLA® Automatic Rotating Curling Iron • Auto Hair Curlers • Easy to Use • Digital Display to Accurately Control Temperature • Transform Your Look in Seconds • Ideal for Longer Hair",
+    "keyword_list": [
+      {
+        "keyword": "ella bella curling iron",
+        "cpc": 0,
+        "search_volume": 425894,
+        "relative_score": "Very High",
+        "impressions": 10280954,
+        "rank": 425894,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.13,
+        "seasonality_index": 0.96,
+        "competition_index": 1.21,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0946QHYMQ",
+            "share": 56.89
+          },
+          {
+            "asin": "B0C3V6QRFV",
+            "share": 9
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 6.82
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0946QHYMQ",
+            "share": 48.36
+          },
+          {
+            "asin": "B0C3V6QRFV",
+            "share": 6.56
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 0.82
+          }
+        ]
+      },
+      {
+        "keyword": "ceramic barrel hair curlers automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Very High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 407910,
+        "relative_score": "Very High",
+        "impressions": 412749,
+        "rank": 407910,
+        "ctr": 2,
+        "cvr": 7.22,
+        "demand_momentum": -0.02,
+        "seasonality_index": 1,
+        "competition_index": 1.53,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.52
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 8.9
+          },
+          {
+            "asin": "B07VYK8GY9",
+            "share": 6.68
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07VYK8GY9",
+            "share": 9.52
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 7.14
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 5.95
+          }
+        ]
+      },
+      {
+        "keyword": "ceramic automatic rotating curling iron seconds 1.25",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Very High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron rotating",
+        "cpc": 0,
+        "search_volume": 197836,
+        "relative_score": "Very High",
+        "impressions": 4125799,
+        "rank": 197836,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.09,
+        "seasonality_index": 1.01,
+        "competition_index": 7.05,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 13.43
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.74
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 8.31
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 8.2
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 6.01
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 3.83
+          }
+        ]
+      },
+      {
+        "keyword": "automatic hair curling iron rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Very High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 70,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto curling iron rotating",
+        "cpc": 0,
+        "search_volume": 1010422,
+        "relative_score": "Very High",
+        "impressions": 28509303,
+        "rank": 1010422,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.24,
+        "seasonality_index": 1.22,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 20.59
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 9.48
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 8.17
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 7.41
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 5.56
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 3.7
+          }
+        ]
+      },
+      {
+        "keyword": "auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 827674,
+        "relative_score": "Very High",
+        "impressions": 16595107,
+        "rank": 827674,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.11,
+        "seasonality_index": 1.09,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CQM5XS3B",
+            "share": 24.84
+          },
+          {
+            "asin": "B07VYK8GY9",
+            "share": 8.92
+          },
+          {
+            "asin": "B097C1YFM5",
+            "share": 5.73
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CQM5XS3B",
+            "share": 5.56
+          },
+          {
+            "asin": "B07VYK8GY9",
+            "share": 5.56
+          },
+          {
+            "asin": "B097C1YFM5",
+            "share": 5.56
+          }
+        ]
+      },
+      {
+        "keyword": "ella bella®",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Very High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 45,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "cordless automatic curling iron rechargeable auto curlers",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Very High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "cordless automatic curling iron rechargeable auto curlers",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron pink",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "biweutydys automatic curling iron rotating auto hair curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "tymo automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 449931,
+        "relative_score": "High",
+        "impressions": 16674859,
+        "rank": 449931,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.04,
+        "seasonality_index": 0.77,
+        "competition_index": 0.79,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 58.19
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 19.14
+          },
+          {
+            "asin": "B0DP542W7G",
+            "share": 6.28
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 38.1
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 11.9
+          },
+          {
+            "asin": "B0DP542W7G",
+            "share": 7.14
+          }
+        ]
+      },
+      {
+        "keyword": "temperature control curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron temperature control",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler, automatic curling iron wand",
+        "cpc": 0,
+        "search_volume": 1179785,
+        "relative_score": "High",
+        "impressions": 37111712,
+        "rank": 1179785,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CHYCXL94",
+            "share": 20.89
+          },
+          {
+            "asin": "B09Q8L36ZW",
+            "share": 18.15
+          },
+          {
+            "asin": "B0CLGR4S7M",
+            "share": 4.79
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CHYCXL94",
+            "share": 29.03
+          },
+          {
+            "asin": "B09Q8L36ZW",
+            "share": 24.19
+          },
+          {
+            "asin": "B0CLGR4S7M",
+            "share": 1.61
+          }
+        ]
+      },
+      {
+        "keyword": "curling iron with temperature control",
+        "cpc": 0,
+        "search_volume": 1185888,
+        "relative_score": "High",
+        "impressions": 36130687,
+        "rank": 1185888,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.08,
+        "seasonality_index": 0.97,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0011DQMUC",
+            "share": 16.4
+          },
+          {
+            "asin": "B07TPWKNYQ",
+            "share": 9.6
+          },
+          {
+            "asin": "B07CKKGR83",
+            "share": 4.8
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0011DQMUC",
+            "share": 12.24
+          },
+          {
+            "asin": "B07TPWKNYQ",
+            "share": 6.12
+          },
+          {
+            "asin": "B07CKKGR83",
+            "share": 2.04
+          }
+        ]
+      },
+      {
+        "keyword": "automatic hair curling iron",
+        "cpc": 0,
+        "search_volume": 368518,
+        "relative_score": "High",
+        "impressions": 13144590,
+        "rank": 368518,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.4,
+        "seasonality_index": 1.07,
+        "competition_index": 2.31,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 14.5
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.74
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 6.68
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 13
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 11
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 3
+          }
+        ]
+      },
+      {
+        "keyword": "hair curlers iron automatic",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling",
+        "cpc": 0,
+        "search_volume": 1033501,
+        "relative_score": "High",
+        "impressions": 26897312,
+        "rank": 1033501,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0795WDZZ9",
+            "share": 12.67
+          },
+          {
+            "asin": "B09GTYJY95",
+            "share": 7.53
+          },
+          {
+            "asin": "B0BXLFWWVS",
+            "share": 7.19
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0795WDZZ9",
+            "share": 14.29
+          },
+          {
+            "asin": "B09GTYJY95",
+            "share": 0
+          },
+          {
+            "asin": "B0BXLFWWVS",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "ella bella curling iron 2 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "air dry curling iron ella bella",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 2 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 1.25\" professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella® professional",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 65,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 1.25\" professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 1.5\" professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curlers iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating hair curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.04,
+        "seasonality_index": 1.08,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "titanium automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "chi automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling iron australia",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron rotating revlon",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "air dry curling iron ella bella",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling ceramic iron automatic rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling iron uk",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "travel automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "travel automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "terviiix automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating",
+        "cpc": 0,
+        "search_volume": 1075795,
+        "relative_score": "Moderate",
+        "impressions": 26227513,
+        "rank": 1075795,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.39,
+        "seasonality_index": 1.33,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0C34GJWNK",
+            "share": 18.47
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 10.8
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 9.76
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0C34GJWNK",
+            "share": 27.45
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 7.84
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 3.92
+          }
+        ]
+      },
+      {
+        "keyword": "spiral curling iron auto rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beachwaver auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron brush",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "long automatic rotating hair curlers",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron amazon",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ruby auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "spiral curling iron auto rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron argos",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella flat iron hair straightener",
+        "cpc": 0,
+        "search_volume": 775244,
+        "relative_score": "Moderate",
+        "impressions": 21094244,
+        "rank": 775244,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.24,
+        "seasonality_index": 1.12,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CQZ1P9QL",
+            "share": 62.04
+          },
+          {
+            "asin": "B09Y8TQNRN",
+            "share": 13.35
+          },
+          {
+            "asin": "B0CR3M5WNG",
+            "share": 6.28
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CQZ1P9QL",
+            "share": 38.82
+          },
+          {
+            "asin": "B09Y8TQNRN",
+            "share": 15.29
+          },
+          {
+            "asin": "B0CR3M5WNG",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "75 curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron rotating for thick hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "75 curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 1.5\" professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella curling iron 1.25\" professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron rotating",
+        "cpc": 0,
+        "search_volume": 868726,
+        "relative_score": "Moderate",
+        "impressions": 26081434,
+        "rank": 868726,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.05,
+        "seasonality_index": 0.99,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0F3H83LFD",
+            "share": 6.45
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 5.28
+          },
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 5.28
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0F3H83LFD",
+            "share": 2.78
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 2.78
+          },
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "classic rotating curling iron,automatic curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating travel curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "best automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wavytalk automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 598973,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CY2HN12N",
+            "share": 41.65
+          },
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 34.04
+          },
+          {
+            "asin": "B0C6PRW1DK",
+            "share": 6.13
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CY2HN12N",
+            "share": 28.3
+          },
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 20.75
+          },
+          {
+            "asin": "B0C6PRW1DK",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "instawave automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curlers curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ion auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating ceramic curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron set",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto curling iron rotating chi",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron digital display short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron",
+        "cpc": 0,
+        "search_volume": 39079,
+        "relative_score": "Moderate",
+        "impressions": 70328,
+        "rank": 179412,
+        "ctr": 1.82,
+        "cvr": 5.28,
+        "demand_momentum": -0.05,
+        "seasonality_index": 0.96,
+        "competition_index": 7.79,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DP2CDGRV",
+            "share": 17.63
+          },
+          {
+            "asin": "B0D31BC947",
+            "share": 17.27
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 9.71
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DP2CDGRV",
+            "share": 11.43
+          },
+          {
+            "asin": "B0D31BC947",
+            "share": 11.43
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 2.86
+          }
+        ]
+      },
+      {
+        "keyword": "yitrust automatic curling iron rotating steam hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lange rotating curling iron automatic hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling iron for short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lange rotating curling iron automatic hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wand curling iron digital temperature",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "sheglam hair automatic curling iron",
+        "cpc": 0,
+        "search_volume": 1059227,
+        "relative_score": "Moderate",
+        "impressions": 37631146,
+        "rank": 1059227,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.25,
+        "seasonality_index": 1.1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DJ2TSR8G",
+            "share": 77.5
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 5.36
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 5
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DJ2TSR8G",
+            "share": 61.22
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 4.08
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 4.08
+          }
+        ]
+      },
+      {
+        "keyword": "auto hair curler automatic curling iron wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler, automatic curling iron chi",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic cordless auto hair curler curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler, automatic curling iron conair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler, automatic curling iron conair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic hair curlers",
+        "cpc": 0,
+        "search_volume": 1102080,
+        "relative_score": "Low",
+        "impressions": 1125558,
+        "rank": 196974,
+        "ctr": 1.68,
+        "cvr": 6.08,
+        "demand_momentum": 0,
+        "seasonality_index": 1.49,
+        "competition_index": 7.08,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 26.38
+          },
+          {
+            "asin": "B0FJQ9PPYX",
+            "share": 9.84
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 6.3
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0FJQ9PPYX",
+            "share": 30.77
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 23.08
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "ella bella curling iron 1 inch professional hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "easy hair curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron automatic hair curler",
+        "cpc": 0,
+        "search_volume": 489174,
+        "relative_score": "Low",
+        "impressions": 17637319,
+        "rank": 489174,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.11,
+        "seasonality_index": 1.05,
+        "competition_index": 0.15,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 16.61
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.13
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 7.48
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 10
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 7.5
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 6.25
+          }
+        ]
+      },
+      {
+        "keyword": "curling iron automatic",
+        "cpc": 0,
+        "search_volume": 542511,
+        "relative_score": "Low",
+        "impressions": 11421084,
+        "rank": 542511,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.14,
+        "seasonality_index": 0.65,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 13.42
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 11.4
+          },
+          {
+            "asin": "B0795WDZZ9",
+            "share": 6.8
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 5
+          },
+          {
+            "asin": "B0795WDZZ9",
+            "share": 5
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 3.33
+          }
+        ]
+      },
+      {
+        "keyword": "automatic cordless auto hair curler curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler, automatic curling iron conair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 254232,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 5.14,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CCQPQTDD",
+            "share": 59.37
+          },
+          {
+            "asin": "B07XBZDFNK",
+            "share": 18.93
+          },
+          {
+            "asin": "B00E68O4JU",
+            "share": 2.27
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07XBZDFNK",
+            "share": 43.9
+          },
+          {
+            "asin": "B0CCQPQTDD",
+            "share": 26.83
+          },
+          {
+            "asin": "B00E68O4JU",
+            "share": 4.88
+          }
+        ]
+      },
+      {
+        "keyword": "2 inch curling iron digital temperature control brush",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron",
+        "cpc": 0,
+        "search_volume": 24620,
+        "relative_score": "Low",
+        "impressions": 57143,
+        "rank": 168580,
+        "ctr": 1.6,
+        "cvr": 2.69,
+        "demand_momentum": -0.14,
+        "seasonality_index": 0.88,
+        "competition_index": 8.27,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 20
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 14.58
+          },
+          {
+            "asin": "B0FH25BX8F",
+            "share": 8.47
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 19.05
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 14.29
+          },
+          {
+            "asin": "B0FH25BX8F",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "1.5 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "2 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "revlon curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "conair curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "conair curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating 1inch barrel curling iron long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "2 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1.5 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "revlon curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron for long hair",
+        "cpc": 0,
+        "search_volume": 917916,
+        "relative_score": "Low",
+        "impressions": 19161362,
+        "rank": 917916,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.23,
+        "seasonality_index": 0.76,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 16.1
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 10.84
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 8.67
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 9.62
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 3.85
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 1.92
+          }
+        ]
+      },
+      {
+        "keyword": "ella bella curling iron 1 1/2 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron small barrel short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto curling iron",
+        "cpc": 0,
+        "search_volume": 282574,
+        "relative_score": "Low",
+        "impressions": 8449827,
+        "rank": 282574,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.08,
+        "seasonality_index": 0.9,
+        "competition_index": 4.33,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 19.22
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 10.05
+          },
+          {
+            "asin": "B0795WDZZ9",
+            "share": 7.32
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.71
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 6.78
+          },
+          {
+            "asin": "B0795WDZZ9",
+            "share": 5.08
+          }
+        ]
+      },
+      {
+        "keyword": "beach waver rotating curling iron automatic",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron brush automatic rotating set",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron rotating big curls",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wavy talk automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 536049,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CHJ887BN",
+            "share": 28.13
+          },
+          {
+            "asin": "B0C6PRW1DK",
+            "share": 27.81
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 6.09
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CHJ887BN",
+            "share": 48.28
+          },
+          {
+            "asin": "B0C6PRW1DK",
+            "share": 6.9
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 3.45
+          }
+        ]
+      },
+      {
+        "keyword": "automatic curling iron rotating thin wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron rotating thin wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "two-way automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "portable curling iron cordless automatic rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1.25 inches auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1.25 inches auto rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "easy curling iron",
+        "cpc": 0,
+        "search_volume": 753317,
+        "relative_score": "Low",
+        "impressions": 18407072,
+        "rank": 753317,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.01,
+        "seasonality_index": 0.9,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 26.97
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 8.65
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 6.62
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 12.24
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 8.16
+          },
+          {
+            "asin": "B0DPZLWX8J",
+            "share": 2.04
+          }
+        ]
+      },
+      {
+        "keyword": "rotating hair curling iron purple",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair wand rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "fine hair curling iron temperature",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto hair curler automatic rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 3476,
+        "rank": 0,
+        "ctr": 1.78,
+        "cvr": 5.08,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron for short hair",
+        "cpc": 0,
+        "search_volume": 558978,
+        "relative_score": "Low",
+        "impressions": 14500826,
+        "rank": 558978,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.04,
+        "seasonality_index": 0.94,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 14.39
+          },
+          {
+            "asin": "B0DHL7RCLT",
+            "share": 6.63
+          },
+          {
+            "asin": "B0DYHCBSSP",
+            "share": 6.25
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 13.58
+          },
+          {
+            "asin": "B0DYHCBSSP",
+            "share": 3.7
+          },
+          {
+            "asin": "B0DHL7RCLT",
+            "share": 1.23
+          }
+        ]
+      },
+      {
+        "keyword": "ella bella hair dryer",
+        "cpc": 0,
+        "search_volume": 128175,
+        "relative_score": "Low",
+        "impressions": 4203012,
+        "rank": 128175,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.08,
+        "seasonality_index": 1.03,
+        "competition_index": 10.36,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 43.9
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 21.81
+          },
+          {
+            "asin": "B0D97J29XW",
+            "share": 8.43
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 38.91
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 10.18
+          },
+          {
+            "asin": "B0D97J29XW",
+            "share": 3.64
+          }
+        ]
+      },
+      {
+        "keyword": "hair curlers iron",
+        "cpc": 0,
+        "search_volume": 367727,
+        "relative_score": "Low",
+        "impressions": 9924131,
+        "rank": 367727,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.02,
+        "seasonality_index": 1,
+        "competition_index": 2.33,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07CKKGR83",
+            "share": 11.73
+          },
+          {
+            "asin": "B0011DQMUC",
+            "share": 7.95
+          },
+          {
+            "asin": "B0BN63JQS5",
+            "share": 6.39
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07CKKGR83",
+            "share": 9.52
+          },
+          {
+            "asin": "B0011DQMUC",
+            "share": 9.52
+          },
+          {
+            "asin": "B0BN63JQS5",
+            "share": 4.76
+          }
+        ]
+      },
+      {
+        "keyword": "curling rotating iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "conair curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "75 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "conair curling iron automatic hair curler brush rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "pretfy automatic curling iron, professional rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lange curling iron rotating",
+        "cpc": 0,
+        "search_volume": 1175896,
+        "relative_score": "Low",
+        "impressions": 44160409,
+        "rank": 1175896,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.04,
+        "seasonality_index": 1.02,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DV7T8YRR",
+            "share": 34.35
+          },
+          {
+            "asin": "B0F1CM1Y6T",
+            "share": 22.14
+          },
+          {
+            "asin": "B0CD33RXR9",
+            "share": 9.54
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DV7T8YRR",
+            "share": 28.57
+          },
+          {
+            "asin": "B0F1CM1Y6T",
+            "share": 14.29
+          },
+          {
+            "asin": "B0CD33RXR9",
+            "share": 7.14
+          }
+        ]
+      },
+      {
+        "keyword": "beachwear rotating curling iron",
+        "cpc": 0,
+        "search_volume": 1103457,
+        "relative_score": "Low",
+        "impressions": 39674558,
+        "rank": 1103457,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 53.2
+          },
+          {
+            "asin": "B0BFBRN22G",
+            "share": 6.4
+          },
+          {
+            "asin": "B07XDWX7KC",
+            "share": 5.6
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 33.33
+          },
+          {
+            "asin": "B07XDWX7KC",
+            "share": 25
+          },
+          {
+            "asin": "B0BFBRN22G",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "beacheaver rotating curling iron",
+        "cpc": 0,
+        "search_volume": 1037013,
+        "relative_score": "Low",
+        "impressions": 33435414,
+        "rank": 1037013,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 38.14
+          },
+          {
+            "asin": "B0C34GJWNK",
+            "share": 11.34
+          },
+          {
+            "asin": "B09GTYJY95",
+            "share": 8.59
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0C34GJWNK",
+            "share": 25
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 12.5
+          },
+          {
+            "asin": "B09GTYJY95",
+            "share": 12.5
+          }
+        ]
+      },
+      {
+        "keyword": "rotating curling iron 1.25",
+        "cpc": 0,
+        "search_volume": 973154,
+        "relative_score": "Low",
+        "impressions": 22871973,
+        "rank": 973154,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CPLKKS78",
+            "share": 19.55
+          },
+          {
+            "asin": "B0CQM283VM",
+            "share": 10.15
+          },
+          {
+            "asin": "B0CB15CZDN",
+            "share": 5.64
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CPLKKS78",
+            "share": 25.58
+          },
+          {
+            "asin": "B0CB15CZDN",
+            "share": 11.63
+          },
+          {
+            "asin": "B0CQM283VM",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "titanium rotating curling hair iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating iron for hair curling",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron small barrel short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella",
+        "cpc": 0,
+        "search_volume": 212195,
+        "relative_score": "Low",
+        "impressions": 4546301,
+        "rank": 212195,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.01,
+        "seasonality_index": 0.96,
+        "competition_index": 6.52,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 34.62
+          },
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 13.86
+          },
+          {
+            "asin": "B0D97J29XW",
+            "share": 10.01
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 18.7
+          },
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 9.76
+          },
+          {
+            "asin": "B0D97J29XW",
+            "share": 5.69
+          }
+        ]
+      },
+      {
+        "keyword": "chi rotating curling iron",
+        "cpc": 0,
+        "search_volume": 922619,
+        "relative_score": "Low",
+        "impressions": 33585305,
+        "rank": 922619,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0795WDZZ9",
+            "share": 28.38
+          },
+          {
+            "asin": "B003981CJI",
+            "share": 11.14
+          },
+          {
+            "asin": "B089ZF1S4N",
+            "share": 8.22
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0795WDZZ9",
+            "share": 9.3
+          },
+          {
+            "asin": "B089ZF1S4N",
+            "share": 4.65
+          },
+          {
+            "asin": "B003981CJI",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "1.25 inch automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "self rotating curling iron",
+        "cpc": 0,
+        "search_volume": 725561,
+        "relative_score": "Low",
+        "impressions": 20576730,
+        "rank": 725561,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.14,
+        "seasonality_index": 1.06,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 16.42
+          },
+          {
+            "asin": "B0DHL7RCLT",
+            "share": 8.33
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 5.88
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DHL7RCLT",
+            "share": 10.53
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 8.77
+          },
+          {
+            "asin": "B0CY2FPS8X",
+            "share": 7.02
+          }
+        ]
+      },
+      {
+        "keyword": "zavarea rotating curling iron",
+        "cpc": 0,
+        "search_volume": 605293,
+        "relative_score": "Low",
+        "impressions": 13240282,
+        "rank": 605293,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.03,
+        "seasonality_index": 0.89,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DFYQNDJR",
+            "share": 27.97
+          },
+          {
+            "asin": "B0CCY8XFRB",
+            "share": 22.47
+          },
+          {
+            "asin": "B0D2WW7B8V",
+            "share": 22.03
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DFYQNDJR",
+            "share": 20.63
+          },
+          {
+            "asin": "B0CCY8XFRB",
+            "share": 19.05
+          },
+          {
+            "asin": "B0D2WW7B8V",
+            "share": 7.94
+          }
+        ]
+      },
+      {
+        "keyword": "auto rotating curling iron 1 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "auto rotating curling iron 1.25 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella long barrel rotating",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella hot rollers hot hair curlers black/grey",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron for synthetic hair with temperature control",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lange rotating curling iron",
+        "cpc": 0,
+        "search_volume": 1114800,
+        "relative_score": "Low",
+        "impressions": 30906834,
+        "rank": 1114800,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.02,
+        "seasonality_index": 1.1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0F1CM1Y6T",
+            "share": 28.95
+          },
+          {
+            "asin": "B0DV7T8YRR",
+            "share": 21.43
+          },
+          {
+            "asin": "B0CY2HN12N",
+            "share": 12.03
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0F1CM1Y6T",
+            "share": 17.95
+          },
+          {
+            "asin": "B0DV7T8YRR",
+            "share": 15.38
+          },
+          {
+            "asin": "B0CY2HN12N",
+            "share": 7.69
+          }
+        ]
+      },
+      {
+        "keyword": "automatic curling iron for short hair",
+        "cpc": 0,
+        "search_volume": 1093986,
+        "relative_score": "Low",
+        "impressions": 37191733,
+        "rank": 1093986,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.03,
+        "seasonality_index": 0.87,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 12.18
+          },
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 11.81
+          },
+          {
+            "asin": "B0DPZN7922",
+            "share": 4.43
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 10.34
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 3.45
+          },
+          {
+            "asin": "B0DPZN7922",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "beachwaver rotating curling iron",
+        "cpc": 0,
+        "search_volume": 50829,
+        "relative_score": "Low",
+        "impressions": 1794333,
+        "rank": 50829,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.01,
+        "seasonality_index": 0.97,
+        "competition_index": 17.41,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 29.57
+          },
+          {
+            "asin": "B0CVR28QTP",
+            "share": 12.29
+          },
+          {
+            "asin": "B0C34GJWNK",
+            "share": 9.65
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 28.72
+          },
+          {
+            "asin": "B0C34GJWNK",
+            "share": 7.12
+          },
+          {
+            "asin": "B0CVR28QTP",
+            "share": 6.6
+          }
+        ]
+      },
+      {
+        "keyword": "automatic curling iron for long hair",
+        "cpc": 0,
+        "search_volume": 985943,
+        "relative_score": "Low",
+        "impressions": 988609,
+        "rank": 985943,
+        "ctr": 1.95,
+        "cvr": 7.69,
+        "demand_momentum": -0.17,
+        "seasonality_index": 1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07VYK8GY9",
+            "share": 10.23
+          },
+          {
+            "asin": "B0B3JC9596",
+            "share": 9.09
+          },
+          {
+            "asin": "B0CLGR4S7M",
+            "share": 7.39
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07VYK8GY9",
+            "share": 7.89
+          },
+          {
+            "asin": "B0B3JC9596",
+            "share": 7.89
+          },
+          {
+            "asin": "B0CLGR4S7M",
+            "share": 5.26
+          }
+        ]
+      },
+      {
+        "keyword": "flat iron digital temperature control",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron 1 inch long barrel ella bella",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating display",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lyealion automatic hair curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 787087,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CKM8959X",
+            "share": 14.86
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 9.68
+          },
+          {
+            "asin": "B0795WDZZ9",
+            "share": 8.33
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0795WDZZ9",
+            "share": 7.32
+          },
+          {
+            "asin": "B0B6QCJPDN",
+            "share": 4.88
+          },
+          {
+            "asin": "B0CKM8959X",
+            "share": 2.44
+          }
+        ]
+      },
+      {
+        "keyword": "automatic steam hair curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling iron for hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wavy automatic hair curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curlers automatic",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 1,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "iron with digital temperature control",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "cordless curling iron automatic hair curler",
+        "cpc": 0,
+        "search_volume": 984160,
+        "relative_score": "Low",
+        "impressions": 23285285,
+        "rank": 984160,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B7QW5N1J",
+            "share": 9.49
+          },
+          {
+            "asin": "B0B92PT63P",
+            "share": 5.93
+          },
+          {
+            "asin": "B0BDSGS87B",
+            "share": 5.93
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B92PT63P",
+            "share": 7.41
+          },
+          {
+            "asin": "B0B7QW5N1J",
+            "share": 0
+          },
+          {
+            "asin": "B0BDSGS87B",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "wireless curling iron automatic hair curler",
+        "cpc": 0,
+        "search_volume": 978929,
+        "relative_score": "Low",
+        "impressions": 27257657,
+        "rank": 978929,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09BBXSWHQ",
+            "share": 13.15
+          },
+          {
+            "asin": "B0BTY6M9B3",
+            "share": 10.03
+          },
+          {
+            "asin": "B0BCKJXLJQ",
+            "share": 7.61
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0BCKJXLJQ",
+            "share": 13.64
+          },
+          {
+            "asin": "B0BTY6M9B3",
+            "share": 4.55
+          },
+          {
+            "asin": "B09BBXSWHQ",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "automatic rotating 2 inch barrel curling iron long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating 2 inch barrel curling iron long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "tymo 2 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating 1.5 inch barrel curling iron long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "lange rotating curling iron automatic hair curler with clip",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling wand rotating curling iron for long short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling wand rotating curling iron for long short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating 1.5 inch barrel curling iron long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "tymo 2 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron 1 1/4 inch automatic hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic hair curler, self-rotating curling iron 1.25 inches",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "tymo 2 inch curling iron automatic rotating hair curler",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic curling wand rotating curling iron for long short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "easy curling iron for hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating for long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic hair curling iron conair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic hair curling iron wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "sheglam automatic curling iron",
+        "cpc": 0,
+        "search_volume": 1029938,
+        "relative_score": "Low",
+        "impressions": 28749807,
+        "rank": 1029938,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.08,
+        "seasonality_index": 0.9,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DJ2TSR8G",
+            "share": 76.39
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 7.29
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 4.51
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DJ2TSR8G",
+            "share": 67.92
+          },
+          {
+            "asin": "B0DJ2V57TL",
+            "share": 7.55
+          },
+          {
+            "asin": "B0D66W5CQ2",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "tymo automatic curling iron",
+        "cpc": 0,
+        "search_volume": 740054,
+        "relative_score": "Low",
+        "impressions": 15826979,
+        "rank": 740054,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.15,
+        "seasonality_index": 0.76,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 40.75
+          },
+          {
+            "asin": "B0DP542W7G",
+            "share": 18.75
+          },
+          {
+            "asin": "B0DQTTKQK1",
+            "share": 12.25
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 32.26
+          },
+          {
+            "asin": "B0DP542W7G",
+            "share": 6.45
+          },
+          {
+            "asin": "B0DQTTKQK1",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "conair automatic curling iron",
+        "cpc": 0,
+        "search_volume": 727254,
+        "relative_score": "Low",
+        "impressions": 22646184,
+        "rank": 727254,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0.99,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CCQPQTDD",
+            "share": 48.94
+          },
+          {
+            "asin": "B07XBZDFNK",
+            "share": 15.11
+          },
+          {
+            "asin": "B01N2U8RGJ",
+            "share": 4.68
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CCQPQTDD",
+            "share": 30.43
+          },
+          {
+            "asin": "B07XBZDFNK",
+            "share": 30.43
+          },
+          {
+            "asin": "B01N2U8RGJ",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "tideway automatic curling iron",
+        "cpc": 0,
+        "search_volume": 621263,
+        "relative_score": "Low",
+        "impressions": 17171977,
+        "rank": 621263,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0C539QKHX",
+            "share": 26.37
+          },
+          {
+            "asin": "B0CHXTWDGD",
+            "share": 19.82
+          },
+          {
+            "asin": "B0CJR58Z7Q",
+            "share": 15.58
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0C539QKHX",
+            "share": 24
+          },
+          {
+            "asin": "B0CHXTWDGD",
+            "share": 8
+          },
+          {
+            "asin": "B0CJR58Z7Q",
+            "share": 8
+          }
+        ]
+      },
+      {
+        "keyword": "auto curling iron short hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curlers easy",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron 1 inch long barrel ella bella",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella 6 in 1 professional curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella ionic hair dryer",
+        "cpc": 0,
+        "search_volume": 779704,
+        "relative_score": "Low",
+        "impressions": 18801743,
+        "rank": 779704,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 63.39
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 13.11
+          },
+          {
+            "asin": "B0DK31PZG8",
+            "share": 4.37
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0C5DX5TT2",
+            "share": 54.35
+          },
+          {
+            "asin": "B0CN3XNVJT",
+            "share": 2.17
+          },
+          {
+            "asin": "B0DK31PZG8",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "auto rotating curling wand",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "chi arc 1 automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron - automatic 1 inch ceramic curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron 1 inch, cordless automatic curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "rotating curling iron - automatic 1 inch ceramic curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "kiss instawave deluxe automatic rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 1253700,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B00N18RIAS",
+            "share": 65.33
+          },
+          {
+            "asin": "B07VVDPJVT",
+            "share": 22.26
+          },
+          {
+            "asin": "B07VVDPJVN",
+            "share": 2.19
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B00N18RIAS",
+            "share": 63.64
+          },
+          {
+            "asin": "B07VVDPJVT",
+            "share": 18.18
+          },
+          {
+            "asin": "B07VVDPJVN",
+            "share": 4.55
+          }
+        ]
+      },
+      {
+        "keyword": "tymo automatic 1 inch rotating curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "automatic rotating curling iron 1.5 inch barrel",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ella bella hair tool",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "beach waver curling iron auto rotating glitter",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,200 @@
+# Listing Images Best Practices
+
+Secondary images (slots 2-7) are your listing's sales pitch. The main image gets the click — these images close the sale.
+
+---
+
+## Image Slots Strategy
+
+Every listing gets 6 secondary image slots (plus optional video). Each slot has a job:
+
+| Slot | Purpose | What It Does |
+|------|---------|--------------|
+| 2 | Hero Benefit | Lead with the #1 reason someone buys this product |
+| 3 | How It Works / Key Features | Show the mechanism, ingredients, or feature breakdown |
+| 4 | Lifestyle / In-Use | Product in context — real person, real scenario |
+| 5 | Social Proof / Trust | Reviews, awards, certifications, before/after |
+| 6 | Comparison / Differentiation | Why this over competitors (without naming them) |
+| 7 | CTA / Bundle / Cross-Sell | Drive add-to-cart or promote the brand ecosystem |
+
+This is a starting framework. Adjust based on category and what the review data tells you matters most to buyers.
+
+---
+
+## Mobile-First Design
+
+81% of Amazon shoppers browse on mobile. Every design decision starts here.
+
+### Text Sizing
+- **Minimum readable font size:** 36pt on a 1600x2000px canvas
+- **Headlines:** 48-72pt, bold, high contrast
+- **Body text:** 36-42pt, regular weight
+- **Test:** Shrink your image to 200px wide on your phone. If you can't read the text, it's too small
+
+### Layout Rules
+- Maximum 3 text elements per image (headline + 2 supporting points)
+- Left-aligned text reads faster than centered on mobile
+- Keep critical content in the center 70% of the image — edges get cropped in some placements
+- Vertical layouts outperform horizontal on mobile scroll
+
+### Visual Hierarchy
+- One focal point per image — the eye should know where to go instantly
+- Use contrast (size, color, weight) to create hierarchy, not just font size
+- White space is not wasted space — it directs attention
+
+---
+
+## Color & Contrast
+
+### Backgrounds
+- White or light backgrounds perform best for infographic-style images
+- Dark backgrounds can work for premium/luxury positioning but test carefully
+- Avoid busy patterns or gradients that compete with text and product shots
+- Solid color blocks > gradients for text readability
+
+### Text on Images
+- Dark text on light background = highest readability
+- If using colored backgrounds, ensure WCAG AA contrast ratio (4.5:1 minimum)
+- Never place text directly on a complex photo — use a solid overlay or text box
+- Drop shadows and outlines look cheap. Use contrast instead
+
+### Brand Colors
+- Use brand colors consistently across all 6 images for a cohesive scroll experience
+- Limit palette to 2-3 colors max (primary, accent, neutral)
+- Yellow/orange CTAs and callouts draw the eye on Amazon's white interface
+
+---
+
+## Content Types That Convert
+
+### Feature Callouts
+- Product photo center, callout lines pointing to specific features
+- 3-5 callouts maximum per image
+- Short labels (2-4 words) with optional 1-line description
+- Icons next to text increase scan speed by 30%
+
+### Ingredient / Material Highlights
+- Show raw ingredients or material textures alongside the product
+- Name the ingredient + what it does in 5 words or fewer
+- "Hyaluronic Acid — Locks in Moisture" not "Contains Hyaluronic Acid Which Is Known For Its Moisture-Retaining Properties"
+
+### Before / After
+- Side-by-side format, clearly labeled
+- Must comply with Amazon ToS — no exaggerated claims
+- Use realistic results with proper disclaimers
+- Works for: skincare, cleaning products, organization, supplements (with care)
+
+### Comparison Charts
+- Compare YOUR variants or YOUR product vs generic alternative (never name competitors)
+- Use checkmarks (green) and X marks (red/gray) for instant scanning
+- Keep to 4-6 comparison points maximum
+- Your product column should visually dominate (larger, highlighted)
+
+### Lifestyle / In-Use
+- Show the product being used by someone in the target demographic
+- Environment should match where the product is actually used
+- Avoid overly staged stock-photo energy — authentic > polished
+- Include the product packaging somewhere in frame for brand recognition
+
+### Size / Scale Reference
+- Show product next to a common object (hand, coin, everyday item)
+- Include exact dimensions as text overlay
+- Critical for categories where size confusion drives returns
+
+### Social Proof
+- Pull 1-2 powerful review quotes (with star rating visual)
+- "As seen in" logos if applicable
+- Award badges, certifications, patent callouts
+- User-generated content (with permission) feels more authentic than studio shots
+
+### Process / How-To
+- 3-4 step numbered sequence
+- Each step: number + short action + supporting image
+- Works for: multi-step products, application routines, assembly
+
+---
+
+## Typography Rules
+
+### Font Selection
+- Sans-serif fonts only (Helvetica, Arial, Montserrat, Open Sans, Lato)
+- Maximum 2 font families per image set (one for headlines, one for body)
+- Consistent fonts across all 6 images — this is a brand experience
+
+### Text Hierarchy
+- **Level 1 — Headline:** Bold/Black weight, largest size, brand color or black
+- **Level 2 — Subhead:** Medium/Semibold weight, 60-70% of headline size
+- **Level 3 — Body:** Regular weight, 50% of headline size, gray or muted color
+- Never use more than 3 levels in a single image
+
+### Common Typography Mistakes
+- All caps for more than 3 words (hard to read)
+- Centered paragraphs (left-align body text always)
+- Too many font weights in one image
+- Script/decorative fonts for body text
+- Text that runs edge-to-edge with no padding
+
+---
+
+## Icon & Graphic Guidelines
+
+### Icons
+- Use a consistent icon set across all images (same style, same stroke weight)
+- Outlined icons > filled icons for modern, clean look
+- Size icons at 48-64px minimum on 1600x2000 canvas
+- Color: match brand accent color or use a neutral gray
+
+### Graphic Elements
+- Arrows, lines, and callout connectors should be consistent weight (2-3px)
+- Rounded corners on boxes and badges (8-12px radius)
+- Drop shadows: subtle only (2-4px offset, 10-20% opacity) or none at all
+- Avoid: starbursts, comic-style explosions, clip art, 3D text effects
+
+### Photography
+- Consistent lighting and color temperature across all product shots
+- Remove backgrounds cleanly — no halos or rough edges
+- Match perspective angles if showing the product from multiple views
+- Minimum 1600x2000px resolution (Amazon's recommended aspect ratio for mobile)
+
+---
+
+## What Not To Do
+
+- **Don't cram.** If you need to squint, you need to cut. One message per image.
+- **Don't use Amazon-restricted content.** No pricing, no "best seller" claims, no fake urgency ("Limited Time!"), no competitor names.
+- **Don't ignore the scroll.** Images 2-7 are viewed as a vertical scroll on mobile. They should tell a story in sequence, not repeat information.
+- **Don't copy competitors.** If every listing in your niche uses the same blue infographic template, differentiate. Same-looking = invisible.
+- **Don't forget the CTA.** Image 7 should drive action — add to cart, check out the brand, or explore the product line.
+- **Don't use stock lifestyle photos that don't match your product.** Buyers spot generic stock in a second. It erodes trust.
+- **Don't skip A/B testing.** Manage Your Experiments or Intellivy. Data > opinions.
+
+---
+
+## Image Specs (Quick Reference)
+
+| Spec | Requirement |
+|------|-------------|
+| Resolution | Minimum 1600x2000px (recommended) |
+| Aspect Ratio | 1:1.25 (portrait, optimized for mobile) |
+| Format | JPEG or PNG (JPEG for photos, PNG for graphics with text) |
+| File Size | Under 10MB per image |
+| Color Space | sRGB |
+| Slots Available | 6 secondary + 1 video thumbnail |
+
+---
+
+## Testing & Iteration
+
+1. **Baseline metrics before changes:** Track sessions, conversion rate, unit session percentage for 14 days minimum
+2. **Change one variable at a time:** Don't swap all 7 images at once unless it's a full relaunch
+3. **Use Amazon's Manage Your Experiments:** A/B test image sets with statistical significance
+4. **Review heatmap data** if available (Intellivy, PickFu, or similar tools)
+5. **Revisit every 90 days:** Competitors evolve. Seasons change. Your images should too.
+
+---
+
+## The Bottom Line
+
+Your listing images are a silent salesperson. They have 3-5 seconds to communicate value before the shopper scrolls past or bounces.
+
+Every image should answer one question. Every element should earn its space. If it doesn't help the buyer say yes, cut it.

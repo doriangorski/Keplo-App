@@ -1,0 +1,44 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "760",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.251.133",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "954c5ebc32bb5b5b-VIE",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev",
+      "referer": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.251.133, 141.101.104.83",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-kgsrg",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.251.133"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 1160,
+      "elementTitle": "Product Benefits",
+      "productTitle": "DR. MORITZ Vitamin D Gummies for Kids and Adults (2000 IU) - Chewable Kids Vitamin D Supplement for Immune Support - Vegetarian and Gelatin-Free, 2 Pack (120 Count)",
+      "asin": "B08JHB8PFQ",
+      "aiImageDirection": "A+ CONTENT MODULE: Product Benefits\n\nVISUAL DIRECTION:\nShowcase primary benefits: Kids love the taste. Professional layout with product imagery and benefit callouts.\n\nMESSAGING FOCUS:\n• Primary value: Kids love the taste\n• Secondary benefit: Doctor recommended vitamin D\n• Trust indicators and quality assurance\n\nLAYOUT: Clean design with balanced text and imagery following Amazon A+ guidelines.",
+      "productImageUrl": "https://m.media-amazon.com/images/I/81thZO6fYSL.jpg"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/51f470a3-dee6-4fb7-89c8-bbc76aa3dd8b",
+    "executionMode": "production"
+  }
+]

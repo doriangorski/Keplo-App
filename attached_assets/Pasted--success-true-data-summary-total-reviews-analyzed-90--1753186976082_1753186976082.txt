@@ -1,0 +1,159 @@
+[
+  {
+    "success": true,
+    "data": {
+      "summary": {
+        "total_reviews_analyzed": 90,
+        "positive_reviews_count": 53,
+        "avg_rating": 3.94,
+        "date_range": "03/23 - 07/18"
+      },
+      "purchase_drivers": [
+        {
+          "reason": "brand reputation",
+          "mention_count": 5,
+          "impact_level": "Medium",
+          "example_quote": "TYMO was highly recommended.",
+          "review_ids": [
+            "RDI2LKY23H1N"
+          ]
+        },
+        {
+          "reason": "recommendation",
+          "mention_count": 3,
+          "impact_level": "Medium",
+          "example_quote": "I needed a good diffuser attachment.",
+          "review_ids": [
+            "R1F36UA7Q4BJU2",
+            "RPSCIBS2CAEX"
+          ]
+        },
+        {
+          "reason": "good reviews",
+          "mention_count": 2,
+          "impact_level": "Medium",
+          "example_quote": "I ordered before I read reviews.",
+          "review_ids": [
+            "R3SZR59KMZTR0S"
+          ]
+        }
+      ],
+      "product_strengths": [
+        {
+          "feature": "quiet operation",
+          "mention_count": 10,
+          "satisfaction_level": "Excellent",
+          "example_quote": "This thing is whisper quiet",
+          "review_ids": [
+            "R14AMOV7KPYSQV"
+          ]
+        },
+        {
+          "feature": "drying speed",
+          "mention_count": 9,
+          "satisfaction_level": "Excellent",
+          "example_quote": "Super fast and strong",
+          "review_ids": [
+            "R1G1BGG776DV88"
+          ]
+        },
+        {
+          "feature": "lightweight design",
+          "mention_count": 7,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Love how light weight",
+          "review_ids": [
+            "R277WZDZF0B5MT"
+          ]
+        },
+        {
+          "feature": "good for salon use",
+          "mention_count": 3,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Perfect for salon use.",
+          "review_ids": [
+            "R3HNGBSDMQEV1H"
+          ]
+        },
+        {
+          "feature": "magnetic attachments",
+          "mention_count": 3,
+          "satisfaction_level": "Good",
+          "example_quote": "Magnetic attachments",
+          "review_ids": [
+            "R9RZXMFEESR3X",
+            "RPSCIBS2CAEX"
+          ]
+        }
+      ],
+      "positive_usage_patterns": [
+        {
+          "use_case": "salon use",
+          "frequency_mentioned": 4,
+          "success_rate": "High",
+          "example_quote": "perfect to use in the salon.",
+          "review_ids": [
+            "R21PS2HIIFRYCE"
+          ]
+        },
+        {
+          "use_case": "quick drying",
+          "frequency_mentioned": 9,
+          "success_rate": "High",
+          "example_quote": "Dries hair quickly",
+          "review_ids": [
+            "R3GYQGIPJ6YXV1"
+          ]
+        },
+        {
+          "use_case": "frizz reduction",
+          "frequency_mentioned": 2,
+          "success_rate": "Medium",
+          "example_quote": "Leaves hair feel beautiful",
+          "review_ids": [
+            "R2BDM7Z0UTA6Q0"
+          ]
+        }
+      ],
+      "value_perceptions": [
+        {
+          "value_aspect": "price vs quality",
+          "mention_count": 6,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Worth every penny",
+          "review_ids": [
+            "R36B0FC2C4VOI9"
+          ]
+        },
+        {
+          "value_aspect": "durability",
+          "mention_count": 4,
+          "satisfaction_level": "Good",
+          "example_quote": "it seems very durable.",
+          "review_ids": [
+            "RDWEBQWPHCVPR"
+          ]
+        }
+      ],
+      "marketing_highlights": {
+        "top_selling_point": "quiet operation",
+        "customer_favorite_feature": "quick drying",
+        "best_use_case": "salon use",
+        "value_proposition": "provides salon-quality performance at a competitive price"
+      }
+    },
+    "analysis_type": "positive_mentions",
+    "processed_at": "2025-07-22T12:14:55.882Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "summary",
+        "purchase_drivers",
+        "product_strengths",
+        "positive_usage_patterns",
+        "value_perceptions",
+        "marketing_highlights"
+      ]
+    }
+  }
+]

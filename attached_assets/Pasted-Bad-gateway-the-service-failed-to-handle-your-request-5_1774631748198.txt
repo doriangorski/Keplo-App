@@ -1,0 +1,39 @@
+Bad gateway - the service failed to handle your request
+502 - ""
+Error details
+
+ From HTTP Request
+Error code
+
+502
+
+Full message
+
+502 - ""
+Request
+
+{ "headers": { "user-agent": "N8N-Hero-Image-Workflow", "accept": "application/json,text/html,application/xhtml+xml,application/xml,text/*;q=0.9, image/*;q=0.8, */*;q=0.7", "content-type": "multipart/form-data; boundary=--------------------------c57715c2cb7832adeff96531" }, "method": "POST", "uri": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/preview-image-completed", "gzip": true, "rejectUnauthorized": true, "followRedirect": true, "resolveWithFullResponse": true, "sendCredentialsOnCrossOriginRedirect": true, "followAllRedirects": true, "timeout": 30000, "formData": { "_overheadLength": 899, "_valueLength": 61, "_valuesToMeasure": [ { "fd": null, "path": "/home/node/.n8n/storage/workflows/P9JsOpFFf7mEgdbO/executions/3409/binary_data/7d1927bc-365c-4b5b-8f68-a06c4ed9b510", "flags": "r", "mode": 438, "end": null, "bytesRead": 1652046, "_events": {}, "_readableState": { "highWaterMark": 65536, "buffer": [], "bufferIndex": 0, "length": 0, "pipes": [], "awaitDrainWriters": null }, "_eventsCount": 2 } ], "writable": false, "readable": true, "dataSize": 0, "maxDataSize": 2097152, "pauseStreams": true, "_released": true, "_streams": [], "_currentStream": null, "_insideLoop": false, "_pendingNext": false, "_boundary": "--------------------------c57715c2cb7832adeff96531", "_events": {}, "_eventsCount": 3 }, "encoding": null, "json": false, "useStream": true }
+ Other info
+Item Index
+
+0
+
+Node type
+
+n8n-nodes-base.httpRequest
+
+Node version
+
+4.2 (Latest version: 4.4)
+
+n8n version
+
+2.10.4 (Self Hosted)
+
+Time
+
+27/03/2026, 17:07:26
+
+Stack trace
+
+NodeApiError: Bad gateway - the service failed to handle your request at ExecuteContext.execute (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-nodes-base@file+packages+nodes-base_@aws-sdk+credential-providers@3.808.0_asn1.js@5_8da18263ca0574b0db58d4fefd8173ce/node_modules/n8n-nodes-base/nodes/HttpRequest/V3/HttpRequestV3.node.ts:864:16) at processTicksAndRejections (node:internal/process/task_queues:103:5) at WorkflowExecute.executeNode (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_9f358c3eeaef0d2736f54ac9757ada43/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:1043:8) at WorkflowExecute.runNode (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_9f358c3eeaef0d2736f54ac9757ada43/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:1222:11) at /usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_9f358c3eeaef0d2736f54ac9757ada43/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:1665:27 at /usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_@opentelemetry+api@1.9.0_@opentelemetry+exporter-trace-otlp_9f358c3eeaef0d2736f54ac9757ada43/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:2308:11

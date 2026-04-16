@@ -1,0 +1,121 @@
+[
+  {
+    "success": true,
+    "data": {
+      "primary_use_cases": [
+        {
+          "use_case": "Chopping vegetables and fruits",
+          "mention_count": 40,
+          "popularity": "Very Common",
+          "success_rate": "High",
+          "example_quote": "Chopped onions are perfect.",
+          "review_ids": [
+            "RS7ESS7PQ3RKR",
+            "R3NEGNZGT383HK",
+            "R1IOLWO6IYXGXQ",
+            "R3STPAYMN8XTEH",
+            "R22T48465WA2UF"
+          ]
+        },
+        {
+          "use_case": "Slicing and dicing vegetables",
+          "mention_count": 30,
+          "popularity": "Common",
+          "success_rate": "High",
+          "example_quote": "Great use for chopping and dicing fruits",
+          "review_ids": [
+            "RYBDVW1TGKOCQ",
+            "R283YRFF4SGBX1",
+            "RG1S6OI9F0WX0",
+            "R2RYFY8GG97J2",
+            "R1K7NZPB7ZGBEG"
+          ]
+        }
+      ],
+      "usage_frequency": [
+        {
+          "frequency_pattern": "Regular use in meal preparation",
+          "mention_count": 20,
+          "time_period": "Daily",
+          "user_commitment": "High",
+          "example_quote": "I love this chopper.",
+          "review_ids": [
+            "R1IOLWO6IYXGXQ",
+            "R1MXLHI5MIZLCN",
+            "R2H9WDECVZ623",
+            "Jgh",
+            "R35EF33Q7FFQW5"
+          ]
+        }
+      ],
+      "usage_contexts": [
+        {
+          "context": "Home cooking",
+          "mention_count": 35,
+          "environment": "Indoor",
+          "timing": "Anytime",
+          "example_quote": "helps a lot to save time",
+          "review_ids": [
+            "RSI6YRGYLL62A",
+            "R20H9WDECVZ623",
+            "R3IO6LQBCM83N9",
+            "R2QB5V5FVJ1T8I",
+            "R1F3EJT49QFNJP"
+          ]
+        }
+      ],
+      "user_demographics": [
+        {
+          "user_type": "Home cooks",
+          "mention_count": 25,
+          "age_group": "Adults",
+          "experience_level": "Intermediate",
+          "example_quote": "Makes chopping and slicing so easy.",
+          "review_ids": [
+            "R1SN8URUI2G3QX",
+            "R17ECP1KPDNP4D",
+            "R1QKR34YWR5Q5D",
+            "RSI6YRGYLL62A",
+            "R2UA6MYITDHF3C"
+          ]
+        }
+      ],
+      "application_scenarios": [
+        {
+          "scenario": "Preparing salads and salsas",
+          "mention_count": 15,
+          "complexity": "Simple",
+          "duration": "Quick",
+          "example_quote": "Game Changer in the Kitchen",
+          "review_ids": [
+            "R2RYFY8GG97J2",
+            "R3NEGNZGT383HK",
+            "R24G3J3OG10070",
+            "R2XY36V7NEZQZ0",
+            "RUJ7TR6HKD3CB"
+          ]
+        }
+      ],
+      "usage_insights": {
+        "most_common_use": "Chopping vegetables and fruits",
+        "typical_frequency": "Used daily in household kitchens",
+        "primary_user_group": "Home cooks, primarily adults",
+        "ideal_application": "Great for meal prep like salads and salsas",
+        "usage_evolution": "Increasing used for regular healthy meal preparation"
+      }
+    },
+    "analysis_type": "usage_patterns",
+    "processed_at": "2025-07-22T14:52:45.106Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "primary_use_cases",
+        "usage_frequency",
+        "usage_contexts",
+        "user_demographics",
+        "application_scenarios",
+        "usage_insights"
+      ]
+    }
+  }
+]

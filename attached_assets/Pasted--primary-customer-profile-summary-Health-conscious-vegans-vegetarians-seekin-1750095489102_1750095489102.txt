@@ -1,0 +1,78 @@
+[
+  {
+    "primary_customer": {
+      "profile_summary": "Health-conscious vegans/vegetarians seeking reliable B12 supplementation for energy and wellness",
+      "demographics": {
+        "age": "25-34",
+        "gender_skew": "Female",
+        "income": "$50k-$100k",
+        "location": "Urban",
+        "family": "Single"
+      },
+      "psychographics": {
+        "lifestyle": "Active wellness enthusiast balancing career with plant-based living",
+        "core_values": [
+          "Environmental sustainability",
+          "Personal health optimization",
+          "Ethical consumption"
+        ],
+        "pain_points": [
+          "B12 deficiency fatigue",
+          "Brain fog affecting work performance",
+          "Finding truly vegan supplements"
+        ]
+      },
+      "buying_behavior": {
+        "purchase_driver": "Need",
+        "research_style": "Extensive",
+        "price_sensitivity": "Medium",
+        "loyalty": "Repeat"
+      }
+    },
+    "secondary_customers": [
+      {
+        "segment": "Older adults with absorption issues",
+        "key_difference": "Not vegan-motivated, seeking sublingual for better absorption",
+        "percentage": 20
+      },
+      {
+        "segment": "Biohackers and performance optimizers",
+        "key_difference": "Focus on cognitive enhancement over dietary supplementation",
+        "percentage": 15
+      },
+      {
+        "segment": "Newly diagnosed B12 deficient patients",
+        "key_difference": "Doctor-recommended, one-time purchasers until levels normalize",
+        "percentage": 10
+      }
+    ],
+    "key_insights": {
+      "primary_motivation": "Maintaining energy levels while adhering to plant-based diet",
+      "biggest_concern": "Whether the supplement is truly vegan and effectively absorbed",
+      "decision_trigger": "Persistent fatigue or blood test showing B12 deficiency",
+      "ideal_message": "Pure vegan energy that actually works - feel the difference in days"
+    },
+    "marketing_focus": {
+      "target_emotions": [
+        "Empowerment",
+        "Trust",
+        "Vitality"
+      ],
+      "value_props": [
+        "5000mcg maximum strength dose",
+        "Certified vegan with superior absorption",
+        "Natural energy without compromising values"
+      ],
+      "channels": [
+        "Instagram wellness influencers",
+        "Vegan lifestyle blogs",
+        "Amazon targeted ads"
+      ],
+      "avoid": [
+        "Medical claims",
+        "Shaming meat-eaters",
+        "Complex scientific jargon"
+      ]
+    }
+  }
+]

@@ -1,0 +1,857 @@
+# Keplo Main Image Integration - Step 4 Implementation Guide
+
+**Document:** Step 4 - Project Management & File Upload System  
+**Platform:** Replit App Integration  
+**Date:** July 13, 2025  
+**Version:** 1.0
+
+-----
+
+## Overview
+
+This guide implements the core project management system where subscribers can create projects, upload assets, track progress, and receive deliverables. This step builds the main workflow for the image service.
+
+-----
+
+## Step 1: File Upload Infrastructure
+
+### 1.1 Install Dependencies
+
+```bash
+npm install multer @aws-sdk/client-s3 @aws-sdk/s3-request-presigner sharp
+```
+
+### 1.2 Environment Variables
+
+```bash
+# Add to .env
+AWS_ACCESS_KEY_ID=your_aws_access_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret_key
+AWS_S3_BUCKET_NAME=keplo-image-assets
+AWS_REGION=us-east-1
+```
+
+### 1.3 Create Upload Service (`server/services/upload.ts`)
+
+```typescript
+import { S3Client, PutObjectCommand, GetObjectCommand } from '@aws-sdk/client-s3';
+import { getSignedUrl } from '@aws-sdk/s3-request-presigner';
+import multer from 'multer';
+import sharp from 'sharp';
+import path from 'path';
+
+const s3Client = new S3Client({
+  region: process.env.AWS_REGION!,
+  credentials: {
+    accessKeyId: process.env.AWS_ACCESS_KEY_ID!,
+    secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY!,
+  },
+});
+
+// Multer configuration for memory storage
+export const upload = multer({
+  storage: multer.memoryStorage(),
+  limits: {
+    fileSize: 50 * 1024 * 1024, // 50MB limit
+  },
+  fileFilter: (req, file, cb) => {
+    const allowedTypes = ['image/jpeg', 'image/png', 'image/webp', 'application/pdf'];
+    if (allowedTypes.includes(file.mimetype)) {
+      cb(null, true);
+    } else {
+      cb(new Error('Invalid file type. Only JPEG, PNG, WebP, and PDF allowed.'));
+    }
+  },
+});
+
+export async function uploadFileToS3(
+  file: Express.Multer.File,
+  userId: number,
+  folder: string
+): Promise<{ key: string; url: string; size: number }> {
+  const fileExtension = path.extname(file.originalname);
+  const fileName = `${Date.now()}-${Math.random().toString(36).substring(7)}${fileExtension}`;
+  const key = `users/${userId}/${folder}/${fileName}`;
+
+  let processedBuffer = file.buffer;
+
+  // Optimize images
+  if (file.mimetype.startsWith('image/')) {
+    processedBuffer = await sharp(file.buffer)
+      .resize(2000, 2000, { fit: 'inside', withoutEnlargement: true })
+      .jpeg({ quality: 90 })
+      .toBuffer();
+  }
+
+  const command = new PutObjectCommand({
+    Bucket: process.env.AWS_S3_BUCKET_NAME!,
+    Key: key,
+    Body: processedBuffer,
+    ContentType: file.mimetype,
+  });
+
+  await s3Client.send(command);
+
+  const url = await getSignedUrl(s3Client, new GetObjectCommand({
+    Bucket: process.env.AWS_S3_BUCKET_NAME!,
+    Key: key,
+  }), { expiresIn: 7 * 24 * 60 * 60 }); // 7 days
+
+  return {
+    key,
+    url,
+    size: processedBuffer.length,
+  };
+}
+
+export async function getSignedDownloadUrl(key: string): Promise<string> {
+  const command = new GetObjectCommand({
+    Bucket: process.env.AWS_S3_BUCKET_NAME!,
+    Key: key,
+  });
+
+  return await getSignedUrl(s3Client, command, { expiresIn: 24 * 60 * 60 }); // 24 hours
+}
+```
+
+-----
+
+## Step 2: Project Management Database Functions
+
+### 2.1 Create `server/db/projects.ts`
+
+```typescript
+import { db } from './index';
+import { imageProjects, projectAssets, subscriberProducts, imageSubscriptions } from './schema';
+import { eq, and, desc } from 'drizzle-orm';
+
+export interface CreateProjectData {
+  subscriptionId: number;
+  productName: string;
+  productAsin?: string;
+  imagesRequested: number;
+}
+
+export async function createImageProject(data: CreateProjectData) {
+  const currentMonth = new Date().toISOString().slice(0, 7); // YYYY-MM format
+  
+  const [project] = await db.insert(imageProjects).values({
+    subscriptionId: data.subscriptionId,
+    productName: data.productName,
+    productAsin: data.productAsin,
+    projectMonth: currentMonth,
+    imagesRequested: data.imagesRequested,
+    status: 'awaiting_assets',
+  }).returning();
+
+  return project;
+}
+
+export async function getUserProjects(userId: number) {
+  const projects = await db
+    .select({
+      project: imageProjects,
+      subscription: imageSubscriptions,
+    })
+    .from(imageProjects)
+    .leftJoin(imageSubscriptions, eq(imageProjects.subscriptionId, imageSubscriptions.id))
+    .where(eq(imageSubscriptions.userId, userId))
+    .orderBy(desc(imageProjects.createdAt));
+
+  return projects.map(p => p.project);
+}
+
+export async function getProjectById(projectId: number, userId: number) {
+  const [result] = await db
+    .select({
+      project: imageProjects,
+      subscription: imageSubscriptions,
+    })
+    .from(imageProjects)
+    .leftJoin(imageSubscriptions, eq(imageProjects.subscriptionId, imageSubscriptions.id))
+    .where(and(
+      eq(imageProjects.id, projectId),
+      eq(imageSubscriptions.userId, userId)
+    ));
+
+  return result?.project;
+}
+
+export async function updateProjectStatus(projectId: number, status: string) {
+  const [updated] = await db
+    .update(imageProjects)
+    .set({ 
+      status: status as any,
+      updatedAt: new Date()
+    })
+    .where(eq(imageProjects.id, projectId))
+    .returning();
+
+  return updated;
+}
+
+export async function addProjectAsset(projectId: number, assetData: {
+  fileName: string;
+  filePath: string;
+  fileType: string;
+  fileSize: number;
+}) {
+  const [asset] = await db.insert(projectAssets).values({
+    projectId,
+    ...assetData,
+  }).returning();
+
+  return asset;
+}
+
+export async function getProjectAssets(projectId: number) {
+  const assets = await db
+    .select()
+    .from(projectAssets)
+    .where(eq(projectAssets.projectId, projectId));
+
+  return assets;
+}
+
+export async function canCreateProject(userId: number): Promise<{ canCreate: boolean; reason?: string }> {
+  // Get active subscription
+  const [subscription] = await db
+    .select()
+    .from(imageSubscriptions)
+    .where(and(
+      eq(imageSubscriptions.userId, userId),
+      eq(imageSubscriptions.status, 'active')
+    ));
+
+  if (!subscription) {
+    return { canCreate: false, reason: 'No active subscription' };
+  }
+
+  // Check current month usage
+  const currentMonth = new Date().toISOString().slice(0, 7);
+  const currentMonthProjects = await db
+    .select()
+    .from(imageProjects)
+    .where(and(
+      eq(imageProjects.subscriptionId, subscription.id),
+      eq(imageProjects.projectMonth, currentMonth)
+    ));
+
+  const imagesThisMonth = currentMonthProjects.reduce((total, project) => 
+    total + project.imagesRequested, 0);
+
+  if (imagesThisMonth >= subscription.imagesPerMonth) {
+    return { canCreate: false, reason: 'Monthly image limit reached' };
+  }
+
+  return { canCreate: true };
+}
+```
+
+-----
+
+## Step 3: Project API Endpoints
+
+### 3.1 Create `server/routes/projects.ts`
+
+```typescript
+import { Router } from 'express';
+import { requireAuth } from '../middleware/auth';
+import { upload, uploadFileToS3 } from '../services/upload';
+import {
+  createImageProject,
+  getUserProjects,
+  getProjectById,
+  updateProjectStatus,
+  addProjectAsset,
+  getProjectAssets,
+  canCreateProject
+} from '../db/projects';
+import { getUserImageSubscription } from '../db/imageSubscriptions';
+
+const router = Router();
+
+// Get user's projects
+router.get('/', requireAuth, async (req, res) => {
+  try {
+    const projects = await getUserProjects(req.user!.id);
+    res.json(projects);
+  } catch (error) {
+    console.error('Error fetching projects:', error);
+    res.status(500).json({ error: 'Failed to fetch projects' });
+  }
+});
+
+// Create new project
+router.post('/', requireAuth, async (req, res) => {
+  try {
+    const { productName, productAsin, imagesRequested = 2 } = req.body;
+
+    // Check if user can create project
+    const { canCreate, reason } = await canCreateProject(req.user!.id);
+    if (!canCreate) {
+      return res.status(400).json({ error: reason });
+    }
+
+    // Get subscription
+    const subscription = await getUserImageSubscription(req.user!.id);
+    if (!subscription) {
+      return res.status(403).json({ error: 'Active subscription required' });
+    }
+
+    const project = await createImageProject({
+      subscriptionId: subscription.id,
+      productName,
+      productAsin,
+      imagesRequested,
+    });
+
+    res.json(project);
+  } catch (error) {
+    console.error('Error creating project:', error);
+    res.status(500).json({ error: 'Failed to create project' });
+  }
+});
+
+// Get specific project
+router.get('/:id', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const project = await getProjectById(projectId, req.user!.id);
+    
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    const assets = await getProjectAssets(projectId);
+    res.json({ ...project, assets });
+  } catch (error) {
+    console.error('Error fetching project:', error);
+    res.status(500).json({ error: 'Failed to fetch project' });
+  }
+});
+
+// Upload project assets
+router.post('/:id/upload', requireAuth, upload.array('files', 10), async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const files = req.files as Express.Multer.File[];
+    const { fileType } = req.body; // 'product', 'background', 'logo'
+
+    // Verify project ownership
+    const project = await getProjectById(projectId, req.user!.id);
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    const uploadPromises = files.map(async (file) => {
+      const { key, url, size } = await uploadFileToS3(
+        file, 
+        req.user!.id, 
+        `projects/${projectId}/${fileType}`
+      );
+
+      return addProjectAsset(projectId, {
+        fileName: file.originalname,
+        filePath: key,
+        fileType,
+        fileSize: size,
+      });
+    });
+
+    const uploadedAssets = await Promise.all(uploadPromises);
+
+    // Update project status if this was the first upload
+    if (project.status === 'awaiting_assets') {
+      await updateProjectStatus(projectId, 'brief_creation');
+    }
+
+    res.json({ 
+      message: 'Files uploaded successfully',
+      assets: uploadedAssets 
+    });
+  } catch (error) {
+    console.error('Error uploading files:', error);
+    res.status(500).json({ error: 'Failed to upload files' });
+  }
+});
+
+// Update project status (admin only for now)
+router.patch('/:id/status', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const { status } = req.body;
+
+    // TODO: Add admin check here
+    const updated = await updateProjectStatus(projectId, status);
+    res.json(updated);
+  } catch (error) {
+    console.error('Error updating project status:', error);
+    res.status(500).json({ error: 'Failed to update status' });
+  }
+});
+
+export default router;
+```
+
+### 3.2 Add to main server (`server/index.ts`)
+
+```typescript
+import projectRoutes from './routes/projects';
+app.use('/api/projects', projectRoutes);
+```
+
+-----
+
+## Step 4: Project Dashboard Components
+
+### 4.1 Create `src/components/ProjectCard.tsx`
+
+```typescript
+import { Badge } from './ui/badge';
+import { Button } from './ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
+import { Calendar, Package, Image } from 'lucide-react';
+
+interface Project {
+  id: number;
+  productName: string;
+  status: string;
+  imagesRequested: number;
+  imagesDelivered: number;
+  createdAt: string;
+  projectMonth: string;
+}
+
+interface Props {
+  project: Project;
+  onViewProject: (id: number) => void;
+}
+
+const statusConfig = {
+  awaiting_assets: { label: 'Awaiting Assets', color: 'bg-yellow-100 text-yellow-800' },
+  brief_creation: { label: 'Brief Creation', color: 'bg-blue-100 text-blue-800' },
+  in_design: { label: 'In Design', color: 'bg-purple-100 text-purple-800' },
+  client_review: { label: 'Review', color: 'bg-orange-100 text-orange-800' },
+  delivered: { label: 'Delivered', color: 'bg-green-100 text-green-800' },
+};
+
+export default function ProjectCard({ project, onViewProject }: Props) {
+  const status = statusConfig[project.status as keyof typeof statusConfig] || 
+    { label: project.status, color: 'bg-gray-100 text-gray-800' };
+
+  return (
+    <Card className="hover:shadow-md transition-shadow">
+      <CardHeader className="pb-3">
+        <div className="flex justify-between items-start">
+          <CardTitle className="text-lg">{project.productName}</CardTitle>
+          <Badge className={status.color}>{status.label}</Badge>
+        </div>
+      </CardHeader>
+      
+      <CardContent className="space-y-3">
+        <div className="grid grid-cols-2 gap-4 text-sm text-gray-600">
+          <div className="flex items-center">
+            <Image className="w-4 h-4 mr-2" />
+            {project.imagesDelivered}/{project.imagesRequested} Images
+          </div>
+          <div className="flex items-center">
+            <Calendar className="w-4 h-4 mr-2" />
+            {new Date(project.createdAt).toLocaleDateString()}
+          </div>
+        </div>
+        
+        <div className="flex justify-between items-center pt-2">
+          <span className="text-sm text-gray-500">
+            Month: {project.projectMonth}
+          </span>
+          <Button 
+            variant="outline" 
+            size="sm"
+            onClick={() => onViewProject(project.id)}
+          >
+            View Details
+          </Button>
+        </div>
+      </CardContent>
+    </Card>
+  );
+}
+```
+
+### 4.2 Create `src/components/FileUpload.tsx`
+
+```typescript
+import { useState, useCallback } from 'react';
+import { useDropzone } from 'react-dropzone';
+import { Button } from './ui/button';
+import { Progress } from './ui/progress';
+import { X, Upload, File } from 'lucide-react';
+
+interface Props {
+  onUpload: (files: File[], fileType: string) => Promise<void>;
+  fileType: 'product' | 'background' | 'logo';
+  maxFiles?: number;
+  accept?: string;
+}
+
+export default function FileUpload({ onUpload, fileType, maxFiles = 10, accept }: Props) {
+  const [uploading, setUploading] = useState(false);
+  const [uploadProgress, setUploadProgress] = useState(0);
+  const [selectedFiles, setSelectedFiles] = useState<File[]>([]);
+
+  const onDrop = useCallback((acceptedFiles: File[]) => {
+    setSelectedFiles(prev => [...prev, ...acceptedFiles].slice(0, maxFiles));
+  }, [maxFiles]);
+
+  const { getRootProps, getInputProps, isDragActive } = useDropzone({
+    onDrop,
+    accept: accept ? { [accept]: [] } : {
+      'image/*': ['.jpeg', '.jpg', '.png', '.webp'],
+      'application/pdf': ['.pdf']
+    },
+    maxFiles,
+  });
+
+  const removeFile = (index: number) => {
+    setSelectedFiles(prev => prev.filter((_, i) => i !== index));
+  };
+
+  const handleUpload = async () => {
+    if (selectedFiles.length === 0) return;
+
+    setUploading(true);
+    setUploadProgress(0);
+
+    try {
+      await onUpload(selectedFiles, fileType);
+      setSelectedFiles([]);
+      setUploadProgress(100);
+    } catch (error) {
+      console.error('Upload failed:', error);
+    } finally {
+      setUploading(false);
+      setTimeout(() => setUploadProgress(0), 2000);
+    }
+  };
+
+  const fileTypeLabels = {
+    product: 'Product Images',
+    background: 'Background Images',
+    logo: 'Logo Files'
+  };
+
+  return (
+    <div className="space-y-4">
+      <div className="text-sm font-medium">{fileTypeLabels[fileType]}</div>
+      
+      <div
+        {...getRootProps()}
+        className={`border-2 border-dashed rounded-lg p-6 text-center cursor-pointer transition-colors
+          ${isDragActive ? 'border-blue-500 bg-blue-50' : 'border-gray-300 hover:border-gray-400'}`}
+      >
+        <input {...getInputProps()} />
+        <Upload className="mx-auto h-12 w-12 text-gray-400 mb-2" />
+        {isDragActive ? (
+          <p>Drop the files here...</p>
+        ) : (
+          <div>
+            <p className="text-gray-600">Drag files here or click to browse</p>
+            <p className="text-sm text-gray-500 mt-1">
+              Max {maxFiles} files, up to 50MB each
+            </p>
+          </div>
+        )}
+      </div>
+
+      {selectedFiles.length > 0 && (
+        <div className="space-y-2">
+          <div className="text-sm font-medium">Selected Files:</div>
+          {selectedFiles.map((file, index) => (
+            <div key={index} className="flex items-center justify-between p-2 bg-gray-50 rounded">
+              <div className="flex items-center">
+                <File className="w-4 h-4 mr-2" />
+                <span className="text-sm">{file.name}</span>
+                <span className="text-xs text-gray-500 ml-2">
+                  ({(file.size / 1024 / 1024).toFixed(1)} MB)
+                </span>
+              </div>
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={() => removeFile(index)}
+                disabled={uploading}
+              >
+                <X className="w-4 h-4" />
+              </Button>
+            </div>
+          ))}
+          
+          {uploading && (
+            <div className="space-y-2">
+              <Progress value={uploadProgress} />
+              <div className="text-sm text-center text-gray-600">Uploading...</div>
+            </div>
+          )}
+          
+          <Button 
+            onClick={handleUpload} 
+            disabled={uploading || selectedFiles.length === 0}
+            className="w-full"
+          >
+            {uploading ? 'Uploading...' : `Upload ${selectedFiles.length} file${selectedFiles.length !== 1 ? 's' : ''}`}
+          </Button>
+        </div>
+      )}
+    </div>
+  );
+}
+```
+
+### 4.3 Update `src/pages/ImageDashboard.tsx`
+
+```typescript
+import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { useState } from 'react';
+import { Button } from '../components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import ProjectCard from '../components/ProjectCard';
+import OnboardingWizard from '../components/OnboardingWizard';
+import SubscriptionPlans from '../components/SubscriptionPlans';
+import { Plus } from 'lucide-react';
+
+export default function ImageDashboard() {
+  const [showCreateProject, setShowCreateProject] = useState(false);
+  const queryClient = useQueryClient();
+
+  const { data: subscriptionData, isLoading: subLoading } = useQuery({
+    queryKey: ['imageSubscription'],
+    queryFn: async () => {
+      const response = await fetch('/api/images/subscription');
+      return response.json();
+    },
+  });
+
+  const { data: user } = useQuery({
+    queryKey: ['user'],
+    queryFn: async () => {
+      const response = await fetch('/api/auth/user');
+      return response.json();
+    },
+  });
+
+  const { data: projects, isLoading: projectsLoading } = useQuery({
+    queryKey: ['projects'],
+    queryFn: async () => {
+      const response = await fetch('/api/projects');
+      return response.json();
+    },
+    enabled: !!subscriptionData?.hasSubscription && !!user?.imageOnboardingCompleted,
+  });
+
+  const createProjectMutation = useMutation({
+    mutationFn: async (projectData: { productName: string; productAsin?: string }) => {
+      const response = await fetch('/api/projects', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(projectData),
+      });
+      if (!response.ok) throw new Error('Failed to create project');
+      return response.json();
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['projects'] });
+      setShowCreateProject(false);
+    },
+  });
+
+  if (subLoading) {
+    return <div className="p-6">Loading...</div>;
+  }
+
+  // No subscription - show plans
+  if (!subscriptionData?.hasSubscription) {
+    return (
+      <div className="p-6 max-w-7xl mx-auto">
+        <div className="text-center mb-8">
+          <h1 className="text-3xl font-bold mb-4">Professional Amazon Main Images</h1>
+          <p className="text-lg text-gray-600 mb-6">
+            Get professionally designed main image variations delivered monthly
+          </p>
+        </div>
+        <SubscriptionPlans onSelectPlan={() => {}} />
+      </div>
+    );
+  }
+
+  // Has subscription but onboarding not complete
+  if (!user?.imageOnboardingCompleted) {
+    return (
+      <div className="min-h-screen bg-gray-50 py-8">
+        <OnboardingWizard />
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-6 max-w-7xl mx-auto">
+      <div className="flex justify-between items-center mb-6">
+        <h1 className="text-2xl font-bold">Main Images Dashboard</h1>
+        <Button onClick={() => setShowCreateProject(true)}>
+          <Plus className="w-4 h-4 mr-2" />
+          New Project
+        </Button>
+      </div>
+
+      {/* Subscription Overview */}
+      <Card className="mb-6">
+        <CardHeader>
+          <CardTitle>Your Subscription</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <div className="grid md:grid-cols-3 gap-4">
+            <div>
+              <div className="text-sm text-gray-600">Plan</div>
+              <div className="font-semibold capitalize">{subscriptionData.subscription?.planType}</div>
+            </div>
+            <div>
+              <div className="text-sm text-gray-600">This Month</div>
+              <div className="font-semibold">
+                {projects?.filter((p: any) => p.projectMonth === new Date().toISOString().slice(0, 7)).length || 0} / {subscriptionData.subscription?.imagesPerMonth} Images
+              </div>
+            </div>
+            <div>
+              <div className="text-sm text-gray-600">Status</div>
+              <div className="font-semibold capitalize">{subscriptionData.subscription?.status}</div>
+            </div>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Projects Grid */}
+      {projectsLoading ? (
+        <div className="text-center py-8">Loading projects...</div>
+      ) : projects?.length > 0 ? (
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {projects.map((project: any) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              onViewProject={(id) => window.location.href = `/images/project/${id}`}
+            />
+          ))}
+        </div>
+      ) : (
+        <div className="text-center py-12">
+          <h3 className="text-lg font-semibold mb-2">No projects yet</h3>
+          <p className="text-gray-600 mb-4">Create your first project to get started</p>
+          <Button onClick={() => setShowCreateProject(true)}>
+            <Plus className="w-4 h-4 mr-2" />
+            Create Project
+          </Button>
+        </div>
+      )}
+
+      {/* Create Project Modal */}
+      {showCreateProject && (
+        <CreateProjectModal
+          onClose={() => setShowCreateProject(false)}
+          onSubmit={(data) => createProjectMutation.mutate(data)}
+          isLoading={createProjectMutation.isPending}
+        />
+      )}
+    </div>
+  );
+}
+
+// Create Project Modal Component
+function CreateProjectModal({ onClose, onSubmit, isLoading }: any) {
+  const [productName, setProductName] = useState('');
+  const [productAsin, setProductAsin] = useState('');
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    onSubmit({ productName, productAsin: productAsin || undefined });
+  };
+
+  return (
+    <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
+      <Card className="w-full max-w-md">
+        <CardHeader>
+          <CardTitle>Create New Project</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div>
+              <label className="text-sm font-medium">Product Name *</label>
+              <input
+                type="text"
+                value={productName}
+                onChange={(e) => setProductName(e.target.value)}
+                className="w-full mt-1 p-2 border rounded"
+                required
+              />
+            </div>
+            <div>
+              <label className="text-sm font-medium">ASIN (Optional)</label>
+              <input
+                type="text"
+                value={productAsin}
+                onChange={(e) => setProductAsin(e.target.value)}
+                className="w-full mt-1 p-2 border rounded"
+                placeholder="B07XXXXXXX"
+              />
+            </div>
+            <div className="flex justify-end space-x-2 pt-4">
+              <Button type="button" variant="outline" onClick={onClose}>
+                Cancel
+              </Button>
+              <Button type="submit" disabled={isLoading}>
+                {isLoading ? 'Creating...' : 'Create Project'}
+              </Button>
+            </div>
+          </form>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
+```
+
+-----
+
+## Verification Checklist
+
+- [ ] File upload service configured with S3
+- [ ] Project database functions working
+- [ ] API endpoints handle project creation and file uploads
+- [ ] Project dashboard displays correctly
+- [ ] File upload component works
+- [ ] Project cards show status and progress
+- [ ] Monthly usage limits enforced
+- [ ] Asset organization by project and type
+
+-----
+
+## Next Steps
+
+After completing Step 4:
+
+1. **Step 5:** Designer workflow, notifications, and delivery system
+1. **Admin panel:** Project management for team
+1. **Email notifications:** Status updates and delivery alerts
+
+-----
+
+**⚠️ Important Notes:**
+
+- Configure AWS S3 bucket with proper permissions
+- Test file upload limits and validation
+- Implement proper error handling for uploads
+- Set up file cleanup for cancelled projects
+
+-----
+
+**Estimated Time:** 8-10 hours  
+**Complexity:** High (File handling, S3 integration, complex UI)  
+**Dependencies:** Steps 1, 2, 3 completed, AWS account

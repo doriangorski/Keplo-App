@@ -1,0 +1,108 @@
+// N8N Code Node - Enhanced Demographics Merger (Final Fix)
+const inputs = $input.all();
+
+try {
+  // N8N Merge node passes data as separate inputs, each containing the AI response
+  console.log('Processing', inputs.length, 'merged inputs');
+  
+  // Extract data from each merged input
+  const allData = {};
+  
+  inputs.forEach((input, i) => {
+    console.log(`Processing input ${i}:`, typeof input?.json);
+    
+    // Each input from the merge should contain the AI response text
+    let aiText = input?.json?.text || input?.json?.response || input?.json?.content || '';
+    
+    if (typeof aiText === 'string' && aiText.includes('```json')) {
+      // Extract JSON from markdown
+      const match = aiText.match(/```json\s*([\s\S]*?)\s*```/);
+      if (match) {
+        let jsonStr = match[1].trim();
+        
+        // Handle truncation
+        if (jsonStr.includes('...[Truncated]')) {
+          const lastComplete = Math.max(
+            jsonStr.lastIndexOf('",'),
+            jsonStr.lastIndexOf('},'),
+            jsonStr.lastIndexOf('],')
+          );
+          
+          if (lastComplete > 0) {
+            jsonStr = jsonStr.substring(0, lastComplete + 1);
+            
+            // Balance braces
+            let openBraces = (jsonStr.match(/{/g) || []).length;
+            let closeBraces = (jsonStr.match(/}/g) || []).length;
+            
+            while (openBraces > closeBraces) {
+              jsonStr += '}';
+              closeBraces++;
+            }
+          }
+        }
+        
+        try {
+          const parsed = JSON.parse(jsonStr);
+          console.log(`Extracted from input ${i}:`, Object.keys(parsed));
+          Object.assign(allData, parsed);
+        } catch (e) {
+          console.log(`Parse error for input ${i}:`, e.message);
+        }
+      }
+    }
+  });
+
+  console.log('Final merged data keys:', Object.keys(allData));
+
+  // Create the comprehensive demographics dataset
+  const result = {
+    // Core demographics
+    primary_customer: allData.primary_customer || {},
+    key_insights: allData.key_insights || {},
+    marketing_focus: allData.marketing_focus || {},
+    secondary_customers: allData.secondary_customers || [],
+    
+    // Enhanced behavioral insights
+    usage_patterns: allData.usage_patterns || {},
+    purchase_journey: allData.purchase_journey || {},
+    satisfaction_drivers: allData.satisfaction_drivers || {},
+    
+    // Competitive intelligence
+    brand_perception: allData.brand_perception || {},
+    competitive_positioning: allData.competitive_positioning || {},
+    price_perception: allData.price_perception || {},
+    
+    // Seasonal and contextual insights
+    seasonal_patterns: allData.seasonal_patterns || {},
+    contextual_usage: allData.contextual_usage || {},
+    geographic_insights: allData.geographic_insights || {},
+    
+    // Metadata
+    meta: {
+      generated_at: new Date().toISOString(),
+      analysis_type: 'comprehensive_enhanced_demographics',
+      version: '3.0',
+      success: true,
+      extracted_keys: Object.keys(allData).length
+    },
+    
+    success: true,
+    enhanced: true
+  };
+
+  return [{ json: result }];
+  
+} catch (error) {
+  return [{
+    json: {
+      error: 'Demographics merge failed',
+      message: error.message,
+      success: false,
+      debug: {
+        input_count: inputs.length,
+        input_types: inputs.map(inp => typeof inp?.json)
+      }
+    }
+  }];
+}

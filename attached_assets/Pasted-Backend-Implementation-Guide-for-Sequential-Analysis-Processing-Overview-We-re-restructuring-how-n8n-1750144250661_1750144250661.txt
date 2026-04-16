@@ -1,0 +1,278 @@
+Backend Implementation Guide for Sequential Analysis Processing
+Overview
+We're restructuring how n8n sends analysis data to prevent data loss and processing errors. Instead of sending all 7 analyses in one large request, we'll send them sequentially as separate requests. This document explains what the backend needs to handle.
+Current Problem
+
+Issue: All 7 analyses sent in one large HTTP request
+Result: Data separation failures, lost analyses, processing errors
+Root Cause: Payload too large, backend struggles to parse and separate analyses
+
+New Approach: Sequential Analysis Delivery
+Data Flow
+n8n Workflow → Analysis 1 → Your Backend → Success Response → n8n sends Analysis 2 → ... → Analysis 7
+Each analysis is sent individually with metadata to track progress.
+Request Structure
+Each Request Will Contain:
+javascript{
+  "requestId": "1eito4WoDiB97dSm7720L",  // Unique ID from original webhook
+  "analysisType": "reviewAnalysis",        // Type of analysis
+  "analysisNumber": 1,                     // Current analysis (1-7)
+  "totalAnalyses": 7,                      // Total expected
+  "data": {                                // The actual analysis data
+    // Analysis-specific content
+  }
+}
+Analysis Types (in order):
+
+reviewAnalysis - Customer review insights
+demographics - Customer profile data
+deepResearch - Purchase barriers & opportunities
+imageAnalysis - Product image assessment
+rufusAnalysis - Amazon Rufus AI accuracy check
+priorities - Top 5 conversion improvements
+contentPlan - Content strategy recommendations
+
+Backend Implementation Requirements
+1. Update Your Webhook Endpoint
+javascript// Existing endpoint that needs modification
+app.post('/api/webhook/processed', async (req, res) => {
+  try {
+    const { 
+      requestId, 
+      analysisType, 
+      analysisNumber, 
+      totalAnalyses, 
+      data 
+    } = req.body;
+
+    // Validate incoming data
+    if (!requestId || !analysisType || !analysisNumber || !data) {
+      return res.status(400).json({ 
+        success: false, 
+        error: 'Missing required fields' 
+      });
+    }
+
+    // Store this analysis part
+    await storeAnalysisPart(requestId, analysisType, analysisNumber, data);
+
+    // Check if all analyses are received
+    const isComplete = await checkIfAnalysisComplete(requestId, totalAnalyses);
+
+    if (isComplete) {
+      // Trigger final processing
+      await processCompleteAnalysis(requestId);
+    }
+
+    // IMPORTANT: Always return success if data was stored
+    res.json({ 
+      success: true, 
+      message: `Analysis ${analysisNumber} of ${totalAnalyses} received`,
+      analysisType: analysisType
+    });
+
+  } catch (error) {
+    console.error('Error processing analysis part:', error);
+    res.status(500).json({ 
+      success: false, 
+      error: error.message 
+    });
+  }
+});
+2. Storage Strategy
+javascript// Option 1: Database Storage (Recommended)
+const storeAnalysisPart = async (requestId, analysisType, analysisNumber, data) => {
+  // If using MongoDB
+  await AnalysisPart.create({
+    requestId,
+    analysisType,
+    analysisNumber,
+    data,
+    receivedAt: new Date()
+  });
+
+  // Or if using PostgreSQL
+  await db.query(
+    'INSERT INTO analysis_parts (request_id, analysis_type, analysis_number, data, received_at) VALUES ($1, $2, $3, $4, $5)',
+    [requestId, analysisType, analysisNumber, JSON.stringify(data), new Date()]
+  );
+};
+
+// Option 2: In-Memory Storage (for testing)
+const analysisStorage = new Map();
+
+const storeAnalysisPart = async (requestId, analysisType, analysisNumber, data) => {
+  if (!analysisStorage.has(requestId)) {
+    analysisStorage.set(requestId, {
+      parts: {},
+      startTime: new Date()
+    });
+  }
+  
+  const analysis = analysisStorage.get(requestId);
+  analysis.parts[analysisType] = {
+    number: analysisNumber,
+    data: data,
+    receivedAt: new Date()
+  };
+};
+3. Completion Check
+javascriptconst checkIfAnalysisComplete = async (requestId, expectedTotal) => {
+  // Database approach
+  const count = await AnalysisPart.count({ where: { requestId } });
+  return count === expectedTotal;
+
+  // In-memory approach
+  const analysis = analysisStorage.get(requestId);
+  return analysis && Object.keys(analysis.parts).length === expectedTotal;
+};
+4. Final Processing
+javascriptconst processCompleteAnalysis = async (requestId) => {
+  try {
+    // Retrieve all parts
+    const parts = await AnalysisPart.findAll({ 
+      where: { requestId },
+      order: [['analysisNumber', 'ASC']]
+    });
+
+    // Reconstruct complete analysis
+    const completeAnalysis = {
+      requestId,
+      timestamp: new Date(),
+      reviewAnalysis: parts.find(p => p.analysisType === 'reviewAnalysis')?.data,
+      demographics: parts.find(p => p.analysisType === 'demographics')?.data,
+      deepResearch: parts.find(p => p.analysisType === 'deepResearch')?.data,
+      imageAnalysis: parts.find(p => p.analysisType === 'imageAnalysis')?.data,
+      rufusAnalysis: parts.find(p => p.analysisType === 'rufusAnalysis')?.data,
+      priorities: parts.find(p => p.analysisType === 'priorities')?.data,
+      contentPlan: parts.find(p => p.analysisType === 'contentPlan')?.data
+    };
+
+    // Your existing processing logic
+    await processAndStoreCompleteAnalysis(completeAnalysis);
+
+    // Notify completion (if needed)
+    await notifyAnalysisComplete(requestId);
+
+    // Clean up stored parts
+    await AnalysisPart.destroy({ where: { requestId } });
+
+  } catch (error) {
+    console.error('Error processing complete analysis:', error);
+    throw error;
+  }
+};
+5. Error Handling & Recovery
+javascript// Add timeout handling for incomplete analyses
+const cleanupIncompleteAnalyses = async () => {
+  const TIMEOUT_MINUTES = 30;
+  const cutoffTime = new Date(Date.now() - TIMEOUT_MINUTES * 60 * 1000);
+
+  // Find incomplete analyses older than timeout
+  const incomplete = await db.query(`
+    SELECT DISTINCT request_id, MIN(received_at) as started_at
+    FROM analysis_parts
+    GROUP BY request_id
+    HAVING COUNT(*) < 7 AND MIN(received_at) < $1
+  `, [cutoffTime]);
+
+  for (const record of incomplete) {
+    console.error(`Analysis ${record.request_id} timed out after ${TIMEOUT_MINUTES} minutes`);
+    // Handle timeout (notify, retry, or clean up)
+    await handleIncompleteAnalysis(record.request_id);
+  }
+};
+
+// Run cleanup periodically
+setInterval(cleanupIncompleteAnalyses, 5 * 60 * 1000); // Every 5 minutes
+6. Response Requirements
+CRITICAL: Your endpoint must return proper responses for n8n to continue:
+javascript// Success Response (n8n will send next analysis)
+{
+  "success": true,
+  "message": "Analysis 1 of 7 received",
+  "analysisType": "reviewAnalysis"
+}
+
+// Error Response (n8n will retry)
+{
+  "success": false,
+  "error": "Database connection failed"
+}
+Benefits of This Approach
+
+Reliability: Each analysis is confirmed before sending the next
+Error Recovery: If analysis 4 fails, you still have 1-3
+Debugging: Clear visibility into which analysis failed
+Scalability: Smaller payloads are easier to process
+Progress Tracking: Know exactly how much data has been received
+
+Testing Recommendations
+javascript// Test endpoint
+app.post('/api/webhook/test', async (req, res) => {
+  const { analysisNumber } = req.body;
+  
+  // Simulate different scenarios
+  if (analysisNumber === 3) {
+    // Simulate failure on analysis 3
+    return res.status(500).json({ success: false, error: 'Test error' });
+  }
+  
+  if (analysisNumber === 5) {
+    // Simulate slow processing
+    await new Promise(resolve => setTimeout(resolve, 5000));
+  }
+  
+  res.json({ success: true });
+});
+Migration Steps
+
+Keep existing endpoint during transition
+Add new sequential handling alongside current code
+Test with n8n using test data
+Monitor both approaches for a period
+Switch over once confirmed working
+Remove old code after successful migration
+
+Quick Start Code
+javascript// Complete basic implementation
+const express = require('express');
+const app = express();
+
+// Storage for analysis parts
+const analysisStorage = new Map();
+
+app.post('/api/webhook/processed', async (req, res) => {
+  try {
+    const { requestId, analysisType, analysisNumber, totalAnalyses, data } = req.body;
+
+    // Store part
+    if (!analysisStorage.has(requestId)) {
+      analysisStorage.set(requestId, {});
+    }
+    analysisStorage.get(requestId)[analysisType] = data;
+
+    // Check completion
+    const stored = analysisStorage.get(requestId);
+    const storedCount = Object.keys(stored).length;
+
+    if (storedCount === totalAnalyses) {
+      // Process complete analysis
+      console.log('All analyses received for:', requestId);
+      // Your processing logic here
+      
+      // Clean up
+      analysisStorage.delete(requestId);
+    }
+
+    res.json({ 
+      success: true, 
+      message: `Analysis ${analysisNumber}/${totalAnalyses} received` 
+    });
+
+  } catch (error) {
+    console.error('Error:', error);
+    res.status(500).json({ success: false, error: error.message });
+  }
+});
+Questions?

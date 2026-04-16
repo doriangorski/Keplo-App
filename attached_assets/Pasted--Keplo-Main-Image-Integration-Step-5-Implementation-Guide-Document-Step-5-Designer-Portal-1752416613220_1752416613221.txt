@@ -1,0 +1,950 @@
+# Keplo Main Image Integration - Step 5 Implementation Guide
+
+**Document:** Step 5 - Designer Portal & ClickUp Integration  
+**Platform:** Replit App Integration  
+**Date:** July 13, 2025  
+**Version:** 1.0
+
+-----
+
+## Overview
+
+This guide implements the designer workflow using ClickUp for project management and N8N webhooks, plus a simple designer portal for file delivery and revision handling.
+
+-----
+
+## Step 1: ClickUp Integration Setup
+
+### 1.1 Environment Variables
+
+```bash
+# Add to .env
+CLICKUP_API_TOKEN=your_clickup_api_token
+CLICKUP_TEAM_ID=your_team_id
+CLICKUP_SPACE_ID=your_space_id
+CLICKUP_FOLDER_ID=your_folder_id
+N8N_WEBHOOK_URL=your_n8n_webhook_url
+N8N_WEBHOOK_SECRET=your_webhook_secret
+```
+
+### 1.2 Create ClickUp Service (`server/services/clickup.ts`)
+
+```typescript
+interface ClickUpTask {
+  name: string;
+  description: string;
+  status: string;
+  priority: number;
+  due_date?: number;
+  custom_fields?: any[];
+  attachments?: any[];
+}
+
+export async function createClickUpTask(taskData: ClickUpTask) {
+  const response = await fetch(`https://api.clickup.com/api/v2/list/${process.env.CLICKUP_FOLDER_ID}/task`, {
+    method: 'POST',
+    headers: {
+      'Authorization': process.env.CLICKUP_API_TOKEN!,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(taskData),
+  });
+
+  if (!response.ok) {
+    throw new Error(`ClickUp API error: ${response.statusText}`);
+  }
+
+  return response.json();
+}
+
+export async function updateClickUpTask(taskId: string, updates: Partial<ClickUpTask>) {
+  const response = await fetch(`https://api.clickup.com/api/v2/task/${taskId}`, {
+    method: 'PUT',
+    headers: {
+      'Authorization': process.env.CLICKUP_API_TOKEN!,
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(updates),
+  });
+
+  return response.ok;
+}
+```
+
+-----
+
+## Step 2: N8N Webhook Integration
+
+### 2.1 Create Webhook Service (`server/services/n8n.ts`)
+
+```typescript
+import { getProjectById, getProjectAssets } from '../db/projects';
+import { getUserById } from '../db/users';
+
+export async function sendProjectToN8N(projectId: number) {
+  try {
+    // Get project details
+    const project = await getProjectById(projectId, 0); // Admin fetch
+    if (!project) throw new Error('Project not found');
+
+    const assets = await getProjectAssets(projectId);
+    
+    // Prepare webhook payload
+    const payload = {
+      projectId: project.id,
+      productName: project.productName,
+      productAsin: project.productAsin,
+      imagesRequested: project.imagesRequested,
+      status: project.status,
+      assets: assets.map(asset => ({
+        fileName: asset.fileName,
+        fileType: asset.fileType,
+        downloadUrl: `${process.env.BASE_URL}/api/files/download/${asset.id}`,
+      })),
+      createdAt: project.createdAt,
+    };
+
+    const response = await fetch(process.env.N8N_WEBHOOK_URL!, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Webhook-Secret': process.env.N8N_WEBHOOK_SECRET!,
+      },
+      body: JSON.stringify(payload),
+    });
+
+    if (!response.ok) {
+      throw new Error(`N8N webhook failed: ${response.statusText}`);
+    }
+
+    return await response.json();
+  } catch (error) {
+    console.error('Error sending project to N8N:', error);
+    throw error;
+  }
+}
+```
+
+### 2.2 Add Webhook Endpoint (`server/routes/projects.ts`)
+
+```typescript
+// Add to existing projects.ts file
+
+// Trigger N8N workflow for brief creation
+router.post('/:id/create-brief', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    
+    // Verify project ownership
+    const project = await getProjectById(projectId, req.user!.id);
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    if (project.status !== 'brief_creation') {
+      return res.status(400).json({ error: 'Project not ready for brief creation' });
+    }
+
+    // Send to N8N
+    await sendProjectToN8N(projectId);
+    
+    // Update status
+    await updateProjectStatus(projectId, 'in_design');
+
+    res.json({ message: 'Brief sent to design team successfully' });
+  } catch (error) {
+    console.error('Error creating brief:', error);
+    res.status(500).json({ error: 'Failed to create brief' });
+  }
+});
+```
+
+-----
+
+## Step 3: Designer Authentication & Database
+
+### 3.1 Add Designer Tables
+
+```sql
+-- Designer accounts
+CREATE TABLE designers (
+  id SERIAL PRIMARY KEY,
+  email VARCHAR(255) UNIQUE NOT NULL,
+  name VARCHAR(255) NOT NULL,
+  password_hash VARCHAR(255) NOT NULL,
+  is_active BOOLEAN DEFAULT TRUE,
+  clickup_user_id VARCHAR(50),
+  created_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Project assignments  
+CREATE TABLE project_assignments (
+  id SERIAL PRIMARY KEY,
+  project_id INTEGER REFERENCES image_projects(id) ON DELETE CASCADE,
+  designer_id INTEGER REFERENCES designers(id),
+  clickup_task_id VARCHAR(50),
+  assigned_at TIMESTAMP DEFAULT NOW(),
+  completed_at TIMESTAMP
+);
+
+-- Deliverables
+CREATE TABLE project_deliverables (
+  id SERIAL PRIMARY KEY,
+  project_id INTEGER REFERENCES image_projects(id) ON DELETE CASCADE,
+  designer_id INTEGER REFERENCES designers(id),
+  file_name VARCHAR(255) NOT NULL,
+  file_path VARCHAR(500) NOT NULL,
+  file_size INTEGER,
+  version INTEGER DEFAULT 1,
+  is_revision BOOLEAN DEFAULT FALSE,
+  revision_notes TEXT,
+  uploaded_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Revision requests
+CREATE TABLE revision_requests (
+  id SERIAL PRIMARY KEY,
+  project_id INTEGER REFERENCES image_projects(id) ON DELETE CASCADE,
+  deliverable_id INTEGER REFERENCES project_deliverables(id),
+  requested_by INTEGER REFERENCES users(id),
+  notes TEXT NOT NULL,
+  status VARCHAR(20) DEFAULT 'pending' CHECK (status IN ('pending', 'in_progress', 'completed')),
+  created_at TIMESTAMP DEFAULT NOW(),
+  completed_at TIMESTAMP
+);
+
+-- Create indexes
+CREATE INDEX idx_project_assignments_project_id ON project_assignments(project_id);
+CREATE INDEX idx_project_deliverables_project_id ON project_deliverables(project_id);
+CREATE INDEX idx_revision_requests_project_id ON revision_requests(project_id);
+```
+
+### 3.2 Update Drizzle Schema
+
+```typescript
+// Add to schema.ts
+export const designers = pgTable('designers', {
+  id: serial('id').primaryKey(),
+  email: varchar('email', { length: 255 }).notNull().unique(),
+  name: varchar('name', { length: 255 }).notNull(),
+  passwordHash: varchar('password_hash', { length: 255 }).notNull(),
+  isActive: boolean('is_active').default(true).notNull(),
+  clickupUserId: varchar('clickup_user_id', { length: 50 }),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+});
+
+export const projectAssignments = pgTable('project_assignments', {
+  id: serial('id').primaryKey(),
+  projectId: integer('project_id').references(() => imageProjects.id, { onDelete: 'cascade' }).notNull(),
+  designerId: integer('designer_id').references(() => designers.id),
+  clickupTaskId: varchar('clickup_task_id', { length: 50 }),
+  assignedAt: timestamp('assigned_at').defaultNow().notNull(),
+  completedAt: timestamp('completed_at'),
+});
+
+export const projectDeliverables = pgTable('project_deliverables', {
+  id: serial('id').primaryKey(),
+  projectId: integer('project_id').references(() => imageProjects.id, { onDelete: 'cascade' }).notNull(),
+  designerId: integer('designer_id').references(() => designers.id),
+  fileName: varchar('file_name', { length: 255 }).notNull(),
+  filePath: varchar('file_path', { length: 500 }).notNull(),
+  fileSize: integer('file_size'),
+  version: integer('version').default(1).notNull(),
+  isRevision: boolean('is_revision').default(false).notNull(),
+  revisionNotes: text('revision_notes'),
+  uploadedAt: timestamp('uploaded_at').defaultNow().notNull(),
+});
+
+export const revisionRequests = pgTable('revision_requests', {
+  id: serial('id').primaryKey(),
+  projectId: integer('project_id').references(() => imageProjects.id, { onDelete: 'cascade' }).notNull(),
+  deliverableId: integer('deliverable_id').references(() => projectDeliverables.id),
+  requestedBy: integer('requested_by').references(() => users.id),
+  notes: text('notes').notNull(),
+  status: varchar('status', { length: 20 }).default('pending').notNull(),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+  completedAt: timestamp('completed_at'),
+});
+```
+
+-----
+
+## Step 4: Designer Database Functions
+
+### 4.1 Create `server/db/designers.ts`
+
+```typescript
+import { db } from './index';
+import { designers, projectDeliverables, revisionRequests, projectAssignments } from './schema';
+import { eq, and } from 'drizzle-orm';
+import bcrypt from 'bcrypt';
+
+export async function createDesigner(data: {
+  email: string;
+  name: string;
+  password: string;
+  clickupUserId?: string;
+}) {
+  const passwordHash = await bcrypt.hash(data.password, 10);
+  
+  const [designer] = await db.insert(designers).values({
+    email: data.email,
+    name: data.name,
+    passwordHash,
+    clickupUserId: data.clickupUserId,
+  }).returning();
+
+  return designer;
+}
+
+export async function authenticateDesigner(email: string, password: string) {
+  const [designer] = await db
+    .select()
+    .from(designers)
+    .where(and(eq(designers.email, email), eq(designers.isActive, true)));
+
+  if (!designer) return null;
+
+  const isValid = await bcrypt.compare(password, designer.passwordHash);
+  return isValid ? designer : null;
+}
+
+export async function uploadDeliverable(data: {
+  projectId: number;
+  designerId: number;
+  fileName: string;
+  filePath: string;
+  fileSize: number;
+  isRevision?: boolean;
+  revisionNotes?: string;
+}) {
+  // Get current version number
+  const existingDeliverables = await db
+    .select()
+    .from(projectDeliverables)
+    .where(eq(projectDeliverables.projectId, data.projectId));
+
+  const version = existingDeliverables.length + 1;
+
+  const [deliverable] = await db.insert(projectDeliverables).values({
+    ...data,
+    version,
+  }).returning();
+
+  return deliverable;
+}
+
+export async function getProjectDeliverables(projectId: number) {
+  const deliverables = await db
+    .select({
+      deliverable: projectDeliverables,
+      designer: designers,
+    })
+    .from(projectDeliverables)
+    .leftJoin(designers, eq(projectDeliverables.designerId, designers.id))
+    .where(eq(projectDeliverables.projectId, projectId));
+
+  return deliverables;
+}
+
+export async function createRevisionRequest(data: {
+  projectId: number;
+  deliverableId?: number;
+  requestedBy: number;
+  notes: string;
+}) {
+  const [request] = await db.insert(revisionRequests).values(data).returning();
+  return request;
+}
+
+export async function getRevisionRequests(projectId: number) {
+  const requests = await db
+    .select()
+    .from(revisionRequests)
+    .where(eq(revisionRequests.projectId, projectId));
+
+  return requests;
+}
+```
+
+-----
+
+## Step 5: Designer API Routes
+
+### 5.1 Create `server/routes/designers.ts`
+
+```typescript
+import { Router } from 'express';
+import { authenticateDesigner, uploadDeliverable, getProjectDeliverables } from '../db/designers';
+import { updateProjectStatus } from '../db/projects';
+import { upload, uploadFileToS3 } from '../services/upload';
+import jwt from 'jsonwebtoken';
+
+const router = Router();
+
+// Designer authentication
+router.post('/login', async (req, res) => {
+  try {
+    const { email, password } = req.body;
+    
+    const designer = await authenticateDesigner(email, password);
+    if (!designer) {
+      return res.status(401).json({ error: 'Invalid credentials' });
+    }
+
+    const token = jwt.sign(
+      { designerId: designer.id, email: designer.email },
+      process.env.JWT_SECRET!,
+      { expiresIn: '7d' }
+    );
+
+    res.json({
+      token,
+      designer: {
+        id: designer.id,
+        email: designer.email,
+        name: designer.name,
+      },
+    });
+  } catch (error) {
+    console.error('Designer login error:', error);
+    res.status(500).json({ error: 'Login failed' });
+  }
+});
+
+// Middleware for designer authentication
+const requireDesigner = (req: any, res: any, next: any) => {
+  const token = req.headers.authorization?.replace('Bearer ', '');
+  
+  if (!token) {
+    return res.status(401).json({ error: 'No token provided' });
+  }
+
+  try {
+    const decoded = jwt.verify(token, process.env.JWT_SECRET!) as any;
+    req.designer = decoded;
+    next();
+  } catch (error) {
+    res.status(401).json({ error: 'Invalid token' });
+  }
+};
+
+// Upload deliverables
+router.post('/projects/:id/deliverables', requireDesigner, upload.array('files', 5), async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const files = req.files as Express.Multer.File[];
+    const { isRevision, revisionNotes } = req.body;
+
+    const uploadPromises = files.map(async (file) => {
+      const { key, url, size } = await uploadFileToS3(
+        file,
+        req.designer.designerId,
+        `deliverables/${projectId}`
+      );
+
+      return uploadDeliverable({
+        projectId,
+        designerId: req.designer.designerId,
+        fileName: file.originalname,
+        filePath: key,
+        fileSize: size,
+        isRevision: isRevision === 'true',
+        revisionNotes: revisionNotes || undefined,
+      });
+    });
+
+    const deliverables = await Promise.all(uploadPromises);
+
+    // Update project status
+    if (!isRevision) {
+      await updateProjectStatus(projectId, 'client_review');
+    }
+
+    res.json({
+      message: 'Deliverables uploaded successfully',
+      deliverables,
+    });
+  } catch (error) {
+    console.error('Error uploading deliverables:', error);
+    res.status(500).json({ error: 'Failed to upload deliverables' });
+  }
+});
+
+// Get project deliverables
+router.get('/projects/:id/deliverables', requireDesigner, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const deliverables = await getProjectDeliverables(projectId);
+    res.json(deliverables);
+  } catch (error) {
+    console.error('Error fetching deliverables:', error);
+    res.status(500).json({ error: 'Failed to fetch deliverables' });
+  }
+});
+
+export default router;
+```
+
+### 5.2 Add to main server (`server/index.ts`)
+
+```typescript
+import designerRoutes from './routes/designers';
+app.use('/api/designers', designerRoutes);
+```
+
+-----
+
+## Step 6: Update Client-Side for Deliverables
+
+### 6.1 Add Deliverables to Project API (`server/routes/projects.ts`)
+
+```typescript
+// Add to existing projects.ts
+
+// Get project deliverables (for clients)
+router.get('/:id/deliverables', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    
+    // Verify ownership
+    const project = await getProjectById(projectId, req.user!.id);
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    const deliverables = await getProjectDeliverables(projectId);
+    res.json(deliverables);
+  } catch (error) {
+    console.error('Error fetching deliverables:', error);
+    res.status(500).json({ error: 'Failed to fetch deliverables' });
+  }
+});
+
+// Request revision
+router.post('/:id/request-revision', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    const { deliverableId, notes } = req.body;
+
+    // Verify ownership
+    const project = await getProjectById(projectId, req.user!.id);
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    const revisionRequest = await createRevisionRequest({
+      projectId,
+      deliverableId: deliverableId || undefined,
+      requestedBy: req.user!.id,
+      notes,
+    });
+
+    // Update project status
+    await updateProjectStatus(projectId, 'in_design');
+
+    res.json({ message: 'Revision request submitted', request: revisionRequest });
+  } catch (error) {
+    console.error('Error requesting revision:', error);
+    res.status(500).json({ error: 'Failed to request revision' });
+  }
+});
+
+// Approve deliverables
+router.post('/:id/approve', requireAuth, async (req, res) => {
+  try {
+    const projectId = parseInt(req.params.id);
+    
+    // Verify ownership
+    const project = await getProjectById(projectId, req.user!.id);
+    if (!project) {
+      return res.status(404).json({ error: 'Project not found' });
+    }
+
+    // Update project status
+    const updated = await updateProjectStatus(projectId, 'delivered');
+    
+    // Update delivered count
+    await db.update(imageProjects)
+      .set({ imagesDelivered: project.imagesRequested })
+      .where(eq(imageProjects.id, projectId));
+
+    res.json({ message: 'Project approved and completed', project: updated });
+  } catch (error) {
+    console.error('Error approving project:', error);
+    res.status(500).json({ error: 'Failed to approve project' });
+  }
+});
+```
+
+-----
+
+## Step 7: Project Detail Page
+
+### 7.1 Create `src/pages/ProjectDetail.tsx`
+
+```typescript
+import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { useParams } from 'wouter';
+import { Button } from '../components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Badge } from '../components/ui/badge';
+import { Download, MessageSquare, CheckCircle } from 'lucide-react';
+import { useState } from 'react';
+
+export default function ProjectDetail() {
+  const { id } = useParams<{ id: string }>();
+  const [revisionNotes, setRevisionNotes] = useState('');
+  const [showRevisionForm, setShowRevisionForm] = useState(false);
+  const queryClient = useQueryClient();
+
+  const { data: project, isLoading } = useQuery({
+    queryKey: ['project', id],
+    queryFn: async () => {
+      const response = await fetch(`/api/projects/${id}`);
+      return response.json();
+    },
+  });
+
+  const { data: deliverables } = useQuery({
+    queryKey: ['deliverables', id],
+    queryFn: async () => {
+      const response = await fetch(`/api/projects/${id}/deliverables`);
+      return response.json();
+    },
+    enabled: !!id,
+  });
+
+  const requestRevisionMutation = useMutation({
+    mutationFn: async (notes: string) => {
+      const response = await fetch(`/api/projects/${id}/request-revision`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ notes }),
+      });
+      return response.json();
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['project', id] });
+      setShowRevisionForm(false);
+      setRevisionNotes('');
+    },
+  });
+
+  const approveMutation = useMutation({
+    mutationFn: async () => {
+      const response = await fetch(`/api/projects/${id}/approve`, { method: 'POST' });
+      return response.json();
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['project', id] });
+    },
+  });
+
+  if (isLoading) {
+    return <div className="p-6">Loading project...</div>;
+  }
+
+  const statusConfig = {
+    awaiting_assets: { label: 'Awaiting Assets', color: 'bg-yellow-100 text-yellow-800' },
+    brief_creation: { label: 'Brief Creation', color: 'bg-blue-100 text-blue-800' },
+    in_design: { label: 'In Design', color: 'bg-purple-100 text-purple-800' },
+    client_review: { label: 'Ready for Review', color: 'bg-orange-100 text-orange-800' },
+    delivered: { label: 'Delivered', color: 'bg-green-100 text-green-800' },
+  };
+
+  const status = statusConfig[project.status as keyof typeof statusConfig];
+
+  return (
+    <div className="p-6 max-w-4xl mx-auto">
+      <div className="flex justify-between items-start mb-6">
+        <div>
+          <h1 className="text-2xl font-bold mb-2">{project.productName}</h1>
+          <Badge className={status.color}>{status.label}</Badge>
+        </div>
+        <Button variant="outline" onClick={() => window.history.back()}>
+          Back to Dashboard
+        </Button>
+      </div>
+
+      {/* Project Info */}
+      <Card className="mb-6">
+        <CardHeader>
+          <CardTitle>Project Details</CardTitle>
+        </CardHeader>
+        <CardContent className="grid md:grid-cols-2 gap-4">
+          <div>
+            <div className="text-sm text-gray-600">ASIN</div>
+            <div>{project.productAsin || 'Not provided'}</div>
+          </div>
+          <div>
+            <div className="text-sm text-gray-600">Images Requested</div>
+            <div>{project.imagesRequested}</div>
+          </div>
+          <div>
+            <div className="text-sm text-gray-600">Created</div>
+            <div>{new Date(project.createdAt).toLocaleDateString()}</div>
+          </div>
+          <div>
+            <div className="text-sm text-gray-600">Project Month</div>
+            <div>{project.projectMonth}</div>
+          </div>
+        </CardContent>
+      </Card>
+
+      {/* Deliverables */}
+      {deliverables && deliverables.length > 0 && (
+        <Card className="mb-6">
+          <CardHeader>
+            <CardTitle>Delivered Images</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="grid md:grid-cols-2 gap-4">
+              {deliverables.map((item: any) => (
+                <div key={item.deliverable.id} className="border rounded-lg p-4">
+                  <div className="flex justify-between items-start mb-2">
+                    <div className="font-medium">{item.deliverable.fileName}</div>
+                    <Badge variant={item.deliverable.isRevision ? "secondary" : "default"}>
+                      v{item.deliverable.version}
+                    </Badge>
+                  </div>
+                  <div className="text-sm text-gray-600 mb-2">
+                    By {item.designer?.name} • {new Date(item.deliverable.uploadedAt).toLocaleDateString()}
+                  </div>
+                  {item.deliverable.revisionNotes && (
+                    <div className="text-sm bg-gray-50 p-2 rounded mb-2">
+                      <strong>Revision notes:</strong> {item.deliverable.revisionNotes}
+                    </div>
+                  )}
+                  <Button variant="outline" size="sm" className="w-full">
+                    <Download className="w-4 h-4 mr-2" />
+                    Download
+                  </Button>
+                </div>
+              ))}
+            </div>
+
+            {/* Action Buttons */}
+            {project.status === 'client_review' && (
+              <div className="flex gap-4 mt-4">
+                <Button onClick={() => approveMutation.mutate()} className="flex-1">
+                  <CheckCircle className="w-4 h-4 mr-2" />
+                  Approve & Complete
+                </Button>
+                <Button 
+                  variant="outline" 
+                  onClick={() => setShowRevisionForm(true)}
+                  className="flex-1"
+                >
+                  <MessageSquare className="w-4 h-4 mr-2" />
+                  Request Revision
+                </Button>
+              </div>
+            )}
+          </CardContent>
+        </Card>
+      )}
+
+      {/* Revision Form */}
+      {showRevisionForm && (
+        <Card>
+          <CardHeader>
+            <CardTitle>Request Revision</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="space-y-4">
+              <div>
+                <label className="text-sm font-medium">Revision Notes</label>
+                <textarea
+                  value={revisionNotes}
+                  onChange={(e) => setRevisionNotes(e.target.value)}
+                  className="w-full mt-1 p-2 border rounded"
+                  rows={4}
+                  placeholder="Please describe what changes you'd like..."
+                  required
+                />
+              </div>
+              <div className="flex gap-2">
+                <Button 
+                  onClick={() => requestRevisionMutation.mutate(revisionNotes)}
+                  disabled={!revisionNotes.trim() || requestRevisionMutation.isPending}
+                >
+                  Submit Revision Request
+                </Button>
+                <Button variant="outline" onClick={() => setShowRevisionForm(false)}>
+                  Cancel
+                </Button>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
+      )}
+    </div>
+  );
+}
+```
+
+### 7.2 Add Route (`src/App.tsx`)
+
+```typescript
+// Add to routing
+<Route path="/images/project/:id" component={ProjectDetail} />
+```
+
+-----
+
+## Step 8: Simple Designer Portal
+
+### 8.1 Create `src/pages/DesignerPortal.tsx`
+
+```typescript
+import { useState } from 'react';
+import { useQuery, useMutation } from '@tanstack/react-query';
+import { Button } from '../components/ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import FileUpload from '../components/FileUpload';
+
+export default function DesignerPortal() {
+  const [token, setToken] = useState(localStorage.getItem('designerToken'));
+  const [loginForm, setLoginForm] = useState({ email: '', password: '' });
+
+  const loginMutation = useMutation({
+    mutationFn: async (credentials: { email: string; password: string }) => {
+      const response = await fetch('/api/designers/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(credentials),
+      });
+      if (!response.ok) throw new Error('Login failed');
+      return response.json();
+    },
+    onSuccess: (data) => {
+      localStorage.setItem('designerToken', data.token);
+      setToken(data.token);
+    },
+  });
+
+  if (!token) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-gray-50">
+        <Card className="w-full max-w-md">
+          <CardHeader>
+            <CardTitle>Designer Portal</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <form onSubmit={(e) => {
+              e.preventDefault();
+              loginMutation.mutate(loginForm);
+            }} className="space-y-4">
+              <div>
+                <label className="text-sm font-medium">Email</label>
+                <input
+                  type="email"
+                  value={loginForm.email}
+                  onChange={(e) => setLoginForm({...loginForm, email: e.target.value})}
+                  className="w-full mt-1 p-2 border rounded"
+                  required
+                />
+              </div>
+              <div>
+                <label className="text-sm font-medium">Password</label>
+                <input
+                  type="password"
+                  value={loginForm.password}
+                  onChange={(e) => setLoginForm({...loginForm, password: e.target.value})}
+                  className="w-full mt-1 p-2 border rounded"
+                  required
+                />
+              </div>
+              <Button type="submit" className="w-full" disabled={loginMutation.isPending}>
+                {loginMutation.isPending ? 'Logging in...' : 'Login'}
+              </Button>
+            </form>
+          </CardContent>
+        </Card>
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-6 max-w-4xl mx-auto">
+      <div className="flex justify-between items-center mb-6">
+        <h1 className="text-2xl font-bold">Designer Portal</h1>
+        <Button variant="outline" onClick={() => {
+          localStorage.removeItem('designerToken');
+          setToken(null);
+        }}>
+          Logout
+        </Button>
+      </div>
+
+      <Card>
+        <CardHeader>
+          <CardTitle>Upload Deliverables</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <div className="space-y-4">
+            <div>
+              <label className="text-sm font-medium">Project ID</label>
+              <input
+                type="number"
+                className="w-full mt-1 p-2 border rounded"
+                placeholder="Enter project ID from ClickUp"
+              />
+            </div>
+            
+            <FileUpload
+              onUpload={async (files: File[]) => {
+                // Implementation for designer upload
+                console.log('Designer uploading files:', files);
+              }}
+              fileType="product"
+              maxFiles={5}
+            />
+          </div>
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
+```
+
+-----
+
+## Verification Checklist
+
+- [ ] ClickUp API integration configured
+- [ ] N8N webhook sends project briefs
+- [ ] Designer authentication system working
+- [ ] Designer file upload portal functional
+- [ ] Client can view deliverables
+- [ ] Revision request system working
+- [ ] Project approval updates status
+- [ ] File downloads work with signed URLs
+
+-----
+
+## Next Steps
+
+After completing Step 5:
+
+1. **Email notifications** for deliveries and revisions
+1. **Admin panel** for managing designers
+1. **ClickUp webhook** for status updates back to platform
+1. **Payment handling** for additional revisions
+
+-----
+
+**⚠️ Important Notes:**
+
+- Set up ClickUp workspace and get API token
+- Configure N8N workflow to handle briefs
+- Create designer accounts manually for now
+- Test file delivery end-to-end
+- Set up proper file access permissions
+
+-----
+
+**Estimated Time:** 6-8 hours  
+**Complexity:** Medium (External integrations, file delivery)  
+**Dependencies:** Steps 1-4 completed, ClickUp account, N8N setup

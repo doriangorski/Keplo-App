@@ -1,0 +1,53 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "1796",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.251.133",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "955b9067d6ec9c23-VIE",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://keploscraper.com",
+      "referer": "https://keploscraper.com/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.251.133, 104.23.162.180",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-kgsrg",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.251.133"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 1808,
+      "elementTitle": "The Only T-Support with Liver Protection",
+      "productTitle": "Potent Longjack - Tongkat Ali & Fadogia Agrestis Supplement for Men & Womens Energy, T Support, Lean Muscle Growth & Recovery, Hormonal Balance, Pre-Workout with Vegan NAC Liver Detox & Cleanse",
+      "asin": "B0BRYKLHJF",
+      "marketplace": "us",
+      "aiImageDirection": "A+ CONTENT MODULE 1 - Hero\n\nThe Only T-Support with Liver Protection\n\nLarge hero image showing the NAC advantage. Split screen: left shows liver icon with shield, right shows energy/muscle benefits. Text: 'While others damage, we protect'\n\nCONTENT PLAN SYNC:\n• Module Number: 1\n• Module Type: Hero\n• Original Structure: aplus_focus.module_1\n\nVISUAL DIRECTION:\nLarge hero image showing the NAC advantage. Split screen: left shows liver icon with shield, right shows energy/muscle benefits. Text: 'While others damage, we protect'\n\nMODULE SPECIFICATIONS:\n• Module Type: Hero\n• Position: Module 1\n• Content: Large hero image showing the NAC advantage. Split screen: left shows liver icon with shield, right shows energy/muscle benefits. Text: 'While others damage, we protect'\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+      "mainImageUrl": "https://m.media-amazon.com/images/I/71b7-wi+65L.jpg",
+      "elementType": "aplus_module",
+      "briefId": 160,
+      "briefID": 160,
+      "userId": "auto-detect",
+      "batchIndex": 3,
+      "batchSize": 3,
+      "webhookUrl": "https://keplo.app.n8n.cloud/webhook/51f470a3-dee6-4fb7-89c8-bbc76aa3dd8b",
+      "executionMode": "production"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/51f470a3-dee6-4fb7-89c8-bbc76aa3dd8b",
+    "executionMode": "production"
+  }
+]

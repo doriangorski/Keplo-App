@@ -1,0 +1,1106 @@
+{
+  "name": "Content Planner v 2.0",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        380,
+        -20
+      ],
+      "id": "19c08647-67c9-478f-9d48-915305bc00b1",
+      "name": "Loop Over Items",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1000,
+        0
+      ],
+      "id": "b489e86a-5910-4fe2-8ddf-fafc200d994e",
+      "name": "Collect Reviews"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        160,
+        20
+      ],
+      "id": "3c410441-7de9-42fe-88f5-fa7fd82b0e06",
+      "name": "Create Pages"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        -260
+      ],
+      "id": "fc21e9f3-98e1-493a-8912-077c1a1ee38d",
+      "name": "Process All Reviews"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        600,
+        0
+      ],
+      "id": "23ab69fa-07a5-4f2b-92b8-62063317166b",
+      "name": "Set"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        1000,
+        -340
+      ],
+      "id": "e3f0262f-3111-43dd-b126-a3edb4fb477a",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        380,
+        420
+      ],
+      "id": "c3f1ebdd-653d-4555-bbdb-669622172e83",
+      "name": "Anthropic Chat Model1",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        820,
+        0
+      ],
+      "id": "d4be87e1-6854-4016-9071-124c4d047d5f",
+      "name": "Review Request",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -140,
+        400
+      ],
+      "id": "a185ca80-ae03-4fe6-8429-881a9f8e363c",
+      "name": "Product Data & Images",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        980,
+        -500
+      ],
+      "id": "7105c516-7810-4127-bd08-bd1ff0a7ad11",
+      "name": "Review Analysis"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        380,
+        800
+      ],
+      "id": "cf0d2f05-a9a3-4469-960a-83ca7d27cf64",
+      "name": "Anthropic Chat Model2",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -680,
+        120
+      ],
+      "id": "a5ea4364-c0f2-4274-9406-2cbe88101bc5",
+      "name": "Webhook",
+      "webhookId": "0670b13e-4c30-47c5-b469-0bcd32a873fc"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        2020,
+        700
+      ],
+      "id": "11ef5726-fe21-462e-a1bc-ed62b84f92ab",
+      "name": "Anthropic Chat Model6",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        340,
+        1620
+      ],
+      "id": "caa06475-6c4f-47ae-a884-4985bc0229d6",
+      "name": "Anthropic Chat Model3",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        340,
+        1380
+      ],
+      "id": "0e0ced5a-841b-4ad2-80ff-9cf7c45d85f3",
+      "name": "Rufus"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1760,
+        500
+      ],
+      "id": "62ddb3d3-9159-4df5-8329-92e20a302807",
+      "name": "Merge1"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        2000,
+        540
+      ],
+      "id": "6ab4cb7c-7017-4c12-8d85-d49f9abb45c2",
+      "name": "Priorities"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3300,
+        1100
+      ],
+      "id": "d717b27f-273e-4b76-975c-7b285d51106c",
+      "name": "Merge2"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        3640,
+        1200
+      ],
+      "id": "08b8a3f0-370b-446c-beae-98ee205f5bbd",
+      "name": "Content Plan"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        3680,
+        1440
+      ],
+      "id": "62c3c061-7323-4f88-af97-e857aa02e016",
+      "name": "Anthropic Chat Model7",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        4360,
+        480
+      ],
+      "id": "8e1c38a9-8d53-46f1-958e-8b92826b194b",
+      "name": "Merge3"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        360,
+        600
+      ],
+      "id": "35bc5a97-ee29-4eb8-b29b-7fcd5fc66391",
+      "name": "Deep Research"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        360,
+        960
+      ],
+      "id": "43364b71-24a4-4706-97f6-ac4f46ca95c8",
+      "name": "Demographics"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        380,
+        1180
+      ],
+      "id": "0f05452e-f3c5-4a00-8810-a47583af8e8c",
+      "name": "Anthropic Chat Model4",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        360,
+        260
+      ],
+      "id": "f761dda9-b2eb-4051-bed7-5a4a3e423180",
+      "name": "Image Analysis"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -220,
+        1160
+      ],
+      "id": "bd087bd1-a5fb-4cdc-8fac-9b7b3cbac5cd",
+      "name": "RUFUS",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        80,
+        1220
+      ],
+      "id": "d8e11741-a2fb-466b-b606-1b862d8fe423",
+      "name": "Merge4",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2820,
+        680
+      ],
+      "id": "5e8aa803-421e-4125-90d3-45787282b298",
+      "name": "Demographics Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3320,
+        460
+      ],
+      "id": "9f38817d-1dcf-4e7d-ac18-5546c2541459",
+      "name": "Deep Research Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2360,
+        -280
+      ],
+      "id": "80119f0c-b25b-4ad8-b0af-0d814de98df2",
+      "name": "Review Analysis Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3280,
+        840
+      ],
+      "id": "13f36da9-feef-4ee9-b5c1-df849ed5b01c",
+      "name": "Rufus Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3980,
+        1200
+      ],
+      "id": "00f871e4-973d-4546-8a86-a3968c5023a3",
+      "name": "Content Plan Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        540,
+        -180
+      ],
+      "id": "fc18aa1b-1d3c-490b-990b-0c3a1bd3dd79",
+      "name": "Merge"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2820,
+        340
+      ],
+      "id": "e3cf1b0d-131d-493a-b61f-0442b1bf4af6",
+      "name": "Priorities Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4660,
+        580
+      ],
+      "id": "40587750-b544-457e-94a7-539505b897e4",
+      "name": "Prepare All Analyses"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        4940,
+        580
+      ],
+      "id": "f33e35ab-a63b-4398-827a-6cd4fd960856",
+      "name": "Loop Over Items1"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        5820,
+        600
+      ],
+      "id": "53c67f7e-205a-4030-8b87-61deee361818",
+      "name": "Wait",
+      "webhookId": "502a7c99-3546-408e-97f6-f0d2893508e7"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5620,
+        600
+      ],
+      "id": "517ee723-ab8a-4793-adeb-e498a7c212f5",
+      "name": "HTTP Request1",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5740,
+        380
+      ],
+      "id": "76343782-d9a7-4c48-8c42-7543a9267cb4",
+      "name": "Error"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5280,
+        600
+      ],
+      "id": "01555d40-663c-4e72-9a18-dcc64ef01f2b",
+      "name": "Code"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        5420,
+        440
+      ],
+      "id": "ccea10ba-3cb0-452b-b2af-335914eb3963",
+      "name": "Success Handler"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node",
+            "content-length": "187",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "*",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "34.42.178.55",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "95127a8300fff92b-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "sec-fetch-mode": "cors",
+            "x-forwarded-for": "34.42.178.55, 172.69.7.220",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-q2xbn",
+            "x-is-trusted": "yes",
+            "x-real-ip": "34.42.178.55"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "id": "jskNtlWYYiVqhHTQApaEa",
+            "asin": "B0D18NVB82",
+            "marketplace": "us",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/processed"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/0670b13e-4c30-47c5-b469-0bcd32a873fc",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Set",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Pages": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Collect Reviews": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set": {
+      "main": [
+        [
+          {
+            "node": "Review Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Process All Reviews": {
+      "main": [
+        [
+          {
+            "node": "Review Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Review Analysis",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Image Analysis",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Review Request": {
+      "main": [
+        [
+          {
+            "node": "Collect Reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product Data & Images": {
+      "main": [
+        [
+          {
+            "node": "Image Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Deep Research",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Demographics",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge4",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 5
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 8
+          }
+        ]
+      ]
+    },
+    "Review Analysis": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Review Analysis Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Deep Research",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Create Pages",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Product Data & Images",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RUFUS",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 7
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model6": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Priorities",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Rufus",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rufus": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 4
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 5
+          },
+          {
+            "node": "Rufus Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge1": {
+      "main": [
+        [
+          {
+            "node": "Priorities",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Priorities": {
+      "main": [
+        [
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "Priorities Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge2": {
+      "main": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model7": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Content Plan": {
+      "main": [
+        [
+          {
+            "node": "Content Plan Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge3": {
+      "main": [
+        [
+          {
+            "node": "Prepare All Analyses",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deep Research": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 2
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 3
+          },
+          {
+            "node": "Deep Research Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model4": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Demographics",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demographics": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 3
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 4
+          },
+          {
+            "node": "Demographics Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Image Analysis": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "RUFUS": {
+      "main": [
+        [
+          {
+            "node": "Merge4",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge4": {
+      "main": [
+        [
+          {
+            "node": "Rufus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demographics Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Deep Research Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Review Analysis Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rufus Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 5
+          }
+        ]
+      ]
+    },
+    "Content Plan Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 6
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Process All Reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Priorities Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Prepare All Analyses": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Items1": {
+      "main": [
+        [
+          {
+            "node": "Success Handler",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Code",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request1": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "efbafc31-5c3b-4c87-b136-39b59982fbe8",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "8PXC4fjd43KYNos3",
+  "tags": []
+}

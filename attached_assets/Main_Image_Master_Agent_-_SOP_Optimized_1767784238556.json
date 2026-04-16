@@ -1,0 +1,262 @@
+{
+  "name": "Main Image Master Agent - SOP Optimized",
+  "nodes": [
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "You are a professional Amazon Main Image Optimiser. \n\nYour job is to review current main image and come up with top 5 ideas. \n\n1. Look at the data provided\n2. Review the SOPs in the Document tool\n3. Return top 5 ideas with prompts in a JSON format ",
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "1. Read User Message \n2. Read google document in your tools \n3. Continue with the task"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        208,
+        0
+      ],
+      "id": "db6a974e-e4bc-4c4f-b6b4-8bb7861a5525",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -80,
+        368
+      ],
+      "id": "036a1eaa-04e5-4962-9bb5-6977e7a1059c",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-4-5-20250929",
+          "cachedResultName": "Claude Sonnet 4.5"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        128,
+        368
+      ],
+      "id": "621b9c9b-b038-443b-b666-1317f5280875",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        320,
+        368
+      ],
+      "id": "27ef8241-582c-4e0c-ae46-4de8b3d5923d",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "path": "e8ae86c9-f842-4107-9486-bd5eb26a6742",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -512,
+        0
+      ],
+      "id": "598b6a3d-ca4d-4668-a1a2-0b656f2febab",
+      "name": "Webhook",
+      "webhookId": "e8ae86c9-f842-4107-9486-bd5eb26a6742"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1168,
+        0
+      ],
+      "id": "b63232db-7078-463a-87be-50ad61ba2428",
+      "name": "Respond to Webhook"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Loop over input items and add a new field called 'myNewField' to the JSON of each one\nfor (const item of $input.all()) {\n  item.json.myNewField = 1;\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        560,
+        0
+      ],
+      "id": "7a07a10c-639d-4a3a-aafe-d98a69253c6c",
+      "name": "Code in JavaScript"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -160,
+        0
+      ],
+      "id": "7859f8e6-5283-4d75-b63d-4bd9296582c4",
+      "name": "Download Image"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "documentURL": "https://drive.google.com/file/d/1TmVFZMW0KGSLUWb4uH-JsMmRFkZ2cukn/view?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        544,
+        352
+      ],
+      "id": "51db22d4-663e-4169-98c1-79f13919de15",
+      "name": "Get a document in Google Docs",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Code in JavaScript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Download Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code in JavaScript": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get a document in Google Docs": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "2f958935-0282-4e9b-ab76-6d607f02684e",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "YLTPZuObHQqKnFwA",
+  "tags": []
+}

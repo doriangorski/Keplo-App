@@ -1,0 +1,13 @@
+node_modules
+.git
+.env
+dist
+coverage
+*.log
+.DS_Store
+.vscode
+.idea
+uploads/*.png
+uploads/*.jpg
+uploads/*.jpeg
+temp/

@@ -1,0 +1,118 @@
+[
+  {
+    "summary": {
+      "total_reviews": 100,
+      "avg_rating": 4.2,
+      "date_range": "01/23 - 12/24"
+    },
+    "top_buy_reasons": [
+      {
+        "reason": "Effective mosquito control",
+        "count": 45,
+        "example": "Finally found something that actually works on mosquitoes"
+      },
+      {
+        "reason": "Easy installation",
+        "count": 28,
+        "example": "Super easy to install, took less than 5 minutes"
+      },
+      {
+        "reason": "Solar powered convenience",
+        "count": 24,
+        "example": "Love that it's solar - no wires or batteries needed"
+      },
+      {
+        "reason": "Good value for money",
+        "count": 18,
+        "example": "Great price for what you get"
+      },
+      {
+        "reason": "Attractive design",
+        "count": 15,
+        "example": "Looks nice in the garden, not an eyesore"
+      }
+    ],
+    "top_positives": [
+      {
+        "feature": "Mosquito killing effectiveness",
+        "count": 42,
+        "impact": "High"
+      },
+      {
+        "feature": "Solar charging reliability",
+        "count": 35,
+        "impact": "High"
+      },
+      {
+        "feature": "Build quality and durability",
+        "count": 30,
+        "impact": "Medium"
+      },
+      {
+        "feature": "Easy setup and installation",
+        "count": 28,
+        "impact": "Medium"
+      },
+      {
+        "feature": "Automatic on/off feature",
+        "count": 22,
+        "impact": "Medium"
+      }
+    ],
+    "top_issues": [
+      {
+        "problem": "Limited battery life",
+        "count": 18,
+        "severity": "Major",
+        "example": "Only lasts 2-3 hours after sunset"
+      },
+      {
+        "problem": "Dim light output",
+        "count": 15,
+        "severity": "Minor",
+        "example": "Light is too weak to attract many bugs"
+      },
+      {
+        "problem": "Water damage after rain",
+        "count": 12,
+        "severity": "Critical",
+        "example": "Stopped working after first heavy rain"
+      },
+      {
+        "problem": "Small coverage area",
+        "count": 10,
+        "severity": "Major",
+        "example": "Only effective within 10 feet"
+      },
+      {
+        "problem": "Difficult to clean",
+        "count": 8,
+        "severity": "Minor",
+        "example": "Hard to remove dead bugs from inside"
+      }
+    ],
+    "usage_insights": [
+      {
+        "use_case": "Patio and deck protection",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Garden pathway lighting",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Camping and outdoor events",
+        "frequency": "Occasional"
+      }
+    ],
+    "action_items": {
+      "must_fix": "Improve waterproofing to prevent rain damage",
+      "quick_wins": [
+        "Include cleaning brush in package",
+        "Add battery capacity indicator",
+        "Provide coverage area guidelines"
+      ],
+      "highlight_in_listing": "Proven mosquito control with 45+ verified reviews"
+    }
+  }
+]

@@ -1,0 +1,605 @@
+{
+  "name": "Content Planner 4.0 - Direct Webhook",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "content-analysis-direct",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "webhook-trigger",
+      "name": "Webhook Trigger",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [240, 300],
+      "webhookId": "content-analysis-direct"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "asin",
+              "name": "asin",
+              "value": "={{ $json.asin }}",
+              "type": "string"
+            },
+            {
+              "id": "marketplace",
+              "name": "marketplace", 
+              "value": "={{ $json.marketplace || 'us' }}",
+              "type": "string"
+            },
+            {
+              "id": "webhookId",
+              "name": "webhookId",
+              "value": "={{ $randomString(20) }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "extract-input",
+      "name": "Extract Input Parameters",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.3,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://api.amazon-scraper.com/v1/reviews",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-API-Key",
+              "value": "={{ $credentials.amazonScraperApi.apiKey }}"
+            }
+          ]
+        },
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "asin",
+              "value": "={{ $json.asin }}"
+            },
+            {
+              "name": "marketplace",
+              "value": "={{ $json.marketplace }}"
+            },
+            {
+              "name": "limit",
+              "value": "100"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "fetch-reviews",
+      "name": "Fetch Amazon Reviews",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [680, 180]
+    },
+    {
+      "parameters": {
+        "url": "https://api.amazon-scraper.com/v1/product",
+        "authentication": "genericCredentialType", 
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-API-Key",
+              "value": "={{ $credentials.amazonScraperApi.apiKey }}"
+            }
+          ]
+        },
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "asin",
+              "value": "={{ $json.asin }}"
+            },
+            {
+              "name": "marketplace",
+              "value": "={{ $json.marketplace }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "fetch-product",
+      "name": "Fetch Product Details",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [680, 420]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.3,
+          "maxTokens": 2000
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an Amazon listing optimization expert. Analyze customer reviews and provide comprehensive insights in JSON format."
+            },
+            {
+              "role": "user", 
+              "content": "Analyze these Amazon reviews for {{ $('Fetch Product Details').item.json.title }}:\n\nReviews: {{ JSON.stringify($('Fetch Amazon Reviews').item.json.reviews) }}\n\nProvide analysis in this exact JSON structure:\n{\n  \"summary\": {\n    \"total_reviews\": number,\n    \"average_rating\": number,\n    \"recent_trend\": \"string\"\n  },\n  \"top_buy_reasons\": [\n    { \"reason\": \"string\", \"frequency\": number, \"examples\": [\"quote1\", \"quote2\"] }\n  ],\n  \"critical_issues\": [\n    { \"issue\": \"string\", \"frequency\": number, \"severity\": number, \"quotes\": [\"quote1\"] }\n  ],\n  \"customer_positives\": [\n    { \"positive\": \"string\", \"impact\": number, \"mentions\": number }\n  ],\n  \"must_fix\": [\n    { \"issue\": \"string\", \"impact\": number, \"solution\": \"string\" }\n  ],\n  \"quick_wins\": [\n    { \"action\": \"string\", \"effort\": number, \"impact\": number }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      "id": "analyze-reviews",
+      "name": "AI Review Analysis",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 100]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.1,
+          "maxTokens": 4000
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an expert at processing Amazon customer reviews. Format raw review data for dashboard display."
+            },
+            {
+              "role": "user",
+              "content": "Process these Amazon reviews into structured format:\n\nReviews: {{ JSON.stringify($('Fetch Amazon Reviews').item.json.reviews) }}\n\nReturn JSON with this structure:\n{\n  \"reviews\": [\n    {\n      \"review_id\": \"string\",\n      \"author\": \"string\", \n      \"rating\": number,\n      \"title\": \"string\",\n      \"description\": \"string\",\n      \"date\": \"YYYY-MM-DD\",\n      \"verified\": boolean,\n      \"helpful_votes\": number\n    }\n  ],\n  \"ratings\": {\n    \"5\": number,\n    \"4\": number,\n    \"3\": number,\n    \"2\": number,\n    \"1\": number\n  },\n  \"total_reviews\": number,\n  \"average_rating\": number\n}"
+            }
+          ]
+        }
+      },
+      "id": "process-raw-reviews",
+      "name": "Process Raw Reviews",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 240]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.4,
+          "maxTokens": 2500
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an Amazon optimization specialist. Identify priority actions based on customer feedback."
+            },
+            {
+              "role": "user",
+              "content": "Based on these reviews for {{ $('Fetch Product Details').item.json.title }}, identify priority actions:\n\nReview Analysis: {{ JSON.stringify($('AI Review Analysis').item.json) }}\n\nReturn JSON with this structure:\n{\n  \"key_patterns\": [\n    {\n      \"issue\": \"string\",\n      \"frequency\": number,\n      \"impact\": number,\n      \"evidence\": \"string\"\n    }\n  ],\n  \"top_5_improvements\": [\n    {\n      \"improvement\": \"string\",\n      \"impact\": number,\n      \"effort\": number,\n      \"problem\": \"string\",\n      \"solution\": \"string\"\n    }\n  ],\n  \"quick_wins\": [\n    {\n      \"action\": \"string\",\n      \"effort\": number,\n      \"impact\": number,\n      \"timeline\": \"string\"\n    }\n  ],\n  \"implementation_order\": [\"string\"]\n}"
+            }
+          ]
+        }
+      },
+      "id": "priority-actions",
+      "name": "Generate Priority Actions",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 380]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.5,
+          "maxTokens": 2500
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a market research analyst specializing in Amazon customer behavior and purchase psychology."
+            },
+            {
+              "role": "user",
+              "content": "Conduct deep research analysis for {{ $('Fetch Product Details').item.json.title }} based on customer reviews:\n\nReviews: {{ JSON.stringify($('AI Review Analysis').item.json) }}\n\nReturn JSON with this structure:\n{\n  \"purchase_barriers\": [\n    {\n      \"barrier\": \"string\",\n      \"impact\": number,\n      \"evidence\": \"string\",\n      \"solution\": \"string\"\n    }\n  ],\n  \"customer_questions\": [\n    {\n      \"category\": \"string\",\n      \"question\": \"string\",\n      \"frequency\": number,\n      \"current_answer_quality\": \"string\"\n    }\n  ],\n  \"marketing_opportunities\": [\n    {\n      \"type\": \"string\",\n      \"opportunity\": \"string\",\n      \"potential_impact\": \"string\"\n    }\n  ],\n  \"psychological_triggers\": [\"string\"],\n  \"strategic_priorities\": [\"string\"]\n}"
+            }
+          ]
+        }
+      },
+      "id": "deep-research",
+      "name": "Deep Research Analysis",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 520]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.4,
+          "maxTokens": 2000
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an Amazon listing copywriter and content strategist. Create optimization recommendations."
+            },
+            {
+              "role": "user",
+              "content": "Create content strategy for {{ $('Fetch Product Details').item.json.title }} based on analysis:\n\nPriority Actions: {{ JSON.stringify($('Generate Priority Actions').item.json) }}\nDeep Research: {{ JSON.stringify($('Deep Research Analysis').item.json) }}\n\nReturn JSON with this structure:\n{\n  \"messaging_strategy\": {\n    \"main_message\": \"string\",\n    \"supporting_claims\": [\"string\"],\n    \"value_proposition\": \"string\"\n  },\n  \"title_recommendations\": [\"string\"],\n  \"bullet_improvements\": [\"string\"],\n  \"description_enhancements\": [\"string\"],\n  \"a_plus_content\": {\n    \"modules\": [\n      {\n        \"type\": \"string\",\n        \"content\": \"string\",\n        \"focus\": \"string\"\n      }\n    ]\n  },\n  \"keyword_strategy\": [\"string\"]\n}"
+            }
+          ]
+        }
+      },
+      "id": "content-plan",
+      "name": "Generate Content Plan",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 660]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.3,
+          "maxTokens": 2000
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are a customer demographics and psychographics analyst for Amazon products."
+            },
+            {
+              "role": "user",
+              "content": "Analyze customer demographics for {{ $('Fetch Product Details').item.json.title }} based on reviews:\n\nReview Data: {{ JSON.stringify($('AI Review Analysis').item.json) }}\nResearch Data: {{ JSON.stringify($('Deep Research Analysis').item.json) }}\n\nReturn JSON with this structure:\n{\n  \"primary_segments\": [\n    {\n      \"segment\": \"string\",\n      \"percentage\": number,\n      \"characteristics\": [\"string\"],\n      \"buying_behavior\": \"string\"\n    }\n  ],\n  \"psychographics\": {\n    \"motivations\": [\"string\"],\n    \"pain_points\": [\"string\"],\n    \"values\": [\"string\"],\n    \"lifestyle\": \"string\"\n  },\n  \"customer_journey\": {\n    \"awareness_stage\": \"string\",\n    \"consideration_factors\": [\"string\"],\n    \"decision_drivers\": [\"string\"]\n  },\n  \"persona_profiles\": [\n    {\n      \"name\": \"string\",\n      \"description\": \"string\",\n      \"key_needs\": [\"string\"]\n    }\n  ]\n}"
+            }
+          ]
+        }
+      },
+      "id": "demographics",
+      "name": "Analyze Demographics",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 800]
+    },
+    {
+      "parameters": {
+        "model": "gpt-4o",
+        "options": {
+          "temperature": 0.2,
+          "maxTokens": 1500
+        },
+        "messages": {
+          "messages": [
+            {
+              "role": "system",
+              "content": "You are an Amazon Rufus AI specialist. Analyze how well Rufus can answer customer questions about this product."
+            },
+            {
+              "role": "user",
+              "content": "Analyze Rufus AI performance for {{ $('Fetch Product Details').item.json.title }}:\n\nProduct Details: {{ JSON.stringify($('Fetch Product Details').item.json) }}\nCustomer Questions: {{ JSON.stringify($('Deep Research Analysis').item.json.customer_questions) }}\n\nReturn JSON with this structure:\n{\n  \"accuracy_score\": number,\n  \"question_gaps\": [\"string\"],\n  \"rufus_responses\": [\n    {\n      \"question\": \"string\",\n      \"rufus_answer\": \"string\",\n      \"accuracy\": number,\n      \"improvement\": \"string\"\n    }\n  ],\n  \"optimization_recommendations\": [\"string\"],\n  \"content_additions_needed\": [\"string\"]\n}"
+            }
+          ]
+        }
+      },
+      "id": "rufus-analysis",
+      "name": "Rufus AI Analysis",
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.3,
+      "position": [900, 940]
+    },
+    {
+      "parameters": {
+        "url": "https://your-domain.replit.app/api/webhook/direct",
+        "sendBody": true,
+        "specifyBody": "form",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "webhookId",
+              "value": "={{ $('Extract Input Parameters').item.json.webhookId }}"
+            },
+            {
+              "name": "asin",
+              "value": "={{ $('Extract Input Parameters').item.json.asin }}"
+            },
+            {
+              "name": "productTitle",
+              "value": "={{ $('Fetch Product Details').item.json.title }}"
+            },
+            {
+              "name": "productImageUrl",
+              "value": "={{ $('Fetch Product Details').item.json.main_image_url }}"
+            },
+            {
+              "name": "marketplace",
+              "value": "={{ $('Extract Input Parameters').item.json.marketplace }}"
+            },
+            {
+              "name": "reviewAnalysis",
+              "value": "={{ JSON.stringify($('AI Review Analysis').item.json) }}"
+            },
+            {
+              "name": "rawReviews", 
+              "value": "={{ JSON.stringify($('Process Raw Reviews').item.json) }}"
+            },
+            {
+              "name": "priorityActions",
+              "value": "={{ JSON.stringify($('Generate Priority Actions').item.json) }}"
+            },
+            {
+              "name": "deepResearch",
+              "value": "={{ JSON.stringify($('Deep Research Analysis').item.json) }}"
+            },
+            {
+              "name": "contentPlan",
+              "value": "={{ JSON.stringify($('Generate Content Plan').item.json) }}"
+            },
+            {
+              "name": "demographics",
+              "value": "={{ JSON.stringify($('Analyze Demographics').item.json) }}"
+            },
+            {
+              "name": "rufusAnalysis",
+              "value": "={{ JSON.stringify($('Rufus AI Analysis').item.json) }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "send-to-keplo",
+      "name": "Send to Keplo Platform",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.1,
+      "position": [1200, 500]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ {\n  success: true,\n  message: 'Analysis completed successfully',\n  webhookId: $('Extract Input Parameters').item.json.webhookId,\n  asin: $('Extract Input Parameters').item.json.asin,\n  productTitle: $('Fetch Product Details').item.json.title,\n  analysisId: $('Send to Keplo Platform').item.json.analysisId,\n  sectionsGenerated: [\n    'reviewAnalysis',\n    'rawReviews', \n    'priorityActions',\n    'deepResearch',\n    'contentPlan',\n    'demographics',\n    'rufusAnalysis'\n  ],\n  timestamp: new Date().toISOString()\n} }}"
+      },
+      "id": "webhook-response",
+      "name": "Webhook Response",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [1420, 500]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook Trigger": {
+      "main": [
+        [
+          {
+            "node": "Extract Input Parameters",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Input Parameters": {
+      "main": [
+        [
+          {
+            "node": "Fetch Amazon Reviews",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Fetch Product Details",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Amazon Reviews": {
+      "main": [
+        [
+          {
+            "node": "AI Review Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Process Raw Reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Product Details": {
+      "main": [
+        [
+          {
+            "node": "AI Review Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Process Raw Reviews",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Generate Priority Actions",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Deep Research Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Generate Content Plan",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Analyze Demographics",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Rufus AI Analysis",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Review Analysis": {
+      "main": [
+        [
+          {
+            "node": "Generate Priority Actions",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Deep Research Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Analyze Demographics",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Process Raw Reviews": {
+      "main": [
+        [
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Priority Actions": {
+      "main": [
+        [
+          {
+            "node": "Generate Content Plan",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deep Research Analysis": {
+      "main": [
+        [
+          {
+            "node": "Generate Content Plan",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Analyze Demographics",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Rufus AI Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Generate Content Plan": {
+      "main": [
+        [
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analyze Demographics": {
+      "main": [
+        [
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rufus AI Analysis": {
+      "main": [
+        [
+          {
+            "node": "Send to Keplo Platform",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send to Keplo Platform": {
+      "main": [
+        [
+          {
+            "node": "Webhook Response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "direct-webhook-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false,
+    "instanceId": "keplo-content-planner-direct"
+  },
+  "id": "keplo-content-planner-direct",
+  "tags": ["amazon", "analysis", "content-optimization", "direct-webhook"]
+}

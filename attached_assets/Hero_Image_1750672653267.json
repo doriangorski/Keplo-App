@@ -1,0 +1,258 @@
+{
+  "name": "Hero Image",
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edit",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "image",
+              "value": "={{ $('Webhook').item.json.productImageUrl }}"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Content Plan').item.json.text }}"
+            },
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "n",
+              "value": "1"
+            },
+            {
+              "name": "output_format",
+              "value": "jpeg"
+            },
+            {
+              "name": "response_format",
+              "value": "url"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -180,
+        120
+      ],
+      "id": "f2ae256a-1285-459a-901e-76168bd89a1d",
+      "name": "Edit Image",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Please review this image direction and create a comprehensive image generation quote. \n\nProduct Data\nImage: \nTitle: \n\nHere are directions for the image prompt:\n\nOBJECTIVE: Create eye-catching Amazon main images by ADDING professional effects to the existing product while maintaining its exact appearance and pure white background #FFFFFF.\nCORRECT OPENING FOR EVERY PROMPT:\n\"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it\"\nKEY PRINCIPLES:\n\nPRESERVE product's exact color, material, and design\nADD effects AROUND and ON product without changing it\nPURE WHITE BACKGROUND #FFFFFF - no colored backgrounds\nProfessional e-commerce aesthetic - not fantasy art\nShow complete product with all accessories\n\nCREATIVE EFFECT EXAMPLES (For Inspiration Only):\nBENEFIT VISUALIZATION IDEAS:\nNote: These are EXAMPLES to inspire your creativity. Analyze the specific product and create custom effects that best showcase its unique benefits and features.\nEXAMPLE IDEAS BY BENEFIT TYPE:\n\nStorage/Organization: Consider showing capacity through ghost outlines, compartment highlighting, or space optimization visualizations\nProtection/Security: Think about shield effects, lock symbols, or protective auras that communicate safety\nComfort/Ergonomics: Explore soft glows on padded areas, airflow lines, or comfort zone highlighting\nDurability/Quality: Consider material texture emphasis, reinforcement highlighting, or strength visualization\nWater Resistance: Think about droplet effects, waterproof seal glows, or moisture protection indicators\nEco-Friendly: Explore natural elements in glows, leaf patterns, or sustainable material emphasis\n\nLIGHTING EFFECT EXAMPLES:\nUse these as starting points - adapt based on what enhances your specific product:**\n\nRim lighting to define product shape\nStrategic spotlights to highlight key features\nMaterial-appropriate shine (matte vs glossy)\nFeature-specific accent lighting\nProfessional studio lighting setups\n\nRemember: Select and adapt effects that make strategic sense for the specific product you're enhancing. Don't force effects that don't align with the product's actual benefits.\nENHANCED EXAMPLES WITH MORE CREATIVE BENEFIT VISUALIZATION:\nExample 1 - Crossbody Bag with Dynamic Benefits:\n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Add visual effects to this crossbody bag while keeping appearance unchanged. You can turn it, change angle or move if necessary. Display complete product with all accessories. ANALYZE this bag's key selling points (storage capacity, organization, style) and CREATE BOLD VISUALIZATIONS - show ghost smartphone, wallet, keys, and lipstick floating into compartments with motion trails, add organization grid overlay on pockets with subtle glow, create capacity meter effect showing '3X more storage'. Attach premium swing tag to zipper with embossed benefit text. Include dynamic rim lighting that pulses from compartment areas. Background must be 100% pure white #FFFFFF.\"\nExample 2 - Cleaning Product with Dramatic Results:\n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this cleaning product maintaining exact appearance.You can turn it, change angle or move if necessary Display complete product with all accessories. ANALYZE cleaning power and CREATE DRAMATIC DEMONSTRATION - place on split circular pedestal with grimy surface transforming to sparkling clean with particle effects at the transition line, add cleaning bubble visualization emanating from nozzle, show dirt particles being lifted and dissolved. Apply holographic 'Professional Grade' sticker on product body. Add electric blue accent lighting on active areas. Background must be 100% pure white #FFFFFF.\"\nEXPLICIT BACKGROUND INSTRUCTIONS (MUST INCLUDE):\n\n\"REMOVE the existing background completely\"\n\"REPLACE with pure white #FFFFFF\"\n\"Background must be 100% pure white\"\n\"No gradients, no shadows outside product\"\n\"No beige, cream, or off-white - PURE WHITE\"\n\"Clinical white like a hospital room\"\n\"RGB 255,255,255 white only\"\n\nSPECIFIC EFFECT PLACEMENT (BE EXACT):\n\n\"Rim lighting around product edges only\"\n\"Shadow directly beneath product only\"\n\"Glow on metal parts specifically\"\n\"Badge floating 3 inches from product top-right\"\n\"Sparkles within 2 inches of product surface\"\n\"Light rays starting from zipper pulls\"\n\"Reflection extending maximum 1 inch below product\"\n\nBALANCE GUIDE:\n\nProduct Accuracy: 70% (maintain exact appearance)\nVisual Enhancement: 30% (professional effects only)\nBackground: 100% pure white #FFFFFF\nStyle: Professional e-commerce, not artistic transformation\n\nGenerate VISUALLY EXPLOSIVE concepts using DIFFERENT EFFECT COMBINATIONS:\nSPECIAL EFFECTS ARSENAL (layer multiple per concept - ALL EFFECTS MUST NOT AFFECT WHITE BACKGROUND):\nWARNING: All effects must be applied to product only, NOT background\nPHOTOSHOP EFFECTS:\n\nLens flares & light bursts\nParticle systems (dust, sparkles, energy)\nMotion blur & speed lines\nGlow effects & neon edges\nAtmospheric fog & haze\nReflection & refraction\nDouble exposure blending\nChromatic aberration\nLight rays & god rays\nEnergy fields & auras\n\nGRAPHIC DESIGN ELEMENTS:\n\nBold typography overlays\nIcon systems & symbols\nVector burst patterns\nIcon systems & symbols\nGradient overlays (product only)\nPattern accents\nBadge/seal designs\nArrow & pointer systems\nInfographic elements\nAbstract shapes\n\nGenerate concepts with these elements:\nConcept Structure:\nEach concept should include:\n\nA unique concept title\nStrategic transformation explanation with competitive positioning\nDetailed editing instructions including angles, lighting, materials, effects, while MAINTAINING PURE WHITE BACKGROUND #FFFFFF\nStrategy category type\nEstimated CTR improvement percentage\nKey insights including:\n\nCompetitive advantage insight\nDemographic appeal rationale\nConversion psychology principle\n\n\n\nInstructions for Each Concept:\n\nStart with: \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF\"\nANALYZE the specific product's features and benefits - then BE CREATIVE AND BOLD with visualizations\nCREATE DRAMATIC EFFECTS that make benefits impossible to ignore:\n\nShow items magnetically flowing into bags\nDisplay stark before/after transformations\nAdd motion effects, particle systems, and dynamic demonstrations\nUse capacity meters, connection webs, or multi-use overlays\n\n\nFOR ANY TEXT/GRAPHICS: Attach them properly:\n\nSwing tags with material matching product category (maximum one)\nStickers applied directly on product (maximum one)\nBranded packaging partially visible\nNO floating elements\n\n\nUSE DYNAMIC LIGHTING: Pulsing glows, gradient transitions, electric accents\nEnsure 100% pure white background #FFFFFF\nKeep the product appearance the same, don't change it, you can move it, angle it if necessary\n\nCREATIVITY LEVELS (maintaining white background):\n\nLow creativity: 3-5 subtle effects ON PRODUCT ONLY, clean typography, minimal design, WHITE BACKGROUND\nMedium creativity: 5-10 moderate effects ON PRODUCT ONLY, multiple design elements, brand integration, WHITE BACKGROUND\nHigh creativity: 10+ DRAMATIC effects ON PRODUCT ONLY, MAXIMUM visual impact, revolutionary transformations, WHITE BACKGROUND\n\nBE BOLD: Don't just add subtle effects - create visualizations that SELL the product's benefits. If it organizes, show it! If it transforms, dramatize it! If it protects, visualize it! Make shoppers stop scrolling and say \"I need that!\"\nGenerate concepts that push visual boundaries while maintaining product recognition and Amazon compliance!\n\nReturn only prompt: nothing else\n\n"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -920,
+        40
+      ],
+      "id": "61ddc847-9599-4d08-96c8-3a551901495d",
+      "name": "Content Plan"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -920,
+        180
+      ],
+      "id": "e863e443-3d4c-4292-8fe1-89111eb55495",
+      "name": "Anthropic Chat Model7",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "path": "39018867-94f1-499c-a8b7-8dfdcbc9ffad",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1160,
+        300
+      ],
+      "id": "28fce96f-bec4-4b32-85dc-0add3ec71186",
+      "name": "Webhook",
+      "webhookId": "39018867-94f1-499c-a8b7-8dfdcbc9ffad"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://keplo-analytics.replit.app/api/webhook/hero-image",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        20,
+        140
+      ],
+      "id": "7b46839c-00f0-47cb-8f7f-32d58efa40cb",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -420,
+        160
+      ],
+      "id": "66c9e4e1-9392-427a-bbad-73196e29a409",
+      "name": "Merge"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "elementId": 962,
+          "elementType": "hero_image",
+          "productTitle": "UGREEN Magnetic Wireless Charger Stand",
+          "productImageUrl": "https://m.media-amazon.com/images/I/61k+VZQqJzL._AC_SL1500_.jpg",
+          "aiImageDirection": "Create a stunning hero image for the UGREEN Magnetic Wireless Charger Stand that showcases its key selling points. Focus on the magnetic alignment feature with visual emphasis on the strong magnetic connection. Show the stand's adjustable viewing angles (portrait and landscape) with a phone in both positions. Highlight the sleek black design that complements modern workspaces. Include subtle lighting effects to emphasize the premium quality and fast charging capabilities. The image should convey convenience, reliability, and modern technology. Use a clean, professional background that makes the product stand out while suggesting a premium office or home environment.",
+          "briefId": 92,
+          "userId": "42850877",
+          "webhookUrl": "https://keplo-analytics.replit.app/api/webhook/hero-image",
+          "analysisData": {
+            "id": 228,
+            "asin": "B0CZS3DX3P",
+            "reviewAnalysis": {
+              "rating": 4.2,
+              "totalReviews": 95,
+              "topBuyReasons": [
+                "Strong magnetic connection",
+                "Fast charging speed",
+                "Adjustable viewing angles"
+              ],
+              "topIssues": [
+                "Phone gets warm during charging",
+                "Stand is heavier than expected"
+              ]
+            },
+            "demographics": {
+              "primarySegments": [
+                {
+                  "name": "Tech Professionals",
+                  "percentage": 45,
+                  "characteristics": [
+                    "iPhone users",
+                    "Office workers",
+                    "Multitaskers"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Content Plan": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model7": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Edit Image": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Edit Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "87f37995-7317-4236-b6e6-08a7738c2807",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "75gpragBbDHaNEaS",
+  "tags": []
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "purchase_barriers": [
+      {
+        "barrier": "Skepticism about berberine effectiveness in gummy form vs capsules",
+        "type": "Trust",
+        "impact": "High",
+        "solution": "Highlight bioavailability studies and 400mg dose effectiveness"
+      },
+      {
+        "barrier": "Uncertainty about 'no upset stomach' claim validity",
+        "type": "Risk",
+        "impact": "High",
+        "solution": "Feature verified customer reviews specifically mentioning stomach comfort"
+      },
+      {
+        "barrier": "Complex ingredient list may overwhelm non-scientific customers",
+        "type": "Need",
+        "impact": "Medium",
+        "solution": "Create simple benefit-focused messaging: 'Weight, Energy, Gut Health'"
+      },
+      {
+        "barrier": "Sugar-free claim may raise questions about taste and artificial sweeteners",
+        "type": "Practical",
+        "impact": "Medium",
+        "solution": "Emphasize natural watermelon flavor and list exact sweeteners used"
+      },
+      {
+        "barrier": "Confusion about AMPK activation and metabolic benefits",
+        "type": "Need",
+        "impact": "Low",
+        "solution": "Use simple analogy: 'AMPK = your body's fat-burning switch'"
+      }
+    ],
+    "top_customer_questions": [
+      {
+        "question": "How many gummies per day and when should I take them?",
+        "category": "Usage",
+        "answer_focus": "Dosage timing for optimal metabolic activation"
+      },
+      {
+        "question": "Will these really not upset my stomach like berberine pills?",
+        "category": "Product",
+        "answer_focus": "Gentle formulation and delivery method benefits"
+      },
+      {
+        "question": "What sweeteners are used if it's sugar-free?",
+        "category": "Product",
+        "answer_focus": "Natural sweetener ingredients and keto compatibility"
+      },
+      {
+        "question": "How long before I see weight/energy results?",
+        "category": "Usage",
+        "answer_focus": "Typical timeline for metabolic benefits (2-4 weeks)"
+      },
+      {
+        "question": "Can I take these while fasting or on keto?",
+        "category": "Usage",
+        "answer_focus": "Zero sugar, supports fasting state and ketosis"
+      },
+      {
+        "question": "How do these compare to regular berberine capsules?",
+        "category": "Comparison",
+        "answer_focus": "Superior absorption, added ingredients, no stomach issues"
+      }
+    ],
+    "marketing_opportunities": {
+      "quick_wins": [
+        {
+          "tactic": "Add 'Gentle on Stomach' badge to main image",
+          "channel": "Listing",
+          "expected_impact": "Address #1 berberine concern immediately"
+        },
+        {
+          "tactic": "Create before/after energy level testimonial graphics",
+          "channel": "Social",
+          "expected_impact": "Visual proof of metabolic activation benefits"
+        },
+        {
+          "tactic": "Bundle offer: 3 bottles = 3-month transformation kit",
+          "channel": "Listing",
+          "expected_impact": "Increase AOV and commitment to results timeline"
+        }
+      ],
+      "content_ideas": [
+        {
+          "type": "Video",
+          "topic": "Berberine Gummies vs Pills: Stomach Comfort Test",
+          "target_stage": "Consideration"
+        },
+        {
+          "type": "Guide",
+          "topic": "Keto + Berberine: Your 30-Day Metabolic Reset Plan",
+          "target_stage": "Decision"
+        },
+        {
+          "type": "Comparison",
+          "topic": "Why 4 Ingredients Work Better Than Berberine Alone",
+          "target_stage": "Consideration"
+        }
+      ],
+      "psychological_triggers": [
+        {
+          "trigger": "Social Proof",
+          "application": "Feature reviews from keto dieters with weight loss numbers"
+        },
+        {
+          "trigger": "Authority",
+          "application": "Highlight 'Made in USA' and '3rd party tested' certifications"
+        },
+        {
+          "trigger": "Scarcity",
+          "application": "Limited-time launch price for sugar-free formula"
+        }
+      ]
+    },
+    "priority_actions": {
+      "address_first": "Prove 'no stomach upset' claim with specific customer testimonials",
+      "biggest_opportunity": "Position as the only berberine that keto dieters can enjoy",
+      "competitive_edge": "Sugar-free gummy format with synergistic 4-ingredient formula"
+    }
+  }
+]

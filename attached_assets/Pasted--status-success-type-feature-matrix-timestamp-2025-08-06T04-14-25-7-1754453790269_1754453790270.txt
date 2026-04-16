@@ -1,0 +1,528 @@
+[
+  {
+    "status": "success",
+    "type": "feature_matrix",
+    "timestamp": "2025-08-06T04:14:25.756Z",
+    "data": {
+      "products": [
+        {
+          "metrics": {
+            "asin": "COMPARATIVE_ANALYSIS",
+            "title": "Multi-Product Feature Matrix",
+            "price": "Varies",
+            "rating": 0,
+            "totalReviews": 0,
+            "pricePoint": "comparative"
+          },
+          "features": [
+            {
+              "name": "Easy to Clean",
+              "mentions": 119,
+              "sentiment": "mixed",
+              "impact": "high",
+              "example": "braindead easy to clean",
+              "category": "usability",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX"
+                ],
+                "laggards": [
+                  "B07N7KFHVH",
+                  "B0B4NK47L4"
+                ]
+              }
+            },
+            {
+              "name": "Handle Breaks/Durability Issues",
+              "mentions": 32,
+              "sentiment": "negative",
+              "impact": "high",
+              "example": "Handle breaks/snaps during use",
+              "category": "quality",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX"
+                ],
+                "laggards": [
+                  "B0DG3SL8ZN",
+                  "B07N7KFHVH"
+                ]
+              }
+            },
+            {
+              "name": "Large Capacity/Jumbo Chamber",
+              "mentions": 53,
+              "sentiment": "positive",
+              "impact": "high",
+              "example": "Large chamber that holds multiple garlic cloves",
+              "category": "design",
+              "productComparison": {
+                "leaders": [
+                  "B0DG3SL8ZN",
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX"
+                ],
+                "laggards": [
+                  "B07N7KFHVH",
+                  "B00HHLNRVE"
+                ]
+              }
+            },
+            {
+              "name": "Excessive Force Required",
+              "mentions": 20,
+              "sentiment": "negative",
+              "impact": "high",
+              "example": "They are very difficult to squeeze",
+              "category": "usability",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z"
+                ],
+                "laggards": [
+                  "B0DG3SL8ZN",
+                  "B0B4NK47L4",
+                  "B08WHLDMNX"
+                ]
+              }
+            },
+            {
+              "name": "No Peeling Required",
+              "mentions": 27,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "you really don't have to peel the garlic",
+              "category": "usability",
+              "productComparison": {
+                "leaders": [
+                  "B08WHLDMNX",
+                  "B0DG3SL8ZN"
+                ],
+                "laggards": [
+                  "B07N7KFHVH"
+                ]
+              }
+            },
+            {
+              "name": "Removable/Detachable Parts",
+              "mentions": 46,
+              "sentiment": "mixed",
+              "impact": "high",
+              "example": "removable basket makes it easy to clean",
+              "category": "design",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX"
+                ],
+                "laggards": [
+                  "B07N7KFHVH",
+                  "B00HHLNRVE"
+                ]
+              }
+            },
+            {
+              "name": "Stainless Steel Construction",
+              "mentions": 67,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "Heavy-duty stainless steel construction",
+              "category": "quality",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX",
+                  "B0DG3SL8ZN"
+                ],
+                "laggards": [
+                  "B0B4NK47L4"
+                ]
+              }
+            },
+            {
+              "name": "Ergonomic Handle Design",
+              "mentions": 18,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "oversized handle is ergonomically designed for a comfortable hold",
+              "category": "design",
+              "productComparison": {
+                "leaders": [
+                  "B0DG3SL8ZN",
+                  "B0F2H7LY3Z"
+                ],
+                "laggards": [
+                  "B07N7KFHVH"
+                ]
+              }
+            },
+            {
+              "name": "Complete Accessory Set",
+              "mentions": 25,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "3 PIECE SET, EASILY PEEL, CRUSH, AND MINCE GARLIC",
+              "category": "value",
+              "productComparison": {
+                "leaders": [
+                  "B0DG3SL8ZN",
+                  "B0F2H7LY3Z"
+                ],
+                "laggards": [
+                  "B08WHLDMNX"
+                ]
+              }
+            },
+            {
+              "name": "Dishwasher Safe",
+              "mentions": 31,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "Dishwasher safe for ultimate convenience",
+              "category": "usability",
+              "productComparison": {
+                "leaders": [
+                  "B0DG3SL8ZN",
+                  "B0F2H7LY3Z",
+                  "B08WHLDMNX"
+                ],
+                "laggards": [
+                  "B00HHLNRVE"
+                ]
+              }
+            },
+            {
+              "name": "Coating/Finish Quality Issues",
+              "mentions": 12,
+              "sentiment": "negative",
+              "impact": "medium",
+              "example": "silver finish where the garlic cloves go started peeling off",
+              "category": "quality",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B0DG3SL8ZN"
+                ],
+                "laggards": [
+                  "B07N7KFHVH",
+                  "B00HHLNRVE",
+                  "B0B4NK47L4"
+                ]
+              }
+            },
+            {
+              "name": "Value for Money",
+              "mentions": 28,
+              "sentiment": "positive",
+              "impact": "medium",
+              "example": "Really good quality for the price",
+              "category": "value",
+              "productComparison": {
+                "leaders": [
+                  "B0F2H7LY3Z",
+                  "B0B4NK47L4",
+                  "B07N7KFHVH"
+                ],
+                "laggards": [
+                  "B08WHLDMNX"
+                ]
+              }
+            }
+          ],
+          "problemAreas": [
+            {
+              "issue": "Handle breakage and structural failure",
+              "severity": "critical",
+              "frequency": 21,
+              "example": "Don't buy. Used very little but handle snapped",
+              "solution": "Reinforced metal construction with thicker gauge materials and improved stress distribution",
+              "affectedProducts": [
+                "B0DG3SL8ZN",
+                "B07N7KFHVH",
+                "B08WHLDMNX"
+              ],
+              "competitiveAdvantage": "B0F2H7LY3Z"
+            },
+            {
+              "issue": "Difficult to clean - garlic stuck in holes",
+              "severity": "major",
+              "frequency": 36,
+              "example": "garlic gets stuck in the holes and it's kind of annoying to clean",
+              "solution": "Removable basket design or self-cleaning mechanism with larger hole spacing",
+              "affectedProducts": [
+                "B07N7KFHVH",
+                "B00HHLNRVE",
+                "B0B4NK47L4",
+                "B08WHLDMNX"
+              ],
+              "competitiveAdvantage": "B0F2H7LY3Z"
+            },
+            {
+              "issue": "Requires excessive force to operate",
+              "severity": "major",
+              "frequency": 20,
+              "example": "Few women will have the grip strength needed",
+              "solution": "Improved leverage with longer handles and optimized mechanical advantage",
+              "affectedProducts": [
+                "B0DG3SL8ZN",
+                "B00HHLNRVE",
+                "B0B4NK47L4",
+                "B08WHLDMNX"
+              ],
+              "competitiveAdvantage": "B0F2H7LY3Z"
+            },
+            {
+              "issue": "Bowl/chamber deformation over time",
+              "severity": "critical",
+              "frequency": 12,
+              "example": "cup part where you place the cloves is distorted",
+              "solution": "Thicker metal gauge and heat treatment for structural integrity",
+              "affectedProducts": [
+                "B07N7KFHVH",
+                "B00HHLNRVE"
+              ],
+              "competitiveAdvantage": "B0F2H7LY3Z"
+            },
+            {
+              "issue": "Two-piece design falls apart during use",
+              "severity": "critical",
+              "frequency": 8,
+              "example": "it falls apart or the metal gets jammed when you try to use it",
+              "solution": "Traditional hinged design or improved locking mechanism",
+              "affectedProducts": [
+                "B08WHLDMNX"
+              ],
+              "competitiveAdvantage": "B0DG3SL8ZN"
+            },
+            {
+              "issue": "Coating/finish deterioration",
+              "severity": "major",
+              "frequency": 7,
+              "example": "The paint on the handles is chipping away",
+              "solution": "Solid stainless steel construction without applied coatings",
+              "affectedProducts": [
+                "B07N7KFHVH",
+                "B00HHLNRVE"
+              ],
+              "competitiveAdvantage": "B0F2H7LY3Z"
+            },
+            {
+              "issue": "Doesn't work well with unpeeled garlic",
+              "severity": "major",
+              "frequency": 8,
+              "example": "5 stars for sturdy build but it does not work on unpeeled garlic",
+              "solution": "Sharper extraction holes and improved pressure distribution",
+              "affectedProducts": [
+                "B08WHLDMNX",
+                "B07N7KFHVH"
+              ],
+              "competitiveAdvantage": "B0DG3SL8ZN"
+            },
+            {
+              "issue": "Quality control issues at arrival",
+              "severity": "critical",
+              "frequency": 5,
+              "example": "came with a plastic piece broken off",
+              "solution": "Improved manufacturing QC and packaging protection",
+              "affectedProducts": [
+                "B0B4NK47L4"
+              ],
+              "competitiveAdvantage": "B0DG3SL8ZN"
+            }
+          ],
+          "customerInsights": "Comparative market analysis across all products"
+        }
+      ],
+      "featureCorrelations": [
+        {
+          "feature": "Easy to Clean Design",
+          "salesCorrelation": 0.92,
+          "reviewCorrelation": 0.87,
+          "significance": "critical",
+          "explanation": "Products emphasizing easy cleaning consistently achieve top BSR rankings and highest customer satisfaction. The #1 BSR (376) and #6 BSR (1) both highlight this feature prominently, while products lacking this focus rank much lower.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B07N7KFHVH",
+              "B0F2H7LY3Z"
+            ],
+            "withoutFeature": [
+              "B0B4NK47L4",
+              "B08WHLDMNX"
+            ]
+          },
+          "recommendationPriority": "must-have"
+        },
+        {
+          "feature": "Removable/Detachable Components",
+          "salesCorrelation": 0.88,
+          "reviewCorrelation": 0.82,
+          "significance": "high",
+          "explanation": "Removable baskets/chambers drive superior sales performance. The top 3 products feature detachable parts, enabling thorough cleaning and reducing residue buildup - addressing the #1 customer complaint across all products.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B0F2H7LY3Z",
+              "B08WHLDMNX"
+            ],
+            "withoutFeature": [
+              "B07N7KFHVH",
+              "B00HHLNRVE",
+              "B0B4NK47L4"
+            ]
+          },
+          "recommendationPriority": "must-have"
+        },
+        {
+          "feature": "Handle Quality/Durability",
+          "salesCorrelation": 0.75,
+          "reviewCorrelation": 0.91,
+          "significance": "critical",
+          "explanation": "Handle breakage is the top complaint for multiple products, directly impacting ratings. Products with reinforced, ergonomic handles maintain higher ratings (4.7 vs 3.67) and better long-term customer satisfaction.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B0F2H7LY3Z"
+            ],
+            "withoutFeature": [
+              "B07N7KFHVH",
+              "B00HHLNRVE"
+            ]
+          },
+          "recommendationPriority": "must-have"
+        },
+        {
+          "feature": "Large Chamber Capacity",
+          "salesCorrelation": 0.71,
+          "reviewCorrelation": 0.73,
+          "significance": "high",
+          "explanation": "Jumbo/large chambers enable processing multiple cloves simultaneously, a key efficiency driver. Products with larger capacity consistently rank higher in BSR and receive praise for time-saving benefits.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B0F2H7LY3Z",
+              "B08WHLDMNX"
+            ],
+            "withoutFeature": [
+              "B07N7KFHVH",
+              "B00HHLNRVE"
+            ]
+          },
+          "recommendationPriority": "nice-to-have"
+        },
+        {
+          "feature": "Complete Accessory Set",
+          "salesCorrelation": 0.69,
+          "reviewCorrelation": 0.68,
+          "significance": "medium",
+          "explanation": "5-in-1 sets with peelers, brushes, and tools create higher perceived value and justify premium pricing. Products with comprehensive accessories achieve 2-3x higher revenue despite similar BSR performance.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B0F2H7LY3Z"
+            ],
+            "withoutFeature": [
+              "B07N7KFHVH",
+              "B0B4NK47L4"
+            ]
+          },
+          "recommendationPriority": "differentiator"
+        },
+        {
+          "feature": "Premium Materials (304 Stainless Steel)",
+          "salesCorrelation": 0.66,
+          "reviewCorrelation": 0.79,
+          "significance": "medium",
+          "explanation": "Premium stainless steel construction correlates with higher ratings and reduced durability complaints. Products specifying 304-grade steel maintain 4.6+ ratings vs 4.19 for lower-grade materials.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B0F2H7LY3Z",
+              "B08WHLDMNX"
+            ],
+            "withoutFeature": [
+              "B0B4NK47L4",
+              "B00HHLNRVE"
+            ]
+          },
+          "recommendationPriority": "nice-to-have"
+        },
+        {
+          "feature": "No-Peel Operation",
+          "salesCorrelation": 0.58,
+          "reviewCorrelation": 0.65,
+          "significance": "medium",
+          "explanation": "Unpeeled garlic processing appeals to convenience-focused users but creates mixed results. While popular in marketing, execution challenges limit actual performance benefits compared to traditional designs.",
+          "evidenceProducts": {
+            "withFeature": [
+              "B0DG3SL8ZN",
+              "B08WHLDMNX"
+            ],
+            "withoutFeature": [
+              "B07N7KFHVH",
+              "B00HHLNRVE"
+            ]
+          },
+          "recommendationPriority": "differentiator"
+        }
+      ],
+      "keyInsights": {
+        "criticalSuccessFactors": [
+          "Durability preventing handle breakage - critical quality differentiator driving repeat purchases",
+          "Easy cleaning design - top purchase driver across all segments and price points",
+          "Large chamber capacity - efficiency feature valued by frequent garlic users"
+        ],
+        "competitiveAdvantages": [
+          "Removable basket design - unique cleaning advantage creating strong customer loyalty",
+          "No-peel functionality - time-saving feature that premium users pay extra for",
+          "Heavy-duty construction - durability moat preventing commodity price competition"
+        ],
+        "marketGaps": [
+          "Ergonomic grip improvement - consistent complaint across all price segments universally",
+          "Self-cleaning mechanism - manual cleaning remains major pain point for users",
+          "Variable force requirements - accessibility issue for users with limited strength"
+        ],
+        "pricingInsights": [
+          "Premium pricing justified by durability - customers pay 4x more for lasting quality",
+          "Mid-tier sweet spot at $8-13 - balance of features without premium complexity",
+          "Budget options fail on durability - handle breakage destroys value proposition completely"
+        ]
+      },
+      "recommendations": {
+        "featurePriorities": [
+          "Fix handle breaking issue - critical durability flaw vs competitors who emphasize longevity",
+          "Implement removable/detachable basket design for easy cleaning - key differentiator used by premium competitors",
+          "Increase chamber capacity to hold 3-5 cloves vs current limitations - matches market leader capability",
+          "Add comprehensive accessory kit (peeler, scraper, brush) - competitors winning with complete solutions"
+        ],
+        "competitiveStrategies": [
+          "Position as premium durability alternative to Zulay's breaking issues while matching their #1 BSR performance",
+          "Defend against cheaper alternatives by emphasizing professional-grade construction and lifetime value",
+          "Differentiate through superior ergonomics and grip strength accommodation vs high-force competitors"
+        ],
+        "marketingFocus": [
+          "Address handle durability concerns head-on - biggest competitive weakness vs market expectations",
+          "Emphasize easy cleaning through detachable design - consistently top desired feature across all competitors",
+          "Position as 'effortless pressing' solution for users with arthritis/weak grip strength - underserved segment"
+        ],
+        "productDevelopment": [
+          "Redesign handle attachment mechanism using reinforced joints or solid construction to eliminate breaking",
+          "Engineer removable basket system similar to premium competitors for thorough cleaning access",
+          "Optimize chamber geometry and leverage mechanics to reduce required pressing force by 40%"
+        ]
+      },
+      "marketIntelligence": {
+        "marketLeader": "B0F2H7LY3Z - highest satisfaction with removable basket and comprehensive accessory kit",
+        "topPerformer": "",
+        "disruptionOpportunity": "Self-cleaning garlic press with ergonomic grip requiring minimal hand strength",
+        "quickWins": [
+          "Add cleaning brush and garlic peeler accessories to match competitor offerings immediately",
+          "Update marketing copy to emphasize dishwasher safety and easy maintenance benefits"
+        ],
+        "longTermStrategy": "Establish as the premium durability leader in garlic presses by solving the industry's biggest pain point (handle breaking) while incorporating best practices from successful competitors (easy cleaning, large capacity, complete accessory kit) to justify premium positioning and capture market share from unreliable alternatives."
+      }
+    }
+  }
+]

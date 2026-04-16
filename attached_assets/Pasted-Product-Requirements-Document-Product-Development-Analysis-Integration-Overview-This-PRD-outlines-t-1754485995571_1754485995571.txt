@@ -1,0 +1,206 @@
+Product Requirements Document: Product Development Analysis Integration
+Overview
+This PRD outlines the requirements for integrating Product Development analysis data into the Individual Analysis section of the Replit application. The system will process and display detailed product review analytics focusing on development insights.
+Objective
+Transform raw product analysis data into actionable Product Development insights within the Individual Analysis framework, maintaining isolation from other analysis components.
+Scope
+
+In Scope: Product Development analysis transformation and display
+Out of Scope: Modifications to other analysis sections or existing functionality
+
+Data Structure
+Input Payload Structure
+javascript{
+  asin: string,
+  title: string,
+  mainImageUrl: string,
+  price: string,
+  rating: number,
+  description: string,
+  keyPoints: string[],
+  isOriginalProduct: boolean,
+  bsr: object[],
+  revenue: object,
+  reviewAnalysis: {
+    totalReviewsAnalyzed: number,
+    averageRating: string,
+    commonComplaints: object[],
+    usagePatterns: object[],
+    purchaseReasons: object[],
+    desiredFeatures: object[],
+    summary: object
+  },
+  referencedReviews: object,
+  metadata: object
+}
+Requirements
+1. Data Transformation
+1.1 Product Development Metrics
+Transform the following data points into development-focused insights:
+Complaints Analysis
+
+Group complaints by severity (Critical, Major, Minor)
+Calculate complaint frequency percentage
+Extract example quotes for each complaint category
+Map review IDs for drill-down capability
+
+Feature Gap Analysis
+
+Transform desiredFeatures into prioritized feature roadmap
+Categorize by priority (High, Medium, Low)
+Include benefit statements for each feature
+Calculate mention frequency
+
+Usage Pattern Insights
+
+Identify primary use cases from usagePatterns
+Segment users by usage type
+Extract usage frequency data
+Map to potential product variations
+
+Purchase Driver Analysis
+
+Categorize purchase reasons by customer type (new/returning)
+Identify top 3 purchase drivers
+Calculate conversion impact metrics
+
+2. Display Components
+2.1 Product Development Dashboard
+Create a dedicated section within Individual Analysis with:
+Product Development Analysis
+├── Executive Summary
+│   ├── Top Issues (Critical complaints)
+│   ├── Key Opportunities (High-priority features)
+│   └── Primary Use Case
+├── Issue Tracker
+│   ├── Critical Issues (with fix urgency)
+│   ├── Major Issues
+│   └── Minor Issues
+├── Feature Roadmap
+│   ├── Must-Have Features
+│   ├── Nice-to-Have Features
+│   └── Future Considerations
+├── User Insights
+│   ├── Usage Patterns
+│   ├── User Segments
+│   └── Purchase Motivations
+└── Competitive Positioning
+    ├── Strengths (from purchase reasons)
+    └── Weaknesses (from complaints)
+3. Implementation Guidelines
+3.1 Component Isolation
+
+Create a separate ProductDevelopmentAnalysis component
+Use dedicated state management for this analysis
+Implement error boundaries to prevent cascade failures
+DO NOT modify existing Individual Analysis components
+
+3.2 Data Processing
+javascript// Example transformation function
+function transformToProductDevelopment(rawData) {
+  return {
+    executiveSummary: {
+      criticalIssues: extractCriticalComplaints(rawData.reviewAnalysis.commonComplaints),
+      opportunities: prioritizeFeatures(rawData.reviewAnalysis.desiredFeatures),
+      primaryUseCase: getMostCommonUsage(rawData.reviewAnalysis.usagePatterns)
+    },
+    issueTracker: categorizeComplaintsBySeverity(rawData.reviewAnalysis.commonComplaints),
+    featureRoadmap: buildFeatureRoadmap(rawData.reviewAnalysis.desiredFeatures),
+    userInsights: processUserBehavior(rawData.reviewAnalysis),
+    competitivePosition: analyzeMarketPosition(rawData.reviewAnalysis)
+  };
+}
+3.3 Multiple Analysis Handling
+
+Support up to 6 concurrent Product Development analyses
+Implement pagination or tabbed interface for multiple products
+Maintain separate state for each analysis instance
+Use unique identifiers (ASIN) for data isolation
+
+4. UI/UX Requirements
+4.1 Visual Design
+
+Use severity-based color coding (Red: Critical, Orange: Major, Yellow: Minor)
+Implement collapsible sections for detailed views
+Include data visualization for:
+
+Complaint distribution pie chart
+Feature priority matrix
+Usage pattern breakdown
+
+
+
+4.2 Interactivity
+
+Click-through to specific reviews from complaint examples
+Sortable tables for issues and features
+Export functionality for development teams
+Filter by severity/priority level
+
+5. Technical Specifications
+5.1 State Management
+javascript// State structure for Product Development Analysis
+const productDevelopmentState = {
+  analyses: {
+    [asin]: {
+      data: transformedData,
+      loading: boolean,
+      error: null,
+      lastUpdated: timestamp
+    }
+  },
+  activeAnalysis: asin,
+  filters: {
+    severity: [],
+    priority: [],
+    category: []
+  }
+};
+5.2 Component Structure
+/components/IndividualAnalysis/
+  └── ProductDevelopment/
+      ├── index.js
+      ├── ProductDevelopmentAnalysis.js
+      ├── ExecutiveSummary.js
+      ├── IssueTracker.js
+      ├── FeatureRoadmap.js
+      ├── UserInsights.js
+      ├── CompetitivePosition.js
+      └── utils/
+          ├── dataTransformers.js
+          └── chartHelpers.js
+6. Performance Requirements
+
+Initial render < 2 seconds
+Support datasets up to 1000 reviews
+Lazy load detailed review information
+Implement virtual scrolling for large lists
+
+7. Error Handling
+
+Graceful degradation for missing data fields
+User-friendly error messages
+Fallback UI for failed data loads
+Logging for debugging purposes
+
+8. Testing Requirements
+
+Unit tests for all transformation functions
+Integration tests for component rendering
+Performance tests with maximum data loads
+E2E tests for user interactions
+
+Delivery Notes
+
+This is an additive feature - no existing functionality should be modified
+Maintain backward compatibility with current Individual Analysis structure
+All new code should be contained within the ProductDevelopment module
+Follow existing coding standards and patterns from the codebase
+
+Success Criteria
+
+Product Development analysis displays correctly within Individual Analysis
+Support for up to 6 concurrent analyses
+No impact on existing analysis functionality
+All data transformations preserve original data integrity
+Performance meets specified requirements

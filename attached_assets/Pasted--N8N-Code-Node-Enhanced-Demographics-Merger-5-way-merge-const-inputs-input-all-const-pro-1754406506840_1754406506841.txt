@@ -1,0 +1,96 @@
+// N8N Code Node - Enhanced Demographics Merger (5-way merge)
+const inputs = $input.all();
+const profileData = inputs[0]?.json; // Basic demographics
+const marketingData = inputs[1]?.json; // Marketing insights
+const behaviorData = inputs[2]?.json; // Behavioral patterns
+const competitiveData = inputs[3]?.json; // Competitive positioning
+const seasonalData = inputs[4]?.json; // Seasonal patterns
+
+const cleanJSON = (input) => {
+  if (!input) return {};
+  
+  let text = input.text || input.content || JSON.stringify(input);
+  text = text.replace(/```json\s*/g, '').replace(/```\s*/g, '').trim();
+  
+  const start = text.indexOf('{');
+  const end = text.lastIndexOf('}');
+  
+  if (start === -1 || end === -1) return {};
+  
+  let json = text.substring(start, end + 1);
+  json = json.replace(/,(\s*[}\]])/g, '$1');
+  
+  try {
+    return JSON.parse(json);
+  } catch (error) {
+    return {};
+  }
+};
+
+try {
+  const profile = cleanJSON(profileData);
+  const marketing = cleanJSON(marketingData);
+  const behavior = cleanJSON(behaviorData);
+  const competitive = cleanJSON(competitiveData);
+  const seasonal = cleanJSON(seasonalData);
+  
+  // Create comprehensive demographics dataset
+  const enhancedDemographics = {
+    // Core demographics (existing)
+    primary_customer: profile.primary_customer,
+    key_insights: marketing.key_insights,
+    marketing_focus: marketing.marketing_focus,
+    secondary_customers: marketing.secondary_customers,
+    
+    // Enhanced behavioral insights
+    usage_patterns: behavior.usage_patterns,
+    purchase_journey: behavior.purchase_journey,
+    satisfaction_drivers: behavior.satisfaction_drivers,
+    
+    // Competitive intelligence
+    brand_perception: competitive.brand_perception,
+    competitive_positioning: competitive.competitive_positioning,
+    price_perception: competitive.price_perception,
+    
+    // Seasonal and contextual
+    seasonal_patterns: seasonal.seasonal_patterns,
+    contextual_usage: seasonal.contextual_usage,
+    geographic_insights: seasonal.geographic_insights,
+    
+    // Enhanced metadata
+    meta: {
+      generated_at: new Date().toISOString(),
+      analysis_type: 'comprehensive_enhanced_demographics',
+      data_sources: 5,
+      completeness_score: calculateCompleteness({
+        profile, marketing, behavior, competitive, seasonal
+      }),
+      version: '2.0'
+    }
+  };
+  
+  return [{
+    json: {
+      ...enhancedDemographics,
+      success: true,
+      enhanced: true
+    }
+  }];
+  
+} catch (error) {
+  return [{
+    json: {
+      error: 'Enhanced demographics merge failed',
+      message: error.message,
+      success: false
+    }
+  }];
+}
+
+// Helper function to calculate data completeness
+function calculateCompleteness(sources) {
+  const nonEmptySources = Object.values(sources).filter(s => 
+    s && Object.keys(s).length > 0
+  ).length;
+  return Math.round((nonEmptySources / 5) * 100);
+}

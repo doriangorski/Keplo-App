@@ -1,0 +1,945 @@
+🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+4index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+4index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1000 Component unmount
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:766 📊 BRIEF DATA DEBUG: {briefId: 1027, analysisId: 2427, hasAnalysisId: true, elementsCount: 13, briefData: {…}, …}
+index-Pr4ZLDvC.js:766 🔍 ADMIN ACCESS DEBUG - Elements received: (13) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+index-Pr4ZLDvC.js:766 🔍 ADMIN ACCESS DEBUG - Brief received: {id: 1027, userId: 'zapier_support_keplo_com_1759575080784', analysisId: 2427, title: 'Sperry mens Avenue Duck Boot, Tan/Brown, 8.5 US - Design Brief', summary: 'Product Analysis & Content Strategy Summary for Sp…on story through structured content presentation.', …}
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:766 💾 Auto-saving revision data: {feedback: '', avoidElements: '', featuresBenefitsFocus: '', primaryColor: '', secondaryColor: '', …}
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:48 🔑 Adding auth token to request for Zapier user
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12828
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12828
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12821
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12821
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 Hero Generator: API returned 0 images for element 12822
+index-Pr4ZLDvC.js:761 📋 No persistent state found for hero 12822
+index-Pr4ZLDvC.js:766 📥 V5 Hero Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:677 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ index-Pr4ZLDvC.js:677
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+(anonymous) @ index-Pr4ZLDvC.js:40Understand this warning
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+7WebSocket connection to '<URL>' failed: WebSocket is closed before the connection is established.Understand this warning
+2index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ⏱️ WebSocket connection timeout
+(anonymous) @ index-Pr4ZLDvC.js:726
+f @ index-Pr4ZLDvC.js:1088
+setTimeout
+window.setTimeout @ index-Pr4ZLDvC.js:1088
+(anonymous) @ index-Pr4ZLDvC.js:726
+(anonymous) @ index-Pr4ZLDvC.js:726
+Wh @ index-Pr4ZLDvC.js:40
+Ao @ index-Pr4ZLDvC.js:40
+Kb @ index-Pr4ZLDvC.js:40
+Zi @ index-Pr4ZLDvC.js:38
+HP @ index-Pr4ZLDvC.js:40
+nl @ index-Pr4ZLDvC.js:40
+ok @ index-Pr4ZLDvC.js:40
+w @ index-Pr4ZLDvC.js:25
+M @ index-Pr4ZLDvC.js:25Understand this warning
+3index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12833
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12833
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12829
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12829
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12823
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12823
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12827
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12827
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12824
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12824
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12832
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12832
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12826
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12826
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12825
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12825
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12831
+index-Pr4ZLDvC.js:761 📋 No persistent state found for listing 12831
+index-Pr4ZLDvC.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12830
+index-Pr4ZLDvC.js:761 📋 No persistent state found for aplus 12830
+index-Pr4ZLDvC.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-Pr4ZLDvC.js:1088  POST https://keploscraper.com/api/briefs/1027/custom-images 403 (Forbidden)
+window.fetch @ index-Pr4ZLDvC.js:1088
+S @ index-Pr4ZLDvC.js:766
+R @ index-Pr4ZLDvC.js:766
+cE @ index-Pr4ZLDvC.js:37
+uE @ index-Pr4ZLDvC.js:37
+mE @ index-Pr4ZLDvC.js:37
+gb @ index-Pr4ZLDvC.js:37
+p2 @ index-Pr4ZLDvC.js:37
+(anonymous) @ index-Pr4ZLDvC.js:37
+q0 @ index-Pr4ZLDvC.js:40
+L1 @ index-Pr4ZLDvC.js:37
+dx @ index-Pr4ZLDvC.js:37
+w0 @ index-Pr4ZLDvC.js:37
+_E @ index-Pr4ZLDvC.js:37Understand this error
+index-Pr4ZLDvC.js:1088 Upload error: Error: Unauthorized
+    at S (index-Pr4ZLDvC.js:766:150086)
+    at async R (index-Pr4ZLDvC.js:766:150598)
+console.error @ index-Pr4ZLDvC.js:1088
+S @ index-Pr4ZLDvC.js:766
+await in S
+R @ index-Pr4ZLDvC.js:766
+cE @ index-Pr4ZLDvC.js:37
+uE @ index-Pr4ZLDvC.js:37
+mE @ index-Pr4ZLDvC.js:37
+gb @ index-Pr4ZLDvC.js:37
+p2 @ index-Pr4ZLDvC.js:37
+(anonymous) @ index-Pr4ZLDvC.js:37
+q0 @ index-Pr4ZLDvC.js:40
+L1 @ index-Pr4ZLDvC.js:37
+dx @ index-Pr4ZLDvC.js:37
+w0 @ index-Pr4ZLDvC.js:37
+_E @ index-Pr4ZLDvC.js:37Understand this error
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+9index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+8index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+7index-Pr4ZLDvC.js:726 🔌 WebSocket disconnected 1006 
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:726 🔄 Attempting to reconnect WebSocket...
+index-Pr4ZLDvC.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-Pr4ZLDvC.js:726 ✅ WebSocket connected
+index-Pr4ZLDvC.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-Pr4ZLDvC.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}

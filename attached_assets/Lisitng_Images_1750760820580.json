@@ -1,0 +1,245 @@
+{
+  "name": "Lisitng Images",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1600,
+        1020
+      ],
+      "id": "8413c12e-b34b-4380-8975-5bd5ffd4b965",
+      "name": "Webhook",
+      "webhookId": "323ae4c8-492c-40ba-b7f5-392cf4817322"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -500,
+        1000
+      ],
+      "id": "8698f728-ac1a-485d-8001-76e0692c25d7",
+      "name": "Download Image"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        -20,
+        1000
+      ],
+      "id": "789ca8b1-11e5-43e8-adda-5d9d07191574",
+      "name": "Convert Base64 to File"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -1120,
+        840
+      ],
+      "id": "6d11ce20-a96b-454f-b9a5-07fa906adea8",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -740,
+        1000
+      ],
+      "id": "6dab0b8a-51c3-49a6-9644-ce19f5abda96",
+      "name": "Merge1"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -260,
+        1000
+      ],
+      "id": "cbebd739-3505-42ab-b6c6-0dc6b3e1c65e",
+      "name": "Edit Image1"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        200,
+        1000
+      ],
+      "id": "f3d0941b-0ca7-4b9f-94dc-18d3628b942e",
+      "name": "HTTP Request",
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -1140,
+        660
+      ],
+      "id": "b4ebb551-0440-4b60-8118-fdc1e6668709",
+      "name": "Prompt"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+            "content-length": "810",
+            "accept": "application/json",
+            "accept-encoding": "gzip, br",
+            "accept-language": "en-GB,en;q=0.9",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "31.61.251.133",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "PL",
+            "cf-ray": "954b2624f22f5a7e-VIE",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "origin": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev",
+            "referer": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site",
+            "x-forwarded-for": "31.61.251.133, 108.162.220.81",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-s7rlk",
+            "x-is-trusted": "yes",
+            "x-real-ip": "31.61.251.133"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "elementId": 1068,
+            "elementType": "listing_image",
+            "aiImageDirection": "LISTING IMAGE 1: Primary Benefits - ANALYSIS SYNC\n\nSTRATEGY FROM ANALYSIS: Kids love the taste\n\nVISUAL DIRECTION:\nShowcase main value: Kids love the taste. Professional highlighting with benefit callouts.\n\nMESSAGING FOCUS:\n• Primary message: Kids love the taste\n• Target insight: primary customer segment\n• Address concern: customer satisfaction\n\nCOMPOSITION: Professional product photography with clear benefit communication and trust-building elements.",
+            "productTitle": "DR. MORITZ Vitamin D Gummies for Kids and Adults (2000 IU) - Chewable Kids Vitamin D Supplement for Immune Support - Vegetarian and Gelatin-Free, 2 Pack (120 Count)",
+            "productImageUrl": "https://m.media-amazon.com/images/I/81thZO6fYSL.jpg",
+            "briefId": 101
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/323ae4c8-492c-40ba-b7f5-392cf4817322",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Prompt",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Download Image": {
+      "main": [
+        [
+          {
+            "node": "Edit Image1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Prompt",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge1": {
+      "main": [
+        [
+          {
+            "node": "Download Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image1": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prompt": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "b4aba388-0d19-4e02-a8e0-f9a68b1279a0",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "9d3NXjYkE8CiPH4f",
+  "tags": []
+}

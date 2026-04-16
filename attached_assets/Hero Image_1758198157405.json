@@ -1,0 +1,2241 @@
+{
+  "name": "Hero Image",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "39018867-94f1-499c-a8b7-8dfdcbc9ffad",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1904,
+        1216
+      ],
+      "id": "28fce96f-bec4-4b32-85dc-0add3ec71186",
+      "name": "Webhook",
+      "webhookId": "39018867-94f1-499c-a8b7-8dfdcbc9ffad"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {}
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -304,
+        512
+      ],
+      "id": "68e280d9-5472-4107-bed6-305577a25b36",
+      "name": "Download Image"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-sonnet-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Sonnet 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -1168,
+        784
+      ],
+      "id": "bb8888ee-7061-4e94-914f-07677e3f031e",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -528,
+        512
+      ],
+      "id": "4f20679a-cdbb-408f-8cf0-1922b76db94b",
+      "name": "Merge1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/image-completed",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "N8N-Hero-Image-Workflow"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "elementId",
+              "value": "={{ $('Webhook').item.json.body.elementId }}"
+            },
+            {
+              "name": "elementType",
+              "value": "={{ $('Webhook').item.json.body.elementType }}"
+            },
+            {
+              "name": "productTitle",
+              "value": "={{ $('Webhook').item.json.body.productTitle }}"
+            },
+            {
+              "name": "status",
+              "value": "completed"
+            },
+            {
+              "name": "timestamp",
+              "value": "={{ new Date().toISOString() }}"
+            },
+            {
+              "name": "briefID",
+              "value": "={{ $('Webhook').item.json.body.briefID }}"
+            },
+            {
+              "name": "batchIndex",
+              "value": "={{ $('Webhook').item.json.body.batchIndex }}"
+            },
+            {
+              "name": "batchSize",
+              "value": "={{ $('Webhook').item.json.body.batchSize }}"
+            },
+            {
+              "name": "expectedImageId",
+              "value": "={{ $('Webhook').item.json.body.expectedImageId }}"
+            },
+            {
+              "name": "executionMode",
+              "value": "={{ $('Webhook').item.json.executionMode }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3008,
+        928
+      ],
+      "id": "d1043429-f8bb-4481-956e-944c8c8c4c1b",
+      "name": "HTTP Request",
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Please review this image direction and create a comprehensive image generation quote. \n\nProduct Data\nImage: {{ $json.body.productImageUrl }}\nTitle: {{ $json.body.productTitle }}\nCRITICAL DIRECTIONS: {{ $json.body.aiImageDirection }}\n\nHere are directions for the image prompt:\n\nOBJECTIVE: Create eye-catching Amazon main images by ADDING professional effects to the existing product while maintaining its exact appearance and pure white background #FFFFFF.\n\nCORRECT OPENING FOR EVERY PROMPT:\n\"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it\"\nKEY PRINCIPLES:\n\nPRESERVE product's exact color, material, and design\nADD effects AROUND and ON product without changing it\nPURE WHITE BACKGROUND #FFFFFF - no colored backgrounds\nProfessional e-commerce aesthetic - not fantasy art\nShow complete product with all accessories\n\nCREATIVE EFFECT EXAMPLES (For Inspiration Only):\nBENEFIT VISUALIZATION IDEAS:\n\nNote: These are EXAMPLES to inspire your creativity. Analyze the specific product and create custom effects that best showcase its unique benefits and features.\n\nEXAMPLE IDEAS BY BENEFIT TYPE:\n\nStorage/Organization: Consider showing capacity through ghost outlines, compartment highlighting, or space optimization visualizations\nProtection/Security: Think about shield effects, lock symbols, or protective auras that communicate safety\nComfort/Ergonomics: Explore soft glows on padded areas, airflow lines, or comfort zone highlighting\nDurability/Quality: Consider material texture emphasis, reinforcement highlighting, or strength visualization\nWater Resistance: Think about droplet effects, waterproof seal glows, or moisture protection indicators\nEco-Friendly: Explore natural elements in glows, leaf patterns, or sustainable material emphasis\n\nLIGHTING EFFECT EXAMPLES:\nUse these as starting points - adapt based on what enhances your specific product:**\n\nRim lighting to define product shape\nStrategic spotlights to highlight key features\nMaterial-appropriate shine (matte vs glossy)\nFeature-specific accent lighting\nProfessional studio lighting setups\n\nRemember: Select and adapt effects that make strategic sense for the specific product you're enhancing. Don't force effects that don't align with the product's actual benefits.\n\nENHANCED EXAMPLES WITH MORE CREATIVE BENEFIT VISUALIZATION:\n\nExample 1 - \n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Add visual effects to this crossbody bag while keeping appearance unchanged. You can turn it, change angle or move if necessary. Display complete product with all accessories. ANALYZE this bag's key selling points (storage capacity, organization, style) and CREATE BOLD VISUALIZATIONS - show ghost smartphone, wallet, keys, and lipstick floating into compartments with motion trails, add organization grid overlay on pockets with subtle glow, create capacity meter effect showing '3X more storage'. Attach premium swing tag to zipper with embossed benefit text. Include dynamic rim lighting that pulses from compartment areas. Background must be 100% pure white #FFFFFF.\"\n\nExample 2 \n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this cleaning product maintaining exact appearance.You can turn it, change angle or move if necessary Display complete product with all accessories. ANALYZE cleaning power and CREATE DRAMATIC DEMONSTRATION - place on split circular pedestal with grimy surface transforming to sparkling clean with particle effects at the transition line, add cleaning bubble visualization emanating from nozzle, show dirt particles being lifted and dissolved. Apply holographic 'Professional Grade' sticker on product body. Add electric blue accent lighting on active areas. Background must be 100% pure white #FFFFFF.\"\n\nEXPLICIT BACKGROUND INSTRUCTIONS (MUST INCLUDE):\n\n\"REMOVE the existing background completely\"\n\"REPLACE with pure white #FFFFFF\"\n\"Background must be 100% pure white\"\n\"No gradients, no shadows outside product\"\n\"No beige, cream, or off-white - PURE WHITE\"\n\"Clinical white like a hospital room\"\n\"RGB 255,255,255 white only\"\n\nSPECIFIC EFFECT PLACEMENT (BE EXACT):\n\n\"Rim lighting around product edges only\"\n\"Shadow directly beneath product only\"\n\"Glow on metal parts specifically\"\n\"Badge floating 3 inches from product top-right\"\n\"Sparkles within 2 inches of product surface\"\n\"Light rays starting from zipper pulls\"\n\"Reflection extending maximum 1 inch below product\"\n\nBALANCE GUIDE:\n\nProduct Accuracy: 70% (maintain exact appearance)\nVisual Enhancement: 30% (professional effects only)\nBackground: 100% pure white #FFFFFF\nStyle: Professional e-commerce, not artistic transformation\n\nGenerate VISUALLY EXPLOSIVE concepts using DIFFERENT EFFECT COMBINATIONS:\nSPECIAL EFFECTS ARSENAL (layer multiple per concept - ALL EFFECTS MUST NOT AFFECT WHITE BACKGROUND):\nWARNING: All effects must be applied to product only, NOT background\nPHOTOSHOP EFFECTS:\n\nLens flares & light bursts\nParticle systems (dust, sparkles, energy)\nMotion blur & speed lines\nGlow effects & neon edges\nAtmospheric fog & haze\nReflection & refraction\nDouble exposure blending\nChromatic aberration\nLight rays & god rays\nEnergy fields & auras\nSubtle interactions with the product - hands\nShowing main benefits in use \nHighlighting main features or benefits in a creative way \n\n\nInstructions for Each Concept:\n\nStart with: \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF\"\n\nANALYZE the specific product's features and benefits - then BE CREATIVE AND BOLD with visualizations\nCREATE DRAMATIC EFFECTS that make benefits impossible to ignore:\n\nFOR ANY TEXT/GRAPHICS: Attach them properly:\n\nSwing tags with material matching product category (maximum one)\nStickers applied directly on product (maximum one)\nBranded packaging partially visible\nNO floating elements\n\nEnsure 100% pure white background #FFFFFF\nKeep the product appearance the same, don't change it, you can move it, angle it if necessary\n\nBE BOLD: Don't just add subtle effects - create visualizations that SELL the product's benefits. If it organizes, show it! If it transforms, dramatize it! If it protects, visualize it! Make shoppers stop scrolling and say \"I need that!\"\nGenerate concepts that push visual boundaries while maintaining product recognition and Amazon compliance!\n\nReturn only prompt: nothing else\n\nINCLUDE CRITICAL DIRECTIONS IN THE PROMPT: {{ $json.body.aiImageDirection }}\n\n"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -1232,
+        560
+      ],
+      "id": "80bfc5fe-afe7-4b98-b131-4e0595f6872b",
+      "name": "Prompt"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-sonnet-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Sonnet 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -816,
+        784
+      ],
+      "id": "eb1ab1a0-722d-4eea-955d-664a58a939a1",
+      "name": "Anthropic Chat Model1",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Your job is to review the main image prompt to check if it's clear enough for the AI to create a good main image for Amazon. \n\nPlease revise my prompt:\n\n1. Is the prompt starting with \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \" - if it does, don't change it. \n2. Make sure that we do not add too much text on the main image - it's against TOS for images to look like an infographic. If we are using text, it can be displayed as a swing tag attached to the product or on a branded box positioned behind the product with the main keywords in a nice font on the box, the box can also show visually the main benefit, branded stickers attached to the product showcasing main keywords and benefits, or for some products, you can use a circular platform on which the product sits and the platform enhances its benefits visually - show the benefit. If we are using text in the main image, it needs to be clearly stated how to use it, so there is no floating text around the product. Do not add packaging all the time. \n3. Additionally, please make sure that we display all items included with the product in a visually clear manner, with a clean and professional layout. \n4. Are the instructions for AI clear and detailed enough in terms of layout? \n\nUse one of these: \n\n1. Product with a branded box behind it - main benefits on the box \nor\n2. Branded swing tags attached to the product with the main benefits \nor\n3. Circular platform below the product that highlights the main benefit \n\nBe bold with ideas; this product needs to stand out on the Amazon Search Page. \n\n\nPROMPT: {{ $json.text }}\nImage we are trying to improve: {{ $('Webhook').item.json.body.productImageUrl }}\n\nCRITICAL DIRECTIONS FOR EVERY PROMPT:\n\nCORRECT OPENING FOR EVERY PROMPT (must always include at the beginning of each prompt - do not edit this):\n\"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it\"\n\n\nReturn revised prompt only - no additional text or explanations. Start the prompt with this exact sentence:\n\n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \"\"\n\nDo not change or add anything to this sentence. \n\nStart with: \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \"\"\n\nCRITICAL - Add information to ensure the main image fills the entire space. We do not want small-looking images on a white background. It needs to pop! "
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -880,
+        560
+      ],
+      "id": "cff668ea-185f-448d-a397-9f2475f5e3bd",
+      "name": "Checker"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-sonnet-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Sonnet 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -1168,
+        1280
+      ],
+      "id": "36d5656d-bf33-4b75-b22a-d45e9341d76c",
+      "name": "Anthropic Chat Model2",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -528,
+        1456
+      ],
+      "id": "b97c839d-5ff9-4ddd-ba42-952ac3d0f2a0",
+      "name": "Merge2"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Please review this image direction and create a comprehensive image generation quote. \n\nProduct Data\nImage: {{ $json.body.productImageUrl }}\nTitle: {{ $json.body.productTitle }}\nCRITICAL DIRECTIONS: {{ $json.body.aiImageDirection }}\n\nHere are directions for the image prompt:\n\nOBJECTIVE: Create eye-catching Amazon main images by ADDING professional effects to the existing product while maintaining its exact appearance and pure white background #FFFFFF.\n\nCORRECT OPENING FOR EVERY PROMPT:\n\"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it\"\nKEY PRINCIPLES:\n\nPRESERVE product's exact color, material, and design\nADD effects AROUND and ON product without changing it\nPURE WHITE BACKGROUND #FFFFFF - no colored backgrounds\nProfessional e-commerce aesthetic - not fantasy art\nShow complete product with all accessories\n\nCREATIVE EFFECT EXAMPLES (For Inspiration Only):\nBENEFIT VISUALIZATION IDEAS:\n\nNote: These are EXAMPLES to inspire your creativity. Analyze the specific product and create custom effects that best showcase its unique benefits and features.\n\nEXAMPLE IDEAS BY BENEFIT TYPE:\n\nStorage/Organization: Consider showing capacity through ghost outlines, compartment highlighting, or space optimization visualizations\nProtection/Security: Think about shield effects, lock symbols, or protective auras that communicate safety\nComfort/Ergonomics: Explore soft glows on padded areas, airflow lines, or comfort zone highlighting\nDurability/Quality: Consider material texture emphasis, reinforcement highlighting, or strength visualization\nWater Resistance: Think about droplet effects, waterproof seal glows, or moisture protection indicators\nEco-Friendly: Explore natural elements in glows, leaf patterns, or sustainable material emphasis\n\nLIGHTING EFFECT EXAMPLES:\nUse these as starting points - adapt based on what enhances your specific product:**\n\nRim lighting to define product shape\nStrategic spotlights to highlight key features\nMaterial-appropriate shine (matte vs glossy)\nFeature-specific accent lighting\nProfessional studio lighting setups\n\nRemember: Select and adapt effects that make strategic sense for the specific product you're enhancing. Don't force effects that don't align with the product's actual benefits.\n\nENHANCED EXAMPLES WITH MORE CREATIVE BENEFIT VISUALIZATION:\n\nExample 1 - \n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Add visual effects to this crossbody bag while keeping appearance unchanged. You can turn it, change angle or move if necessary. Display complete product with all accessories. ANALYZE this bag's key selling points (storage capacity, organization, style) and CREATE BOLD VISUALIZATIONS - show ghost smartphone, wallet, keys, and lipstick floating into compartments with motion trails, add organization grid overlay on pockets with subtle glow, create capacity meter effect showing '3X more storage'. Attach premium swing tag to zipper with embossed benefit text. Include dynamic rim lighting that pulses from compartment areas. Background must be 100% pure white #FFFFFF.\"\n\nExample 2 \n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this cleaning product maintaining exact appearance.You can turn it, change angle or move if necessary Display complete product with all accessories. ANALYZE cleaning power and CREATE DRAMATIC DEMONSTRATION - place on split circular pedestal with grimy surface transforming to sparkling clean with particle effects at the transition line, add cleaning bubble visualization emanating from nozzle, show dirt particles being lifted and dissolved. Apply holographic 'Professional Grade' sticker on product body. Add electric blue accent lighting on active areas. Background must be 100% pure white #FFFFFF.\"\n\nEXPLICIT BACKGROUND INSTRUCTIONS (MUST INCLUDE):\n\n\"REMOVE the existing background completely\"\n\"REPLACE with pure white #FFFFFF\"\n\"Background must be 100% pure white\"\n\"No gradients, no shadows outside product\"\n\"No beige, cream, or off-white - PURE WHITE\"\n\"Clinical white like a hospital room\"\n\"RGB 255,255,255 white only\"\n\nSPECIFIC EFFECT PLACEMENT (BE EXACT):\n\n\"Rim lighting around product edges only\"\n\"Shadow directly beneath product only\"\n\"Glow on metal parts specifically\"\n\"Badge floating 3 inches from product top-right\"\n\"Sparkles within 2 inches of product surface\"\n\"Light rays starting from zipper pulls\"\n\"Reflection extending maximum 1 inch below product\"\n\nBALANCE GUIDE:\n\nProduct Accuracy: 70% (maintain exact appearance)\nVisual Enhancement: 30% (professional effects only)\nBackground: 100% pure white #FFFFFF\nStyle: Professional e-commerce, not artistic transformation\n\nGenerate VISUALLY EXPLOSIVE concepts using DIFFERENT EFFECT COMBINATIONS:\nSPECIAL EFFECTS ARSENAL (layer multiple per concept - ALL EFFECTS MUST NOT AFFECT WHITE BACKGROUND):\nWARNING: All effects must be applied to product only, NOT background\nPHOTOSHOP EFFECTS:\n\nLens flares & light bursts\nParticle systems (dust, sparkles, energy)\nMotion blur & speed lines\nGlow effects & neon edges\nAtmospheric fog & haze\nReflection & refraction\nDouble exposure blending\nChromatic aberration\nLight rays & god rays\nEnergy fields & auras\nSubtle interactions with the product - hands\nShowing main benefits in use \nHighlighting main features or benefits in a creative way \n\n\nInstructions for Each Concept:\n\nStart with: \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF\"\n\nANALYZE the specific product's features and benefits - then BE CREATIVE AND BOLD with visualizations\nCREATE DRAMATIC EFFECTS that make benefits impossible to ignore:\n\nFOR ANY TEXT/GRAPHICS: Attach them properly:\n\nSwing tags with material matching product category (maximum one)\nStickers applied directly on product (maximum one)\nBranded packaging partially visible\nNO floating elements\n\nEnsure 100% pure white background #FFFFFF\nKeep the product appearance the same, don't change it, you can move it, angle it if necessary\n\nBE BOLD: Don't just add subtle effects - create visualizations that SELL the product's benefits. If it organizes, show it! If it transforms, dramatize it! If it protects, visualize it! Make shoppers stop scrolling and say \"I need that!\"\nGenerate concepts that push visual boundaries while maintaining product recognition and Amazon compliance!\n\nReturn only prompt: nothing else\n\nINCLUDE CRITICAL DIRECTIONS IN THE PROMPT: {{ $json.body.aiImageDirection }}\n\n"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -1232,
+        1056
+      ],
+      "id": "0f3bef1d-0422-4bfe-a805-8a143c0164d9",
+      "name": "Prompt1"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-sonnet-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Sonnet 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -816,
+        1280
+      ],
+      "id": "7f4d7f4a-198d-43a3-afb8-d3a51ea38cf8",
+      "name": "Anthropic Chat Model3",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Your job is to review the main image prompt to check if it's clear enough for the AI to create a good main image for Amazon. \n\nPlease revise my prompt:\n\n1. Is the prompt starting with \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \" - if it does, don't change it. \n2. Make sure that we do not add too much text on the main image - it's against TOS for images to look like an infographic. If we are using text, it can be displayed as a swing tag attached to the product or on a branded box positioned behind the product with the main keywords in a nice font on the box, the box can also show visually the main benefit, branded stickers attached to the product showcasing main keywords and benefits, or for some products, you can use a circular platform on which the product sits and the platform enhances its benefits visually - show the benefit. If we are using text in the main image, it needs to be clearly stated how to use it, so there is no floating text around the product. Do not add packaging all the time. \n3. Additionally, please make sure that we display all items included with the product in a visually clear manner, with a clean and professional layout. \n4. Are the instructions for AI clear and detailed enough in terms of layout? \n\nUse one of these: \n\n1. Product with a branded box behind it - main benefits on the box \nor\n2. Branded swing tags attached to the product with the main benefits \nor\n3. Circular platform below the product that highlights the main benefit \n\nBe bold with ideas; this product needs to stand out on the Amazon Search Page. \n\n\nPROMPT: {{ $json.text }}\nImage we are trying to improve: {{ $('Webhook').item.json.body.productImageUrl }}\n\nCRITICAL DIRECTIONS FOR EVERY PROMPT:\n\nCORRECT OPENING FOR EVERY PROMPT (must always include at the beginning of each prompt - do not edit this):\n\"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it\"\n\n\nReturn revised prompt only - no additional text or explanations. Start the prompt with this exact sentence:\n\n\"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \"\"\n\nDo not change or add anything to this sentence. \n\nStart with: \"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. \"\"\n\n"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -880,
+        1056
+      ],
+      "id": "caba8f7f-e479-421f-b8c6-b8e9adf9945e",
+      "name": "Checker1"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "712b4c05-af68-4b7b-bc43-24e3c4b63dbf",
+              "leftValue": "={{ $json.body.model }}",
+              "rightValue": "nano-banana",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -1456,
+        1024
+      ],
+      "id": "18da207b-6e5a-46d1-b767-fd3295ba3f88",
+      "name": "If2"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "Image1"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image2"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image3"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image4"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image5"
+            },
+            {
+              "name": "size",
+              "value": "1024x1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2176,
+        2352
+      ],
+      "id": "62c3abce-4e4d-4375-be6c-1c66421132b8",
+      "name": "Edit Image",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "file",
+              "outputPropertyName": "Image1"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        384,
+        1664
+      ],
+      "id": "a6a8e863-3258-442e-8984-e830362c0cdc",
+      "name": "Download Image6"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.referenceImageOne }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "file",
+              "outputPropertyName": "image2"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        384,
+        1952
+      ],
+      "id": "e36a5e57-e0d3-45da-a1ee-9b14ae4315af",
+      "name": "Download Image7"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.referenceImageTwo }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "file",
+              "outputPropertyName": "image3"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        384,
+        2240
+      ],
+      "id": "25c89cef-5081-40ff-8165-09afe16f94df",
+      "name": "Download Image8"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.referenceImageThree }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "file",
+              "outputPropertyName": "image4"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        384,
+        2528
+      ],
+      "id": "e2d1926b-2798-41d7-b14d-d2c97e865e8e",
+      "name": "Download Image9"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.referenceImageFour }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "responseFormat": "file",
+              "outputPropertyName": "image5"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        576,
+        2928
+      ],
+      "id": "36b57d88-e3ca-454e-972f-2ba766b5fc9c",
+      "name": "Download Image10"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e6f31a71-0523-4a2c-b700-3bfc1469d966",
+              "leftValue": "={{ $json.body.productImageUrl }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        1664
+      ],
+      "id": "51214e7b-1ccb-45e7-a70c-5b2fe5a814a7",
+      "name": "If8"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e6f31a71-0523-4a2c-b700-3bfc1469d966",
+              "leftValue": "={{ $json.body.referenceImageOne }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        1952
+      ],
+      "id": "f5d1d07e-7a24-41e0-8768-a94fa946a7e4",
+      "name": "If9"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e6f31a71-0523-4a2c-b700-3bfc1469d966",
+              "leftValue": "={{ $json.body.referenceImageTwo }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        2240
+      ],
+      "id": "544eff34-ccd7-43c4-b723-683634e88fdb",
+      "name": "If10"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e6f31a71-0523-4a2c-b700-3bfc1469d966",
+              "leftValue": "={{ $json.body.referenceImageThree }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        2528
+      ],
+      "id": "328c7e5b-7b1e-4e18-873e-9750d0967349",
+      "name": "If11"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "e6f31a71-0523-4a2c-b700-3bfc1469d966",
+              "leftValue": "={{ $json.body.referenceImageFour }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        160,
+        2816
+      ],
+      "id": "65d62a3e-cda2-47ac-9ca0-ea7806f765d8",
+      "name": "If12"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 5,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1088,
+        2240
+      ],
+      "id": "78167733-6594-436e-9b57-5d03a12f67bb",
+      "name": "Merge",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "=data"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}{{ $json.content }}"
+            },
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "size",
+              "value": "1024x1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -640,
+        3104
+      ],
+      "id": "e86a62d2-df16-428b-b7a8-f16c9cacc9a9",
+      "name": "Edit Image1",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      },
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "analyze",
+        "modelId": {
+          "__rl": true,
+          "value": "chatgpt-4o-latest",
+          "mode": "list",
+          "cachedResultName": "CHATGPT-4O-LATEST"
+        },
+        "text": "Desicribe product in details. Shape and color\n\n",
+        "inputType": "base64",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.openAi",
+      "typeVersion": 1.8,
+      "position": [
+        -1088,
+        3168
+      ],
+      "id": "bb9a4641-be14-479c-9db1-8bb1d54635c9",
+      "name": "OpenAI",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      },
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {}
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1312,
+        3104
+      ],
+      "id": "31b930d8-0829-4bc9-98b3-88022be5f4bc",
+      "name": "Download Image1",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        -416,
+        3104
+      ],
+      "id": "c3faabd8-3c51-4ef1-9360-2cfa4f176db3",
+      "name": "Convert Base64 to File1",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -864,
+        3104
+      ],
+      "id": "d93a312e-13b4-4f98-83f2-65185226686f",
+      "name": "Merge3",
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Collect all valid images\nconst validImages = {};\n\n// Check main image\nif ($json.statusCode === 200 && $binary.Image1) {\n  validImages.Image1 = $binary.Image1;\n}\n\n// Check other images from merge inputs\nconst allInputs = $input.all();\n\nallInputs.forEach((input) => {\n  if (input.json.statusCode === 200) {\n    Object.keys(input.binary || {}).forEach(key => {\n      validImages[key] = input.binary[key];\n    });\n  }\n});\n\n// Count how many images we have\nconst imageCount = Object.keys(validImages).length;\n\nconsole.log(`Found ${imageCount} valid images`);\n\n// Pass along only valid images\nreturn {\n  json: {\n    imageCount: imageCount,\n    status: imageCount > 0 ? 'ready' : 'no_images'\n  },\n  binary: validImages\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1296,
+        2240
+      ],
+      "id": "b6fc8d14-dc9a-4f9d-9507-baeccd4673d1",
+      "name": "Code"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.imageCount }}",
+                    "rightValue": 1,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "id": "56a7b97e-03ae-4551-a6f9-10f1a86a7121"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "2e3ff9a9-9fd8-4db9-b8f4-e47c91dc2728",
+                    "leftValue": "={{ $json.imageCount }}",
+                    "rightValue": 2,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "488fb751-31da-4ac3-92f5-8559de97672e",
+                    "leftValue": "={{ $json.imageCount }}",
+                    "rightValue": 3,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "b3583a8b-3f9e-4601-b330-16f42285b51e",
+                    "leftValue": "={{ $json.imageCount }}",
+                    "rightValue": 4,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c3f10541-ce34-407a-b447-4f4b30fdd1fa",
+                    "leftValue": "={{ $json.imageCount }}",
+                    "rightValue": 5,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        1488,
+        2192
+      ],
+      "id": "f05e85b9-e162-43d0-b6e2-20ad8fb7caef",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "Image1"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image2"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image3"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image4"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2032,
+        2176
+      ],
+      "id": "1259a7f6-1e3c-4c58-960c-78a69d2e5d7f",
+      "name": "Edit Image2",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "Image1"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image2"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image3"
+            },
+            {
+              "name": "size",
+              "value": "1024x1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        2000
+      ],
+      "id": "0f163624-4ab2-475b-a055-ba5c191c369d",
+      "name": "Edit Image3",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "Image1"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "image2"
+            },
+            {
+              "name": "size",
+              "value": "1024x1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1968,
+        1856
+      ],
+      "id": "a417632e-201a-462d-91e1-abd9a5830e32",
+      "name": "Edit Image4",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.openai.com/v1/images/edits",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "openAiApi",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "model",
+              "value": "gpt-image-1"
+            },
+            {
+              "name": "prompt",
+              "value": "={{ $('Checker1').item.json.text }}"
+            },
+            {
+              "parameterType": "formBinaryData",
+              "name": "image[]",
+              "inputDataFieldName": "Image1"
+            },
+            {
+              "name": "size",
+              "value": "1024x1024"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1776,
+        1600
+      ],
+      "id": "93967b27-2504-4b62-868c-34c7301a2d2b",
+      "name": "Edit Image5",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2096,
+        1232
+      ],
+      "id": "e1f42343-84a9-4e3a-8def-a83fe5020b1b",
+      "name": "Convert Base64 to File"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2128,
+        1440
+      ],
+      "id": "61199e98-7aa6-4b78-9ec2-c13793ec6a41",
+      "name": "Convert Base64 to File2"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2208,
+        1664
+      ],
+      "id": "cea3790c-1c2f-4082-b212-514d87209752",
+      "name": "Convert Base64 to File3"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2304,
+        1840
+      ],
+      "id": "535083ee-9893-433d-838d-32e0dadf5f64",
+      "name": "Convert Base64 to File4"
+    },
+    {
+      "parameters": {
+        "operation": "toBinary",
+        "sourceProperty": "=data[0].b64_json",
+        "options": {
+          "fileName": "hero_image.png",
+          "mimeType": "image/png"
+        }
+      },
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        2480,
+        1952
+      ],
+      "id": "63dcfcca-374c-4c38-a5d8-c9cff36a5b79",
+      "name": "Convert Base64 to File5"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.kie.ai/api/v1/playground/createTask",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        752,
+        608
+      ],
+      "id": "6a44aaaf-d876-4134-821c-9bfb99fb69da",
+      "name": "Nano Banana",
+      "credentials": {
+        "openRouterApi": {
+          "id": "XcXXiEOzgRiwOHgQ",
+          "name": "OpenRouter account"
+        },
+        "httpBearerAuth": {
+          "id": "IkX5R8jHN24A7vkc",
+          "name": "Kie.ai"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "=https://api.kie.ai/api/v1/playground/recordInfo?taskId={{ $json.data.taskId }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpBearerAuth",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1424,
+        496
+      ],
+      "id": "4c31f694-59bd-442b-887f-f940257274ef",
+      "name": "Nano Banana Get",
+      "credentials": {
+        "openRouterApi": {
+          "id": "XcXXiEOzgRiwOHgQ",
+          "name": "OpenRouter account"
+        },
+        "httpBearerAuth": {
+          "id": "IkX5R8jHN24A7vkc",
+          "name": "Kie.ai"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = $json;\n\n// Add validation and error handling\nif (!response || !response.data) {\n  throw new Error(\"Invalid response structure - missing data\");\n}\n\nif (!response.data.resultJson) {\n  throw new Error(\"No resultJson field in response\");\n}\n\nlet results;\ntry {\n  results = JSON.parse(response.data.resultJson);\n} catch (error) {\n  throw new Error(`Failed to parse resultJson: ${error.message}`);\n}\n\nif (!results || !results.resultUrls || !Array.isArray(results.resultUrls)) {\n  throw new Error(\"No resultUrls array in parsed results\");\n}\n\nif (results.resultUrls.length === 0) {\n  throw new Error(\"resultUrls array is empty\");\n}\n\nreturn {\n  json: {\n    imageUrl: results.resultUrls[0]\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1872,
+        368
+      ],
+      "id": "13b2df1e-86bb-4403-8d95-0ebc32d61179",
+      "name": "Extract URL"
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.imageUrl }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2096,
+        368
+      ],
+      "id": "10d578fc-c8c4-41c5-a0e4-3fa95e4df7b2",
+      "name": "Download Generated Image"
+    },
+    {
+      "parameters": {
+        "amount": 25
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        496
+      ],
+      "id": "6e391ba7-2791-47e4-85d1-4ccda7024741",
+      "name": "Wait",
+      "webhookId": "433bf5a1-79c4-4dde-b352-2a0e79ecfce8"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "eac58e96-9be0-4478-a6aa-b1b22d37ed9f",
+              "leftValue": "={{ $json.data.state }}",
+              "rightValue": "generating",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            },
+            {
+              "id": "529ca200-5330-41ff-9d10-c0615ab6e254",
+              "leftValue": "={{ $json.data.state }}",
+              "rightValue": "waiting",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1648,
+        416
+      ],
+      "id": "cf9c3500-0465-498e-9acb-558dfc64a541",
+      "name": "If"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1872,
+        592
+      ],
+      "id": "69c74730-dce9-4ced-b43c-d9fe50c0a1d5",
+      "name": "Wait1",
+      "webhookId": "78fcabc4-f9aa-4f9e-8a4d-9a3c1e030532"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "f7fd1c11-fac8-4a7c-8fff-93f91a78a7ad",
+              "leftValue": "={{ $json.msg }}",
+              "rightValue": "Your call frequency is too high. Please try again later.",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        976,
+        544
+      ],
+      "id": "ed13dc1a-f545-4acb-b482-68d0a55095cd",
+      "name": "If1"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        752
+      ],
+      "id": "fd8cc370-8d26-4446-99e2-35cc0f70aa81",
+      "name": "Wait2",
+      "webhookId": "336867cc-7748-48de-bb49-8980b010be09"
+    },
+    {
+      "parameters": {
+        "jsCode": "const webhookData = $('Webhook').item.json.body;\nconst checkerText = $('Checker').item.json.text;\n\n// Start with the main product image (always required)\nconst imageUrls = [];\n\n// Add the main product image - this one is always required\nif (webhookData.productImageUrl) {\n  imageUrls.push(webhookData.productImageUrl);\n} else {\n  // If no main product image, throw an error\n  throw new Error(\"Product image URL is required but not found\");\n}\n\n// Check and add each reference image only if it exists and is valid\nif (webhookData.referenceImageOne && webhookData.referenceImageOne.trim() !== \"\") {\n  imageUrls.push(webhookData.referenceImageOne);\n}\n\nif (webhookData.referenceImageTwo && webhookData.referenceImageTwo.trim() !== \"\") {\n  imageUrls.push(webhookData.referenceImageTwo);\n}\n\nif (webhookData.referenceImageThree && webhookData.referenceImageThree.trim() !== \"\") {\n  imageUrls.push(webhookData.referenceImageThree);\n}\n\nif (webhookData.referenceImageFour && webhookData.referenceImageFour.trim() !== \"\") {\n  imageUrls.push(webhookData.referenceImageFour);\n}\n\n// Log for debugging (you can remove this in production)\nconsole.log(`Processing ${imageUrls.length} images total:`);\nconsole.log(`- Main product image: ${webhookData.productImageUrl}`);\nconsole.log(`- Reference images found: ${imageUrls.length - 1}`);\n\n// Build the request body\nconst requestBody = {\n  model: \"google/nano-banana-edit\",\n  input: {\n    prompt: checkerText,\n    image_urls: imageUrls\n  }\n};\n\nreturn {\n  json: requestBody\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        528,
+        608
+      ],
+      "id": "ea1c6bed-7bef-4a1f-9e85-6bcd6f60e8fc",
+      "name": "Build Request Body"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
+            "content-length": "1900",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "en-US,en-IN;q=0.9,en;q=0.8",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "2401:4900:8817:2eb7:b5a6:8bcb:29b5:ba2a",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "IN",
+            "cf-ray": "9810a7b13562c1ce-BLR",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "dnt": "1",
+            "origin": "https://keploscraper.com",
+            "priority": "u=1, i",
+            "referer": "https://keploscraper.com/",
+            "sec-ch-ua": "\"Chromium\";v=\"140\", \"Not=A?Brand\";v=\"24\", \"Google Chrome\";v=\"140\"",
+            "sec-ch-ua-mobile": "?0",
+            "sec-ch-ua-platform": "\"Windows\"",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site",
+            "x-forwarded-for": "2401:4900:8817:2eb7:b5a6:8bcb:29b5:ba2a, 172.68.239.185",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-5dgqt",
+            "x-is-trusted": "yes",
+            "x-real-ip": "2401:4900:8817:2eb7:b5a6:8bcb:29b5:ba2a"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "elementId": 10305,
+            "elementTitle": "Hero Image",
+            "productTitle": "Casa Platino Comforter Queen Bed Set- Cozy Queen Comforter Set - Ultra Soft & Breathable Pre-Washed 100% Hydro-Brushed Queen Bedding Sets - Super Soft & Cozy Bedding Comforter Set Queen Size- Charocal",
+            "asin": "B0CKM6KYBR",
+            "aiImageDirection": "HERO IMAGE DIRECTION - CONTENT PLAN SYNC:\nProfessional hero image for Casa Platino Comforter Queen Bed Set- Cozy Queen Comforter Set - Ultra Soft & Breathable Pre-Washed 100% Hydro-Brushed Queen Bedding Sets - Super Soft & Cozy Bedding Comforter Set Queen Size- Charocal\n\nCONTENT PLAN SPECIFICATIONS:\nPrimary customer value: premium quality\nMain message: Transform your bedroom into a luxury hotel retreat with ultra-soft, pre-washed microfiber that stays cozy wash after wash\n\n\nVISUAL DIRECTION:\nCreate premium hero image emphasizing \"Transform your bedroom into a luxury hotel retreat with ultra-soft, pre-washed microfiber that stays cozy wash after wash\". Professional studio lighting with clean background positioning product at dynamic angle.\n\nPRODUCT FOCUS:\n• Primary benefit: premium quality\n• Secondary benefit: superior performance\n• Target appeal: quality-conscious consumers\n• Quality emphasis and craftsmanship details\n\nCOMPOSITION GUIDELINES:\n• Product prominence with strategic messaging space\n• Professional lighting and clean background\n• High-resolution detail showcasing quality\n• Trust-building elements and quality indicators\n\nBRAND POSITIONING: Transform your bedroom into a luxury hotel retreat with ultra-soft, pre-washed microfiber that stays cozy wash after wash",
+            "productImageUrl": "https://m.media-amazon.com/images/I/71H0tGQ1x3L.jpg",
+            "elementType": "hero",
+            "briefId": 832,
+            "briefID": 832,
+            "batchIndex": 3,
+            "batchSize": 3,
+            "expectedImageId": "img_10305_1758196533884_rkmtqp189",
+            "marketplace": "us",
+            "model": "nano-banana",
+            "text": "with text"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/39018867-94f1-499c-a8b7-8dfdcbc9ffad",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "If2",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Download Image": {
+      "main": [
+        [
+          {
+            "node": "Build Request Body",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Prompt",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge1": {
+      "main": [
+        [
+          {
+            "node": "Download Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prompt": {
+      "main": [
+        [
+          {
+            "node": "Checker",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Checker",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Checker": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Prompt1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge2": {
+      "main": [
+        [
+          {
+            "node": "If8",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "If9",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "If10",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "If11",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "If12",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prompt1": {
+      "main": [
+        [
+          {
+            "node": "Checker1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Checker1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Checker1": {
+      "main": [
+        [
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If2": {
+      "main": [
+        [
+          {
+            "node": "Prompt",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Prompt1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image6": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image7": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Download Image8": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Download Image9": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Download Image10": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "If8": {
+      "main": [
+        [
+          {
+            "node": "Download Image6",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If9": {
+      "main": [
+        [
+          {
+            "node": "Download Image7",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "If10": {
+      "main": [
+        [
+          {
+            "node": "Download Image8",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "If11": {
+      "main": [
+        [
+          {
+            "node": "Download Image9",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "If12": {
+      "main": [
+        [
+          {
+            "node": "Download Image10",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Code",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image1": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Download Image1": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "OpenAI",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge3": {
+      "main": [
+        [
+          {
+            "node": "Edit Image1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File1": {
+      "main": [
+        []
+      ]
+    },
+    "Edit Image": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Edit Image5",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Image4",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Image3",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Image2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Edit Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image2": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image3": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image4": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Image5": {
+      "main": [
+        [
+          {
+            "node": "Convert Base64 to File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File2": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File3": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File4": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Convert Base64 to File5": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Nano Banana": {
+      "main": [
+        [
+          {
+            "node": "If1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Nano Banana Get": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract URL": {
+      "main": [
+        [
+          {
+            "node": "Download Generated Image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Nano Banana Get",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "Wait1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Extract URL",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait1": {
+      "main": [
+        [
+          {
+            "node": "Nano Banana Get",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "Wait2",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait2": {
+      "main": [
+        [
+          {
+            "node": "Build Request Body",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build Request Body": {
+      "main": [
+        [
+          {
+            "node": "Nano Banana",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Generated Image": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "8f66b5d4-90a0-4d03-b8ca-530cdf80ae6d",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "75gpragBbDHaNEaS",
+  "tags": []
+}

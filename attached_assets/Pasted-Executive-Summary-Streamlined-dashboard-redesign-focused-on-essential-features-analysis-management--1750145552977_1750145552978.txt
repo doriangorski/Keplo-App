@@ -1,0 +1,204 @@
+Executive Summary
+Streamlined dashboard redesign focused on essential features: analysis management, credit tracking, and clear status visibility. This simplified approach removes complexity while maintaining core functionality.
+
+1. Design Philosophy
+Core Principles
+
+Clarity over Features: Show only what matters
+Speed over Depth: Quick access to reports
+Simple over Complex: No calculated metrics or predictions
+Clean over Cluttered: Minimal UI with breathing room
+
+
+2. Dashboard Structure
+2.1 Primary Dashboard View
+┌─────────────────────────────────────────────────────┐
+│                  Keplo Analytics                    │
+├─────────────────────────────────────────────────────┤
+│                                                     │
+│  Credits: 76/100  ████████░░                       │
+│                                                     │
+│  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐│
+│  │ In Progress │  │  Completed  │  │   Failed    ││
+│  │      3      │  │     11      │  │      0      ││
+│  └─────────────┘  └─────────────┘  └─────────────┘│
+│                                                     │
+├─────────────────────────────────────────────────────┤
+│  Your Products                    [+ New Analysis]  │
+├─────────────────────────────────────────────────────┤
+│  ┌─────────────────────────────────────────────┐   │
+│  │ [IMG] Garlic Press Premium                  │   │
+│  │ ASIN: B098WNQ44M | US                       │   │
+│  │ Last analyzed: 2 days ago                   │   │
+│  │ [View Report]              [Analyze Again]  │   │
+│  └─────────────────────────────────────────────┘   │
+│                                                     │
+│  ┌─────────────────────────────────────────────┐   │
+│  │ [IMG] Stainless Steel Mixer                 │   │
+│  │ ASIN: B07XYZ123 | US                        │   │
+│  │ Last analyzed: 15 days ago                  │   │
+│  │ [View Report]              [Analyze Again]  │   │
+│  └─────────────────────────────────────────────┘   │
+│                                                     │
+│  [Show More]                                        │
+└─────────────────────────────────────────────────────┘
+
+3. Core Features
+3.1 Credit Display
+
+Visual: Progress bar with number overlay
+Information: Current/Total credits
+Action: Link to purchase more (if applicable)
+
+3.2 Status Cards
+Simple counters showing:
+
+In Progress: Live count with oldest running time
+Completed: Today's successful analyses
+Failed: Requiring attention
+
+3.3 Product List
+3.3.1 Product Card Elements
+┌───────────────────────────────────────┐
+│ Product Image | Product Information   │
+│ (60x60px)     | - Product Title       │
+│               | - ASIN & Marketplace  │
+│               | - Days since analysis │
+│               | [Actions]             │
+└───────────────────────────────────────┘
+3.3.2 Smart Sorting
+
+Recently analyzed first
+Then by days since last analysis
+Failed analyses highlighted
+
+3.3.3 Actions per Product
+
+View Report: Opens full analysis
+Analyze Again: Disabled if analyzed < 24hrs ago
+Remove: Archive from active list
+
+
+4. Secondary Features
+4.1 Filters (Collapsible)
+Filter by:
+[ ] US  [ ] UK  [ ] DE  [ ] CA
+[ ] Analyzed < 7 days
+[ ] Analyzed > 30 days  
+[ ] Never analyzed
+[Clear Filters]
+4.2 Search
+
+Search by ASIN
+Search by product title
+Instant results
+
+4.3 Bulk Actions
+
+Select multiple products
+Analyze selected (with credit warning)
+Export selected reports
+
+
+5. New Analysis Flow
+5.1 Simple Input Form
+┌─────────────────────────────────────┐
+│      Start New Analysis             │
+├─────────────────────────────────────┤
+│ ASIN: [________________]            │
+│                                     │
+│ Marketplace: [US ▼]                 │
+│                                     │
+│ ⓘ This will use 1 credit           │
+│                                     │
+│ [Cancel]         [Start Analysis]   │
+└─────────────────────────────────────┘
+5.2 Validation
+
+Check ASIN format (10 characters, starts with B)
+Prevent duplicate if analyzed < 24hrs ago
+Show credit warning if low (< 5)
+
+
+6. In-Progress View
+6.1 Processing Indicator
+┌─────────────────────────────────────────┐
+│ Analysis in Progress                     │
+├─────────────────────────────────────────┤
+│ ⟳ Analyzing B098WNQ44M                  │
+│                                         │
+│ ▓▓▓▓▓▓▓▓░░░░░░░ 45%                   │
+│                                         │
+│ Current step: Analyzing reviews         │
+│ Started: 3 minutes ago                  │
+│                                         │
+│ [Run in Background]                     │
+└─────────────────────────────────────────┘
+6.2 Background Processing
+
+Continue using dashboard
+Notification when complete
+Auto-refresh product list
+
+
+7. Mobile Design
+7.1 Responsive Layout
+Mobile (320-768px)
+┌─────────────────┐
+│ Credits: 76/100 │
+├─────────────────┤
+│ ⟳ 3  ✓ 11  ✗ 0 │
+├─────────────────┤
+│ [+ New Analysis]│
+├─────────────────┤
+│ Product Card 1  │
+│ Product Card 2  │
+│ Product Card 3  │
+│ [Show More]     │
+└─────────────────┘
+7.2 Touch Optimizations
+
+Swipe to reveal actions
+Pull to refresh
+Large tap targets (44px minimum)
+
+
+8. Technical Specifications
+8.1 Data Model (Simplified)
+typescriptinterface DashboardData {
+  user: {
+    credits: number;
+    totalCredits: number;
+  };
+  
+  status: {
+    processing: number;
+    completed: number;
+    failed: number;
+  };
+  
+  products: Product[];
+}
+
+interface Product {
+  id: string;
+  asin: string;
+  title: string;
+  imageUrl: string;
+  marketplace: string;
+  lastAnalysis: {
+    date: Date;
+    reportId: string;
+    status: 'completed' | 'failed';
+  } | null;
+}
+8.2 API Endpoints (Minimal)
+GET  /api/dashboard
+GET  /api/products?page=1&filters={}
+POST /api/analyze
+GET  /api/analysis/:id/status
+8.3 Performance Targets
+
+Initial load: < 1.5 seconds
+Status refresh: Every 5 seconds (when processing)
+Product pagination: 20 items per page

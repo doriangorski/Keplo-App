@@ -1,0 +1,1512 @@
+[
+  {
+    "success": true,
+    "generated_at": "2025-07-22T08:47:55.575Z",
+    "summary": {
+      "total_reviews": 33,
+      "average_rating": 4.48,
+      "analysis_completion": {
+        "positive_analysis": true,
+        "negative_analysis": true,
+        "usage_analysis": true,
+        "buyer_intent_analysis": true
+      },
+      "key_insights": {
+        "top_purchase_driver": "Reputation or Previous Experience",
+        "main_complaint": "Candle delivered shattered",
+        "primary_use_case": "Aromatization",
+        "top_motivation": "Desire for a specific scent"
+      }
+    },
+    "analysis_results": {
+      "positive_analysis": {
+        "success": true,
+        "purchase_drivers": [
+          {
+            "reason": "Reputation or Previous Experience",
+            "mention_count": 4,
+            "impact_level": "High",
+            "example_quote": "I've bought these candles in gift shops in Florida",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "reason": "Appealing Fragrance",
+            "mention_count": 3,
+            "impact_level": "High",
+            "example_quote": "they smell amazing even not lit",
+            "review_ids": [
+              "R1K2W1N9TM0AKE"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1K2W1N9TM0AKE",
+                "title": "Awesome candles",
+                "content": "they smell amazing even not lit & burn so nicely! i love that they're vegan, too & definitely will buy more!",
+                "rating": 5,
+                "date": "2024-05-04",
+                "author": "daisy",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "product_strengths": [
+          {
+            "feature": "Pleasant Scent",
+            "mention_count": 25,
+            "satisfaction_level": "Excellent",
+            "example_quote": "Smells like vacation",
+            "review_ids": [
+              "R2W6WVEIJRVFH6",
+              "R10DOTAGJVPNS4",
+              "RJ74JIZKHS6L",
+              "R1V9WC43E13D4G"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2W6WVEIJRVFH6",
+                "title": "Smells like vacation",
+                "content": "Why did you pick this product vs others?:G",
+                "rating": 5,
+                "date": "2025-07-10",
+                "author": "Patrick E",
+                "verified": true
+              },
+              {
+                "id": "R10DOTAGJVPNS4",
+                "title": "It’s like I’m back on vacation.",
+                "content": "Such a delicious scent that’s smells like beaches and Pina coladas. It was at a beach house I was staying at and I had to have one of my own!",
+                "rating": 5,
+                "date": "2022-08-20",
+                "author": "Lindsay",
+                "verified": true
+              },
+              {
+                "id": "RJ74JIZKHS6L",
+                "title": "Smells Like Summer",
+                "content": "Smells Like Sex Wax.  It smells so good!  Reminds me of the beach.",
+                "rating": 5,
+                "date": "2019-12-23",
+                "author": "Baker",
+                "verified": true
+              },
+              {
+                "id": "R1V9WC43E13D4G",
+                "title": "Smells great!",
+                "content": "Closest thing to the beach",
+                "rating": 5,
+                "date": "2019-06-13",
+                "author": "DM2",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "feature": "Long-lasting Burn",
+            "mention_count": 10,
+            "satisfaction_level": "Very Good",
+            "example_quote": "Once candle lasts me a few months",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9",
+              "R2EWJUVPDSHMZ9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              },
+              {
+                "id": "R2EWJUVPDSHMZ9",
+                "title": "Amazing Candles!",
+                "content": "I love these candles, they smell amazing and they last for a really long time.",
+                "rating": 5,
+                "date": "2018-11-21",
+                "author": "Ashley",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "feature": "Non-allergenic",
+            "mention_count": 1,
+            "satisfaction_level": "Good",
+            "example_quote": "doesn't have hyper allergens",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "positive_usage_patterns": [
+          {
+            "use_case": "Gift Giving",
+            "frequency_mentioned": 3,
+            "success_rate": "High",
+            "example_quote": "I gave this candle to a co worker",
+            "review_ids": [
+              "R3HGTVSZI8I2YU"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3HGTVSZI8I2YU",
+                "title": "Perfect gift",
+                "content": "I gave this candle to a co worker with a candle warmer. She loved it!",
+                "rating": 5,
+                "date": "2024-11-22",
+                "author": "Heather Singleton",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Everyday Relaxation",
+            "frequency_mentioned": 2,
+            "success_rate": "High",
+            "example_quote": "I light it up every night",
+            "review_ids": [
+              "RC5SW9M7YDRC2"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RC5SW9M7YDRC2",
+                "title": "Ocean Breeze Scented Candle",
+                "content": "It's lovely.  I light it up every night, near our bed.  The jar can definitely be repurposed.  Great product overall.  👍",
+                "rating": 5,
+                "date": "2024-04-19",
+                "author": "Ana Byun",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "value_perceptions": [
+          {
+            "value_aspect": "Cost-Effectiveness",
+            "mention_count": 2,
+            "satisfaction_level": "Very Good",
+            "example_quote": "worth the price because of long burn",
+            "review_ids": [
+              "R2EWJUVPDSHMZ9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2EWJUVPDSHMZ9",
+                "title": "Amazing Candles!",
+                "content": "I love these candles, they smell amazing and they last for a really long time.",
+                "rating": 5,
+                "date": "2018-11-21",
+                "author": "Ashley",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "marketing_highlights": {
+          "top_selling_point": "Pleasant and Varied Scents",
+          "customer_favorite_feature": "Long-lasting Burn",
+          "best_use_case": "Everyday Relaxation",
+          "value_proposition": "High-quality at a reasonable price point"
+        },
+        "processed_at": "2025-07-22T08:47:55.545Z"
+      },
+      "negative_analysis": {
+        "success": true,
+        "product_defects": [
+          {
+            "defect": "Candle delivered shattered",
+            "mention_count": 1,
+            "severity": "Critical",
+            "frequency": "Rare",
+            "example_quote": "Candle was delivered completely shattered!",
+            "review_ids": [
+              "R3PXDTHGF9Z9E3"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3PXDTHGF9Z9E3",
+                "title": "Package of broken glass",
+                "content": "Candle was delivered completely shattered!  I basically received a shipping envelope of broken shards of glass that smelled really good!  The candle did smell really good inside of the extremely​ dangerous broken glass shipping envelope but I couldn't tell you what it smells like when it is actually lit.",
+                "rating": 2,
+                "date": "2017-10-04",
+                "author": "sam",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "unmet_expectations": [
+          {
+            "expectation": "Weak scent",
+            "disappointment_level": "High",
+            "mention_count": 5,
+            "example_quote": "soy candle , smells good but not very strong",
+            "review_ids": [
+              "R1P7XTLI82D7FD",
+              "RX8CKEG3IBPAI",
+              "R2YA8QCEN4CGNB",
+              "R3GJOA958JDI46"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1P7XTLI82D7FD",
+                "title": "its ok",
+                "content": "soy candle , smells good but not very strong, would have liked for a stronger scent",
+                "rating": 3,
+                "date": "2018-05-21",
+                "author": "Barryd0927",
+                "verified": true
+              },
+              {
+                "id": "RX8CKEG3IBPAI",
+                "title": "Stinky",
+                "content": "Stinky.  Returned",
+                "rating": 1,
+                "date": "2018-01-23",
+                "author": "Tamie",
+                "verified": true
+              },
+              {
+                "id": "R2YA8QCEN4CGNB",
+                "title": "Smells great in a small room",
+                "content": "Love the scent but I wish it was stronger.",
+                "rating": 4,
+                "date": "2017-08-02",
+                "author": "Pete Stienstra",
+                "verified": true
+              },
+              {
+                "id": "R3GJOA958JDI46",
+                "title": "Good scent but...",
+                "content": "Ok...doesn't smell to intense.",
+                "rating": 3,
+                "date": "2017-06-23",
+                "author": "Amazon Customer",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "expectation": "Unpleasant smell",
+            "disappointment_level": "High",
+            "mention_count": 1,
+            "example_quote": "Stinky.  Returned",
+            "review_ids": [
+              "RX8CKEG3IBPAI"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RX8CKEG3IBPAI",
+                "title": "Stinky",
+                "content": "Stinky.  Returned",
+                "rating": 1,
+                "date": "2018-01-23",
+                "author": "Tamie",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_failures": [],
+        "value_concerns": [
+          {
+            "concern": "Short lifespan for price",
+            "mention_count": 1,
+            "price_sensitivity": "High",
+            "example_quote": "they do not last long enough for the price.",
+            "review_ids": [
+              "R3IUK41SW8GYXM"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3IUK41SW8GYXM",
+                "title": "Four Stars",
+                "content": "We love these candles but they do not last long enough for the price.",
+                "rating": 4,
+                "date": "2018-01-17",
+                "author": "Amanda Mahony",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "competitor_comparisons": [],
+        "critical_action_items": {
+          "immediate_fixes_needed": [
+            "Improve packaging to prevent shipping damage",
+            "Enhance scent strength and longevity"
+          ],
+          "quality_control_focus": "Inspection and testing of shipment durability",
+          "customer_service_alerts": [
+            "Check for returns due to weak or unpleasant scent"
+          ],
+          "listing_corrections": [
+            "Update product description to manage scent expectations"
+          ]
+        },
+        "processed_at": "2025-07-22T08:47:55.545Z"
+      },
+      "usage_analysis": {
+        "success": true,
+        "primary_use_cases": [
+          {
+            "use_case": "Aromatization",
+            "mention_count": 33,
+            "popularity": "Very Common",
+            "success_rate": "High",
+            "example_quote": "Filled the house with a wonderful scent.",
+            "review_ids": [
+              "R3UP135RXWHCHB"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3UP135RXWHCHB",
+                "title": "My favorite candle. Scent is amazing!",
+                "content": "Filled the house with a wonderful scent. Burns well. Will buy again.",
+                "rating": 5,
+                "date": "2024-09-01",
+                "author": "MVW",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Gift",
+            "mention_count": 2,
+            "popularity": "Uncommon",
+            "success_rate": "High",
+            "example_quote": "I gave this candle to a co worker.",
+            "review_ids": [
+              "R3HGTVSZI8I2YU"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3HGTVSZI8I2YU",
+                "title": "Perfect gift",
+                "content": "I gave this candle to a co worker with a candle warmer. She loved it!",
+                "rating": 5,
+                "date": "2024-11-22",
+                "author": "Heather Singleton",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_frequency": [
+          {
+            "frequency_pattern": "Daily use",
+            "mention_count": 1,
+            "time_period": "Daily",
+            "user_commitment": "High",
+            "example_quote": "I light it up every night, near our bed.",
+            "review_ids": [
+              "RC5SW9M7YDRC2"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RC5SW9M7YDRC2",
+                "title": "Ocean Breeze Scented Candle",
+                "content": "It's lovely.  I light it up every night, near our bed.  The jar can definitely be repurposed.  Great product overall.  👍",
+                "rating": 5,
+                "date": "2024-04-19",
+                "author": "Ana Byun",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_contexts": [
+          {
+            "context": "Home environment",
+            "mention_count": 33,
+            "environment": "Indoor",
+            "timing": "Anytime",
+            "example_quote": "Filled the house with a wonderful scent.",
+            "review_ids": [
+              "R3UP135RXWHCHB"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3UP135RXWHCHB",
+                "title": "My favorite candle. Scent is amazing!",
+                "content": "Filled the house with a wonderful scent. Burns well. Will buy again.",
+                "rating": 5,
+                "date": "2024-09-01",
+                "author": "MVW",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "user_demographics": [
+          {
+            "user_type": "Individuals",
+            "mention_count": 30,
+            "age_group": "Adults",
+            "experience_level": "Beginner",
+            "example_quote": "Smells amazing even not lit.",
+            "review_ids": [
+              "R1K2W1N9TM0AKE"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1K2W1N9TM0AKE",
+                "title": "Awesome candles",
+                "content": "they smell amazing even not lit & burn so nicely! i love that they're vegan, too & definitely will buy more!",
+                "rating": 5,
+                "date": "2024-05-04",
+                "author": "daisy",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "application_scenarios": [
+          {
+            "scenario": "Aromatherapy",
+            "mention_count": 3,
+            "complexity": "Simple",
+            "duration": "Extended",
+            "example_quote": "It smells so good! Reminds me of the beach.",
+            "review_ids": [
+              "RJ74JIZKHS6L"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RJ74JIZKHS6L",
+                "title": "Smells Like Summer",
+                "content": "Smells Like Sex Wax.  It smells so good!  Reminds me of the beach.",
+                "rating": 5,
+                "date": "2019-12-23",
+                "author": "Baker",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "scenario": "Decorative use",
+            "mention_count": 1,
+            "complexity": "Simple",
+            "duration": "Extended",
+            "example_quote": "It's lovely... The jar can definitely be repurposed.",
+            "review_ids": [
+              "RC5SW9M7YDRC2"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RC5SW9M7YDRC2",
+                "title": "Ocean Breeze Scented Candle",
+                "content": "It's lovely.  I light it up every night, near our bed.  The jar can definitely be repurposed.  Great product overall.  👍",
+                "rating": 5,
+                "date": "2024-04-19",
+                "author": "Ana Byun",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_insights": {
+          "most_common_use": "Aromatization",
+          "typical_frequency": "Occasional",
+          "primary_user_group": "Individuals",
+          "ideal_application": "Home environment",
+          "usage_evolution": "Increasing emphasis on multi-functional use of candles"
+        },
+        "processed_at": "2025-07-22T08:47:55.545Z"
+      },
+      "buyer_intent_analysis": {
+        "success": true,
+        "purchase_motivations": [
+          {
+            "motivation": "Desire for a specific scent",
+            "mention_count": 6,
+            "urgency_level": "Medium",
+            "decision_impact": "Primary",
+            "example_quote": "Smells like vacation",
+            "review_ids": [
+              "R2W6WVEIJRVFH6",
+              "R1YXJ2WSKAIHO9",
+              "RJ74JIZKHS6L",
+              "R10DOTAGJVPNS4",
+              "R1V9WC43E13D4G",
+              "RCZBMA27DH73D"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2W6WVEIJRVFH6",
+                "title": "Smells like vacation",
+                "content": "Why did you pick this product vs others?:G",
+                "rating": 5,
+                "date": "2025-07-10",
+                "author": "Patrick E",
+                "verified": true
+              },
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              },
+              {
+                "id": "RJ74JIZKHS6L",
+                "title": "Smells Like Summer",
+                "content": "Smells Like Sex Wax.  It smells so good!  Reminds me of the beach.",
+                "rating": 5,
+                "date": "2019-12-23",
+                "author": "Baker",
+                "verified": true
+              },
+              {
+                "id": "R10DOTAGJVPNS4",
+                "title": "It’s like I’m back on vacation.",
+                "content": "Such a delicious scent that’s smells like beaches and Pina coladas. It was at a beach house I was staying at and I had to have one of my own!",
+                "rating": 5,
+                "date": "2022-08-20",
+                "author": "Lindsay",
+                "verified": true
+              },
+              {
+                "id": "R1V9WC43E13D4G",
+                "title": "Smells great!",
+                "content": "Closest thing to the beach",
+                "rating": 5,
+                "date": "2019-06-13",
+                "author": "DM2",
+                "verified": true
+              },
+              {
+                "id": "RCZBMA27DH73D",
+                "title": "Five Stars",
+                "content": "Smells like the beach and its is perfect. Love this.",
+                "rating": 5,
+                "date": "2017-01-17",
+                "author": "CC",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "motivation": "Gift for others",
+            "mention_count": 2,
+            "urgency_level": "Low",
+            "decision_impact": "Secondary",
+            "example_quote": "I gave this candle to a co worker",
+            "review_ids": [
+              "R3HGTVSZI8I2YU",
+              "RO6F009PLZ9JG"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3HGTVSZI8I2YU",
+                "title": "Perfect gift",
+                "content": "I gave this candle to a co worker with a candle warmer. She loved it!",
+                "rating": 5,
+                "date": "2024-11-22",
+                "author": "Heather Singleton",
+                "verified": true
+              },
+              {
+                "id": "RO6F009PLZ9JG",
+                "title": "Smells great. I've given them as gifts to a very ...",
+                "content": "Smells great.  I've given them as gifts to a very positive response.",
+                "rating": 5,
+                "date": "2016-09-23",
+                "author": "S. Lynch",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "decision_factors": [
+          {
+            "factor": "Product reviews",
+            "mention_count": 2,
+            "influence_strength": "Moderate",
+            "factor_type": "Reviews",
+            "example_quote": "If you want your home to smell like the beach, order it!",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9",
+              "R2SG9NWOUOLXKC"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              },
+              {
+                "id": "R2SG9NWOUOLXKC",
+                "title": "Heaven",
+                "content": "Smells like heaven.",
+                "rating": 5,
+                "date": "2019-06-12",
+                "author": "Amazon Customer",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "problem_solving": [
+          {
+            "problem": "Unpleasant odors",
+            "mention_count": 1,
+            "problem_severity": "Important",
+            "solution_fit": "Good",
+            "example_quote": "helps cut down on any unwanted odors",
+            "review_ids": [
+              "R3SM1HO5CLN0O3"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3SM1HO5CLN0O3",
+                "title": "Smells great and helps cut down on any unwanted odors from ...",
+                "content": "Smells great and helps cut down on any unwanted odors from pets. Not over powering or underwhelming at all, just right. Will definitely buy again",
+                "rating": 5,
+                "date": "2018-03-11",
+                "author": "Ethan Burlingham",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "research_behavior": [
+          {
+            "research_method": "Prior experience",
+            "mention_count": 1,
+            "research_depth": "Limited",
+            "decision_timeframe": "Immediate",
+            "example_quote": "I've bought these candles in gift shops in Florida",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "competitive_considerations": [
+          {
+            "comparison_factor": "Brand",
+            "mention_count": 2,
+            "competitive_advantage": "Preferred over other brands",
+            "mentioned_alternatives": [
+              "Other beach scent candles"
+            ],
+            "example_quote": "If you want your home to smell like the beach, order it!",
+            "review_ids": [
+              "R1YXJ2WSKAIHO9",
+              "R1K2W1N9TM0AKE"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              },
+              {
+                "id": "R1K2W1N9TM0AKE",
+                "title": "Awesome candles",
+                "content": "they smell amazing even not lit & burn so nicely! i love that they're vegan, too & definitely will buy more!",
+                "rating": 5,
+                "date": "2024-05-04",
+                "author": "daisy",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "buyer_personas": [
+          {
+            "persona_type": "Scent enthusiasts",
+            "mention_count": 5,
+            "key_motivators": [
+              "specific scent",
+              "home ambiance",
+              "memorable scent"
+            ],
+            "decision_style": "Analytical",
+            "example_quote": "Smells like vacation",
+            "review_ids": [
+              "R2W6WVEIJRVFH6",
+              "R1YXJ2WSKAIHO9",
+              "RJ74JIZKHS6L",
+              "R10DOTAGJVPNS4",
+              "R1V9WC43E13D4G"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2W6WVEIJRVFH6",
+                "title": "Smells like vacation",
+                "content": "Why did you pick this product vs others?:G",
+                "rating": 5,
+                "date": "2025-07-10",
+                "author": "Patrick E",
+                "verified": true
+              },
+              {
+                "id": "R1YXJ2WSKAIHO9",
+                "title": "Smells like Florida",
+                "content": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+                "rating": 5,
+                "date": "2024-05-22",
+                "author": "JJ",
+                "verified": true
+              },
+              {
+                "id": "RJ74JIZKHS6L",
+                "title": "Smells Like Summer",
+                "content": "Smells Like Sex Wax.  It smells so good!  Reminds me of the beach.",
+                "rating": 5,
+                "date": "2019-12-23",
+                "author": "Baker",
+                "verified": true
+              },
+              {
+                "id": "R10DOTAGJVPNS4",
+                "title": "It’s like I’m back on vacation.",
+                "content": "Such a delicious scent that’s smells like beaches and Pina coladas. It was at a beach house I was staying at and I had to have one of my own!",
+                "rating": 5,
+                "date": "2022-08-20",
+                "author": "Lindsay",
+                "verified": true
+              },
+              {
+                "id": "R1V9WC43E13D4G",
+                "title": "Smells great!",
+                "content": "Closest thing to the beach",
+                "rating": 5,
+                "date": "2019-06-13",
+                "author": "DM2",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "purchase_intelligence": {
+          "top_purchase_driver": "Desire for a specific scent",
+          "most_influential_factor": "Product reviews",
+          "primary_problem_solved": "Unpleasant odors",
+          "typical_buyer_profile": "Scent enthusiasts",
+          "competitive_differentiator": "Preferred over other brands"
+        },
+        "processed_at": "2025-07-22T08:47:55.545Z"
+      }
+    },
+    "raw_reviews": {
+      "total_count": 33,
+      "reviews": [
+        {
+          "review_id": "R2W6WVEIJRVFH6",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2W6WVEIJRVFH6",
+          "product_id": "B01BUTVP80",
+          "author": "Patrick E",
+          "user_id": "amzn1.account.AHYXHWUNOSY6QC3YSNQ63GTK3RMA",
+          "rating": 5,
+          "description": "Why did you pick this product vs others?:G",
+          "title": "Smells like vacation",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-10",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHYXHWUNOSY6QC3YSNQ63GTK3RMA",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R2SVLJXQ3CW5US",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2SVLJXQ3CW5US",
+          "product_id": "B01BUTVP80",
+          "author": "Nancy",
+          "user_id": "amzn1.account.AH5B2V3K7WDX2DLUZ372H736NSJQ",
+          "rating": 1,
+          "description": "This candle has practically no odor. Waste of money.",
+          "title": "Nope",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-22",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AH5B2V3K7WDX2DLUZ372H736NSJQ",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R2BYZ7DUGN6ZL6",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2BYZ7DUGN6ZL6",
+          "product_id": "B01BUTVP80",
+          "author": "Max",
+          "user_id": "amzn1.account.AHQUSNNNY5Q3SVNMQ76STHD6XZ7Q",
+          "rating": 5,
+          "description": "Amazing products",
+          "title": "Fragrance is Great",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-05-06",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHQUSNNNY5Q3SVNMQ76STHD6XZ7Q",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R3HGTVSZI8I2YU",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3HGTVSZI8I2YU",
+          "product_id": "B01BUTVP80",
+          "author": "Heather Singleton",
+          "user_id": "amzn1.account.AHR2LWPBWLW5AZJSTEVLKQD24ZXQ",
+          "rating": 5,
+          "description": "I gave this candle to a co worker with a candle warmer. She loved it!",
+          "title": "Perfect gift",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-11-22",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHR2LWPBWLW5AZJSTEVLKQD24ZXQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R2HW0DGY04GTWM",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2HW0DGY04GTWM",
+          "product_id": "B01BUTVP80",
+          "author": "michele wojciechowski",
+          "user_id": "amzn1.account.AFH2PDIVUD6BDKCIQSSJ6PLQE5NA",
+          "rating": 5,
+          "description": "Great, great, great, great service",
+          "title": "Aaaaaaaa",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-11-03",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFH2PDIVUD6BDKCIQSSJ6PLQE5NA",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R3UP135RXWHCHB",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3UP135RXWHCHB",
+          "product_id": "B01BUTVP80",
+          "author": "MVW",
+          "user_id": "amzn1.account.AGMUBWAZ3AMDUPWYY4SNKOMNM4OQ",
+          "rating": 5,
+          "description": "Filled the house with a wonderful scent. Burns well. Will buy again.",
+          "title": "My favorite candle. Scent is amazing!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-09-01",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGMUBWAZ3AMDUPWYY4SNKOMNM4OQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R1YXJ2WSKAIHO9",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1YXJ2WSKAIHO9",
+          "product_id": "B01BUTVP80",
+          "author": "JJ",
+          "user_id": "amzn1.account.AHLRVVRKPBEZPUROXOF42JCAYHZQ",
+          "rating": 5,
+          "description": "Vacationing in Florida multiple times per year, you never quite get that Florida Beach sent up in Minnesota. I ordered the Surf Wax version as I've bought these candles in gift shops in Florida. If you want your home to smell like the beach, order it!. Once candle lasts me a few months as they burn slow and doesn't have hyper allergens! Also, made in the USA!",
+          "title": "Smells like Florida",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-05-22",
+          "helpful_count": 2,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHLRVVRKPBEZPUROXOF42JCAYHZQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R1K2W1N9TM0AKE",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1K2W1N9TM0AKE",
+          "product_id": "B01BUTVP80",
+          "author": "daisy",
+          "user_id": "amzn1.account.AEQXFMWGPY2I37LHMP24XGD4TRFQ",
+          "rating": 5,
+          "description": "they smell amazing even not lit & burn so nicely! i love that they're vegan, too & definitely will buy more!",
+          "title": "Awesome candles",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-05-04",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEQXFMWGPY2I37LHMP24XGD4TRFQ",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "RC5SW9M7YDRC2",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RC5SW9M7YDRC2",
+          "product_id": "B01BUTVP80",
+          "author": "Ana Byun",
+          "user_id": "amzn1.account.AFONMCZXFDHR7P3A4AW4ZFYJ53IQ",
+          "rating": 5,
+          "description": "It's lovely.  I light it up every night, near our bed.  The jar can definitely be repurposed.  Great product overall.  👍",
+          "title": "Ocean Breeze Scented Candle",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-04-19",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFONMCZXFDHR7P3A4AW4ZFYJ53IQ",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R3023WFIHA8Y7T",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3023WFIHA8Y7T",
+          "product_id": "B01BUTVP80",
+          "author": "susan Gromo",
+          "user_id": "amzn1.account.AEPP7OIMA5ZRFE3DKAIL6HBVIOFA",
+          "rating": 5,
+          "description": "Scent is fabulous and lasts a long time!",
+          "title": "Scentsensational!!!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2024-03-18",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEPP7OIMA5ZRFE3DKAIL6HBVIOFA",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R10DJ0KQBIWX36",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R10DJ0KQBIWX36",
+          "product_id": "B01BUTVP80",
+          "author": "Cassidy Williams",
+          "user_id": "amzn1.account.AEAJ5R4VKVFNAKW5OKYUXG7XLMCQ",
+          "rating": 5,
+          "description": "Beachy smell. We loved it. Not so overpowering to where you get a headache but still a strong enough scent to smell.",
+          "title": "Amazing scent",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2023-02-01",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEAJ5R4VKVFNAKW5OKYUXG7XLMCQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R10DOTAGJVPNS4",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R10DOTAGJVPNS4",
+          "product_id": "B01BUTVP80",
+          "author": "Lindsay",
+          "user_id": "amzn1.account.AFDKRRX4UOGYQIP5EF7J2Y5KR6LA",
+          "rating": 5,
+          "description": "Such a delicious scent that’s smells like beaches and Pina coladas. It was at a beach house I was staying at and I had to have one of my own!",
+          "title": "It’s like I’m back on vacation.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2022-08-20",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFDKRRX4UOGYQIP5EF7J2Y5KR6LA",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "RJ74JIZKHS6L",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RJ74JIZKHS6L",
+          "product_id": "B01BUTVP80",
+          "author": "Baker",
+          "user_id": "amzn1.account.AFTGABM35Y7GK5QTOHLTWZXTDNKA",
+          "rating": 5,
+          "description": "Smells Like Sex Wax.  It smells so good!  Reminds me of the beach.",
+          "title": "Smells Like Summer",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2019-12-23",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFTGABM35Y7GK5QTOHLTWZXTDNKA",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R1V9WC43E13D4G",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1V9WC43E13D4G",
+          "product_id": "B01BUTVP80",
+          "author": "DM2",
+          "user_id": "amzn1.account.AHUCSF3NZG35KQMPLBV5YFTKAK5Q",
+          "rating": 5,
+          "description": "Closest thing to the beach",
+          "title": "Smells great!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2019-06-13",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHUCSF3NZG35KQMPLBV5YFTKAK5Q",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R2SG9NWOUOLXKC",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2SG9NWOUOLXKC",
+          "product_id": "B01BUTVP80",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AHZXFZB4Z3DXEUX4T6MPQ46EZ43A",
+          "rating": 5,
+          "description": "Smells like heaven.",
+          "title": "Heaven",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2019-06-12",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHZXFZB4Z3DXEUX4T6MPQ46EZ43A",
+          "is_global_review": false,
+          "variation_details": "Verified Purchase",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R2EWJUVPDSHMZ9",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2EWJUVPDSHMZ9",
+          "product_id": "B01BUTVP80",
+          "author": "Ashley",
+          "user_id": "amzn1.account.AFBBCXNWJNXE2M75FTZ5PMNW4BZQ",
+          "rating": 5,
+          "description": "I love these candles, they smell amazing and they last for a really long time.",
+          "title": "Amazing Candles!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-11-21",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFBBCXNWJNXE2M75FTZ5PMNW4BZQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R2AWPYOGVQFC0G",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2AWPYOGVQFC0G",
+          "product_id": "B01BUTVP80",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AGV6W5TTTNBAI72F25ZNPY5L3MLQ",
+          "rating": 5,
+          "description": "Great candle!",
+          "title": "A+ Candle & A + Scent",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-11-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGV6W5TTTNBAI72F25ZNPY5L3MLQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R1P7XTLI82D7FD",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1P7XTLI82D7FD",
+          "product_id": "B01BUTVP80",
+          "author": "Barryd0927",
+          "user_id": "amzn1.account.AFX66HHUFOEYU34TWTIJ5G6UMUBQ",
+          "rating": 3,
+          "description": "soy candle , smells good but not very strong, would have liked for a stronger scent",
+          "title": "its ok",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-05-21",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFX66HHUFOEYU34TWTIJ5G6UMUBQ",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R3SM1HO5CLN0O3",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3SM1HO5CLN0O3",
+          "product_id": "B01BUTVP80",
+          "author": "Ethan Burlingham",
+          "user_id": "amzn1.account.AFERK4C7MP46JOZWIKOV27U272RA",
+          "rating": 5,
+          "description": "Smells great and helps cut down on any unwanted odors from pets. Not over powering or underwhelming at all, just right. Will definitely buy again",
+          "title": "Smells great and helps cut down on any unwanted odors from ...",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-03-11",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFERK4C7MP46JOZWIKOV27U272RA",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R28TZXSRJ12C2N",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R28TZXSRJ12C2N",
+          "product_id": "B01BUTVP80",
+          "author": "James Reid",
+          "user_id": "amzn1.account.AHS3SLXESQWUNHR6TCCGVAR2YVDA",
+          "rating": 5,
+          "description": "Smelled good and came with a little plastic rim around the top of the jar that makes it good for ashing bowls. I use this as an ash tray now",
+          "title": "Smelled good and came with a little plastic rim around the ...",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-02-26",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHS3SLXESQWUNHR6TCCGVAR2YVDA",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R33NT03RH2VASS",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R33NT03RH2VASS",
+          "product_id": "B01BUTVP80",
+          "author": "WENDYMM",
+          "user_id": "amzn1.account.AEQYDJSVIVPUHPXO4AMTWBM2F6CQ",
+          "rating": 5,
+          "description": "Best smell ever....it is a coconut citrus smell.  I purchased a smaller version at the beach during a vacation and was thrilled when I found on Amazon.  I had to buy 2 because, one of my friends loved the smell of my burning candle.  I will be ordering more because, I have more friends who are loving this fragrance.",
+          "title": "So glad I found on Amazon",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-02-03",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEQYDJSVIVPUHPXO4AMTWBM2F6CQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R6WH1D6U0UNNC",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R6WH1D6U0UNNC",
+          "product_id": "B01BUTVP80",
+          "author": "Yele",
+          "user_id": "amzn1.account.AHUCVI45GCGAWR6BPFCNNFHVVXFQ",
+          "rating": 5,
+          "description": "Great",
+          "title": "Five Stars",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-01-26",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHUCVI45GCGAWR6BPFCNNFHVVXFQ",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "RX8CKEG3IBPAI",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RX8CKEG3IBPAI",
+          "product_id": "B01BUTVP80",
+          "author": "Tamie",
+          "user_id": "amzn1.account.AGEY3LFS35VN66IKTZBXLPVRZJ2Q",
+          "rating": 1,
+          "description": "Stinky.  Returned",
+          "title": "Stinky",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-01-23",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGEY3LFS35VN66IKTZBXLPVRZJ2Q",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R3IUK41SW8GYXM",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3IUK41SW8GYXM",
+          "product_id": "B01BUTVP80",
+          "author": "Amanda Mahony",
+          "user_id": "amzn1.account.AGECBQEPHBAB2DPUMC5RUANNSK2A",
+          "rating": 4,
+          "description": "We love these candles but they do not last long enough for the price.",
+          "title": "Four Stars",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-01-17",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGECBQEPHBAB2DPUMC5RUANNSK2A",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R1LGMNC3NX6H62",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1LGMNC3NX6H62",
+          "product_id": "B01BUTVP80",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AHM72GE6WQRUZWH7IDDMPXIGIGSQ",
+          "rating": 5,
+          "description": "Bought this for my daughter for Christmas . She likes it very much . I would recommend it . This candle last a long time .",
+          "title": "I would recommend it. This candle last a long time",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2018-01-10",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHM72GE6WQRUZWH7IDDMPXIGIGSQ",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R2E6HER2PWONGQ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2E6HER2PWONGQ",
+          "product_id": "B01BUTVP80",
+          "author": "E.B.",
+          "user_id": "amzn1.account.AE24JMZASECZWARCPJ5TYIDBCWEQ",
+          "rating": 5,
+          "description": "All these candles are great. They burn a really really long time and smell terrific. They’re not the junky black smoke type. They’re not overpowering but definitely noticeable. I love the Sea Salt smell also.",
+          "title": "Love these candles",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-10-13",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE24JMZASECZWARCPJ5TYIDBCWEQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R3PXDTHGF9Z9E3",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3PXDTHGF9Z9E3",
+          "product_id": "B01BUTVP80",
+          "author": "sam",
+          "user_id": "amzn1.account.AEV627ZA3OP4I4ISPNUVAR6LZXLA",
+          "rating": 2,
+          "description": "Candle was delivered completely shattered!  I basically received a shipping envelope of broken shards of glass that smelled really good!  The candle did smell really good inside of the extremely​ dangerous broken glass shipping envelope but I couldn't tell you what it smells like when it is actually lit.",
+          "title": "Package of broken glass",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-10-04",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEV627ZA3OP4I4ISPNUVAR6LZXLA",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "R2YA8QCEN4CGNB",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2YA8QCEN4CGNB",
+          "product_id": "B01BUTVP80",
+          "author": "Pete Stienstra",
+          "user_id": "amzn1.account.AFJJDZ766L6HY6R3WYJDE3EHNO4Q",
+          "rating": 4,
+          "description": "Love the scent but I wish it was stronger.",
+          "title": "Smells great in a small room",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-08-02",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFJJDZ766L6HY6R3WYJDE3EHNO4Q",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        },
+        {
+          "review_id": "R3GJOA958JDI46",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3GJOA958JDI46",
+          "product_id": "B01BUTVP80",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AE2WRZVYMZJWQZYA2DZU7HIXTXQA",
+          "rating": 3,
+          "description": "Ok...doesn't smell to intense.",
+          "title": "Good scent but...",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-06-23",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE2WRZVYMZJWQZYA2DZU7HIXTXQA",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R3HZS01TV6RS2C",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3HZS01TV6RS2C",
+          "product_id": "B01BUTVP80",
+          "author": "Brigitt Rains",
+          "user_id": "amzn1.account.AHZTKJXUFCDLCWXMZGMZ2LXPHJHQ",
+          "rating": 5,
+          "description": "I love this candle. Makes your whole house smell like a board shop. YUM!!! And all natural soy as well.",
+          "title": "I love this candle",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-02-15",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHZTKJXUFCDLCWXMZGMZ2LXPHJHQ",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "RCZBMA27DH73D",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RCZBMA27DH73D",
+          "product_id": "B01BUTVP80",
+          "author": "CC",
+          "user_id": "amzn1.account.AEUZCJBBQHMTOC2C557XHIUXNUKA",
+          "rating": 5,
+          "description": "Smells like the beach and its is perfect. Love this.",
+          "title": "Five Stars",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2017-01-17",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEUZCJBBQHMTOC2C557XHIUXNUKA",
+          "is_global_review": false,
+          "variation_details": "Color: Ocean Breeze",
+          "variant_asin": "B01BUUI44M"
+        },
+        {
+          "review_id": "RO6F009PLZ9JG",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RO6F009PLZ9JG",
+          "product_id": "B01BUTVP80",
+          "author": "S. Lynch",
+          "user_id": "amzn1.account.AGVKK4J6GQOOKZGPAEX5I3REVDRA",
+          "rating": 5,
+          "description": "Smells great.  I've given them as gifts to a very positive response.",
+          "title": "Smells great. I've given them as gifts to a very ...",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2016-09-23",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGVKK4J6GQOOKZGPAEX5I3REVDRA",
+          "is_global_review": false,
+          "variation_details": "Color: White",
+          "variant_asin": "B01BUTVP80"
+        },
+        {
+          "review_id": "R3PT71OC66MTRW",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3PT71OC66MTRW",
+          "product_id": "B01BUTVP80",
+          "author": "Jlynn",
+          "user_id": "amzn1.account.AFCNW2PQQHIX3BF5ZHG7QXP5LEIQ",
+          "rating": 5,
+          "description": "Smells fantastic, but I'm rather sensitive to strong smells, so I had to give it away once I realized that it really, REALLY packs a punch, even when it isn't burning. Person I gave it to loves it though. :)",
+          "title": "Doesn't even need to be burning to fill a room with its scent",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2016-08-30",
+          "helpful_count": 3,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFCNW2PQQHIX3BF5ZHG7QXP5LEIQ",
+          "is_global_review": false,
+          "variation_details": "Color: Coconut Lime",
+          "variant_asin": "B01BUT3NXA"
+        }
+      ]
+    },
+    "metadata": {
+      "workflow_version": "1.0",
+      "analysis_types_completed": 4,
+      "total_review_references": 45
+    }
+  }
+]

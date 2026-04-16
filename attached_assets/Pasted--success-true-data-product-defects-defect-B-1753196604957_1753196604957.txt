@@ -1,0 +1,118 @@
+[
+  {
+    "success": true,
+    "data": {
+      "product_defects": [
+        {
+          "defect": "Blades are too sharp, causing safety issues",
+          "mention_count": 4,
+          "severity": "Critical",
+          "frequency": "Occasional",
+          "example_quote": "cut my finger trying to get the stuck layers out",
+          "review_ids": [
+            "RJZ9GOSCZCV8J",
+            "R3IO6LQBCM83N9",
+            "RP8Z7QD9DC2ZQ",
+            "R2RYFY8GG97J2"
+          ]
+        },
+        {
+          "defect": "Physical parts breaking or not durable",
+          "mention_count": 3,
+          "severity": "Major",
+          "frequency": "Occasional",
+          "example_quote": "broke chopping onions!",
+          "review_ids": [
+            "R2QB5V5FVJ1T8I",
+            "R1SN8URUI2G3QX",
+            "R2GV8M61ABXQ6C"
+          ]
+        },
+        {
+          "defect": "Missing or defective parts upon delivery",
+          "mention_count": 1,
+          "severity": "Major",
+          "frequency": "Rare",
+          "example_quote": "They did not send me all the pieces",
+          "review_ids": [
+            "R3D4L8UJHR7PX1"
+          ]
+        }
+      ],
+      "unmet_expectations": [
+        {
+          "expectation": "Desired thickness adjustment not available",
+          "disappointment_level": "High",
+          "mention_count": 2,
+          "example_quote": "Would have been a 5 if it had way to control thickness",
+          "review_ids": [
+            "R2K9GGAQIF1ROU",
+            "RSJAHT7I8UKKO"
+          ]
+        }
+      ],
+      "usage_failures": [
+        {
+          "failure_scenario": "Excessive effort required to use, impractical for arthritis or similar conditions",
+          "mention_count": 1,
+          "impact": "Limits Function",
+          "example_quote": "I'm older, have arthritis and don't have the strength",
+          "review_ids": [
+            "R3HEHTHC4GACIE"
+          ]
+        },
+        {
+          "failure_scenario": "Difficulties and safety issues when changing attachments",
+          "mention_count": 2,
+          "impact": "Prevents Use",
+          "example_quote": "cut 2 fingers the first time I used it",
+          "review_ids": [
+            "R25Z95TYQEQT90",
+            "R2GV8M61ABXQ6C"
+          ]
+        }
+      ],
+      "value_concerns": [
+        {
+          "concern": "Cheap quality perceived, leading to dissatisfaction with price/value ratio",
+          "mention_count": 2,
+          "price_sensitivity": "High",
+          "example_quote": "Cheap quality",
+          "review_ids": [
+            "RJW1TGKOCQ",
+            "R1F3EJT49QFNJP"
+          ]
+        }
+      ],
+      "competitor_comparisons": [],
+      "critical_action_items": {
+        "immediate_fixes_needed": [
+          "Safety revision on blade sharpness",
+          "Improve physical durability",
+          "Ensure all parts are included"
+        ],
+        "quality_control_focus": "Increased scrutiny on blade attachments and overall assembly",
+        "customer_service_alerts": [
+          "Develop clearer guidelines for safe handling of sharp blades",
+          "Prepare responses for missing or broken parts complaints"
+        ],
+        "listing_corrections": [
+          "Clarify product descriptions about thickness control capabilities"
+        ]
+      }
+    },
+    "analysis_type": "negative_mentions",
+    "processed_at": "2025-07-22T14:50:46.944Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "product_defects",
+        "unmet_expectations",
+        "usage_failures",
+        "value_concerns",
+        "competitor_comparisons",
+        "critical_action_items"
+      ]
+    }
+  }
+]

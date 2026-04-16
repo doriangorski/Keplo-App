@@ -1,0 +1,97 @@
+{
+  "requestId": "sWm9g4o4Zx9DRWlPFUsBo",
+  "analysisType": "reviewAnalysis", 
+  "analysisNumber": 1,
+  "data": {
+    "summary": {
+      "total_reviews": 100,
+      "avg_rating": 4.06,
+      "date_range": "01/25 - 01/25"
+    },
+    "rating_distribution": {
+      "5": 52,
+      "4": 21, 
+      "3": 9,
+      "2": 7,
+      "1": 11
+    },
+    "top_buy_reasons": [
+      {
+        "reason": "Effective garlic pressing with 37 studs",
+        "count": 23,
+        "examples": [
+          "Works perfectly with the studs",
+          "Actually crushes garlic effectively", 
+          "The studs really help break down the garlic"
+        ]
+      },
+      {
+        "reason": "Easy to clean design",
+        "count": 18,
+        "examples": [
+          "Rinses clean easily",
+          "Cleaning brush included",
+          "No garlic gets stuck in corners"
+        ]
+      }
+    ],
+    "top_positives": [
+      "Effective pressing with studs",
+      "Easy to clean",
+      "Solid construction",
+      "Comfortable grip",
+      "Good value for money"
+    ],
+    "top_issues": [
+      "Heavy to press (requires strength)",
+      "Takes practice to use effectively", 
+      "Cleaning brush quality concerns",
+      "Size/storage concerns",
+      "Durability questions after extended use"
+    ],
+    "must_fix": [
+      {
+        "issue": "Heavy pressing force required",
+        "description": "Multiple customers report difficulty pressing, especially for those with arthritis or limited hand strength",
+        "impact": "Blocking purchases from seniors and those with mobility issues",
+        "solution": "Highlight lightweight 6.5oz design and ergonomic benefits in title and bullets"
+      },
+      {
+        "issue": "Unclear material quality",
+        "description": "Customers unsure about zinc alloy vs aluminum, rust resistance",
+        "impact": "Quality concerns preventing purchases", 
+        "solution": "Emphasize 'Premium Zinc Alloy - Rust Proof' in main title and bullets"
+      }
+    ],
+    "quick_wins": [
+      {
+        "action": "Add weight (6.5oz) to product title",
+        "reasoning": "Addresses heavy press concerns upfront",
+        "effort": "5 minutes"
+      },
+      {
+        "action": "Update bullet point 1 to include cleaning brush",
+        "reasoning": "Key selling point buried in description",
+        "effort": "5 minutes"
+      },
+      {
+        "action": "Add 'Arthritis-Friendly' to bullet points",
+        "reasoning": "Targets concerned demographic directly",
+        "effort": "10 minutes"
+      }
+    ],
+    "highlights": [
+      "37 efficiency studs design outperforms competitors",
+      "Includes cleaning brush (value-add)",
+      "Lightweight 6.5oz despite heavy-duty construction",
+      "Zinc alloy material prevents rust and odor",
+      "Ergonomic design reduces hand strain"
+    ]
+  },
+  "productInfo": {
+    "asin": "B098WNQ44M",
+    "title": "Kitessensu High Effective Garlic Press With Studs, Heavy Duty Garlic Mincer, Easy to Squeeze and Clean, Rust Proof & Dishwasher Safe, Ginger Crusher- Imperial Silver",
+    "imageUrl": "https://m.media-amazon.com/images/I/71QRxKbxo2L.jpg",
+    "marketplace": "us"
+  }
+}

@@ -1,0 +1,234 @@
+# Image Grid Layout Fix Instructions
+## Professional UX/UI Design Specifications - UPDATED
+
+### **CRITICAL ISSUES IDENTIFIED**
+From the current implementation:
+- **Images are too tall/narrow** - aspect ratio needs correction
+- **Button overflow** - 4 buttons causing horizontal scroll/cramping
+- **Inconsistent grid alignment** - last row breaks layout
+- **Poor visual hierarchy** - buttons compete for attention
+
+---
+
+### **IMMEDIATE CODE FIXES**
+
+#### **1. CORRECTED GRID STRUCTURE**
+Replace your current grid div with:
+```jsx
+<div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-6 max-w-7xl mx-auto">
+```
+
+#### **2. FIXED IMAGE CONTAINER**
+Replace your image container with:
+```jsx
+{/* Fixed Image Container - Square Aspect Ratio */}
+<div className="aspect-square w-full rounded-xl overflow-hidden bg-gray-100 shadow-md">
+  <img
+    src={imageUrl}
+    alt={`Listing Image ${index + 1}`}
+    className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-300"
+    loading="lazy"
+  />
+</div>
+```
+
+#### **3. REORGANIZED BUTTON LAYOUT**
+Replace your button section with:
+```jsx
+{/* Streamlined Action Buttons - 2x2 Grid */}
+<div className="grid grid-cols-2 gap-2 mt-auto">
+  <Button
+    onClick={() => downloadImage(imageUrl, index)}
+    className="h-9 bg-[#ffd700] hover:bg-[#ffed4a] text-[#1a1a1a] rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+    title="Download image"
+    aria-label="Download Listing Image"
+  >
+    <Download className="w-4 h-4" />
+    Download
+  </Button>
+  <Button
+    onClick={() => setZoomedImage(imageUrl)}
+    className="h-9 bg-[#ffd700] hover:bg-[#ffed4a] text-[#1a1a1a] rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+    title="View full size"
+    aria-label="View Listing Image full size"
+  >
+    <ZoomIn className="w-4 h-4" />
+    View
+  </Button>
+  <Button
+    onClick={() => openEditDialog(imageUrl)}
+    className="h-9 bg-[#4A90E2] hover:bg-[#357ABD] text-white rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+    title="Edit image"
+    aria-label="Edit Listing Image"
+  >
+    <Edit className="w-4 h-4" />
+    Edit
+  </Button>
+  <Button
+    onClick={() => removeImage(imageUrl)}
+    className="h-9 bg-[#E74C3C] hover:bg-[#C0392B] text-white rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+    title="Remove image"
+    aria-label="Remove Listing Image"
+  >
+    <X className="w-4 h-4" />
+    Remove
+  </Button>
+</div>
+```
+
+#### **4. UPDATED CARD CONTAINER**
+Replace your card container with:
+```jsx
+<div 
+  key={index} 
+  className="bg-[#2a2a2a] rounded-2xl p-5 flex flex-col gap-4 hover:shadow-xl hover:bg-[#323232] transition-all duration-300 border border-gray-700"
+>
+```
+
+---
+
+### **COMPLETE CORRECTED CODE BLOCK**
+
+```jsx
+{/* Generated Images Grid - Professional UX/UI Layout */}
+{generatedImages.length > 0 ? (
+  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 p-6 max-w-7xl mx-auto">
+    {generatedImages.map((imageUrl, index) => (
+      <div 
+        key={index} 
+        className="bg-[#2a2a2a] rounded-2xl p-5 flex flex-col gap-4 hover:shadow-xl hover:bg-[#323232] transition-all duration-300 border border-gray-700"
+      >
+        {/* Fixed Image Container - Square Aspect Ratio */}
+        <div className="aspect-square w-full rounded-xl overflow-hidden bg-gray-100 shadow-md">
+          <img
+            src={imageUrl}
+            alt={`Listing Image ${index + 1}`}
+            className="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-300"
+            loading="lazy"
+          />
+        </div>
+        
+        {/* Typography */}
+        <h4 className="text-sm font-semibold text-white text-center">Listing Image {index + 1}</h4>
+        
+        {/* Streamlined Action Buttons - 2x2 Grid */}
+        <div className="grid grid-cols-2 gap-2 mt-auto">
+          <Button
+            onClick={() => downloadImage(imageUrl, index)}
+            className="h-9 bg-[#ffd700] hover:bg-[#ffed4a] text-[#1a1a1a] rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+            title="Download image"
+            aria-label="Download Listing Image"
+          >
+            <Download className="w-4 h-4" />
+            Download
+          </Button>
+          <Button
+            onClick={() => setZoomedImage(imageUrl)}
+            className="h-9 bg-[#ffd700] hover:bg-[#ffed4a] text-[#1a1a1a] rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+            title="View full size"
+            aria-label="View Listing Image full size"
+          >
+            <ZoomIn className="w-4 h-4" />
+            View
+          </Button>
+          <Button
+            onClick={() => openEditDialog(imageUrl)}
+            className="h-9 bg-[#4A90E2] hover:bg-[#357ABD] text-white rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+            title="Edit image"
+            aria-label="Edit Listing Image"
+          >
+            <Edit className="w-4 h-4" />
+            Edit
+          </Button>
+          <Button
+            onClick={() => removeImage(imageUrl)}
+            className="h-9 bg-[#E74C3C] hover:bg-[#C0392B] text-white rounded-lg border-0 transition-all duration-200 hover:scale-105 shadow-sm flex items-center justify-center gap-2 text-xs font-medium"
+            title="Remove image"
+            aria-label="Remove Listing Image"
+          >
+            <X className="w-4 h-4" />
+            Remove
+          </Button>
+        </div>
+      </div>
+    ))}
+  </div>
+) : (
+  <div className="text-center py-8 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg">
+    <AlertCircle className="w-8 h-8 mx-auto mb-2 text-gray-400" />
+    <p className="text-gray-500 dark:text-gray-400">No listing images generated yet</p>
+    <p className="text-sm text-gray-400 dark:text-gray-500">Click "Generate" to create your first listing image</p>
+  </div>
+)}
+```
+
+---
+
+### **KEY IMPROVEMENTS IMPLEMENTED**
+
+#### **Visual Hierarchy**
+- **Square aspect ratio** for consistent image display
+- **2x2 button grid** eliminates horizontal cramping
+- **Color-coded buttons** for better UX (Download/View = Gold, Edit = Blue, Remove = Red)
+- **Consistent spacing** with proper gap values
+
+#### **Responsive Design**
+- **Mobile**: 1 column layout
+- **Small screens**: 2 columns 
+- **Large screens**: 3 columns
+- **Extra large**: 4 columns maximum
+
+#### **Professional UX Enhancements**
+- **Button labels** for clarity (Download, View, Edit, Remove)
+- **Hover effects** on both images and buttons
+- **Improved shadows** and border styling
+- **Better contrast** with color-coded action buttons
+
+---
+
+### **IMPLEMENTATION CHECKLIST**
+
+#### **Step 1: Replace Code Block**
+- [ ] Copy the complete corrected code block above
+- [ ] Replace your entire grid section
+- [ ] Save and test immediately
+
+#### **Step 2: Verify Responsive Behavior**
+- [ ] Test on mobile (1 column)
+- [ ] Test on tablet (2-3 columns)
+- [ ] Test on desktop (3-4 columns)
+- [ ] Check button functionality
+
+#### **Step 3: Visual Validation**
+- [ ] Images display as perfect squares
+- [ ] Buttons are organized in 2x2 grid
+- [ ] No horizontal scrolling on any device
+- [ ] Consistent spacing throughout
+
+---
+
+### **EXPECTED RESULT**
+
+After implementation, you will have:
+- **Perfect square images** that display content properly
+- **Organized 2x2 button layout** with clear labels
+- **Responsive grid** that works on all devices
+- **Professional color-coded actions** for better UX
+- **Consistent spacing** and hover effects
+
+---
+
+### **TROUBLESHOOTING**
+
+If issues persist:
+1. **Clear browser cache** and refresh
+2. **Check console for errors** related to Button component
+3. **Verify all imports** (Download, ZoomIn, Edit, X icons)
+4. **Test one card at a time** to isolate issues
+
+---
+
+**Document Version:** 2.0  
+**Last Updated:** July 17, 2025  
+**Issue Status:** Critical - Immediate Implementation Required  
+**Expected Implementation Time:** 5-10 m

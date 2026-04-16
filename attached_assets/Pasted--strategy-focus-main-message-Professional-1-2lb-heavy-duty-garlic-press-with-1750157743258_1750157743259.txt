@@ -1,0 +1,167 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Professional 1.2lb heavy-duty garlic press with XL chamber that cleans in 30 seconds",
+      "top_3_benefits": [
+        "1.2lb heavy construction that won't break",
+        "XL chamber fits 3 large cloves",
+        "30-second rinse clean with included brush"
+      ],
+      "addresses_concerns": [
+        "Weight/durability doubts",
+        "Small chamber complaints",
+        "Cleaning difficulty fears",
+        "What's included uncertainty"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Garlic press on white background at angle showing studs and chamber",
+        "requirements": "Pure white, no text, packaging visible"
+      },
+      {
+        "image": 2,
+        "title": "Heavy-Duty Build Quality",
+        "type": "Feature",
+        "visual": "Close-up of 37 studs with weight comparison to standard press",
+        "text_overlay": {
+          "headline": "1.2LB HEAVY-DUTY ZINC",
+          "points": [
+            "37 STUDS vs 20",
+            "✓ CLEANING BRUSH INCLUDED",
+            "Won't Break Like Aluminum"
+          ]
+        },
+        "addresses": "Weight uncertainty and durability concerns"
+      },
+      {
+        "image": 3,
+        "title": "Easy 30-Second Clean",
+        "type": "Feature",
+        "visual": "Split screen: garlic press under running water with timer showing 30 seconds",
+        "text_overlay": {
+          "headline": "30-SECOND RINSE CLEAN",
+          "points": [
+            "Dishwasher Safe",
+            "No Stuck Garlic",
+            "Brush Included",
+            "Zero Odor"
+          ]
+        },
+        "addresses": "Top complaint about cleaning difficulty"
+      },
+      {
+        "image": 4,
+        "title": "XL Chamber Size Demo",
+        "type": "Size",
+        "visual": "Chamber with 3 large garlic cloves fitting inside, ruler for scale",
+        "text_overlay": {
+          "headline": "FITS 3 LARGE CLOVES",
+          "points": [
+            "XL Chamber Design",
+            "No More Jamming",
+            "Press Unpeeled Too"
+          ]
+        },
+        "addresses": "Small chamber size complaints"
+      },
+      {
+        "image": 5,
+        "title": "Multi-Use Versatility",
+        "type": "Lifestyle",
+        "visual": "Press with garlic, ginger, herbs, and nuts arranged around it",
+        "text_overlay": {
+          "headline": "MORE THAN GARLIC",
+          "points": [
+            "Fresh Ginger",
+            "Herbs & Nuts",
+            "One Tool Does All"
+          ]
+        },
+        "addresses": "Value proposition and versatility questions"
+      },
+      {
+        "image": 6,
+        "title": "In-Use Action Shot",
+        "type": "Lifestyle",
+        "visual": "Hands pressing garlic into pasta dish, showing minimal effort",
+        "text_overlay": {
+          "headline": "EFFORTLESS PRESSING",
+          "points": [
+            "Ergonomic Grip",
+            "No Hand Strain",
+            "Perfect Paste"
+          ]
+        },
+        "addresses": "Excessive force concerns"
+      },
+      {
+        "image": 7,
+        "title": "Complete Package",
+        "type": "Feature",
+        "visual": "All included items laid out: press, cleaning brush, instruction card",
+        "text_overlay": {
+          "headline": "EVERYTHING INCLUDED",
+          "points": [
+            "Premium Press",
+            "Cleaning Brush",
+            "Care Guide"
+          ]
+        },
+        "addresses": "What's included uncertainty"
+      }
+    ],
+    "bullets": [
+      {
+        "bullet": 1,
+        "text": "37 PRECISION STUDS extract 40% more garlic than standard 20-stud presses - XL chamber fits 3 large cloves at once for faster meal prep",
+        "targets": "Efficiency seekers and chamber size concerns",
+        "keyword": "garlic press"
+      },
+      {
+        "bullet": 2,
+        "text": "1.2LB HEAVY-DUTY ZINC construction won't bend or break - Premium weight provides leverage for effortless pressing without hand strain",
+        "targets": "Durability doubts and force concerns",
+        "keyword": "heavy duty garlic mincer"
+      },
+      {
+        "bullet": 3,
+        "text": "30-SECOND RINSE CLEAN design with included cleaning brush - Dishwasher safe top rack, no more digging out stuck garlic bits",
+        "targets": "Cleaning difficulty fears",
+        "keyword": "easy to clean"
+      },
+      {
+        "bullet": 4,
+        "text": "CRUSHES GARLIC, GINGER, HERBS & NUTS - Works with peeled and unpeeled cloves, saving prep time while keeping hands odor-free",
+        "targets": "Versatility value and convenience",
+        "keyword": "ginger crusher"
+      },
+      {
+        "bullet": 5,
+        "text": "ERGONOMIC NON-SLIP HANDLES reduce wrist strain - Comfortable grip design perfect for arthritis sufferers and daily cooking use",
+        "targets": "Ease of use for all ages",
+        "keyword": "easy to squeeze"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Comparison",
+        "headline": "Why Professional Chefs Choose 37-Stud Design",
+        "content": "Side-by-side efficiency test: Our 37-stud design vs standard 20-stud. Show garlic output difference, pressing force required, and cleanup time. Include chamber size comparison showing 3 cloves vs 1 clove capacity."
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Built for a Lifetime of Daily Use",
+        "content": "Detailed breakdown: 1.2lb zinc alloy construction, rust-proof coating, reinforced hinge mechanism. Include care instructions and video demonstration of pressing unpeeled garlic, ginger, and herbs."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

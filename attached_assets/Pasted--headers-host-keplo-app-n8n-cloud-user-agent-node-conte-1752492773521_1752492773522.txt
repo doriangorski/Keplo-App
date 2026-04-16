@@ -1,0 +1,185 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "7286",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.55.14.248",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "95f0a970223d72d1-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.55.14.248, 172.70.179.184",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.55.14.248"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "briefId": "421",
+      "webhookId": "D6QthxmTYT1KWr3UzfRFi",
+      "userId": "42850877",
+      "briefContext": {
+        "title": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+        "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+        "asin": "B08CY92YHP",
+        "marketplace": "us"
+      },
+      "currentContent": {
+        "heroImages": [
+          {
+            "elementId": "5135",
+            "title": "Hero Image",
+            "description": "Main product hero image for listing",
+            "creativeDirection": "Professional product photo of organic vitamin D3 K2 drops bottle on white background with natural lighting, highlighting the organic certification badge and premium dropper cap",
+            "contentPlan": "Main product hero image for listing",
+            "hasCreativeDirection": true
+          }
+        ],
+        "listingImages": [
+          {
+            "elementId": "5140",
+            "title": "Listing Image 5",
+            "description": "Secondary product image 5 using content plan image 5 data",
+            "creativeDirection": "Family wellness scene with parents and children using vitamin drops together, emphasizing safe family nutrition and healthy lifestyle habits",
+            "contentPlan": "Secondary product image 5 using content plan image 5 data",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5142",
+            "title": "Listing Image 6",
+            "description": "Secondary product image 6 using content plan image 6 data",
+            "creativeDirection": "Scientific credibility image showing lab certifications, third-party testing badges, and quality seals arranged around the product bottle",
+            "contentPlan": "Secondary product image 6 using content plan image 6 data",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5143",
+            "title": "Listing Image 7",
+            "description": "Secondary product image 7 using content plan image 7 data",
+            "creativeDirection": "Convenience lifestyle shot of vitamin bottle in gym bag, office desk, and kitchen counter, showing easy portability and daily integration",
+            "contentPlan": "Secondary product image 7 using content plan image 7 data",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5144",
+            "title": "Listing Image 3",
+            "description": "Secondary product image 3 using content plan image 3 data",
+            "creativeDirection": "Before/after comparison showing energy levels - tired person vs energetic person with vitamin bottle prominently displayed, highlighting vitality boost",
+            "contentPlan": "Secondary product image 3 using content plan image 3 data",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5147",
+            "title": "Listing Image 4",
+            "description": "Secondary product image 4 using content plan image 4 data",
+            "creativeDirection": "Close-up macro shot of precise vitamin dropper with golden oil drop, showcasing premium quality and exact dosing with elegant lighting",
+            "contentPlan": "Secondary product image 4 using content plan image 4 data",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5136",
+            "title": "Listing Image 2",
+            "description": "Secondary product image 2 using content plan image 2 data",
+            "creativeDirection": "Product lifestyle image showing vitamin bottle with fresh organic ingredients (coconut, leafy greens) and morning sunlight, emphasizing natural wellness and daily nutrition",
+            "contentPlan": "Secondary product image 2 using content plan image 2 data",
+            "hasCreativeDirection": true
+          }
+        ],
+        "aplusModules": [
+          {
+            "elementId": "5139",
+            "title": "Easy Daily Integration",
+            "description": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.",
+            "creativeDirection": "Lifestyle image showing vitamin drops being added to morning coffee, smoothie bowl, and water glass with happy person in kitchen setting",
+            "contentPlan": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5141",
+            "title": "Superior Liquid Absorption for Maximum Results",
+            "description": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.",
+            "creativeDirection": "Scientific diagram showing liquid vs capsule absorption with arrows and timing (3x faster), including bloodstream visualization and clock elements",
+            "contentPlan": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5145",
+            "title": "4-in-1 Complete Wellness Formula",
+            "description": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.",
+            "creativeDirection": "Infographic style image showing four key ingredients (D3, K2, MCT Oil, Omega-3) with icons and arrows pointing to single dropper bottle",
+            "contentPlan": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5138",
+            "title": "Organic Ingredients You Can Trust",
+            "description": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.",
+            "creativeDirection": "Split-screen image showing USDA Organic certification seal alongside fresh, natural ingredients (coconut oil, vitamin sources) with green checkmarks and \"No GMO\" text overlay",
+            "contentPlan": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5137",
+            "title": "Third-Party Lab Tested Quality",
+            "description": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.",
+            "creativeDirection": "Modern laboratory testing scene with vitamin bottles, scientific equipment, and quality certification badges, emphasizing safety and purity testing",
+            "contentPlan": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.",
+            "hasCreativeDirection": true
+          },
+          {
+            "elementId": "5146",
+            "title": "Why Choose Liquid Over Capsules?",
+            "description": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.",
+            "creativeDirection": "Comparison image showing liquid drops vs pills with digestive system diagram highlighting faster absorption and bioavailability benefits",
+            "contentPlan": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.",
+            "hasCreativeDirection": true
+          }
+        ]
+      },
+      "revisionRequest": {
+        "feedback": "Feedbac: Make It Funny",
+        "avoidElements": "Avoid: Medical Tersm",
+        "featuresBenefitsFocus": "Focus on: Greate Taste",
+        "brandingDirections": {
+          "fonts": {
+            "primary": "Arial",
+            "secondary": "Helvetica",
+            "styleNotes": "ALL CAPS FONTS"
+          },
+          "colors": {
+            "accent": "",
+            "primary": "#b51a00",
+            "secondary": "#d95000"
+          }
+        },
+        "uploadedFiles": [
+          {
+            "key": "users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+            "url": "/uploads/users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+            "size": 15357,
+            "originalName": "Untitled document.pdf"
+          }
+        ]
+      },
+      "systemInfo": {
+        "submissionTimestamp": "2025-07-14T11:25:51.841Z",
+        "revisionId": 3,
+        "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/revision-completed"
+      }
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/525e27be-076e-4dc0-944b-1c1f6bbef29e",
+    "executionMode": "production"
+  }
+]

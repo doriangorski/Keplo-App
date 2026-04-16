@@ -1,0 +1,159 @@
+🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+4index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+4index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:726 🔌 WebSocket disconnected 1006 
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-__TVQSZd.js:766 📊 BRIEF DATA DEBUG: {briefId: 1009, analysisId: 2427, hasAnalysisId: true, elementsCount: 13, briefData: {…}, …}
+index-__TVQSZd.js:766 🔍 ADMIN ACCESS DEBUG - Elements received: (13) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
+index-__TVQSZd.js:766 🔍 ADMIN ACCESS DEBUG - Brief received: {id: 1009, userId: 'zapier_support_keplo_com_1759575080784', analysisId: 2427, title: 'Sperry mens Avenue Duck Boot, Tan/Brown, 8.5 US - Design Brief', summary: 'Product Analysis & Content Strategy Summary for Sp…on story through structured content presentation.', …}
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+index-__TVQSZd.js:766 💾 Auto-saving revision data: {feedback: '', avoidElements: '', featuresBenefitsFocus: '', primaryColor: '', secondaryColor: '', …}
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:48 🔑 Adding auth token to request for Zapier user
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:766 🖼️ V5 Hero Generator: API returned 0 images for element 12587
+index-__TVQSZd.js:761 📋 No persistent state found for hero 12587
+index-__TVQSZd.js:766 📥 V5 Hero Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12588
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12588
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12596
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12596
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12592
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12592
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12597
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12597
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12598
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12598
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12589
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12589
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12599
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12599
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+3index-__TVQSZd.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12590
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12590
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12591
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12591
+2index-__TVQSZd.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12595
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12595
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 A+ Generator: API returned 0 images for element 12593
+index-__TVQSZd.js:761 📋 No persistent state found for aplus 12593
+index-__TVQSZd.js:766 📥 V5 A+ Generator: Updating images 0 -> 0
+index-__TVQSZd.js:766 🖼️ V5 Listing Generator: API returned 0 images for element 12594
+index-__TVQSZd.js:761 📋 No persistent state found for listing 12594
+index-__TVQSZd.js:766 📥 V5 Listing Generator: Updating images 0 -> 0
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:677 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ index-__TVQSZd.js:677
+mp @ index-__TVQSZd.js:40
+Mo @ index-__TVQSZd.js:40
+KP @ index-__TVQSZd.js:40
+ul @ index-__TVQSZd.js:40
+dj @ index-__TVQSZd.js:40
+rl @ index-__TVQSZd.js:38
+(anonymous) @ index-__TVQSZd.js:40Understand this warning
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 🔄 Attempting to reconnect WebSocket...
+index-__TVQSZd.js:726 🔌 Connecting to WebSocket: wss://keploscraper.com/ws
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:726 ✅ WebSocket connected
+index-__TVQSZd.js:726 🔐 Sending WebSocket authentication for user: zapier_support_keplo_com_1759575080784
+index-__TVQSZd.js:1088  POST https://keploscraper.com/api/briefs/1009/custom-images 403 (Forbidden)
+window.fetch @ index-__TVQSZd.js:1088
+S @ index-__TVQSZd.js:766
+_ @ index-__TVQSZd.js:766
+mE @ index-__TVQSZd.js:37
+pE @ index-__TVQSZd.js:37
+xE @ index-__TVQSZd.js:37
+Db @ index-__TVQSZd.js:37
+p2 @ index-__TVQSZd.js:37
+(anonymous) @ index-__TVQSZd.js:37
+oy @ index-__TVQSZd.js:40
+L1 @ index-__TVQSZd.js:37
+Cx @ index-__TVQSZd.js:37
+F0 @ index-__TVQSZd.js:37
+PE @ index-__TVQSZd.js:37Understand this error
+index-__TVQSZd.js:1088 Upload error: Error: Unauthorized
+    at S (index-__TVQSZd.js:766:150146)
+    at async _ (index-__TVQSZd.js:766:150658)
+console.error @ index-__TVQSZd.js:1088
+S @ index-__TVQSZd.js:766
+await in S
+_ @ index-__TVQSZd.js:766
+mE @ index-__TVQSZd.js:37
+pE @ index-__TVQSZd.js:37
+xE @ index-__TVQSZd.js:37
+Db @ index-__TVQSZd.js:37
+p2 @ index-__TVQSZd.js:37
+(anonymous) @ index-__TVQSZd.js:37
+oy @ index-__TVQSZd.js:40
+L1 @ index-__TVQSZd.js:37
+Cx @ index-__TVQSZd.js:37
+F0 @ index-__TVQSZd.js:37
+PE @ index-__TVQSZd.js:37Understand this error
+index-__TVQSZd.js:766 Design Brief Dashboard user data: {id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}

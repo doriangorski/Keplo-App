@@ -1,0 +1,59 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "797",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.63.78.16",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "9832f2fde53d13a0-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.63.78.16, 172.69.17.124",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-5dgqt",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.63.78.16"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "conversationId": "e5eab412-dbac-4a48-a221-49c98aff8b05",
+      "userId": "42850877",
+      "messageId": "7933d67c-29e9-4110-a98f-78ce7dd13bfc",
+      "currentMessage": "help me improve this listing",
+      "conversationHistory": [
+        {
+          "role": "user",
+          "content": "help me improve this listing",
+          "timestamp": "2025-09-22T15:47:24.962Z"
+        },
+        {
+          "role": "assistant",
+          "content": "I apologize, but I'm currently experiencing technical difficulties. Please try again in a moment, or contact support if the issue persists.",
+          "timestamp": "2025-09-22T15:47:25.581Z"
+        },
+        {
+          "role": "user",
+          "content": "help me improve this listing",
+          "timestamp": "2025-09-22T15:48:53.794Z"
+        }
+      ],
+      "briefId": 922,
+      "analysisId": 2229,
+      "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/chat-response",
+      "timestamp": "2025-09-22T15:48:53.926Z"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/chat-assistant-v1",
+    "executionMode": "production"
+  }
+]

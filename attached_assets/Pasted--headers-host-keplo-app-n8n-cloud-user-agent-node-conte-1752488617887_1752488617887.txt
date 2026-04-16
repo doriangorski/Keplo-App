@@ -1,0 +1,78 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "1322",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.55.14.248",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "95f04bbfe012a679-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.55.14.248, 172.70.179.209",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.55.14.248"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "briefId": "421",
+      "webhookId": "l2y1VPliZmmVqvhCSvuOT",
+      "userId": "42850877",
+      "briefContext": {
+        "title": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+        "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+        "asin": "B08CY92YHP",
+        "marketplace": "us"
+      },
+      "currentContent": {
+        "heroImages": [],
+        "listingImages": [],
+        "aplusModules": []
+      },
+      "revisionRequest": {
+        "feedback": "feedback to make it funny",
+        "avoidElements": "avoid medical claims",
+        "featuresBenefitsFocus": "Features - super tasty",
+        "brandingDirections": {
+          "fonts": {
+            "primary": "Arial",
+            "secondary": "Helvetica",
+            "styleNotes": "all bold fonts"
+          },
+          "colors": {
+            "accent": "#d29d00",
+            "primary": "#a77b00",
+            "secondary": "#a96800"
+          }
+        },
+        "uploadedFiles": [
+          {
+            "key": "users/42850877/revisions/421/1752488514233-7qab8g.pdf",
+            "url": "/uploads/users/42850877/revisions/421/1752488514233-7qab8g.pdf",
+            "size": 59595,
+            "originalName": "A3_6_2025.pdf"
+          }
+        ]
+      },
+      "systemInfo": {
+        "submissionTimestamp": "2025-07-14T10:21:54.355Z",
+        "revisionId": 3,
+        "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/revision-completed"
+      }
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/525e27be-076e-4dc0-944b-1c1f6bbef29e",
+    "executionMode": "production"
+  }
+]

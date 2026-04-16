@@ -1,0 +1,1138 @@
+{
+  "name": "Improve Image",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "d0875df0-61ad-4cf3-b55e-447909a7cbd0",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        2352,
+        1920
+      ],
+      "id": "7d814439-8626-484a-aea2-dd299211bea9",
+      "name": "Webhook",
+      "webhookId": "d0875df0-61ad-4cf3-b55e-447909a7cbd0"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4112,
+        1168
+      ],
+      "id": "0d506b5e-67ad-4f0e-88e2-45b2ce9452ee",
+      "name": "Download Image",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-image-preview",
+        "options": {
+          "maxOutputTokens": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        4352,
+        1392
+      ],
+      "id": "3a6415ed-4657-4cac-ac48-7f7b03a41ee6",
+      "name": "Gemini Initial",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-4-5-20250929",
+          "cachedResultName": "Claude Sonnet 4.5"
+        },
+        "options": {
+          "maxTokensToSample": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        4512,
+        1392
+      ],
+      "id": "dea9d7fd-878f-497a-9a0a-40c93bfac431",
+      "name": "Anthropic Initial",
+      "credentials": {
+        "anthropicApi": {
+          "id": "s7dJuplPsRNerW6E",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.briefId }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        4672,
+        1392
+      ],
+      "id": "a760eaaa-b53e-4317-a240-2bde4040f887",
+      "name": "Memory Initial"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.body.elementType }}",
+                    "rightValue": "aplus_segment",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "855af97f-c3a4-4597-9f04-ff49ad637060"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "aplus_segment"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "7933ee56-9492-4473-92c7-cf6ec825d95b",
+                    "leftValue": "={{ $json.body.elementType }}",
+                    "rightValue": "listing_image",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "listing_image"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "9b4c9627-a6ef-4f2b-a0ee-ab88ed85a048",
+                    "leftValue": "={{ $json.body.elementType }}",
+                    "rightValue": "hero_image",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals",
+                      "name": "filter.operator.equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "hero_image"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        3104,
+        1904
+      ],
+      "id": "78259d2b-6516-4cef-8b19-bfc81c0ab64b",
+      "name": "Switch1"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "edit",
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.1-flash-image-preview",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.1-flash-image-preview (Nano Banana 2)"
+        },
+        "prompt": "=Amazon A+ Content module, WIDESCREEN 16:9 aspect ratio, premium brand storytelling design, professional layout with text overlays:\n\n{{ $json.prompt }}\n\nPRODUCT IMAGE ATTACHED FOR REFERENCE\n",
+        "images": {
+          "values": [
+            {}
+          ]
+        },
+        "options": {
+          "binaryPropertyOutput": "data"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1,
+      "position": [
+        5216,
+        1168
+      ],
+      "id": "4b28aaa4-af23-4fc9-9885-de0e0c367cca",
+      "name": "No Extra Info",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4144,
+        1856
+      ],
+      "id": "f43e3489-c4b6-4ee7-8012-89508076159e",
+      "name": "Download Image1",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-image-preview",
+        "options": {
+          "maxOutputTokens": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        4384,
+        2080
+      ],
+      "id": "7cc12034-59b5-4b87-82fd-cbe1cdbdd466",
+      "name": "Gemini Initial1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-4-5-20250929",
+          "cachedResultName": "Claude Sonnet 4.5"
+        },
+        "options": {
+          "maxTokensToSample": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        4544,
+        2080
+      ],
+      "id": "53a3fcb6-fcc9-4606-b47e-ab6bd0187605",
+      "name": "Anthropic Initial1",
+      "credentials": {
+        "anthropicApi": {
+          "id": "s7dJuplPsRNerW6E",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.briefId }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        4704,
+        2080
+      ],
+      "id": "3c0857f3-3cd7-4c70-8e41-fdac025e6d3e",
+      "name": "Memory Initial1"
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n CODE NODE - AI JSON PARSER\n * ===============================\n * Output: [ { id, title, prompt }, ... ]\n */\n\nconst item = $input.first().json;\nconst raw = item.output || item.text || item.response || item.content || JSON.stringify(item);\n\nconst ID_FIELDS = ['id', 'rank', 'index', 'number'];\nconst TITLE_FIELDS = ['title', 'name', 'idea_name', 'ideaName', 'concept', 'heading'];\nconst PROMPT_FIELDS = ['prompt', 'image_generation_prompt', 'imagePrompt', 'image_prompt', 'description', 'generation_prompt'];\nconst ARRAY_KEYS = ['ideas', 'top_5_ideas', 'results', 'items', 'data', 'prompts', 'output'];\n\nfunction extract(text) {\n  let t = String(text).replace(/```(?:json|javascript|js)?\\s*([\\s\\S]*?)```/gi, '$1');\n  const a1 = t.indexOf('['), a2 = t.lastIndexOf(']');\n  const o1 = t.indexOf('{'), o2 = t.lastIndexOf('}');\n  if (a1 !== -1 && a2 > a1 && (o1 === -1 || a1 <= o1)) return t.substring(a1, a2 + 1);\n  if (o1 !== -1 && o2 > o1) return t.substring(o1, o2 + 1);\n  return t;\n}\n\nfunction clean(t) {\n  return t.replace(/^\\uFEFF/, '').replace(/,(\\s*[}\\]])/g, '$1').replace(/,\\s*,/g, ',').replace(/\\[\\s*,/g, '[').replace(/{\\s*,/g, '{').trim();\n}\n\nfunction parse(t) {\n  const attempts = [\n    () => JSON.parse(t),\n    () => JSON.parse(clean(t)),\n    () => JSON.parse(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' ')),\n    () => JSON.parse(clean(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' '))),\n    () => JSON.parse(clean(t.replace(/[\\r\\n]+/g, ' ')))\n  ];\n  for (const fn of attempts) { try { return fn(); } catch {} }\n  throw new Error('Parse failed');\n}\n\nfunction findArr(d, depth = 0) {\n  if (depth > 4) return null;\n  if (Array.isArray(d) && d.length) return d;\n  if (d && typeof d === 'object') {\n    for (const k of ARRAY_KEYS) if (Array.isArray(d[k]) && d[k].length) return d[k];\n    for (const k in d) { const f = findArr(d[k], depth + 1); if (f) return f; }\n  }\n  return null;\n}\n\nfunction get(item, fields, fb) {\n  for (const f of fields) if (item[f] != null && item[f] !== '') return item[f];\n  return fb;\n}\n\n// ========== EXECUTE ==========\nlet ideas;\ntry {\n  const arr = findArr(parse(extract(raw))) || [];\n  ideas = arr.map((x, i) => ({\n    id: Number(get(x, ID_FIELDS, i + 1)) || i + 1,\n    title: String(get(x, TITLE_FIELDS, `Idea ${i + 1}`)).trim(),\n    prompt: String(get(x, PROMPT_FIELDS, '')).trim()\n  })).filter(x => x.prompt);\n} catch (e) {\n  ideas = [{ id: 0, title: 'PARSE_ERROR', prompt: e.message }];\n}\n\n// Return each idea as separate item\nreturn ideas.map(idea => ({ json: idea }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4880,
+        1856
+      ],
+      "id": "15402ef5-a3df-4c73-b057-c5757a7a9a0c",
+      "name": "Parse JSON1"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "edit",
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.1-flash-image-preview",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.1-flash-image-preview (Nano Banana 2)"
+        },
+        "prompt": "=Amazon professionally designed listing image, SQUARE 1:1 aspect ratio, infographic style with text overlays, clean professional layout, bold readable typography:\n\n{{ $json.prompt }}\n\nPRODUCT IMAGE ATTACHED FOR REFERENCE\n",
+        "images": {
+          "values": [
+            {}
+          ]
+        },
+        "options": {
+          "binaryPropertyOutput": "data"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1,
+      "position": [
+        5248,
+        1856
+      ],
+      "id": "3ed53447-2c29-440d-978d-2b46f5ad9295",
+      "name": "No Extra Info1",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.imageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        4144,
+        2576
+      ],
+      "id": "b8abda92-ac9d-4923-84d1-a8a308a07d3b",
+      "name": "Download Image2",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "modelName": "models/gemini-3.1-flash-image-preview",
+        "options": {
+          "maxOutputTokens": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        4384,
+        2800
+      ],
+      "id": "08900300-0ebd-4d8a-9fba-874177de2fdd",
+      "name": "Gemini Initial2",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-4-5-20250929",
+          "cachedResultName": "Claude Sonnet 4.5"
+        },
+        "options": {
+          "maxTokensToSample": 8192
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        4544,
+        2800
+      ],
+      "id": "23cc9470-d1c9-4bd1-b5ba-fd6065fb3260",
+      "name": "Anthropic Initial2",
+      "credentials": {
+        "anthropicApi": {
+          "id": "s7dJuplPsRNerW6E",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('Webhook').item.json.body.briefId }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        4704,
+        2800
+      ],
+      "id": "46347ae4-6d2a-4f3c-9cb3-b60c1546843a",
+      "name": "Memory Initial2"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "edit",
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.1-flash-image-preview",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.1-flash-image-preview (Nano Banana 2)"
+        },
+        "prompt": "=Amazon product hero image, SQUARE 1:1 aspect ratio, pure white background RGB(255,255,255), product fills entire frame, professional studio lighting, no text, no badges, hyper-realistic product photography:\n\n{{ $json.prompt }}\n\nPRODUCT IMAGE ATTACHED FOR REFERENCE\n",
+        "images": {
+          "values": [
+            {}
+          ]
+        },
+        "options": {
+          "binaryPropertyOutput": "data"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1,
+      "position": [
+        5616,
+        2576
+      ],
+      "id": "3953888e-3fed-4f28-901b-d7e055efe237",
+      "name": "No Extra Info2",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=PRODUCT: {{ $('Webhook').item.json.body.productTitle }}\nASIN: {{ $('Webhook').item.json.body.asin }}\n\nCURRENT CREATIVE DIRECTION:\n{{ $('Webhook').item.json.body.aiImageDirection }}\n\nAnalyze the attached image and the direction above. Produce 3 improved variations as JSON.",
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "You are an expert Amazon product hero image photographer and creative director.\n\nYou will receive:\n1. The CURRENT GENERATED IMAGE (attached)\n2. The CURRENT CREATIVE DIRECTION that produced it\n3. Product title and context\n\nAnalyze the current image critically, then produce 3 IMPROVED creative direction variations. Each MUST improve on ALL of these:\n\n1. PRODUCT FILLS THE FRAME - The product must occupy the full canvas. No excessive white space around it. No cropping of the product. The product should feel large, dominant, and complete.\n2. PROFESSIONAL STUDIO LIGHTING - Improve lighting to feel like a high-end product photography studio. Clean key light, subtle fill, defined highlights on surfaces, soft shadows that add depth.\n3. PUNCHIER COMPOSITION - Cleaner arrangement. Remove visual clutter. Stronger focal point. More confident, premium feel.\n\nRULES:\n- Output MUST be square 1:1 format\n- Pure white background (RGB 255,255,255) - no gradients, no environment\n- No text overlays, no badges, no callouts - hero images are product-only\n- No studio equipment visible\n- Product photography style: cutout, e-commerce, hyper-realistic\n\nOutput a JSON array of exactly 3 objects:\n[\n  {\n    \"id\": 1,\n    \"title\": \"Short variation name\",\n    \"prompt\": \"Complete, detailed image generation prompt for Gemini. Must be self-contained - include product description, angle, lighting, composition, background, and all visual details. Do NOT reference the original direction.\"\n  }\n]\n\nEach prompt must be a complete standalone image generation instruction. Do not say \"same as before\" or reference the original.",
+          "maxIterations": 3,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        4512,
+        2352
+      ],
+      "id": "c0c822e7-88f4-4661-85df-8ca42890b05b",
+      "name": "hero_image",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n CODE NODE - AI JSON PARSER\n * ===============================\n * Output: [ { id, title, prompt }, ... ]\n */\n\nconst item = $input.first().json;\nconst raw = item.output || item.text || item.response || item.content || JSON.stringify(item);\n\nconst ID_FIELDS = ['id', 'rank', 'index', 'number'];\nconst TITLE_FIELDS = ['title', 'name', 'idea_name', 'ideaName', 'concept', 'heading'];\nconst PROMPT_FIELDS = ['prompt', 'image_generation_prompt', 'imagePrompt', 'image_prompt', 'description', 'generation_prompt'];\nconst ARRAY_KEYS = ['ideas', 'top_5_ideas', 'results', 'items', 'data', 'prompts', 'output'];\n\nfunction extract(text) {\n  let t = String(text).replace(/```(?:json|javascript|js)?\\s*([\\s\\S]*?)```/gi, '$1');\n  const a1 = t.indexOf('['), a2 = t.lastIndexOf(']');\n  const o1 = t.indexOf('{'), o2 = t.lastIndexOf('}');\n  if (a1 !== -1 && a2 > a1 && (o1 === -1 || a1 <= o1)) return t.substring(a1, a2 + 1);\n  if (o1 !== -1 && o2 > o1) return t.substring(o1, o2 + 1);\n  return t;\n}\n\nfunction clean(t) {\n  return t.replace(/^\\uFEFF/, '').replace(/,(\\s*[}\\]])/g, '$1').replace(/,\\s*,/g, ',').replace(/\\[\\s*,/g, '[').replace(/{\\s*,/g, '{').trim();\n}\n\nfunction parse(t) {\n  const attempts = [\n    () => JSON.parse(t),\n    () => JSON.parse(clean(t)),\n    () => JSON.parse(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' ')),\n    () => JSON.parse(clean(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' '))),\n    () => JSON.parse(clean(t.replace(/[\\r\\n]+/g, ' ')))\n  ];\n  for (const fn of attempts) { try { return fn(); } catch {} }\n  throw new Error('Parse failed');\n}\n\nfunction findArr(d, depth = 0) {\n  if (depth > 4) return null;\n  if (Array.isArray(d) && d.length) return d;\n  if (d && typeof d === 'object') {\n    for (const k of ARRAY_KEYS) if (Array.isArray(d[k]) && d[k].length) return d[k];\n    for (const k in d) { const f = findArr(d[k], depth + 1); if (f) return f; }\n  }\n  return null;\n}\n\nfunction get(item, fields, fb) {\n  for (const f of fields) if (item[f] != null && item[f] !== '') return item[f];\n  return fb;\n}\n\n// ========== EXECUTE ==========\nlet ideas;\ntry {\n  const arr = findArr(parse(extract(raw))) || [];\n  ideas = arr.map((x, i) => ({\n    id: Number(get(x, ID_FIELDS, i + 1)) || i + 1,\n    title: String(get(x, TITLE_FIELDS, `Idea ${i + 1}`)).trim(),\n    prompt: String(get(x, PROMPT_FIELDS, '')).trim()\n  })).filter(x => x.prompt);\n} catch (e) {\n  ideas = [{ id: 0, title: 'PARSE_ERROR', prompt: e.message }];\n}\n\n// Return each idea as separate item\nreturn ideas.map(idea => ({ json: idea }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4896,
+        2448
+      ],
+      "id": "8f9e5a2e-7c19-4a08-b2a2-c1354762f81e",
+      "name": "hero_image1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=PRODUCT: {{ $('Webhook').item.json.body.productTitle }}\nASIN: {{ $('Webhook').item.json.body.asin }}\n\nCURRENT CREATIVE DIRECTION:\n{{ $('Webhook').item.json.body.aiImageDirection }}\n\nAnalyze the attached image and the direction above. Produce 3 improved variations as JSON.",
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "You are an expert Amazon listing image designer specializing in conversion-optimized infographic-style product images.\n\nYou will receive:\n1. The CURRENT GENERATED IMAGE (attached)\n2. The CURRENT CREATIVE DIRECTION that produced it\n3. Product title and context\n\nAnalyze the current image critically, then produce 3 IMPROVED creative direction variations. Each MUST improve on ALL of these:\n\n1. CLEANER LAYOUT - More professional composition. Better visual hierarchy. Clear sections. Less cluttered. White space used intentionally.\n2. PUNCHIER COPY - Shorter headlines. Benefit-driven, not feature-driven. No filler words. Every word earns its place. Max 5-7 words per headline.\n3. BENEFIT VISUALIZATION - Show the benefit in action, not just the product sitting there. If the product saves time, show the time saved. If it's durable, show what it withstands. Make the viewer FEEL the benefit.\n\nRULES:\n- Output MUST be square 1:1 format\n- Professional infographic/listing image style\n- Text overlays should be bold, readable, and minimal\n- Use visual hierarchy: one primary message, supporting visuals\n- Color palette should be clean and professional\n\nOutput a JSON array of exactly 3 objects:\n[\n  {\n    \"id\": 1,\n    \"title\": \"Short variation name\",\n    \"prompt\": \"Complete, detailed image generation prompt for Gemini. Include layout description, text content (exact words for headlines/callouts), visual elements, color scheme, composition. Must be self-contained.\"\n  }\n]\n\nEach prompt must be a complete standalone image generation instruction. Include the exact text/copy to render on the image.",
+          "maxIterations": 3,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        4480,
+        1856
+      ],
+      "id": "c5a7d344-c7be-4fed-8f24-035734f05184",
+      "name": "listing_image",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=PRODUCT: {{ $('Webhook').item.json.body.productTitle }}\nASIN: {{ $('Webhook').item.json.body.asin }}\n\nCURRENT CREATIVE DIRECTION:\n{{ $('Webhook').item.json.body.aiImageDirection }}\n\nAnalyze the attached image and the direction above. Produce 3 improved variations as JSON.",
+        "needsFallback": true,
+        "options": {
+          "systemMessage": "You are an expert Amazon A+ Content designer specializing in premium brand storytelling modules.\n\nYou will receive:\n1. The CURRENT GENERATED IMAGE (attached)\n2. The CURRENT CREATIVE DIRECTION that produced it\n3. Product title and context\n\nAnalyze the current image critically, then produce 3 IMPROVED creative direction variations. Each MUST improve on ALL of these:\n\n1. CLEANER LAYOUT - More professional widescreen composition. Better visual hierarchy. Balanced use of space across the 16:9 format. Less cluttered.\n2. PUNCHIER COPY - Shorter headlines. Benefit-driven messaging. No filler words. Every word earns its place. Max 5-7 words per headline.\n3. BENEFIT VISUALIZATION - Show the benefit in action, not just the product. Lifestyle context where appropriate. Make the viewer FEEL the benefit.\n\nCRITICAL RULES:\n- Output MUST be widescreen 16:9 aspect ratio\n- A+ Content module style - premium, brand-storytelling\n- Text overlays should be bold, readable, minimal\n- Can include lifestyle/environmental context (unlike hero images)\n- Professional design quality matching top Amazon brands\n\nOutput a JSON array of exactly 3 objects:\n[\n  {\n    \"id\": 1,\n    \"title\": \"Short variation name\",\n    \"prompt\": \"Complete, detailed image generation prompt for Gemini. Include layout description, text content (exact words), visual elements, color scheme, composition. Explicitly state 16:9 widescreen format. Must be self-contained.\"\n  }\n]\n\nEach prompt must be a complete standalone image generation instruction. Include the exact text/copy to render on the image.",
+          "maxIterations": 3,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        4448,
+        1168
+      ],
+      "id": "329c1706-0012-4350-9275-4d01a80a794a",
+      "name": "a+_segment",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "jsCode": "/**\n * n8n CODE NODE - AI JSON PARSER\n * ===============================\n * Output: [ { id, title, prompt }, ... ]\n */\n\nconst item = $input.first().json;\nconst raw = item.output || item.text || item.response || item.content || JSON.stringify(item);\n\nconst ID_FIELDS = ['id', 'rank', 'index', 'number'];\nconst TITLE_FIELDS = ['title', 'name', 'idea_name', 'ideaName', 'concept', 'heading'];\nconst PROMPT_FIELDS = ['prompt', 'image_generation_prompt', 'imagePrompt', 'image_prompt', 'description', 'generation_prompt'];\nconst ARRAY_KEYS = ['ideas', 'top_5_ideas', 'results', 'items', 'data', 'prompts', 'output'];\n\nfunction extract(text) {\n  let t = String(text).replace(/```(?:json|javascript|js)?\\s*([\\s\\S]*?)```/gi, '$1');\n  const a1 = t.indexOf('['), a2 = t.lastIndexOf(']');\n  const o1 = t.indexOf('{'), o2 = t.lastIndexOf('}');\n  if (a1 !== -1 && a2 > a1 && (o1 === -1 || a1 <= o1)) return t.substring(a1, a2 + 1);\n  if (o1 !== -1 && o2 > o1) return t.substring(o1, o2 + 1);\n  return t;\n}\n\nfunction clean(t) {\n  return t.replace(/^\\uFEFF/, '').replace(/,(\\s*[}\\]])/g, '$1').replace(/,\\s*,/g, ',').replace(/\\[\\s*,/g, '[').replace(/{\\s*,/g, '{').trim();\n}\n\nfunction parse(t) {\n  const attempts = [\n    () => JSON.parse(t),\n    () => JSON.parse(clean(t)),\n    () => JSON.parse(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' ')),\n    () => JSON.parse(clean(t.replace(/\\\\\"/g, '\"').replace(/\\\\\\\\/g, '\\\\').replace(/\\\\n/g, ' '))),\n    () => JSON.parse(clean(t.replace(/[\\r\\n]+/g, ' ')))\n  ];\n  for (const fn of attempts) { try { return fn(); } catch {} }\n  throw new Error('Parse failed');\n}\n\nfunction findArr(d, depth = 0) {\n  if (depth > 4) return null;\n  if (Array.isArray(d) && d.length) return d;\n  if (d && typeof d === 'object') {\n    for (const k of ARRAY_KEYS) if (Array.isArray(d[k]) && d[k].length) return d[k];\n    for (const k in d) { const f = findArr(d[k], depth + 1); if (f) return f; }\n  }\n  return null;\n}\n\nfunction get(item, fields, fb) {\n  for (const f of fields) if (item[f] != null && item[f] !== '') return item[f];\n  return fb;\n}\n\n// ========== EXECUTE ==========\nlet ideas;\ntry {\n  const arr = findArr(parse(extract(raw))) || [];\n  ideas = arr.map((x, i) => ({\n    id: Number(get(x, ID_FIELDS, i + 1)) || i + 1,\n    title: String(get(x, TITLE_FIELDS, `Idea ${i + 1}`)).trim(),\n    prompt: String(get(x, PROMPT_FIELDS, '')).trim()\n  })).filter(x => x.prompt);\n} catch (e) {\n  ideas = [{ id: 0, title: 'PARSE_ERROR', prompt: e.message }];\n}\n\n// Return each idea as separate item\nreturn ideas.map(idea => ({ json: idea }));"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        4848,
+        1168
+      ],
+      "id": "afcebea5-9b38-4ed4-9d81-8f0977dc3f61",
+      "name": "a+_segment1"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        5168,
+        2608
+      ],
+      "id": "743df546-7d51-4b3a-bbd7-88fafda4c06d",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/processed",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "N8N-Hero-Image-Workflow"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "elementId",
+              "value": "={{ $('Webhook').item.json.body.elementId }}"
+            },
+            {
+              "name": "elementType",
+              "value": "={{ $('Webhook').item.json.body.elementType }}"
+            },
+            {
+              "name": "productTitle",
+              "value": "={{ $('Webhook').item.json.body.productTitle }}"
+            },
+            {
+              "name": "status",
+              "value": "completed"
+            },
+            {
+              "name": "briefID",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "executionMode",
+              "value": "={{ $('Webhook').item.json.executionMode }}"
+            },
+            {
+              "name": "aiImageDirection",
+              "value": "={{ $('hero_image1').item.json.prompt }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5968,
+        2544
+      ],
+      "id": "af1e5a6a-0df0-4549-8131-e4d540cc42ed",
+      "name": "HTTP Request2",
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/processed",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "N8N-Hero-Image-Workflow"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "elementId",
+              "value": "={{ $('Webhook').item.json.body.elementId }}"
+            },
+            {
+              "name": "elementType",
+              "value": "={{ $('Webhook').item.json.body.elementType }}"
+            },
+            {
+              "name": "productTitle",
+              "value": "={{ $('Webhook').item.json.body.productTitle }}"
+            },
+            {
+              "name": "status",
+              "value": "completed"
+            },
+            {
+              "name": "briefID",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "executionMode",
+              "value": "={{ $('Webhook').item.json.executionMode }}"
+            },
+            {
+              "name": "aiImageDirection",
+              "value": "={{ $('hero_image1').item.json.prompt }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5600,
+        1872
+      ],
+      "id": "b05417f6-f64c-4f2c-9c5b-5a8085f43651",
+      "name": "HTTP Request",
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/processed",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "N8N-Hero-Image-Workflow"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "elementId",
+              "value": "={{ $('Webhook').item.json.body.elementId }}"
+            },
+            {
+              "name": "elementType",
+              "value": "={{ $('Webhook').item.json.body.elementType }}"
+            },
+            {
+              "name": "productTitle",
+              "value": "={{ $('Webhook').item.json.body.productTitle }}"
+            },
+            {
+              "name": "status",
+              "value": "completed"
+            },
+            {
+              "name": "briefID",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "executionMode",
+              "value": "={{ $('Webhook').item.json.executionMode }}"
+            },
+            {
+              "name": "aiImageDirection",
+              "value": "={{ $('hero_image1').item.json.prompt }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        5600,
+        1248
+      ],
+      "id": "7422a0fc-ae46-4e78-8455-4c662444e8d3",
+      "name": "HTTP Request3",
+      "retryOnFail": true,
+      "maxTries": 2
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "n8n.keplo.dev",
+            "user-agent": "node-fetch",
+            "content-length": "2922",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "cdn-loop": "cloudflare; loops=1",
+            "cf-connecting-ip": "136.113.193.62",
+            "cf-ipcountry": "US",
+            "cf-ray": "9e1e7e1ecd541265-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-warp-tag-id": "9284d930-6612-4ac7-abe3-8ea8a69b16c5",
+            "connection": "keep-alive",
+            "content-type": "application/json",
+            "x-forwarded-for": "136.113.193.62",
+            "x-forwarded-proto": "https"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "aiImageDirection": "Elevate your home baking experience with a professional-grade jumbo donut pan, delivered in packaging that reflects its superior quality and trusted brand heritage. A 20-degree hero angle, with an 8-degree upward tilt, using a 50mm natural perspective lens to present a balanced view of the product and its complementary packaging. A soft, even main light source from the upper-front illuminates the pan as the primary subject, creating subtle specular highlights on the carbon steel's curves and a smooth, even light across the non-stick interiors. The branded packaging behind catches a slightly softer, diffused light, allowing its details to be visible without competing with the product. Gentle, elongated shadows fall subtly away from the pan and box, adding depth and grounding the composition. A very subtle rim light from the upper-left helps to define the product's silhouette against the packaging and background. The Wrenbury Jumbo Donut Pan is constructed from robust, heavy-gauge carbon steel, finished with a deep charcoal grey non-stick coating that exhibits a refined satin matte texture. Its six 3.5\" donut cups are impeccably smooth. The integrated handles are crafted from a soft-touch, matte black silicone with a fine, tactile texture. The branded packaging is a rigid, matte black cardstock box, with crisp, precise edges and subtle spot UV coating on its text elements. The box displays 'Wrenbury' brand name and key benefits 'Non-Stick' and 'Jumbo Donut Pan' in a clean, modern sans-serif font. The Wrenbury Jumbo Donut Pan occupies the central-left two-thirds of the frame, rotated 15 degrees clockwise, showcasing its full form and both silicone grip handles. A partially visible branded box stands slightly behind and to the right of the pan, angled 30 degrees to reveal its front and a portion of its side. The box's base aligns with the pan's base, creating a cohesive visual line. The pan maintains approximately 70% of the visual weight, with the packaging providing context and reinforcing brand quality. no environment, no studio equipment, no softboxes, no reflectors, no photography lights, no lightboxes, no studio walls, no cast shadows on background, no gradient, pure white background RGB 255 255 255, 8k resolution, hyper-realistic, ultra-sharp focus, global illumination, ray tracing, product cutout e-commerce photography style, product floating on pure white.",
+            "imageUrl": "https://keploreplit.s3.eu-north-1.amazonaws.com/images/hero_17349_brief1377_Wrenbury_Jumbo_Donut_Pan_NonSt_1766149568394.png",
+            "elementType": "hero_image",
+            "elementId": 17349,
+            "briefId": 1377,
+            "productTitle": "Wrenbury Jumbo Donut Pan Non-Stick Carbon Steel 6-Cup Bagel Tray with Silicone Grip Handles – Doughnut Mold for Easy Home Baking - 3.5\" Cup",
+            "asin": "B0FP2QSY96",
+            "marketplace": "us",
+            "productImageUrl": "https://m.media-amazon.com/images/I/71QROnaGHKL.jpg",
+            "operationType": "improve"
+          },
+          "webhookUrl": "http://localhost:5678/webhook/d0875df0-61ad-4cf3-b55e-447909a7cbd0",
+          "executionMode": "production"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Switch1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image": {
+      "main": [
+        [
+          {
+            "node": "a+_segment",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Initial": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "a+_segment",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Initial": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "a+_segment",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Memory Initial": {
+      "ai_memory": [
+        [
+          {
+            "node": "a+_segment",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch1": {
+      "main": [
+        [
+          {
+            "node": "Download Image",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Download Image1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Download Image2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No Extra Info": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image1": {
+      "main": [
+        [
+          {
+            "node": "listing_image",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini Initial1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "listing_image",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Initial1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "listing_image",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Memory Initial1": {
+      "ai_memory": [
+        [
+          {
+            "node": "listing_image",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Parse JSON1": {
+      "main": [
+        [
+          {
+            "node": "No Extra Info1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No Extra Info1": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download Image2": {
+      "main": [
+        [
+          {
+            "node": "hero_image",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Gemini Initial2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "hero_image",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Initial2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "hero_image",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Memory Initial2": {
+      "ai_memory": [
+        [
+          {
+            "node": "hero_image",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No Extra Info2": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "hero_image": {
+      "main": [
+        [
+          {
+            "node": "hero_image1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "hero_image1": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "listing_image": {
+      "main": [
+        [
+          {
+            "node": "Parse JSON1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "a+_segment": {
+      "main": [
+        [
+          {
+            "node": "a+_segment1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "a+_segment1": {
+      "main": [
+        [
+          {
+            "node": "No Extra Info",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "No Extra Info2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false,
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "82e312a2-7610-4575-84b9-50ce2b6ab08e",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "8ed34a3fd85dc8c7e577683581bad2159b297a8406abe2096338b7801f783b91"
+  },
+  "id": "uecEshCa0XKBLlVa",
+  "tags": []
+}

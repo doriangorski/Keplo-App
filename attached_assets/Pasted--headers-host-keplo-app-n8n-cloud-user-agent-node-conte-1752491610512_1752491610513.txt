@@ -1,0 +1,159 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "4756",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.55.14.248",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "95f08e45f5c52306-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.55.14.248, 172.71.254.95",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-kgsrg",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.55.14.248"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "briefId": "421",
+      "webhookId": "_2wNEjZEvQVvHz-4_ZaLM",
+      "userId": "42850877",
+      "briefContext": {
+        "title": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+        "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+        "asin": "B08CY92YHP",
+        "marketplace": "us"
+      },
+      "currentContent": {
+        "heroImages": [
+          {
+            "elementId": "5135",
+            "title": "Hero Image",
+            "description": "Main product hero image for listing",
+            "currentDirection": "Main product hero image for listing"
+          }
+        ],
+        "listingImages": [
+          {
+            "elementId": "5136",
+            "title": "Listing Image 2",
+            "description": "Secondary product image 2 using content plan image 2 data",
+            "currentDirection": "Secondary product image 2 using content plan image 2 data"
+          },
+          {
+            "elementId": "5140",
+            "title": "Listing Image 5",
+            "description": "Secondary product image 5 using content plan image 5 data",
+            "currentDirection": "Secondary product image 5 using content plan image 5 data"
+          },
+          {
+            "elementId": "5142",
+            "title": "Listing Image 6",
+            "description": "Secondary product image 6 using content plan image 6 data",
+            "currentDirection": "Secondary product image 6 using content plan image 6 data"
+          },
+          {
+            "elementId": "5143",
+            "title": "Listing Image 7",
+            "description": "Secondary product image 7 using content plan image 7 data",
+            "currentDirection": "Secondary product image 7 using content plan image 7 data"
+          },
+          {
+            "elementId": "5144",
+            "title": "Listing Image 3",
+            "description": "Secondary product image 3 using content plan image 3 data",
+            "currentDirection": "Secondary product image 3 using content plan image 3 data"
+          },
+          {
+            "elementId": "5147",
+            "title": "Listing Image 4",
+            "description": "Secondary product image 4 using content plan image 4 data",
+            "currentDirection": "Secondary product image 4 using content plan image 4 data"
+          }
+        ],
+        "aplusModules": [
+          {
+            "elementId": "5138",
+            "title": "Organic Ingredients You Can Trust",
+            "description": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.",
+            "currentDirection": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family."
+          },
+          {
+            "elementId": "5137",
+            "title": "Third-Party Lab Tested Quality",
+            "description": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.",
+            "currentDirection": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label."
+          },
+          {
+            "elementId": "5139",
+            "title": "Easy Daily Integration",
+            "description": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.",
+            "currentDirection": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless."
+          },
+          {
+            "elementId": "5141",
+            "title": "Superior Liquid Absorption for Maximum Results",
+            "description": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.",
+            "currentDirection": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours."
+          },
+          {
+            "elementId": "5145",
+            "title": "4-in-1 Complete Wellness Formula",
+            "description": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.",
+            "currentDirection": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements."
+          },
+          {
+            "elementId": "5146",
+            "title": "Why Choose Liquid Over Capsules?",
+            "description": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.",
+            "currentDirection": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills."
+          }
+        ]
+      },
+      "revisionRequest": {
+        "feedback": "Feedback: Make it funny",
+        "avoidElements": "Avoid: Medical Terms",
+        "featuresBenefitsFocus": "Tasty flavor",
+        "brandingDirections": {
+          "fonts": {
+            "primary": "Arial",
+            "secondary": "Helvetica",
+            "styleNotes": "All CAPS FONTS"
+          },
+          "colors": {
+            "accent": "",
+            "primary": "#791a3e",
+            "secondary": "#e32400"
+          }
+        },
+        "uploadedFiles": [
+          {
+            "key": "users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+            "url": "/uploads/users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+            "size": 15357,
+            "originalName": "Untitled document.pdf"
+          }
+        ]
+      },
+      "systemInfo": {
+        "submissionTimestamp": "2025-07-14T11:07:19.123Z",
+        "revisionId": 3,
+        "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/revision-completed"
+      }
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/525e27be-076e-4dc0-944b-1c1f6bbef29e",
+    "executionMode": "production"
+  }
+]

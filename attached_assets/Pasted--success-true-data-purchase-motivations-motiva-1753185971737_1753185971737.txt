@@ -1,0 +1,140 @@
+[
+  {
+    "success": true,
+    "data": {
+      "purchase_motivations": [
+        {
+          "motivation": "Attraction to specific features",
+          "mention_count": 5,
+          "urgency_level": "Medium",
+          "decision_impact": "Primary",
+          "example_quote": "lightweight, quiet, easy to hold",
+          "review_ids": [
+            "R24FEC38R9WGKC",
+            "R2FEAM9O01QQO5",
+            "R1G0XS28WWKE8O",
+            "RKQ6BHTUVRHJB",
+            "R2B9FM7VQI0VRR"
+          ]
+        }
+      ],
+      "decision_factors": [
+        {
+          "factor": "Cost-effectiveness",
+          "mention_count": 4,
+          "influence_strength": "Strong",
+          "factor_type": "Price",
+          "example_quote": "fraction of the price of the other more expensive",
+          "review_ids": [
+            "R2FEAM9O01QQO5",
+            "RO9UVWJP59PJA",
+            "RHVKL6J6XGXN2",
+            "R24FEC38R9WGKC"
+          ]
+        },
+        {
+          "factor": "Comparison with high-end brands",
+          "mention_count": 4,
+          "influence_strength": "Moderate",
+          "factor_type": "Reviews",
+          "example_quote": "Works just as well as the Dyson",
+          "review_ids": [
+            "RG5DQ6AM6I6S7",
+            "R1HCTL9Y59L3VT",
+            "RHVKL6J6XGXN2",
+            "R24ABHM62YWZHK"
+          ]
+        }
+      ],
+      "problem_solving": [
+        {
+          "problem": "Need a lighter, less noisy hair dryer",
+          "mention_count": 3,
+          "problem_severity": "Important",
+          "solution_fit": "Perfect",
+          "example_quote": "so lightweight. It’s the perfect size",
+          "review_ids": [
+            "R1WCPUSAYC7TX7",
+            "RKQ6BHTUVRHJB",
+            "R24FEC38R9WGKC"
+          ]
+        }
+      ],
+      "research_behavior": [
+        {
+          "research_method": "Comparison with known high-quality brands",
+          "mention_count": 4,
+          "research_depth": "Moderate",
+          "decision_timeframe": "Days",
+          "example_quote": "Works just like major brand name.",
+          "review_ids": [
+            "RHVKL6J6XGXN2",
+            "R3V2E39ZXP8QB5",
+            "RV83L31OKESEO",
+            "RYQX606T3FK62"
+          ]
+        }
+      ],
+      "competitive_considerations": [
+        {
+          "comparison_factor": "Price vs. Performance",
+          "mention_count": 4,
+          "competitive_advantage": "Cost-effective alternative to premium brands",
+          "mentioned_alternatives": [
+            "Dyson"
+          ],
+          "example_quote": "fraction of the cost. Bought 3!",
+          "review_ids": [
+            "RHVKL6J6XGXN2",
+            "RO9UVWJP59PJA",
+            "R24ABHM62YWZHK",
+            "R28OIP3HLVZ8ON"
+          ]
+        }
+      ],
+      "buyer_personas": [
+        {
+          "persona_type": "Practical Users",
+          "mention_count": 7,
+          "key_motivators": [
+            "ease of use",
+            "price",
+            "performance"
+          ],
+          "decision_style": "Analytical",
+          "example_quote": "light weight but sturdy and well built",
+          "review_ids": [
+            "R24ABHM62YWZHK",
+            "RV83L31OKESEO",
+            "RYQX606T3FK62",
+            "RO9UVWJP59PJA",
+            "RHVKL6J6XGXN2",
+            "R1HCTL9Y59L3VT",
+            "R1G0XS28WWKE8O"
+          ]
+        }
+      ],
+      "purchase_intelligence": {
+        "top_purchase_driver": "Cost-effective alternative to high-end hair dryers",
+        "most_influential_factor": "Comparison with high-end brands",
+        "primary_problem_solved": "Need for a lightweight and quieter hair dryer",
+        "typical_buyer_profile": "Practical Users",
+        "competitive_differentiator": "High performance at lower prices"
+      }
+    },
+    "analysis_type": "buyer_intent",
+    "processed_at": "2025-07-22T11:55:45.151Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "purchase_motivations",
+        "decision_factors",
+        "problem_solving",
+        "research_behavior",
+        "competitive_considerations",
+        "buyer_personas",
+        "purchase_intelligence"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1333 @@
+{
+  "name": "Content Planner 3.0",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -600,
+        480
+      ],
+      "id": "3cf330ce-3a9e-4aa3-a0c4-f59d8bc5d70a",
+      "name": "Loop Over Items",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Get current page reviews - handle cases where no reviews exist\nconst response = $input.first().json;\nconst currentReviews = response.reviews || [];\nconst currentPage = $json.pageNumber;\n\n// Only process if we have reviews\nif (currentReviews.length > 0) {\n  return [{\n    json: {\n      currentPage: currentPage,\n      reviewsThisPage: currentReviews.length,\n      reviews: currentReviews\n    }\n  }];\n} else {\n  // No reviews on this page - return empty\n  return [{\n    json: {\n      currentPage: currentPage,\n      reviewsThisPage: 0,\n      reviews: []\n    }\n  }];\n}"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        20,
+        500
+      ],
+      "id": "392d3964-31a7-4bb0-8803-7b61e61aef17",
+      "name": "Collect Reviews"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Generate array of page numbers (1-10 max - API limit)\nconst pages = [];\nfor (let i = 1; i <= 10; i++) {  // Maximum 10 pages allowed by API\n  pages.push({ pageNumber: i });\n}\n\nreturn pages;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -820,
+        520
+      ],
+      "id": "62d8135f-d90c-4cad-abb4-fc5232c1e180",
+      "name": "Create Pages"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Now we get the merged data\nconst allReviews = [];\n\n// The merge node combines all items\n$input.all().forEach(item => {\n  if (item.json.reviews && Array.isArray(item.json.reviews)) {\n    allReviews.push(...item.json.reviews);\n  }\n});\n\nconsole.log(\"Total reviews collected:\", allReviews.length);\n\n// Get first 100 reviews\nconst first100Reviews = allReviews.slice(0, 100);\n\n// Rest of your analysis code...\nconst reviewAnalysis = {\n  totalReviewsCollected: allReviews.length,\n  reviewsUsedForAnalysis: first100Reviews.length,\n  ratings: {\n    \"1\": first100Reviews.filter(r => r.rating === 1).length,\n    \"2\": first100Reviews.filter(r => r.rating === 2).length,\n    \"3\": first100Reviews.filter(r => r.rating === 3).length,\n    \"4\": first100Reviews.filter(r => r.rating === 4).length,\n    \"5\": first100Reviews.filter(r => r.rating === 5).length\n  },\n  averageRating: (first100Reviews.reduce((sum, r) => sum + r.rating, 0) / first100Reviews.length).toFixed(2),\n  verifiedPurchases: first100Reviews.filter(r => r.is_verified).length,\n  reviews: first100Reviews\n};\n\nreturn [{\n  json: reviewAnalysis\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -260,
+        240
+      ],
+      "id": "fa991e14-f02d-4b5b-8869-dcb66a282576",
+      "name": "Process All Reviews"
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{\n  json: {\n    pageNumber: $json.pageNumber\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -380,
+        500
+      ],
+      "id": "88fa7169-fbaa-46ee-a40b-7a7b4bd7e6a2",
+      "name": "Set"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        20,
+        160
+      ],
+      "id": "e5f73575-0285-4151-872a-2d82c7690476",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -600,
+        920
+      ],
+      "id": "9db3e672-dad1-4ea7-82f6-6200c496726e",
+      "name": "Anthropic Chat Model1",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "https://api.sellerapp.com/sellmetricsv2/reviews",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "productId",
+              "value": "={{ $('Webhook').item.json.body.asin }}"
+            },
+            {
+              "name": "GEO",
+              "value": "={{ $('Webhook').item.json.body.marketplace }}"
+            },
+            {
+              "name": "pagenumber",
+              "value": "={{ $node[\"Set\"].json.pageNumber }}"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "client-id",
+              "value": "wrsav-keplo"
+            },
+            {
+              "name": "token",
+              "value": "4792f837-95a2-4cf6-8d99-386437c78956"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -160,
+        500
+      ],
+      "id": "6fba4adf-3e4b-41bb-957c-8c71a38c7b8f",
+      "name": "Review Request",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "url": "https://api.sellerapp.com/sellmetricsv2/products",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "productIds",
+              "value": "={{ $('Webhook').item.json.body.asin }}"
+            },
+            {
+              "name": "GEO",
+              "value": "={{ $('Webhook').item.json.body.marketplace }}"
+            },
+            {
+              "name": "product_specifications",
+              "value": "=1"
+            },
+            {
+              "name": "realtime_data",
+              "value": "1"
+            },
+            {
+              "name": "additional_attributes",
+              "value": "1"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "client-id",
+              "value": "wrsav-keplo"
+            },
+            {
+              "name": "token",
+              "value": "4792f837-95a2-4cf6-8d99-386437c78956"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1120,
+        900
+      ],
+      "id": "e0646691-d72f-448b-9547-1d105bfd4313",
+      "name": "Product Data & Images",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Amazon Review Analysis Prompt - Streamlined Version\n\nYou are an expert e-commerce analyst specializing in Amazon product reviews. Analyze the provided reviews and return concise, actionable insights.\n\n- Total Reviews: {{ $json.totalReviewsCollected }}\n- Average Rating: {{ $json.averageRating }}\n- Reviews: {{ JSON.stringify($json.reviews) }}\n\n\nTask\nExtract key insights about what drives purchases, satisfaction, and complaints from customer reviews.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"summary\": {\n    \"total_reviews\": 0,\n    \"avg_rating\": 0.0,\n    \"date_range\": \"MM/YY - MM/YY\"\n  },\n  \n  \"top_buy_reasons\": [\n    {\n      \"reason\": \"string\",\n      \"count\": 0,\n      \"example\": \"string\"\n    }\n  ],\n  \n  \"top_positives\": [\n    {\n      \"feature\": \"string\",\n      \"count\": 0,\n      \"impact\": \"High|Medium|Low\"\n    }\n  ],\n  \n  \"top_issues\": [\n    {\n      \"problem\": \"string\",\n      \"count\": 0,\n      \"severity\": \"Critical|Major|Minor\",\n      \"example\": \"string\"\n    }\n  ],\n  \n  \"usage_insights\": [\n    {\n      \"use_case\": \"string\",\n      \"frequency\": \"Daily|Weekly|Occasional\"\n    }\n  ],\n  \n  \"action_items\": {\n    \"must_fix\": \"string\",\n    \"quick_wins\": [\"string\"],\n    \"highlight_in_listing\": \"string\"\n  }\n}\n```\n\nAnalysis Rules\n\nFocus Areas\n1. Why people buy (top 3-5 reasons)\n2. What they love (top 3-5 features)\n3. What frustrates them (top 3-5 issues)\n4. How they use it (top 3 patterns)\n\nSeverity Levels\n- Critical: Product fails/unusable\n- Major: Significant negative impact\n- Minor: Small inconvenience\n\nImpact Levels\n- High: Drives purchase decision\n- Medium: Affects satisfaction\n- Low: Nice to have\n\nProcessing Guidelines\n- Count actual mentions only\n- Group similar feedback together\n- Include only 1 example quote per item\n- Keep examples under 100 characters\n- Sort by frequency (highest first)\n- Focus on actionable insights\n\nQuick Wins Criteria\n- Easy to fix\n- Mentioned by multiple reviewers\n- Would improve satisfaction significantly\n\nOutput Requirements\n- Valid JSON only\n- Maximum 5 items per array\n- No null values\n- Empty arrays [] if no data\n- Concise descriptions (max 50 characters)"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        0,
+        0
+      ],
+      "id": "17aa855a-3b09-4518-9bf2-c2034751542f",
+      "name": "Review Analysis"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -600,
+        1300
+      ],
+      "id": "de721f64-e6d3-4df6-8c59-d027ab0060c2",
+      "name": "Anthropic Chat Model2",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "0670b13e-4c30-47c5-b469-0bcd32a873fc",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1660,
+        620
+      ],
+      "id": "ecbe626d-7fec-4efa-905c-54832f8803d9",
+      "name": "Webhook",
+      "webhookId": "0670b13e-4c30-47c5-b469-0bcd32a873fc"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        1040,
+        1200
+      ],
+      "id": "0567cab6-9e70-4f36-897d-639b31734e07",
+      "name": "Anthropic Chat Model6",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -640,
+        2120
+      ],
+      "id": "94cae19d-5458-4d95-a573-78d75c34fbe0",
+      "name": "Anthropic Chat Model3",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Rufus Q&A Conversion Optimization Analysis\nYou are a conversion rate optimization expert analyzing how Amazon Rufus AI responses impact purchase decisions. Your goal is to identify and fix conversion barriers in Rufus Q&A data.\nInput Parameters\nTitle: {{ $json.product_attributes.title }}\nImages: {{ $json.product_attributes.title }}\nProduct Description: {{ $json.product_attributes.key_points }}\nRUFUS Data: {{ $json.queries }}\nCore Task\nAnalyze Rufus responses to identify conversion killers and missed sales opportunities. Focus on information gaps that prevent customers from clicking \"Add to Cart.\"\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\njson{\n  \"conversion_impact\": {\n    \"questions_analyzed\": 0,\n    \"conversion_barriers\": 0,\n    \"estimated_impact\": \"10-20%|5-10%|1-5%\",\n    \"urgency\": \"Immediate|High|Medium\"\n  },\n  \n  \"purchase_blockers\": [\n    {\n      \"customer_concern\": \"string\",\n      \"rufus_gap\": \"string\",\n      \"lost_sales_reason\": \"string\",\n      \"conversion_fix\": \"string\",\n      \"impact_score\": 1-10\n    }\n  ],\n  \n  \"trust_builders\": [\n    {\n      \"buyer_question\": \"string\",\n      \"missing_proof\": \"string\",\n      \"add_location\": \"Title|Bullet1|Image2\",\n      \"trust_content\": \"string\",\n      \"conversion_lift\": \"High|Medium\"\n    }\n  ],\n  \n  \"conversion_boosters\": {\n    \"title_power_words\": [\"string\"],\n    \"bullet_benefits\": [\n      {\n        \"position\": 1,\n        \"benefit\": \"string\",\n        \"addresses\": \"string\"\n      }\n    ],\n    \"image_callouts\": [\n      {\n        \"image_num\": 2,\n        \"callout\": \"string\",\n        \"overcomes\": \"string\"\n      }\n    ]\n  },\n  \n  \"revenue_actions\": [\n    {\n      \"action\": \"string\",\n      \"fixes_concern\": \"string\",\n      \"conversion_gain\": \"5-10%|3-5%|1-3%\",\n      \"effort\": \"5min|30min|1hr\"\n    }\n  ]\n}\nConversion Analysis Rules\nPurchase Blockers (Max 5)\n\nQuestions revealing buyer hesitation\nMissing info that stops purchases\nConfusion points in buying journey\nSort by revenue impact (1-10 scale)\n\nTrust Builders (Max 4)\n\nSocial proof gaps\nQuality/reliability concerns\nSpecification uncertainties\nRisk-reducing information\n\nConversion Boosters\n\nPower words that trigger action\nBenefits addressing pain points\nVisual proof overcoming objections\nMax 3 items per category\n\nRevenue Actions (Max 3)\n\nHighest conversion impact first\nQuick wins under 30 minutes\nQuantified conversion gains\nClear implementation steps\n\nAnalysis Priorities\n\nPurchase Prevention: What stops the \"Add to Cart\" click?\nTrust Gaps: What makes buyers hesitate?\nClarity Issues: What confuses potential buyers?\nCompetitive Disadvantages: What sends buyers to competitors?\nValue Perception: What undermines perceived value?\n\nConversion Scoring\n\nImpact Score (1-10):\n\n8-10: Directly prevents purchases\n5-7: Creates significant doubt\n1-4: Minor optimization opportunity\n\n\n\nOutput Requirements\n\nFocus ONLY on conversion-impacting issues\nProvide specific, implementable copy\nQuantify conversion impact where possible\nMax 80 characters per text element\nPrioritize by revenue potential\nValid JSON format only",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "Analyze this product information and its product images"
+            }
+          ]
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -640,
+        1880
+      ],
+      "id": "faef18eb-2e69-4bff-a23f-bb04f77cb87a",
+      "name": "Rufus"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 6,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        780,
+        1000
+      ],
+      "id": "054cdece-0567-4aa3-ab62-3a24dc2be897",
+      "name": "Merge1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Conversion Analysis Prompt - Streamlined Version\n\nYou are an expert e-commerce conversion strategist. Analyze all provided data to identify the five most critical improvements for increasing conversion rates.\n\nInput Parameters\nAmazon RUFUS AI Scraping Issues: {{ $('Rufus').item.json.text }}\nProduct Title: {{ $json.product_attributes.title }}\nDescription: {{ $json.product_attributes.description }}\nReview Analysis: {{ $('Review Analysis').item.json.text }}\nImage Analysis: {{ $('Image Analysis').item.json.text }}\nDeep Research: {{ $('Deep Research').item.json.text }}\nDemographics: {{ $('Demographics').item.json.text }}\n\nTask\nIdentify the 5 highest-impact improvements by finding patterns across all data sources that block conversions.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"key_patterns\": [\n    {\n      \"issue\": \"string\",\n      \"found_in\": [\"Reviews|FAQs|Rufus\"],\n      \"impact\": \"Critical|High\",\n      \"frequency\": 0\n    }\n  ],\n  \n  \"top_5_improvements\": [\n    {\n      \"rank\": 1,\n      \"title\": \"string\",\n      \"impact_score\": 0.0,\n      \n      \"problem\": {\n        \"what\": \"string\",\n        \"why_matters\": \"string\",\n        \"evidence\": \"string\"\n      },\n      \n      \"solution\": {\n        \"action\": \"string\",\n        \"where\": \"Image 2|Title|Bullet 1|etc\",\n        \"content\": \"string\"\n      },\n      \n      \"expected_result\": \"string\"\n    }\n  ],\n  \n  \"quick_wins\": [\n    {\n      \"fix\": \"string\",\n      \"location\": \"string\",\n      \"effort\": \"Minutes|Hours\"\n    }\n  ],\n  \n  \"implementation_order\": [\n    \"string\"\n  ]\n}\n```\n\nAnalysis Guidelines\n\nPattern Finding (Max 5)\n- Issues appearing in 2+ data sources\n- Focus on conversion blockers only\n- Count actual frequency\n\nTop 5 Improvements\n- Rank by conversion impact (1-10 score)\n- One clear problem and solution each\n- Specific content/copy to add\n- Location must be precise\n\nQuick Wins (Max 3)\n- Can implement immediately\n- High impact, low effort\n- Usually text/copy changes\n\nSolution Requirements\n- Mobile-readable text\n- Benefit-focused language\n- Address specific concerns\n- Amazon compliant (no reviews/prices/guarantees)\n\nProcessing Rules\n- Cross-reference all data sources\n- Prioritize by frequency × severity\n- Keep all text under 100 characters\n- Provide exact implementation content\n- Focus on \"above the fold\" visibility\n\nOutput Requirements\n- Valid JSON only\n- Exactly 5 improvements\n- Specific, ready-to-implement content\n- Impact scores as decimals (0.0-10.0)\n- No generic recommendations"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        1020,
+        1040
+      ],
+      "id": "c258fa60-ead9-4d18-b904-aa910e701c60",
+      "name": "Priorities"
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 6,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        2320,
+        1600
+      ],
+      "id": "ba3185f4-730a-4084-94be-0b37ec43035a",
+      "name": "Merge2"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Content Strategy Prompt - Streamlined Version\n\nYou are an expert Amazon listing content strategist. Create a focused content plan that maximizes conversion through strategic images and copy.\n\nInput Parameters:\nReview Analysis: {{ $('Review Analysis').item.json.text }}\nImage Analysis:{{ $('Image Analysis').item.json.text }}\nDeep Research: {{ $('Image Analysis').item.json.text }}\nDemographics: {{ $('Demographics').item.json.text }}\nRufus AI Analysis: {{ $('Rufus').item.json.text }}\nPriorities: {{ $('Priorities').item.json.text }}\nProduct Title:{{ $('Product Data & Images').item.json.product_attributes.title }}\nDescription: {{ $('Product Data & Images').item.json.product_attributes.description }}{{ $('Product Data & Images').item.json.product_attributes.key_points }}\n\nTask\nDesign essential listing content (images and copy) that addresses customer concerns and drives conversions.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"strategy_focus\": {\n    \"main_message\": \"string\",\n    \"top_3_benefits\": [\"string\"],\n    \"addresses_concerns\": [\"string\"]\n  },\n  \n  \"listing_images\": [\n    {\n      \"image\": 1,\n      \"type\": \"Main\",\n      \"content\": \"Product on white background\",\n      \"requirements\": \"Pure white, no text, packaging visible\"\n    },\n    {\n      \"image\": 2,\n      \"title\": \"string\",\n      \"type\": \"Lifestyle|Feature|Size|Comparison\",\n      \"visual\": \"string\",\n      \"text_overlay\": {\n        \"headline\": \"string\",\n        \"points\": [\"string\"]\n      },\n      \"addresses\": \"string\"\n    }\n  ],\n  \n  \"bullets\": [\n    {\n      \"bullet\": 1,\n      \"text\": \"string\",\n      \"targets\": \"string\",\n      \"keyword\": \"string\"\n    }\n  ],\n  \n  \"aplus_focus\": {\n    \"module_1\": {\n      \"type\": \"Hero|Comparison|Features\",\n      \"headline\": \"string\",\n      \"content\": \"string\"\n    },\n    \"module_2\": {\n      \"type\": \"Hero|Comparison|Features\",\n      \"headline\": \"string\",\n      \"content\": \"string\"\n    }\n  },\n  \n  \"compliance\": {\n    \"no_reviews\": true,\n    \"no_warranties\": true,\n    \"no_prices\": true,\n    \"amazon_compliant\": true\n  }\n}\n```\n\nContent Guidelines\n\nImage Strategy (7 images total)\n1. Main: White background, product only\n2-3. Primary benefits/concerns (critical)\n4-5. Features/comparisons (high priority)\n6-7. Usage/lifestyle (supporting)\n\nText Requirements\n- Headlines: Max 7 words\n- Bullet points on images: Max 5 words each\n- Mobile readable at thumbnail size\n- Benefit-first language\n\nBullet Points (5 total)\n- Lead with benefit, follow with feature\n- Include top keywords naturally\n- Address specific customer concerns\n- 150-200 characters each\n\nA+ Content Focus\n- 2 main modules maximum\n- Visual demonstration of benefits\n- Answer remaining FAQs\n- Comparison if relevant\n\nPriority Order\n1. Address top review complaint\n2. Highlight most loved feature\n3. Answer #1 customer question\n4. Show size/scale clearly\n5. Demonstrate primary use case\n\nCompliance Rules\n- No customer review quotes\n- No warranty/guarantee claims\n- No price mentions\n- No external links\n- No \"buy now\" language\n- no money back guarantees\n\nOutput Requirements\n- Valid JSON only\n- Image 1 always main product shot\n- Maximum 5 bullet points\n- Text under 100 characters\n- Mobile-optimized content"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        2660,
+        1700
+      ],
+      "id": "51f3e613-d237-48e4-81d0-526e7f341e78",
+      "name": "Content Plan"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        2700,
+        1940
+      ],
+      "id": "2f8d6728-3f61-4237-89b0-45b552e318af",
+      "name": "Anthropic Chat Model7",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "numberInputs": 9,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        3380,
+        980
+      ],
+      "id": "4d23afba-f73f-4982-a234-f7065efe51dc",
+      "name": "Merge3"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Purchase Barrier & Marketing Analysis Prompt - Streamlined Version\n\nYou are an expert e-commerce strategist analyzing customer psychology and conversion barriers. Provide concise insights on purchase obstacles, customer questions, and marketing opportunities.\n\nInput Parameters\nproduct_analysis: {{ $json.product_attributes.title }} {{ $json.product_attributes.description }}{{ $json.product_attributes.key_points }}\n\nTask\nIdentify key purchase barriers, anticipate customer questions, and suggest marketing strategies specific to this product.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"purchase_barriers\": [\n    {\n      \"barrier\": \"string\",\n      \"type\": \"Trust|Price|Need|Risk|Practical\",\n      \"impact\": \"High|Medium|Low\",\n      \"solution\": \"string\"\n    }\n  ],\n  \n  \"top_customer_questions\": [\n    {\n      \"question\": \"string\",\n      \"category\": \"Product|Shipping|Usage|Comparison\",\n      \"answer_focus\": \"string\"\n    }\n  ],\n  \n  \"marketing_opportunities\": {\n    \"quick_wins\": [\n      {\n        \"tactic\": \"string\",\n        \"channel\": \"Listing|Social|Email|Content\",\n        \"expected_impact\": \"string\"\n      }\n    ],\n    \n    \"content_ideas\": [\n      {\n        \"type\": \"Video|Blog|Comparison|Guide\",\n        \"topic\": \"string\",\n        \"target_stage\": \"Awareness|Consideration|Decision\"\n      }\n    ],\n    \n    \"psychological_triggers\": [\n      {\n        \"trigger\": \"Scarcity|Social Proof|Authority|Urgency\",\n        \"application\": \"string\"\n      }\n    ]\n  },\n  \n  \"priority_actions\": {\n    \"address_first\": \"string\",\n    \"biggest_opportunity\": \"string\",\n    \"competitive_edge\": \"string\"\n  }\n}\n```\n\nAnalysis Guidelines\n\nPurchase Barriers\n- Focus on top 5 barriers preventing purchase\n- Include both emotional and practical obstacles\n- Provide specific solutions, not generic advice\n- Prioritize by conversion impact\n\nCustomer Questions\n- Generate 5-7 most critical FAQs\n- Focus on questions that directly impact purchase decision\n- Keep answer focus brief (main point only)\n- Cover the entire customer journey\n\nMarketing Opportunities\n- Suggest 3-5 quick wins for immediate impact\n- Propose 3-4 content pieces addressing key concerns\n- Include 2-3 psychological triggers specific to product\n- Focus on tactics proven for this product category\n\nPriority Setting\n- Identify single most important barrier to address\n- Highlight biggest untapped opportunity\n- Define key competitive differentiator\n\nOutput Requirements\n- Valid JSON only\n- Maximum 5-7 items per array\n- Concise descriptions (max 100 characters)\n- Product-specific insights only\n- No generic recommendations",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "Analyze this product information and its product images"
+            }
+          ]
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -620,
+        1100
+      ],
+      "id": "d7d0d6e9-5cab-4dbc-bdbc-baeed8c19439",
+      "name": "Deep Research"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Customer Audience Analysis Prompt - Streamlined Version\n\nYou are an expert consumer behavior analyst. Create a focused customer profile identifying who buys this product and why.\n\nInput Parameters\nproduct_title: {{ $json.product_attributes.title }}\nproduct_description: {{ $json.product_attributes.description }}{{ $json.product_attributes.key_points[0] }}{{ $json.product_attributes.key_points[1] }}{{ $json.product_attributes.key_points[2] }}{{ $json.product_attributes.key_points[3] }}{{ $json.product_attributes.key_points[4] }}\nproduct_category: {{ $json.product_attributes.category }}\n\nTask\nIdentify primary and secondary customer segments with key demographics, motivations, and behaviors that drive marketing strategy.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"primary_customer\": {\n    \"profile_summary\": \"string\",\n    \"demographics\": {\n      \"age\": \"18-24|25-34|35-44|45-54|55-64|65+\",\n      \"gender_skew\": \"Male|Female|Neutral\",\n      \"income\": \"Under $50k|$50k-$100k|Over $100k\",\n      \"location\": \"Urban|Suburban|Rural\",\n      \"family\": \"Single|Couple|Parents|Empty Nesters\"\n    },\n    \"psychographics\": {\n      \"lifestyle\": \"string\",\n      \"core_values\": [\"string\"],\n      \"pain_points\": [\"string\"]\n    },\n    \"buying_behavior\": {\n      \"purchase_driver\": \"Need|Want|Gift\",\n      \"research_style\": \"Quick|Moderate|Extensive\",\n      \"price_sensitivity\": \"High|Medium|Low\",\n      \"loyalty\": \"One-time|Occasional|Repeat\"\n    }\n  },\n  \n  \"secondary_customers\": [\n    {\n      \"segment\": \"string\",\n      \"key_difference\": \"string\",\n      \"percentage\": 0\n    }\n  ],\n  \n  \"key_insights\": {\n    \"primary_motivation\": \"string\",\n    \"biggest_concern\": \"string\",\n    \"decision_trigger\": \"string\",\n    \"ideal_message\": \"string\"\n  },\n  \n  \"marketing_focus\": {\n    \"target_emotions\": [\"string\"],\n    \"value_props\": [\"string\"],\n    \"channels\": [\"string\"],\n    \"avoid\": [\"string\"]\n  }\n}\n```\n\nAnalysis Guidelines\n\nPrimary Customer (60-80% of buyers)\n- One clear demographic profile\n- 3-5 core values/lifestyle traits\n- 2-3 main pain points\n- Dominant buying pattern\n\nSecondary Customers\n- Maximum 3 segments\n- Only major differences from primary\n- Rough percentage of market\n\nKey Insights\n- Single biggest motivation to buy\n- Main hesitation/concern\n- What makes them decide\n- One-sentence ideal message\n\nMarketing Focus\n- 3 emotions to target\n- 3 value propositions\n- 3 best channels\n- 2-3 things to avoid\n\nProcessing Rules\n- Focus on actionable differences\n- Use product features to infer user type\n- Keep descriptions under 100 characters\n- No generic profiles\n- Be specific to this product\n\nOutput Requirements\n- Valid JSON only\n- Maximum 3 items per array (unless specified)\n- Concise descriptions\n- Percentage as number (not string)\n- No null values"
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -620,
+        1460
+      ],
+      "id": "e98a5343-17fe-415b-8577-6ffc33bd5b07",
+      "name": "Demographics"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {
+          "thinking": false
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        -600,
+        1680
+      ],
+      "id": "2da5f068-935e-4f1a-b85f-26b1ed686001",
+      "name": "Anthropic Chat Model4",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Amazon Product Image Analysis Prompt - Streamlined Version\n\nYou are an expert visual content analyst specializing in e-commerce product photography. Analyze the provided product images and return concise insights focused on sales effectiveness and mobile optimization.\n\nInput Parameters\nproduct_title: {{ $json.product_attributes.title }}\nproduct_images: {{ $json.product_attributes.image_urls }}\n\nTask\nAnalyze each product image for key elements that impact conversion, with emphasis on mobile viewing experience.\n\nOutput Format\nReturn ONLY a valid JSON object with this exact structure:\n\n```json\n{\n  \"summary\": {\n    \"total_images\": 0,\n    \"quality_score\": 0.0,\n    \"mobile_ready\": true,\n    \"main_issue\": \"string\"\n  },\n  \n  \"images\": [\n    {\n      \"index\": 1,\n      \"type\": \"Main|Lifestyle|Feature|Comparison|Infographic\",\n      \"key_message\": \"string\",\n      \n      \"text_overlays\": [\n        {\n          \"content\": \"string\",\n          \"mobile_readable\": true\n        }\n      ],\n      \n      \"effectiveness\": {\n        \"benefit_clear\": true,\n        \"grabs_attention\": \"High|Medium|Low\",\n        \"quality\": \"Professional|Good|Poor\"\n      },\n      \n      \"issues\": [\"string\"]\n    }\n  ],\n  \n  \"mobile_assessment\": {\n    \"thumbnail_impact\": \"Strong|Moderate|Weak\",\n    \"problematic_images\": [0],\n    \"text_too_small\": [0]\n  },\n  \n  \"missing_elements\": [\"string\"],\n  \n  \"top_3_improvements\": [\"string\"]\n}\n```\n\nAnalysis Guidelines\n\nImage Types\n- Main: White background product shot\n- Lifestyle: Product in use\n- Feature: Close-up detail\n- Comparison: Size/scale reference\n- Infographic: Features/benefits chart\n\nKey Focus Areas\n1. Is the primary benefit immediately visible?\n2. Can text be read on mobile thumbnails?\n3. Does the image stop scroll behavior?\n4. Are critical features visually demonstrated?\n\nCritical Issues Only\n- Unreadable text on mobile\n- Missing key benefit demonstration\n- Poor image quality\n- Confusion about product size/scale\n- Main image compliance issues\n\nProcessing Rules\n- Transcribe only text that appears as overlays/callouts\n- Focus on conversion-impacting elements\n- Prioritize mobile viewing experience\n- Keep descriptions concise (max 10 words)\n- Only note issues that directly impact sales\n\nOutput Requirements\n- Valid JSON only\n- Maximum 3 issues per image\n- Boolean values as true/false\n- Empty arrays [] for missing elements\n- Top 3 improvements must be specific and actionable",
+        "messages": {
+          "messageValues": [
+            {
+              "message": "Analyze this product information and its product images"
+            }
+          ]
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.6,
+      "position": [
+        -620,
+        760
+      ],
+      "id": "620d6e04-894f-40d8-9d37-845eba646d11",
+      "name": "Image Analysis"
+    },
+    {
+      "parameters": {
+        "url": "https://api.sellerapp.com/sellmetricsv2/rufus_queries?geo=us&productId=B0CXG3HMX1&search_query=does%20it%20have%20voice%20control",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "geo",
+              "value": "={{ $('Webhook').item.json.body.marketplace }}"
+            },
+            {
+              "name": "productId",
+              "value": "={{ $('Webhook').item.json.body.asin }}"
+            },
+            {
+              "name": "search_query",
+              "value": "does%20it%20have%20voice%20control"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "client-id",
+              "value": "wrsav-keplo"
+            },
+            {
+              "name": "token",
+              "value": "4792f837-95a2-4cf6-8d99-386437c78956"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1200,
+        1660
+      ],
+      "id": "3a1ac00d-2a13-4206-ae66-25be36fc1f70",
+      "name": "RUFUS",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "combineBy": "combineByPosition",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -900,
+        1720
+      ],
+      "id": "9e116070-81e1-4d66-89a9-5dfa6cb2063c",
+      "name": "Merge4",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1840,
+        1180
+      ],
+      "id": "43cfef60-1d71-4181-8564-3f487aaf81b5",
+      "name": "Demographics Data"
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2340,
+        960
+      ],
+      "id": "b36d5376-e324-419d-9335-cc97b606f138",
+      "name": "Deep Research Data"
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1380,
+        220
+      ],
+      "id": "916d9684-dce2-40e6-ba76-1224ad8b1782",
+      "name": "Review Analysis Data"
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2300,
+        1340
+      ],
+      "id": "24bc3d08-1d71-4dde-b33d-b49700e52245",
+      "name": "Rufus Data"
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3000,
+        1700
+      ],
+      "id": "e4bff04d-d0f1-465b-ab05-386820fc9308",
+      "name": "Content Plan Data"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        -440,
+        320
+      ],
+      "id": "b91d96dc-569b-42f8-8e75-6c09c1f27522",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "jsCode": "for (const item of $input.all()) {\n  // Extract JSON from markdown code blocks\n  const text = item.json.text;\n  const jsonMatch = text.match(/```json\\n([\\s\\S]*?)\\n```/);\n  \n  if (jsonMatch && jsonMatch[1]) {\n    try {\n      // Parse the extracted JSON\n      item.json = JSON.parse(jsonMatch[1]);\n    } catch (error) {\n      // Keep original if parsing fails\n      item.json.parseError = error.message;\n      item.json.originalText = text;\n    }\n  } else {\n    // If no markdown blocks found, try parsing directly\n    try {\n      item.json = JSON.parse(text);\n    } catch (error) {\n      item.json.parseError = \"No JSON found in text\";\n      item.json.originalText = text;\n    }\n  }\n}\n\nreturn $input.all();"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1840,
+        840
+      ],
+      "id": "7d95fc31-752c-4f75-8d12-d2df170246f5",
+      "name": "Priorities Data"
+    },
+    {
+      "parameters": {
+        "jsCode": " // PREPARE ALL ANALYSES NODE - Fixed for Loop System\nconst webhookData = $('Webhook').item.json.body;\nconst productData = $('Product Data & Images').item.json;\nconst productTitle = productData.product_attributes?.title || '';\nconst imageUrl = productData.product_attributes?.image_urls?.[0] || '';\n\n// Helper function to create individual analysis payloads\nconst createAnalysis = (type, number, data) => ({\n  // Core webhook tracking\n  requestId: webhookData.id,\n  webhookId: webhookData.id,\n\n  // Analysis metadata\n  analysisType: type,\n  analysisNumber: number,\n  totalAnalyses: 7,\n\n  // The actual analysis data\n  data: data || {},\n\n  // Callback for completion\n  callbackUrl: webhookData.callbackUrl,\n\n  // Product information (sent with each request)\n  productInfo: {\n    asin: webhookData.asin,\n    title: productTitle,\n    imageUrl: imageUrl,\n    marketplace: webhookData.marketplace\n  }\n});\n\n// Get all analysis results from your nodes\nconst reviewAnalysisData = $('Review Analysis Data').item.json;\nconst demographicsData = $('Demographics Data').item.json;\nconst deepResearchData = $('Deep Research Data').item.json;\nconst imageAnalysisData = $('Image Analysis').item.json;\nconst rufusData = $('Rufus Data').item.json;\nconst prioritiesData = $('Priorities Data').item.json;\nconst contentPlanData = $('Content Plan Data').item.json;\n\n// Get raw reviews for the second analysis\nconst processAllReviewsData = $('Process All Reviews').item.json;\nconst rawReviewsData = {\n  reviews: processAllReviewsData.reviews || [],\n  totalReviews: processAllReviewsData.totalReviewsCollected || 0,\n  averageRating: processAllReviewsData.averageRating || 0\n};\n\n// Create all 7 analyses matching your API structure\nconst analyses = [\n  createAnalysis('reviewAnalysis', 1, reviewAnalysisData),\n  createAnalysis('rawReviews', 2, rawReviewsData),\n  createAnalysis('priorityActions', 3, prioritiesData),\n  createAnalysis('deepResearch', 4, deepResearchData),\n  createAnalysis('contentPlan', 5, contentPlanData),\n  createAnalysis('demographics', 6, demographicsData),\n  createAnalysis('rufusAnalysis', 7, rufusData)\n];\n\n// Log for debugging\nconsole.log(`=== Preparing ${analyses.length} analyses for loop ===`);\nanalyses.forEach((analysis, index) => {\n  console.log(`${index + 1}. ${analysis.analysisType} - Data keys: ${Object.keys(analysis.data).length}`);\n});\n\n// Return as separate items for SplitInBatches\nreturn analyses.map(analysis => ({ json: analysis }));\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3680,
+        1080
+      ],
+      "id": "55195893-f6c5-46e0-9e55-57bb76b763be",
+      "name": "Prepare All Analyses"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/direct",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "requestID",
+              "value": "={{ $json.requestId }}"
+            },
+            {
+              "name": "webhookid",
+              "value": "={{ $json.webhookId }}"
+            },
+            {
+              "name": "reviewAnalysis",
+              "value": "={{ $('Review Analysis Data').item.json }}"
+            },
+            {
+              "name": "asin",
+              "value": "={{ $json.productInfo.asin }}"
+            },
+            {
+              "name": "=title",
+              "value": "={{ $json.productInfo.title }}"
+            },
+            {
+              "name": "imageUrl",
+              "value": "={{ $json.productInfo.imageUrl }}"
+            },
+            {
+              "name": "marketplace",
+              "value": "={{ $json.productInfo.marketplace }}"
+            },
+            {
+              "name": "rawReviews",
+              "value": "={{ $('Process All Reviews').item.json }}"
+            },
+            {
+              "name": "priorityActions",
+              "value": "={{ $('Priorities Data').item.json }}"
+            },
+            {
+              "name": "deepResearch",
+              "value": "={{ $('Deep Research Data').item.json }}"
+            },
+            {
+              "name": "contentPlan",
+              "value": "={{ $('Content Plan Data').item.json }}"
+            },
+            {
+              "name": "demographics",
+              "value": "={{ $('Demographics Data').item.json }}"
+            },
+            {
+              "name": "rufusAnalysis",
+              "value": "={{ $('Rufus Data').item.json }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3960,
+        1080
+      ],
+      "id": "83bda80a-0959-47d7-9df3-8709f9502715",
+      "name": "HTTP Request1",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 2000,
+      "continueOnFail": true
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node",
+            "content-length": "187",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "*",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "34.57.96.144",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "9521411117eab78e-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "sec-fetch-mode": "cors",
+            "x-forwarded-for": "34.57.96.144, 172.69.59.158",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+            "x-is-trusted": "yes",
+            "x-real-ip": "34.57.96.144"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "id": "EG1yMgkpTby6o9uf8m_J-",
+            "asin": "B0CZS3DX3P",
+            "marketplace": "us",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/processed"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/0670b13e-4c30-47c5-b469-0bcd32a873fc",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Loop Over Items": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Set",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create Pages": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Collect Reviews": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Items",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set": {
+      "main": [
+        [
+          {
+            "node": "Review Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Process All Reviews": {
+      "main": [
+        [
+          {
+            "node": "Review Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Review Analysis",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Image Analysis",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Review Request": {
+      "main": [
+        [
+          {
+            "node": "Collect Reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product Data & Images": {
+      "main": [
+        [
+          {
+            "node": "Image Analysis",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Deep Research",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Demographics",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge4",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 5
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 8
+          }
+        ]
+      ]
+    },
+    "Review Analysis": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Review Analysis Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Deep Research",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Create Pages",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Product Data & Images",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "RUFUS",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 7
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model6": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Priorities",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Rufus",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rufus": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 4
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 5
+          },
+          {
+            "node": "Rufus Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge1": {
+      "main": [
+        [
+          {
+            "node": "Priorities",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Priorities": {
+      "main": [
+        [
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "Priorities Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge2": {
+      "main": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model7": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Content Plan",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Content Plan": {
+      "main": [
+        [
+          {
+            "node": "Content Plan Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge3": {
+      "main": [
+        [
+          {
+            "node": "Prepare All Analyses",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Deep Research": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 2
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 3
+          },
+          {
+            "node": "Deep Research Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model4": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Demographics",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demographics": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 3
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 4
+          },
+          {
+            "node": "Demographics Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Image Analysis": {
+      "main": [
+        [
+          {
+            "node": "Merge1",
+            "type": "main",
+            "index": 1
+          },
+          {
+            "node": "Merge2",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "RUFUS": {
+      "main": [
+        [
+          {
+            "node": "Merge4",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Merge4": {
+      "main": [
+        [
+          {
+            "node": "Rufus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demographics Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 4
+          }
+        ]
+      ]
+    },
+    "Deep Research Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 3
+          }
+        ]
+      ]
+    },
+    "Review Analysis Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rufus Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 5
+          }
+        ]
+      ]
+    },
+    "Content Plan Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 6
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "Process All Reviews",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Priorities Data": {
+      "main": [
+        [
+          {
+            "node": "Merge3",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Prepare All Analyses": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request1": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "8ddba0db-d6de-4af0-82d1-6c0661cbf443",
+  "meta": {
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "JTc2AcVIb72aKBI9",
+  "tags": []
+}

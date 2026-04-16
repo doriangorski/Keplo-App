@@ -1,0 +1,384 @@
+Review Analysis Dashboard - Replit Implementation Guide
+Project Architecture
+1. Directory Structure
+review-analysis-dashboard/
+├── src/
+│   ├── components/
+│   │   ├── Dashboard/
+│   │   │   ├── Overview.jsx
+│   │   │   ├── Analysis.jsx
+│   │   │   ├── Reviews.jsx
+│   │   │   └── Insights.jsx
+│   │   ├── common/
+│   │   │   ├── MetricCard.jsx
+│   │   │   ├── ReviewModal.jsx
+│   │   │   └── AnalysisSection.jsx
+│   │   └── charts/
+│   │       ├── SentimentChart.jsx
+│   │       └── TrendChart.jsx
+│   ├── hooks/
+│   │   ├── useReviewData.js
+│   │   └── useAnalysisFilter.js
+│   ├── utils/
+│   │   ├── dataProcessor.js
+│   │   ├── analysisHelpers.js
+│   │   └── reviewHelpers.js
+│   ├── data/
+│   │   └── mockData.json
+│   └── App.jsx
+2. Data Management Architecture
+Core Data Store Setup
+javascript// src/context/ReviewContext.js
+import { createContext, useContext, useState, useEffect } from 'react';
+import { processRawData } from '../utils/dataProcessor';
+
+const ReviewContext = createContext();
+
+export const ReviewProvider = ({ children }) => {
+  const [rawData, setRawData] = useState(null);
+  const [processedData, setProcessedData] = useState({
+    summary: {},
+    analyses: {},
+    reviews: [],
+    metadata: {}
+  });
+
+  const loadData = async () => {
+    // Load JSON data
+    const response = await fetch('/data/reviews.json');
+    const data = await response.json();
+    
+    // Process the data structure
+    const processed = processRawData(data[0]);
+    setRawData(data[0]);
+    setProcessedData(processed);
+  };
+
+  return (
+    <ReviewContext.Provider value={{ rawData, processedData, loadData }}>
+      {children}
+    </ReviewContext.Provider>
+  );
+};
+3. Data Processing Layer
+Main Data Processor
+javascript// src/utils/dataProcessor.js
+
+export const processRawData = (data) => {
+  return {
+    summary: extractSummary(data),
+    analyses: {
+      positive: processPositiveAnalysis(data.analysis_results.positive_analysis),
+      negative: processNegativeAnalysis(data.analysis_results.negative_analysis),
+      usage: processUsageAnalysis(data.analysis_results.usage_analysis),
+      buyerIntent: processBuyerIntentAnalysis(data.analysis_results.buyer_intent_analysis)
+    },
+    reviews: processReviews(data.raw_reviews),
+    insights: extractInsights(data),
+    metadata: data.metadata
+  };
+};
+
+const extractSummary = (data) => ({
+  totalReviews: data.summary.total_reviews,
+  averageRating: data.summary.average_rating,
+  keyInsights: data.summary.key_insights,
+  analysisCompletion: data.summary.analysis_completion
+});
+
+const processPositiveAnalysis = (analysis) => ({
+  purchaseDrivers: analysis.purchase_drivers.map(driver => ({
+    ...driver,
+    reviewReferences: driver.referenced_reviews,
+    key: `purchase_driver_${driver.reason.toLowerCase().replace(/\s+/g, '_')}`
+  })),
+  productStrengths: analysis.product_strengths.map(strength => ({
+    ...strength,
+    reviewReferences: strength.referenced_reviews,
+    key: `strength_${strength.feature.toLowerCase().replace(/\s+/g, '_')}`
+  })),
+  usagePatterns: analysis.positive_usage_patterns,
+  valuePerceptions: analysis.value_perceptions,
+  marketingHighlights: analysis.marketing_highlights
+});
+4. Review Reference System
+Review Reference Manager
+javascript// src/utils/reviewHelpers.js
+
+export const createReviewIndex = (rawReviews) => {
+  const index = {};
+  rawReviews.reviews.forEach(review => {
+    index[review.review_id] = review;
+  });
+  return index;
+};
+
+export const getReferencedReviews = (reviewIds, reviewIndex) => {
+  return reviewIds.map(id => reviewIndex[id]).filter(Boolean);
+};
+
+export const groupReviewsByAnalysisItem = (analysisData) => {
+  const grouped = {};
+  
+  // Group purchase drivers
+  analysisData.positive?.purchaseDrivers?.forEach(driver => {
+    grouped[driver.key] = driver.referenced_reviews;
+  });
+  
+  // Group product strengths
+  analysisData.positive?.productStrengths?.forEach(strength => {
+    grouped[strength.key] = strength.referenced_reviews;
+  });
+  
+  return grouped;
+};
+5. Analysis Navigation System
+Analysis State Manager
+javascript// src/hooks/useAnalysisFilter.js
+
+export const useAnalysisFilter = (analysisData) => {
+  const [activeAnalysis, setActiveAnalysis] = useState('positive');
+  const [filters, setFilters] = useState({
+    impactLevel: 'all',
+    mentionThreshold: 0,
+    satisfactionLevel: 'all'
+  });
+
+  const getFilteredData = () => {
+    const data = analysisData[activeAnalysis];
+    if (!data) return null;
+
+    // Apply filters based on analysis type
+    switch (activeAnalysis) {
+      case 'positive':
+        return filterPositiveAnalysis(data, filters);
+      case 'negative':
+        return filterNegativeAnalysis(data, filters);
+      case 'usage':
+        return filterUsageAnalysis(data, filters);
+      case 'buyerIntent':
+        return filterBuyerIntentAnalysis(data, filters);
+      default:
+        return data;
+    }
+  };
+
+  return { activeAnalysis, setActiveAnalysis, filters, setFilters, filteredData: getFilteredData() };
+};
+6. Review Modal System
+Modal State Manager
+javascript// src/hooks/useReviewModal.js
+
+export const useReviewModal = () => {
+  const [isOpen, setIsOpen] = useState(false);
+  const [selectedReviews, setSelectedReviews] = useState([]);
+  const [context, setContext] = useState({
+    title: '',
+    analysisType: '',
+    metric: ''
+  });
+
+  const openModal = (reviews, contextInfo) => {
+    setSelectedReviews(reviews);
+    setContext(contextInfo);
+    setIsOpen(true);
+  };
+
+  const closeModal = () => {
+    setIsOpen(false);
+    setSelectedReviews([]);
+    setContext({});
+  };
+
+  return { isOpen, selectedReviews, context, openModal, closeModal };
+};
+7. Data Aggregation Utilities
+Metrics Calculator
+javascript// src/utils/analysisHelpers.js
+
+export const calculateMetrics = (processedData) => {
+  const { summary, analyses, reviews } = processedData;
+  
+  return {
+    overview: {
+      averageRating: summary.averageRating,
+      totalReviews: summary.totalReviews,
+      sentimentScore: calculateSentimentScore(reviews),
+      responseRate: calculateResponseRate(reviews)
+    },
+    trends: {
+      ratingTrend: calculateRatingTrend(reviews),
+      volumeTrend: calculateVolumeTrend(reviews),
+      sentimentTrend: calculateSentimentTrend(reviews)
+    },
+    distribution: {
+      ratingDistribution: getRatingDistribution(reviews),
+      sentimentDistribution: getSentimentDistribution(analyses),
+      temporalDistribution: getTemporalDistribution(reviews)
+    }
+  };
+};
+
+export const calculateSentimentScore = (reviews) => {
+  const positiveCount = reviews.filter(r => r.rating >= 4).length;
+  return (positiveCount / reviews.length) * 100;
+};
+
+export const aggregateAnalysisItems = (analysis) => {
+  const aggregated = {};
+  
+  // Aggregate by impact level
+  aggregated.byImpact = {
+    high: [],
+    medium: [],
+    low: []
+  };
+  
+  // Aggregate by mention count ranges
+  aggregated.byMentions = {
+    high: [], // >20 mentions
+    medium: [], // 10-20 mentions
+    low: [] // <10 mentions
+  };
+  
+  return aggregated;
+};
+8. Search and Filter System
+Search Engine
+javascript// src/utils/searchEngine.js
+
+export const createSearchIndex = (reviews) => {
+  const index = {
+    byContent: {},
+    byAuthor: {},
+    byRating: {},
+    byDate: {},
+    byVerified: {}
+  };
+  
+  reviews.forEach(review => {
+    // Index by content words
+    const words = extractKeywords(review.title + ' ' + review.description);
+    words.forEach(word => {
+      if (!index.byContent[word]) index.byContent[word] = [];
+      index.byContent[word].push(review.review_id);
+    });
+    
+    // Index by other attributes
+    if (!index.byAuthor[review.author]) index.byAuthor[review.author] = [];
+    index.byAuthor[review.author].push(review.review_id);
+    
+    if (!index.byRating[review.rating]) index.byRating[review.rating] = [];
+    index.byRating[review.rating].push(review.review_id);
+  });
+  
+  return index;
+};
+
+export const searchReviews = (query, searchIndex, reviewIndex) => {
+  const results = new Set();
+  
+  // Search across multiple indices
+  const keywords = extractKeywords(query);
+  keywords.forEach(keyword => {
+    if (searchIndex.byContent[keyword]) {
+      searchIndex.byContent[keyword].forEach(id => results.add(id));
+    }
+  });
+  
+  return Array.from(results).map(id => reviewIndex[id]);
+};
+9. Implementation Steps
+
+Initial Setup
+bash# In Replit
+npm create vite@latest review-dashboard -- --template react
+cd review-dashboard
+npm install lucide-react recharts date-fns
+
+Data Loading
+
+Place your JSON data in src/data/reviews.json
+Create data context provider in App.jsx
+Load and process data on component mount
+
+
+Component Implementation Order
+
+Start with data processing utilities
+Implement context and state management
+Build common components (MetricCard, ReviewModal)
+Create main dashboard views (Overview, Analysis, Reviews, Insights)
+Add interactive features (click handlers, filters, search)
+
+
+Key Features to Implement
+Review Reference System:
+
+Each analysis item should store review IDs
+Click handlers on mention counts trigger modal
+Modal displays full review content with metadata
+
+Dynamic Filtering:
+
+Impact level filters for analysis items
+Date range filters for reviews
+Rating filters
+Verified status filters
+
+Search Functionality:
+
+Full-text search across review content
+Filter by author
+Filter by specific keywords from analysis
+
+Data Aggregation Views:
+
+Time-based trends
+Category breakdowns
+Sentiment evolution
+
+
+Performance Optimization
+javascript// Use memoization for expensive calculations
+const memoizedMetrics = useMemo(() => 
+  calculateMetrics(processedData), [processedData]
+);
+
+// Lazy load review content
+const ReviewList = lazy(() => import('./components/ReviewList'));
+
+// Virtualize long lists
+import { FixedSizeList } from 'react-window';
+
+State Management Pattern
+javascript// Centralized state for cross-component communication
+const DashboardState = {
+  // UI State
+  activeTab: 'overview',
+  selectedAnalysis: 'positive',
+  modalState: { isOpen: false, content: null },
+  
+  // Data State
+  rawData: null,
+  processedData: null,
+  filters: {},
+  searchQuery: '',
+  
+  // Derived State
+  filteredReviews: [],
+  activeMetrics: {},
+  selectedReviewRefs: []
+};
+
+
+10. Critical Implementation Notes
+
+Review ID Mapping: Maintain a bidirectional map between analysis items and review IDs
+Lazy Loading: Load review details only when modal opens
+Caching: Cache processed analysis data to avoid recalculation
+Error Boundaries: Wrap each major component section
+Data Validation: Validate JSON structure before processing
+Export Functionality: Implement data export for filtered results
+
+This architecture ensures efficient handling of the comprehensive JSON structure while maintaining responsive UI interactions and enabling deep-dive analysis capabilities through the review reference system.

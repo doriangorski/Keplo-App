@@ -1,0 +1,317 @@
+# Replit Endpoint Specification for n8n Workflow Data
+
+## Endpoint: `/api/webhook/revision-completed`
+**Method:** POST  
+**Content-Type:** application/json
+
+## Expected Request Structure
+
+Based on your n8n workflow, the endpoint should expect the following JSON structure:
+
+```typescript
+interface RevisionCompletedRequest {
+  // Original Brief Context
+  briefId: string;                    // e.g., "421"
+  userId: string;                     // e.g., "42850877"
+  revisionId: number;                 // e.g., 3
+  webhookId: string;                  // e.g., "F3-rqkJhvpVUUmLGVLtRs"
+  
+  // Product Information
+  productTitle: string;               // Full product title
+  asin: string;                       // e.g., "B08CY92YHP"
+  marketplace: string;                // e.g., "us"
+  briefTitle: string;                 // Design brief title
+  
+  // Revision Instructions
+  revisionFeedback: string;           // e.g., "Feedbac: Make It Funny"
+  elementsToAvoid: string;            // e.g., "Avoid: Medical Tersm"
+  featuresBenefitsFocus: string;      // e.g., "Focus on: Greate Taste"
+  
+  // Branding Requirements
+  brandingRequirements: {
+    fonts: {
+      primary: string;                // e.g., "Arial"
+      secondary: string;              // e.g., "Helvetica"
+      styleNotes: string;             // e.g., "ALL CAPS FONTS"
+    };
+    colors: {
+      primary: string;                // e.g., "#b51a00"
+      secondary: string;              // e.g., "#d95000"
+      accent: string;                 // May be empty
+    };
+  };
+  
+  // Reference Files
+  referenceFiles: Array<{
+    key: string;                      // File storage key
+    url: string;                      // File URL
+    size: number;                     // File size in bytes
+    originalName: string;             // Original filename
+  }>;
+  
+  // Processed Images (Main Data from n8n)
+  processedImages: {
+    listingImages_1_3: ProcessedImageGroup;    // From "1-3" code node
+    listingImages_4_7: ProcessedImageGroup;    // From "4-7" code node
+    aplusPages_8_10: ProcessedImageGroup;      // From "8-10" code node
+    aplusPages_11_13: ProcessedImageGroup;     // From "11-13" code node
+  };
+  
+  // Metadata
+  submissionTimestamp: string;        // ISO timestamp
+  totalImages: number;                // e.g., 13
+  imagesWithDirections: number;       // e.g., 13
+  imagesNeedingDirections: number;    // e.g., 0
+  
+  // Data Integrity
+  dataIntegrity: {
+    sourceMethod: string;             // e.g., "storage.getBriefElements"
+    elementsCount: number;            // e.g., 13
+    directionsCount: number;          // e.g., 13
+    dataValidated: boolean;           // e.g., true
+    timestamp: string;                // ISO timestamp
+  };
+}
+
+interface ProcessedImageGroup {
+  success: boolean;
+  processedCount: number;
+  images: Array<ProcessedImage>;
+  processingTime?: number;
+  errors?: Array<string>;
+}
+
+interface ProcessedImage {
+  imageId: string;                    // e.g., "5135"
+  imageType: string;                  // "hero" | "listing_image" | "aplus_module"
+  imageTitle: string;                 // e.g., "Hero Image"
+  
+  // Original Data
+  originalContentPlan: string;
+  hasCreativeDirection: boolean;
+  imageStatus: string;                // e.g., "has_direction"
+  
+  // Processed Creative Direction
+  processedCreativeDirection: string;  // AI-processed direction
+  revisionApplied: boolean;
+  
+  // Processing Metadata
+  processingMetadata: {
+    aiModel: string;                  // e.g., "anthropic-claude"
+    processingTime: number;           // milliseconds
+    revisionInstructions: {
+      feedback: string;               // Applied feedback
+      elementsToAvoid: string;       // Applied avoidance rules
+      focusAreas: string;             // Applied focus areas
+    };
+  };
+}
+```
+
+## Sample Request Body
+
+```json
+{
+  "briefId": "421",
+  "userId": "42850877",
+  "revisionId": 3,
+  "webhookId": "F3-rqkJhvpVUUmLGVLtRs",
+  "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU",
+  "asin": "B08CY92YHP",
+  "marketplace": "us",
+  "briefTitle": "Design Brief",
+  "revisionFeedback": "Feedbac: Make It Funny",
+  "elementsToAvoid": "Avoid: Medical Tersm",
+  "featuresBenefitsFocus": "Focus on: Greate Taste",
+  "brandingRequirements": {
+    "fonts": {
+      "primary": "Arial",
+      "secondary": "Helvetica",
+      "styleNotes": "ALL CAPS FONTS"
+    },
+    "colors": {
+      "primary": "#b51a00",
+      "secondary": "#d95000",
+      "accent": ""
+    }
+  },
+  "referenceFiles": [
+    {
+      "key": "users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+      "url": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/uploads/users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+      "size": 15357,
+      "originalName": "Untitled document.pdf"
+    }
+  ],
+  "processedImages": {
+    "listingImages_1_3": {
+      "success": true,
+      "processedCount": 3,
+      "images": [
+        {
+          "imageId": "5135",
+          "imageType": "hero",
+          "imageTitle": "Hero Image",
+          "originalContentPlan": "Main product hero image for listing",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction",
+          "processedCreativeDirection": "REVISED: Funny hero image for (2 Pack) Organic Vitamin D3 K2 Drops...",
+          "revisionApplied": true,
+          "processingMetadata": {
+            "aiModel": "anthropic-claude",
+            "processingTime": 2340,
+            "revisionInstructions": {
+              "feedback": "Make It Funny",
+              "elementsToAvoid": "Medical Terms",
+              "focusAreas": "Great Taste"
+            }
+          }
+        }
+      ]
+    },
+    "listingImages_4_7": {
+      "success": true,
+      "processedCount": 4,
+      "images": [/* ... similar structure ... */]
+    },
+    "aplusPages_8_10": {
+      "success": true,
+      "processedCount": 3,
+      "images": [/* ... similar structure ... */]
+    },
+    "aplusPages_11_13": {
+      "success": true,
+      "processedCount": 3,
+      "images": [/* ... similar structure ... */]
+    }
+  },
+  "submissionTimestamp": "2025-07-15T10:13:33.187Z",
+  "totalImages": 13,
+  "imagesWithDirections": 13,
+  "imagesNeedingDirections": 0,
+  "dataIntegrity": {
+    "sourceMethod": "storage.getBriefElements",
+    "elementsCount": 13,
+    "directionsCount": 13,
+    "dataValidated": true,
+    "timestamp": "2025-07-15T10:13:33.187Z"
+  }
+}
+```
+
+## Replit Endpoint Implementation
+
+Here's how your Replit endpoint should handle this data:
+
+```javascript
+// /api/webhook/revision-completed
+app.post('/api/webhook/revision-completed', async (req, res) => {
+  try {
+    // Validate request body
+    const {
+      briefId,
+      userId,
+      revisionId,
+      processedImages,
+      dataIntegrity
+    } = req.body;
+    
+    // Basic validation
+    if (!briefId || !userId || !revisionId) {
+      return res.status(400).json({
+        error: 'Missing required fields',
+        required: ['briefId', 'userId', 'revisionId']
+      });
+    }
+    
+    // Validate processed images structure
+    if (!processedImages) {
+      return res.status(400).json({
+        error: 'Missing processedImages data'
+      });
+    }
+    
+    // Process each image group
+    const imageGroups = [
+      'listingImages_1_3',
+      'listingImages_4_7', 
+      'aplusPages_8_10',
+      'aplusPages_11_13'
+    ];
+    
+    let totalProcessed = 0;
+    const allProcessedImages = [];
+    
+    for (const groupName of imageGroups) {
+      const group = processedImages[groupName];
+      if (group && group.success) {
+        totalProcessed += group.processedCount;
+        allProcessedImages.push(...group.images);
+      }
+    }
+    
+    // Store the revision results
+    await storeRevisionResults({
+      briefId,
+      userId,
+      revisionId,
+      processedImages: allProcessedImages,
+      totalProcessed,
+      timestamp: new Date().toISOString()
+    });
+    
+    // Send success response
+    res.status(200).json({
+      success: true,
+      message: 'Revision completed successfully',
+      processed: {
+        totalImages: totalProcessed,
+        briefId,
+        revisionId
+      }
+    });
+    
+  } catch (error) {
+    console.error('Error processing revision:', error);
+    res.status(500).json({
+      error: 'Internal server error',
+      message: error.message
+    });
+  }
+});
+```
+
+## Error Handling
+
+Your endpoint should handle these potential issues:
+
+1. **Missing required fields** - Return 400 with specific field requirements
+2. **Invalid JSON** - Return 400 with JSON parsing error
+3. **Processing failures** - Check `success` flags in each image group
+4. **Data integrity issues** - Validate against `dataIntegrity` object
+5. **Large payloads** - Implement size limits and compression handling
+
+## Response Format
+
+Your endpoint should return:
+
+```json
+{
+  "success": true,
+  "message": "Revision completed successfully",
+  "processed": {
+    "totalImages": 13,
+    "briefId": "421",
+    "revisionId": 3
+  }
+}
+```
+
+## Content-Type Headers
+
+Ensure your endpoint properly handles:
+- `Content-Type: application/json`
+- `Accept: application/json`
+- Large payload sizes (consider implementing compression)
+
+This specification should resolve the 400 Bad Request error by ensuring your Replit endpoint knows exactly what data structure to expect from the n8n workflow.

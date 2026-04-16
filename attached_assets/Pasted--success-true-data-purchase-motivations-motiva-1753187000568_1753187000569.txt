@@ -1,0 +1,116 @@
+[
+  {
+    "success": true,
+    "data": {
+      "purchase_motivations": [
+        {
+          "motivation": "Desire for a powerful and efficient hair dryer",
+          "mention_count": 5,
+          "urgency_level": "High",
+          "decision_impact": "Primary",
+          "example_quote": "Dryer worked very well and is very powerful",
+          "review_ids": [
+            "RFITQOWT8SWVK",
+            "R1S81BFQBZMA4X",
+            "R2FEBMVLQFTONY",
+            "RZLXOAPPN3MO7",
+            "R2GCOQLA5KA9K2"
+          ]
+        },
+        {
+          "motivation": "Need a lightweight and easy to handle dryer",
+          "mention_count": 3,
+          "urgency_level": "Medium",
+          "decision_impact": "Secondary",
+          "example_quote": "It's light, easy to handle, and not too loud",
+          "review_ids": [
+            "ROBWQM7YV12E1",
+            "R2VPLK041ZQMWF",
+            "RY7Y6FTNW28UH"
+          ]
+        }
+      ],
+      "decision_factors": [
+        {
+          "factor": "Efficiency and Speed",
+          "mention_count": 5,
+          "influence_strength": "Strong",
+          "factor_type": "Feature",
+          "example_quote": "Dries hair quickly",
+          "review_ids": [
+            "R1S81BFQBZMA4X",
+            "R2FEBMVLQFTONY",
+            "RY7Y6FTNW28UH",
+            "R2VPLK041ZQMWF",
+            "RDWEBQWPHCVPR"
+          ]
+        },
+        {
+          "factor": "Lightweight design",
+          "mention_count": 3,
+          "influence_strength": "Moderate",
+          "factor_type": "Feature",
+          "example_quote": "Light weight perfect to use",
+          "review_ids": [
+            "R21PS2HIIFRYCE",
+            "R4XOQQ3I80TRZ",
+            "R1G1BGG776DV88"
+          ]
+        }
+      ],
+      "problem_solving": [
+        {
+          "problem": "Difficulty in handling heavy dryers",
+          "mention_count": 3,
+          "problem_severity": "Important",
+          "solution_fit": "Good",
+          "example_quote": "Easy to handle",
+          "review_ids": [
+            "ROBWQM7YV12E1",
+            "R2VPLK041ZQMWF",
+            "RY7Y6FTNW28UH"
+          ]
+        }
+      ],
+      "research_behavior": [],
+      "competitive_considerations": [
+        {
+          "comparison_factor": "Efficient drying compared to other brands",
+          "mention_count": 2,
+          "competitive_advantage": "Faster drying times",
+          "mentioned_alternatives": [
+            "Dyson",
+            "Revlons"
+          ],
+          "example_quote": "bumped up from one of the generic Revlons",
+          "review_ids": [
+            "R14AMOV7KPYSQV",
+            "RPSCIBS2CAEX"
+          ]
+        }
+      ],
+      "buyer_personas": [],
+      "purchase_intelligence": {
+        "top_purchase_driver": "Desire for a powerful and efficient hair dryer",
+        "most_influential_factor": "Efficiency and Speed",
+        "primary_problem_solved": "Difficulty in handling heavy dryers",
+        "typical_buyer_profile": "Users needing a lightweight, powerful, and efficient drying solution",
+        "competitive_differentiator": "Faster drying times compared to competitors like Dyson and generic brands"
+      }
+    },
+    "analysis_type": "buyer_intent",
+    "processed_at": "2025-07-22T12:16:44.683Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "purchase_motivations",
+        "decision_factors",
+        "problem_solving",
+        "research_behavior",
+        "competitive_considerations",
+        "buyer_personas",
+        "purchase_intelligence"
+      ]
+    }
+  }
+]

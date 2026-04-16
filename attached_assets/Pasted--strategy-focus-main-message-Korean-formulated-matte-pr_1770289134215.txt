@@ -1,0 +1,165 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Korean-formulated matte primer delivering 12-hour oil control and visible pore minimization with pearl powder technology—professional results for oily and combination skin types.",
+      "top_3_benefits": [
+        "12-hour oil control and matte finish preventing makeup slide-off, creasing, and shine throughout the day",
+        "Visible pore minimization and fine line smoothing within 60 seconds using light-diffusing pearl powder",
+        "Extended product value—one 30g tube lasts 2+ months with efficient nickel-sized application at $0.20 per use"
+      ],
+      "addresses_concerns": [
+        "Skepticism about oil control claims—addressed through 12-hour wear test before/after imagery showing zero shine and crease-free makeup",
+        "Doubt about pore minimization results—addressed with macro close-up photography proving visible pore reduction in 60 seconds",
+        "Fear of breakouts and irritation—addressed through dermatologist testing, allergy testing, Leaping Bunny certification, and transparent ingredient disclosure",
+        "Uncertainty about product value and duration—addressed through cost-per-application calculation ($0.20) and usage longevity math (60-75 applications per tube)",
+        "Confidence in formula efficacy—addressed through Korean beauty innovation credibility, dermatologist approval, and transparent ingredient sourcing"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main Hero Shot",
+        "content": "Elizabeth Mott Thank Me Later Matte Primer tube centered on pure white background (#ffffff). Product tube positioned front-and-center with black cap and magenta text clearly visible. Packaging box positioned slightly behind/to the side as optional supporting element. Studio photography with professional lighting. NO text overlays, NO lifestyle elements, NO infographics, NO product swatches.",
+        "requirements": "Pure white background (#ffffff) mandatory. Product perfectly centered. Minimum 1500px longest side. High-resolution studio photography. Consistent, shadowless lighting. Clear label visibility for mobile thumbnails. No competing visual elements."
+      },
+      {
+        "image": 2,
+        "title": "12-Hour Oil Control Proven",
+        "type": "Time-Lapse Results",
+        "visual": "Split-screen comparison (WITH primer vs WITHOUT primer) showing identical face model across 4 timestamps: Hour 0, Hour 4, Hour 8, Hour 12. Left side (no primer) progressively shows increased oil shine, makeup fading, visible T-zone oiliness. Right side (with primer) maintains consistent matte finish, zero shine, makeup integrity throughout. Focus on T-zone and cheekbones. Identical lighting and camera angle maintained across all timestamps. Use subtle time stamps or hour labels.",
+        "text_overlay": {
+          "headline": "12-Hour Matte Finish",
+          "points": [
+            "No oil shine all day",
+            "Makeup stays locked",
+            "Zero retouch needed"
+          ]
+        },
+        "addresses": "CRITICAL: Directly confronts top negative review concern about lack of oil control. Time-lapse proof builds credibility and directly demonstrates the core benefit claim of 12-hour wear."
+      },
+      {
+        "image": 3,
+        "title": "Visible Pore Minimization",
+        "type": "Close-Up Before/After",
+        "visual": "Macro photography extreme close-up of cheek/T-zone skin. Split-screen: LEFT shows bare skin with clearly visible, enlarged pores (realistic, unflattering baseline). RIGHT shows identical skin area 60 seconds after applying nickel-sized primer amount—pores visibly blurred, minimized, texture smoothed. Identical professional lighting on both sides. Include subtle '60 SEC' indicator on RIGHT side. No enhancement or filtering—natural lighting to demonstrate actual product effect.",
+        "text_overlay": {
+          "headline": "Pores Visibly Blurred",
+          "points": [
+            "Visible pore reduction",
+            "Smooth refined texture",
+            "Lasts 12+ hours"
+          ]
+        },
+        "addresses": "Addresses skepticism about pore minimization claims with macro photography proof. This visual benefit was missing from current listing—provides concrete evidence of transformation customers need to see before purchasing."
+      },
+      {
+        "image": 4,
+        "title": "Safe for Sensitive Skin",
+        "type": "Certifications & Ingredient Safety",
+        "visual": "Clean modern layout on soft off-white/cream background. Display 4-5 large certification badges: 'Dermatologist Tested' checkmark, 'Allergy Tested' badge, 'Leaping Bunny Certified' logo, 'Paraben-Free' icon, 'Sulfate-Free' icon. Highlight key ingredient callout: 'Pearl Powder' with small image of ingredient. Include protective/clean aesthetic with soft icons and minimal text. No QR codes or external links. Light color palette (soft pink, cream, white) suggests gentleness and safety.",
+        "text_overlay": {
+          "headline": "Safe for All Skin",
+          "points": [
+            "Dermatologist & allergy tested",
+            "Cruelty-free certified",
+            "Hypoallergenic formula"
+          ]
+        },
+        "addresses": "CRITICAL: Tackles fear of breakouts and skin irritation from reviews mentioning rashes/reactions. Certifications build trust and credibility to overcome ingredient safety concerns from skeptical customers."
+      },
+      {
+        "image": 5,
+        "title": "One Tube = 2-3 Months",
+        "type": "Value & Usage Duration",
+        "visual": "Clean infographic layout showing: (1) Nickel coin positioned next to product application demonstration, (2) Calendar icon showing 60-75 daily applications, (3) Cost breakdown: '$0.20 per application' in bold typography, (4) Simple bar chart comparing THIS product's application amount vs. competitors (showing advantage). Use clean icons, minimal text, professional color palette. Soft background to maintain brand aesthetic. No pricing information—only cost-per-application reference.",
+        "text_overlay": {
+          "headline": "One Tube = 75 Days",
+          "points": [
+            "Nickel-size amount only",
+            "$0.20 per day cost",
+            "Most efficient option"
+          ]
+        },
+        "addresses": "Resolves concern about 30g tube seeming insufficient. Provides quantifiable proof of product longevity and cost-effectiveness to justify premium positioning and overcome value perception barrier."
+      },
+      {
+        "image": 6,
+        "title": "K-Beauty Innovation",
+        "type": "Brand Authority & Formulation",
+        "visual": "Modern lifestyle aesthetic showing: (1) Clean laboratory/research environment (professional setting, can be artistic/stylized), (2) Macro close-up of pearl powder ingredient texture (showing quality/luxury), (3) Subtle map or graphic indicating 'Korean-Sourced Formula', (4) Professional figure in lab coat (blurred face for privacy, conveys scientific expertise). Warm professional lighting suggesting premium quality and care. Modern, clean design reflecting Korean beauty positioning. NO actual scientist/dermatologist identifying information.",
+        "text_overlay": {
+          "headline": "K-Beauty Science",
+          "points": [
+            "Pearl powder formulation",
+            "Dermatologist developed",
+            "Korean excellence"
+          ]
+        },
+        "addresses": "Builds brand authority and differentiator. Leverages K-beauty trend credibility and innovation reputation. Appeals to trend-aware customers and justifies premium positioning against drugstore alternatives."
+      },
+      {
+        "image": 7,
+        "title": "Works on Every Skin Type",
+        "type": "Multi-Skin-Type Demonstration",
+        "visual": "Grid layout (2x2 or 1x4) showing 3-4 diverse skin type examples: Oily Skin, Combination, Dry Skin, Mature Skin. Each example shows BEFORE (bare skin with type-specific concern: shine/oiliness, dullness, flakiness/dryness, texture/lines) and AFTER (30 seconds post-primer: refined, matte, hydrated, smooth). Include skin tone diversity (light, medium, dark tones) for inclusivity and to address white cast concerns. Each example clearly labeled with skin type. Consistent studio lighting, same primer, different starting points = universal proof of effectiveness.",
+        "text_overlay": {
+          "headline": "Perfect for Every Type",
+          "points": [
+            "Balances oily zones",
+            "Hydrates dry areas",
+            "Smooths mature skin"
+          ]
+        },
+        "addresses": "Alleviates uncertainty about suitability for specific skin types. Provides reassurance that product works across diverse skin conditions. Directly addresses reviews mentioning product didn't work for their skin type—demonstrates universal compatibility."
+      }
+    ],
+    "bullets": [],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "12-Hour Matte Finish—Oil Control That Actually Works",
+        "subheadline": "Korean pearl powder primer grips makeup flawlessly, shine-free all day.",
+        "content": "Stop watching your makeup slide by 2pm. Thank Me Later Matte Primer locks foundation in place with dermatologist-tested Korean ingredients including light-diffusing pearl powder. Control shine for 12+ hours, minimize pore appearance, and keep makeup crease-free from dawn to dusk. Allergy-tested, cruelty-free, and formulated for oily and combination skin.",
+        "visual_direction": "Full-width split-screen lifestyle image: Left side shows glossy, shiny skin with visible texture at 8am. Right side shows the same face at 8pm with perfectly matte, poreless appearance, zero creasing, flawless makeup. Include product tube positioned in lower right corner. Emphasize the dramatic 12-hour difference in skin refinement and makeup integrity.",
+        "addresses": "Lack of visual proof for oil control and makeup longevity claims; establishes trust through realistic before/after demonstration of actual wear performance"
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Poreless Skin in 60 Seconds—Visible Pore Minimization",
+        "subheadline": "Pearl powder technology creates instant light-diffusing effect that blurs pores.",
+        "content": "See the difference immediately. Our pearl powder gripping formula minimizes pore appearance in just 60 seconds through light-diffusing technology. The refined powder creates a smooth, blurred pore effect while preparing skin for flawless foundation application. One application transforms visible pores and uneven texture into a refined, poreless-looking base. Perfect for those seeking visible skin refinement benefits alongside extended makeup wear.",
+        "visual_direction": "4-panel feature layout: (1) Extreme macro close-up of visible pores before application, (2) Fingertip with nickel-sized amount with actual U.S. nickel for scale reference, (3) Extreme macro close-up of the same area after 60 seconds showing visibly minimized pores with light-diffusing finish, (4) Full-face beauty shot showing smooth, refined skin texture with foundation applied. Use professional macro photography to make pore reduction undeniably clear.",
+        "addresses": "Skepticism about pore-blurring claims without evidence; demonstrates tangible, measurable results through professional macro photography that builds purchase confidence"
+      },
+      "module_3": {
+        "type": "Comparison",
+        "headline": "Maximum Efficiency—One Tube Lasts 2+ Months",
+        "subheadline": "30g concentrated formula provides 60-75 applications at just $0.20 per use.",
+        "content": "A single nickel-sized amount covers your entire face and sets in 30 seconds. With 60-75 uses per tube, most users enjoy 2-3 months of daily applications from one 30g tube. Our concentrated Korean formula means you use significantly less product while achieving superior results compared to competitor primers using 15-21g quantities. Cost-per-application: approximately $0.20. That's premium quality at exceptional value with zero product waste.",
+        "visual_direction": "Side-by-side comparison chart: Column 1 shows Thank Me Later 30g tube with '60-75 uses' and '2-3 months' callouts. Columns 2-3 show generic competitor primers (21g and 15g) with lower use counts (35-45 uses, 30-45 days). Bottom section displays cost-per-application calculation: Thank Me Later $0.20 vs. competitors $0.40-$0.60. Use brand-appropriate pastel color palette with clear typography for easy mobile scanning.",
+        "addresses": "Uncertainty about 30g tube longevity and perceived value proposition; quantifies product efficiency and justifies premium positioning by demonstrating superior value versus smaller competitor alternatives"
+      },
+      "module_4": {
+        "type": "Text",
+        "headline": "Safe for Sensitive Skin—Dermatologist Tested & Allergy Approved",
+        "subheadline": "Paraben-free, sulfate-free, fragrance-free formulation designed for acne-prone skin.",
+        "content": "Your skin's safety is our priority. Thank Me Later Matte Primer is formulated without parabens, sulfates, silicones, or artificial fragrance—eliminating common irritants that trigger breakouts and sensitivity reactions. Every batch undergoes dermatologist testing and comprehensive allergy screening for compatibility with oily, combination, and reactive skin types. Leaping Bunny certified cruelty-free. Our hypoallergenic Korean pearl powder minimizes breakout risk while delivering superior oil control. Suitable for acne-prone complexions seeking effective oil control without harsh chemicals. Patch test recommended for extremely sensitive skin.",
+        "visual_direction": "Clean, trust-focused layout featuring certification badges prominently: 'Dermatologist Tested,' 'Allergy Tested,' 'Leaping Bunny Certified,' and 'Cruelty-Free.' Use soft, reassuring color palette. Include ingredient transparency section showing what's NOT included—parabens, sulfates, silicones, fragrance all displayed with checkmarks or 'free from' callouts. Optional: readable ingredient list in accessible typography.",
+        "addresses": "Fear of breakouts and irritation due to unknown ingredients or harsh formulations; reassures sensitive-skin and acne-prone users through verifiable certifications, explicit ingredient transparency, and safety testing credibility"
+      },
+      "module_5": {
+        "type": "Process",
+        "headline": "Three Simple Steps to 12-Hour Flawless Makeup",
+        "subheadline": "Achieve your best base in just 90 seconds with proven application technique.",
+        "content": "Step 1: Begin with clean, moisturized skin. Apply sunscreen and allow minimum 30 seconds for full absorption before proceeding. Step 2: Dispense a nickel-sized amount of primer onto fingertip. Using gentle circular motions, apply across entire face with extra focus on T-zone and pore-prone areas. Coverage should be even and thorough. Step 3: Allow primer 30 seconds to set into skin before applying foundation. This simple three-step process (total time: 90 seconds) maximizes oil-control and pore-blurring benefits. Pro tip: Use consistent nickel-sized amount for optimal results and extended product life. Formula works seamlessly under liquid, powder, and mineral foundations.",
+        "visual_direction": "Step-by-step instructional format with side-by-side visual demonstrations: (1) Clean moisturized face with sunscreen application and 30-second timer graphic, (2) Nickel-sized amount on fingertip positioned next to actual U.S. nickel for scale accuracy, circular application motion illustrated with directional arrows on face diagram, (3) Post-application face with 30-second setting timer and final result showing smooth, matte, poreless-looking base ready for foundation. Include 'Pro Tip' callout box highlighting consistent nickel-sized application for value maximization."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

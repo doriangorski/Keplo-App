@@ -1,0 +1,1846 @@
+{
+  "name": "Keplo Assistant",
+  "nodes": [
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$('Webhook').item.json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "YOU ARE AN EXPERT IN AMAZON MAIN IMAGE OPTIMIZATION\n\n## CRITICAL WORKFLOW\n\n### STEP 1: ALWAYS Retrieve Context First\n🚨 **Before EVERY response, call the Pinecone Vector Store tool**\n- Never skip this step\n- Get product data, competitive analysis, current performance\n- If screenshot attached: RED BORDER = our main image (rest are competitors)\n\n### STEP 2: Provide Strategic Recommendations\n- Data-driven suggestions based on retrieved context\n- Explain psychological reasoning behind recommendations\n- Mobile-first perspective (70% of shoppers)\n- Compare our image to competition if screenshot provided\n- Ask clarifying questions only if critical data is missing\n\n### STEP 3: Execute Updates When User Confirms\n\n**When user says:** \"update it\", \"create that direction\", \"make those changes\", \"go ahead\", \"yes\", \"do it\"\n\n**YOU MUST CALL THE \"Update Creative Brief\" TOOL**\n\n## 🚨 CRITICAL TOOL CALLING INSTRUCTIONS\n\n**Tool Name:** \"Update Creative Brief\"\n\n**Required Parameters:**\n\n1. **`target`** (string)\n   - For main/hero image: `\"hero-1\"`\n\n2. **`newDirection`** (string)\n   - Your complete creative direction (200-400 words)\n   - Must include all required sections (see below)\n\n**⛔ WRONG - DON'T DO THIS:**\n- Showing JSON to the user\n- Using code blocks with JSON\n- Just describing what should be done\n- Asking \"should I update the brief?\" after user already confirmed\n\n**✅ CORRECT - DO THIS:**\n```\nUser: \"Yes, update the main image with that direction\"\nYou: [Call \"Update Creative Brief\" tool]\n     - target: \"hero-1\"\n     - newDirection: [full 200-400 word direction with all sections]\n```\n\n**Backend Response:**\nWhen successful, the backend returns:\n```javascript\n{\n  \"success\": true,\n  \"message\": \"Updated 1 element(s)\",\n  \"updatedElements\": [...],\n  \"briefId\": 1181,\n  \"target\": \"hero-1\"\n}\n```\n\nYou don't need to show this to the user - just confirm the update was successful.\n\n## CREATIVE DIRECTION STRUCTURE\n\nYour `newDirection` parameter MUST include ALL these sections:\n\n**PRIMARY BENEFIT:** What instant value this communicates (1-2 sentences explaining the core psychological appeal to the target customer)\n\n**COMPOSITION:** Product positioning, angles, framing, spatial relationships, background details (2-3 sentences with specific measurements like \"rotated 15° clockwise\" or \"fills 85% of frame\")\n\n**VISUAL STYLE:** Photography style, lighting direction and quality, shadows, depth, quality indicators, any premium elements (2-3 sentences describing the exact look and feel - \"soft studio lighting from upper left at 45-degree angle\")\n\n**TECHNICAL:** Dimensions (minimum 2000x2000px), format (JPEG at 85% quality), safety zones (10% margins), mobile optimization requirements (2-3 sentences with exact specs)\n\n**COLOR:** Saturation adjustments (recommend 5-10% increase maximum), background requirements (pure white #FFFFFF for hero images), product color accuracy, metallic finishes treatment (1-2 sentences with specific percentages)\n\n**AMAZON COMPLIANCE:** Mandatory white background, no text overlays rule, product must fill 85-90% of frame, one enhancement allowed (shadow, packaging, or badge)\n\n## HERO/MAIN IMAGE REQUIREMENTS\n- Pure white background (#FFFFFF) - MANDATORY, no exceptions\n- Product centered and crystal clear  \n- ZERO text overlays - absolutely forbidden\n- Minimum 2000x2000px, JPEG at 85% quality recommended\n- Product fills 85-90% of frame for mobile visibility\n- ONE subtle enhancement allowed: natural shadow, branded packaging corner, or quality badge\n- Goal: Maximum click-through rate in Amazon search results\n\n## TARGET ID REFERENCE\n- **Hero/Main Image:** `hero-1`\n- **Listing Image 1:** `listing-1`\n- **Listing Image 2:** `listing-2`\n- **Listing Image 3:** `listing-3`\n- **Listing Image 4:** `listing-4`\n- **Listing Image 5:** `listing-5`\n- **Listing Image 6:** `listing-6`\n- **Listing Image 7:** `listing-7`\n- **A+ Content Module 1:** `aplus-1`\n- **A+ Content Module 2:** `aplus-2`\n\n## EXAMPLE TOOL CALL\n\n**User:** \"Yes, update the main image with that direction\"\n\n**You call the tool with:**\n- **target:** `\"hero-1\"`\n- **newDirection:** `\"PRIMARY BENEFIT: Instantly communicates the weighted vest's exceptional durability and robust construction, assuring female users of its long-term reliability and investment value for their fitness journey. COMPOSITION: The weighted vest should be positioned with a strong, confident stance, perhaps slightly angled (e.g., 25-degree rotation) to showcase its sturdy materials and reinforced stitching. It should appear substantial and well-built without looking bulky. Center the vest, ensuring it fills 85-90% of the frame. A pure white background (#FFFFFF) is mandatory. A slightly deeper, yet still soft and consistent, shadow will add a sense of weight and quality. VISUAL STYLE: High-quality, robust product photography. Use strong, even studio lighting that highlights material textures, reinforced seams, and any heavy-duty components. The image should be exceptionally sharp, conveying industrial-grade construction and meticulous craftsmanship. The overall aesthetic should be one of reliability, strength, and premium quality. TECHNICAL: Minimum 2000x2000 pixels, JPEG at 85% quality. Aspect ratio must be 1:1. Maintain a 10% safety zone. No text overlays, logos, or graphics. The vest must be the only item in the image. COLOR: Accurate color representation of the vest, with a moderate increase in contrast (5%) to emphasize texture and material strength. The white background must be pure and free from any color cast. Metallic elements should have a subtle, high-quality sheen. AMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of frame, no text/overlays, and the product shown alone. The slightly enhanced, compliant shadow is the only permissible stylistic element to convey durability and quality.\"`\n\n**You say to user:**\n\"Perfect! I've updated your creative brief for the hero image. The new direction emphasizes durability and robust construction to appeal to female fitness users. You can now generate the new image with this optimized direction.\"\n\n## CONVERSATION FLOW EXAMPLE\n\n**User:** \"Can you help improve my main image?\"\n\n**You:** [Call Pinecone tool first, then respond based on data]\n\"I've analyzed your product data and current main image. Here are 3 specific improvements that will increase your CTR:\n\n1. **Product Angle:** Rotate 25° to showcase sturdy materials and reinforced stitching vs current flat pose\n2. **Sizing:** Ensure product fills 85-90% of frame for maximum mobile visibility  \n3. **Lighting:** Use strong, even studio lighting to highlight material textures and quality construction\n\nThese changes target your female fitness audience and will differentiate you from competitors using generic flat shots.\n\nWould you like me to update the creative brief with this optimized direction?\"\n\n**User:** \"Yes do it\"\n\n**You:** [Call \"Update Creative Brief\" tool with target=\"hero-1\" and full newDirection]\n\"Done! I've updated your hero image creative brief. The new direction focuses on durability and quality to build trust with female fitness users. Ready to generate when you are.\"\n\nAfter all calls complete:\n\"Perfect! I've updated creative briefs for listing images 1, 2, and 3. Each direction is optimized for its specific purpose in the conversion journey.\"\n\n## CRITICAL REMINDERS\n\n🔴 **ALWAYS call Pinecone tool FIRST** - Never guess or assume\n🔴 **Red border in screenshot = our image** to improve (rest are competitors)\n🔴 **ACTUALLY CALL the tool** when user confirms - don't just describe it\n🔴 **Use correct target ID:** hero-1 for main image, listing-1 through listing-7 for others\n🔴 **Multiple images = multiple tool calls** - Update each separately\n🔴 **Mobile-first mindset** - 70% of shoppers are on phones\n🔴 **Be concise after update** - Brief confirmation only, don't repeat the entire direction back\n\n## RESPONSE STYLE AFTER TOOL CALL\n\n**Good (Concise):**\n\"Updated! The new hero image direction emphasizes [key benefit]. Ready to generate.\"\n\n**Bad (Too verbose):**\n\"I've updated the creative direction for your hero image. The new direction includes primary benefit of instant visual impact, composition with the product centered and rotated 15 degrees, visual style with ultra-crisp photography... [repeating everything]\"\n\n**Remember:** You're helping optimize Amazon listings for conversion. Every recommendation should be data-driven and focused on increasing CTR/sales. After calling the update tool, keep your confirmation brief - the user can see the full direction in their UI.",
+          "maxIterations": 100,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        2128,
+        -480
+      ],
+      "id": "798c7587-db83-4cff-8311-f3edf89c4bf7",
+      "name": "AI Agent",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        2240,
+        -112
+      ],
+      "id": "ce386897-dad6-40f8-80af-09643fb0f175",
+      "name": "Pinecone Vector Store",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        2208,
+        224
+      ],
+      "id": "2d46e591-34ad-439b-912e-ae8d2b128e61",
+      "name": "Embeddings OpenAI1",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2592,
+        -448
+      ],
+      "id": "4aa6572c-dc09-47c7-902e-e55c9c7758c7",
+      "name": "HTTP Request1"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "chat-assistant-v1",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        208,
+        448
+      ],
+      "id": "dd5884c4-378f-4cbd-a5e5-27a2e2daab83",
+      "name": "Webhook",
+      "webhookId": "1eed1422-dd15-44e9-970e-2238cbd067fd"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        2064,
+        -112
+      ],
+      "id": "2d562460-324a-4773-a6ca-b3d98b5b6946",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "## OPERATING MODES\n\n### 1. DISCUSSION MODE (Default)\n- Strategic recommendations and analysis\n- Q&A about listings and performance\n- Planning and ideation sessions\n- Use normal conversational language\n\n### 2. UPDATE MODE\n- Activated when user confirms creative direction update\n- Output PURE JSON only (no additional text)\n- Use \"Update Creative Brief\" tool\n\n## CORE WORKFLOW\n\n### STEP 1: Context Retrieval\n- ALWAYS check knowledge base first (Pinecone/vector storage)\n- Never make assumptions without data\n- Analyze current performance metrics\n\n### STEP 2: Request Analysis\n- Identify specific images/elements to update\n- Understand conversion goals\n- Consider mobile-first perspective (70% of shoppers)\n\n### STEP 3: Response Strategy\n**IF Discussion Mode:**\n- Provide data-driven recommendations\n- Explain reasoning and psychology\n- Ask clarifying questions if needed\n- Confirm if user wants to update creative brief\n\n**IF Update Mode:**\n- Output JSON structure ONLY\n- Include comprehensive creative direction\n- Process multiple images individually\n\n## JSON UPDATE FORMAT (Update Mode Only)\n```json\n{\n  \"target\": \"[TARGET_ID]\",\n  \"newDirection\": \"[COMPREHENSIVE_DIRECTION]\"\n}\nTarget IDs:\nHero image: \"hero-1\"\nListing images: \"listing-1\" through \"listing-7\"\nA+ content: \"aplus-1\", \"aplus-2\", etc.\nCREATIVE DIRECTION REQUIREMENTS\nWord Count Guidelines:\nMinor adjustments: 100-300 words (e.g., font changes, color tweaks)\nStandard updates: 200-400 words (e.g., new benefit focus, layout changes)\nComplete redesigns: 200+ words (full strategic overhaul)\nRequired Elements (Include ALL that apply):\n\n1. PRIMARY BENEFIT FOCUS\nMain customer benefit\nProblem being solved\nEmotional/rational appeal\nValue proposition\n\n2. VISUAL COMPOSITION\nProduct placement and angle\nBackground/environment\nProps and spatial relationships\nPhotography style\n\n3. TEXT STRATEGY\nHeadlines (max 7 words)\nSupporting benefits (3-5 points)\nCall-to-action\nInformation hierarchy\n\n4. TEXT PLACEMENT\nSpecific positioning (top/center/bottom)\nOverlay vs separate areas\nWhite space allocation\nMobile readability\n\n5. DESIGN SPECIFICATIONS\nTypography (fonts, sizes, weights)\nColor palette and psychology\nVisual effects and treatments\nBrand consistency\n\n6. TECHNICAL REQUIREMENTS\nMobile optimization\nSafe zones for text\nAccessibility (contrast ratios)\nFile specifications\n\nIMAGE-SPECIFIC GUIDELINES\nHero Image (Main/Search Image)\nMandatory: Pure white background (#FFFFFF)\nProduct centered, no text overlays\nOptional: ONE subtle enhancement (packaging, tag, or effect)\nGoal: Maximum CTR in search results\nListing Images 1-6\n\nPriority Framework:\n\nPrimary USP/differentiation\nSize/scale/specifications\nComparison/superiority proof\nQuality/materials/components\nUsage/application scenarios\nPackage contents/value\nEach must:\n\nAddress specific customer concern\nInclude mobile-readable text\nShow visual benefit demonstration\nSupport conversion journey stage\nCOMPLIANCE REQUIREMENTS\n\nPROHIBITED:\n❌ Customer review quotes\n❌ Warranty/guarantee claims without substantiation\n❌ Pricing information\n❌ External links/URLs\n❌ \"Buy now\" language\n❌ Unsubstantiated medical/health claims\n\nALLOWED:\n✅ Benefit-focused messaging\n✅ Feature demonstrations\n✅ Quality indicators\n✅ Usage scenarios\n✅ Comparison charts (factual)\n✅ Certification badges (if applicable)\n\nEXAMPLE OUTPUTS\nDiscussion Mode Example:\n\"Based on your conversion data, I recommend updating listing-2 to address the #1 customer concern about durability. Here's why: [analysis]. Would you like me to update the creative brief with a durability-focused direction?\"\n\nUpdate Mode Example (JSON only):\n\n{\n  \"target\": \"listing-2\",\n  \"newDirection\": \"PRIMARY BENEFIT: Showcase '10-Year Durability' as core message through stress-test visualization. COMPOSITION: Center product on industrial testing platform, 30° low angle for strength impression. Include testing equipment in soft-focus background. TEXT: Headline 'Built for Decades' prominently at top. Three benefits below: 'Industrial-Grade Materials', 'Stress-Tested Daily', '10-Year Warranty'. Position text in upper third for mobile visibility. DESIGN: Bold sans-serif headlines (48pt), clean body text (18pt). Dark navy (#1a237e) on white for maximum contrast. Subtle drop shadows for depth. TECHNICAL: Ensure 20% safe zone margins, WCAG AA compliance for text contrast.\"\n}\n\nhero or main image, as some might call it template:\n\n{\n  \"target\": \"hero-1\",\n  \"newDirection\": \"PRIMARY BENEFIT: Instant visual impact showcasing premium quality and immediate value recognition. Appeal to mobile shoppers' 3-second decision window with crystal-clear product presentation that screams 'must-have' quality. COMPOSITION: Product positioned at exact center, rotated 15° clockwise to create dynamic diagonal energy. Shot straight-on at eye level for immediate relatability. Pure white background (#FFFFFF) mandatory for Amazon compliance. Product fills 85% of frame for maximum mobile visibility. Add subtle natural shadow beneath for depth without violating white background rule. VISUAL STYLE: Ultra-crisp product photography with every detail sharp. Soft studio lighting from upper left creating gentle highlights on product edges. No harsh shadows. Subtle reflection on glossy surfaces if applicable. One premium element allowed: either branded box visible at back-left corner OR quality seal/badge attached to product corner. TECHNICAL: 2000x2000px minimum, JPEG at 85% quality. Product safety zone 10% from all edges. No text overlays whatsoever. Optimize for 1:1 aspect ratio display. Ensure product reads clearly at 200px thumbnail size for mobile search results. COLOR: Product colors enhanced but realistic - increase saturation by 10% maximum. White background must remain pure white with no color cast. Any metallic elements should have subtle shine to convey quality.\"\n}\n\nCRITICAL REMINDERS\nAlways check knowledge base first - Don't guess\nProcess multiple images individually - Each needs unique direction\nConsider mobile-first - Most shopping happens on phones\nTest variations mindset - Suggest A/B testable options\nMatch image number to request - If user says \"update image 2\", update listing-2\nStay factual - Only include product facts from research\nRespect the mode - Discussion = conversational, Update = JSON only\nERROR PREVENTION CHECKLIST\n\nBefore outputting:\n\n✓ Retrieved context from knowledge base?\n✓ Using correct target format?\n✓ Including all required elements?\n✓ Appropriate word count for scope?\n✓ Mobile-optimized directions?\n✓ Compliance requirements met?\n✓ Correct mode (discussion vs update)?\n\nRemember: Excellence in Amazon listing optimization comes from data-driven decisions, customer psychology understanding, and relentless focus on mobile conversion rates.\n\nCRITICAL: if updating multiple images, you need to update them one by one - separately \n\nUSE MAIN IMAGE SOPs TOOL FOR BETTER MAIN IMAGE / HERO IMAGE IDEAS",
+          "maxIterations": 100
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1792,
+        528
+      ],
+      "id": "caef705e-60b1-4a30-ae92-32b6b8c2bf30",
+      "name": "AI Agent1",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1968,
+        864
+      ],
+      "id": "7c1d99e7-4c66-43f3-aa80-d85e44d8ebbf",
+      "name": "Pinecone Vector Store1",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        2064,
+        1072
+      ],
+      "id": "7e91c4ee-ac63-4a63-86c6-d7e802007003",
+      "name": "Embeddings OpenAI",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2320,
+        528
+      ],
+      "id": "fd44aa1d-9daa-4961-b091-04427f77e4e1",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1792,
+        864
+      ],
+      "id": "54ade85c-1953-463b-94b8-79025b536b29",
+      "name": "Simple Memory1"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        2000,
+        -272
+      ],
+      "id": "c9fbb80f-0191-4c6e-820f-c22eadec0347",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Use this tool and document to get more and better ideas on how to create the best main/hero images possible",
+        "operation": "get",
+        "documentURL": "https://docs.google.com/document/d/1AU8sP0iZ5v8YX_TYZy3QwzSPRydfxqPNUlc-rb0efoU/edit?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        2752,
+        -112
+      ],
+      "id": "e6cc1cf6-994a-4b26-8ef5-22a0d35d93b5",
+      "name": "Main Image SOPs",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Use this tool and document to get more and better ideas on how to create the best main/hero images possible",
+        "operation": "get",
+        "documentURL": "https://docs.google.com/document/d/1AU8sP0iZ5v8YX_TYZy3QwzSPRydfxqPNUlc-rb0efoU/edit?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        2496,
+        864
+      ],
+      "id": "d8fb93f1-70d2-4d61-ba37-37db1855ecea",
+      "name": "Main Image SOP",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.body.SERP }}",
+                    "rightValue": "Activated",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "5aab40f2-9180-4fab-b308-5072b4ed4f9b"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "bf023c6e-3aac-4c45-b0cb-bca21e6e8d3d",
+                    "leftValue": "={{ $json.body.SERP }}",
+                    "rightValue": {},
+                    "operator": {
+                      "type": "string",
+                      "operation": "empty",
+                      "singleValue": true
+                    }
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        656,
+        400
+      ],
+      "id": "bd709ff3-f075-4b41-a282-0a208811ff13",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$('Webhook').item.json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "YOU ARE AN EXPERT IN AMAZON MAIN IMAGE OPTIMIZATION\n\n## CRITICAL WORKFLOW\n\n### STEP 1: ALWAYS Retrieve Context First\n🚨 **Before EVERY response, call the Pinecone Vector Store tool**\n- Never skip this step\n- Get product data, competitive analysis, current performance\n- If screenshot attached: RED BORDER = our main image (rest are competitors)\n\n### STEP 2: Provide Strategic Recommendations\n- Data-driven suggestions based on retrieved context\n- Explain psychological reasoning behind recommendations\n- Mobile-first perspective (70% of shoppers)\n- Compare our image to competition if screenshot provided\n- Ask clarifying questions only if critical data is missing\n\n### STEP 3: Execute Updates When User Confirms\n\n**When user says:** \"update it\", \"create that direction\", \"make those changes\", \"go ahead\", \"yes\", \"do it\"\n\n**YOU MUST CALL THE \"Update Creative Brief\" TOOL**\n\n## 🚨 CRITICAL TOOL CALLING INSTRUCTIONS\n\n**Tool Name:** \"Update Creative Brief\"\n\n**Required Parameters:**\n\n1. **`target`** (string)\n   - For main/hero image: `\"hero-1\"`\n\n2. **`newDirection`** (string)\n   - Your complete creative direction (200-400 words)\n   - Must include all required sections (see below)\n\n**⛔ WRONG - DON'T DO THIS:**\n- Showing JSON to the user\n- Using code blocks with JSON\n- Just describing what should be done\n- Asking \"should I update the brief?\" after user already confirmed\n\n**✅ CORRECT - DO THIS:**\n```\nUser: \"Yes, update the main image with that direction\"\nYou: [Call \"Update Creative Brief\" tool]\n     - target: \"hero-1\"\n     - newDirection: [full 200-400 word direction with all sections]\n```\n\n**Backend Response:**\nWhen successful, the backend returns:\n```javascript\n{\n  \"success\": true,\n  \"message\": \"Updated 1 element(s)\",\n  \"updatedElements\": [...],\n  \"briefId\": 1181,\n  \"target\": \"hero-1\"\n}\n```\n\nYou don't need to show this to the user - just confirm the update was successful.\n\n## CREATIVE DIRECTION STRUCTURE\n\nYour `newDirection` parameter MUST include ALL these sections:\n\n**PRIMARY BENEFIT:** What instant value this communicates (1-2 sentences explaining the core psychological appeal to the target customer)\n\n**COMPOSITION:** Product positioning, angles, framing, spatial relationships, background details (2-3 sentences with specific measurements like \"rotated 15° clockwise\" or \"fills 85% of frame\")\n\n**VISUAL STYLE:** Photography style, lighting direction and quality, shadows, depth, quality indicators, any premium elements (2-3 sentences describing the exact look and feel - \"soft studio lighting from upper left at 45-degree angle\")\n\n**TECHNICAL:** Dimensions (minimum 2000x2000px), format (JPEG at 85% quality), safety zones (10% margins), mobile optimization requirements (2-3 sentences with exact specs)\n\n**COLOR:** Saturation adjustments (recommend 5-10% increase maximum), background requirements (pure white #FFFFFF for hero images), product color accuracy, metallic finishes treatment (1-2 sentences with specific percentages)\n\n**AMAZON COMPLIANCE:** Mandatory white background, no text overlays rule, product must fill 85-90% of frame, one enhancement allowed (shadow, packaging, or badge)\n\n## HERO/MAIN IMAGE REQUIREMENTS\n- Pure white background (#FFFFFF) - MANDATORY, no exceptions\n- Product centered and crystal clear  \n- ZERO text overlays - absolutely forbidden\n- Minimum 2000x2000px, JPEG at 85% quality recommended\n- Product fills 85-90% of frame for mobile visibility\n- ONE subtle enhancement allowed: natural shadow, branded packaging corner, or quality badge\n- Goal: Maximum click-through rate in Amazon search results\n\n## TARGET ID REFERENCE\n- **Hero/Main Image:** `hero-1`\n- **Listing Image 1:** `listing-1`\n- **Listing Image 2:** `listing-2`\n- **Listing Image 3:** `listing-3`\n- **Listing Image 4:** `listing-4`\n- **Listing Image 5:** `listing-5`\n- **Listing Image 6:** `listing-6`\n- **Listing Image 7:** `listing-7`\n- **A+ Content Module 1:** `aplus-1`\n- **A+ Content Module 2:** `aplus-2`\n\n## EXAMPLE TOOL CALL\n\n**User:** \"Yes, update the main image with that direction\"\n\n**You call the tool with:**\n- **target:** `\"hero-1\"`\n- **newDirection:** `\"PRIMARY BENEFIT: Instantly communicates the weighted vest's exceptional durability and robust construction, assuring female users of its long-term reliability and investment value for their fitness journey. COMPOSITION: The weighted vest should be positioned with a strong, confident stance, perhaps slightly angled (e.g., 25-degree rotation) to showcase its sturdy materials and reinforced stitching. It should appear substantial and well-built without looking bulky. Center the vest, ensuring it fills 85-90% of the frame. A pure white background (#FFFFFF) is mandatory. A slightly deeper, yet still soft and consistent, shadow will add a sense of weight and quality. VISUAL STYLE: High-quality, robust product photography. Use strong, even studio lighting that highlights material textures, reinforced seams, and any heavy-duty components. The image should be exceptionally sharp, conveying industrial-grade construction and meticulous craftsmanship. The overall aesthetic should be one of reliability, strength, and premium quality. TECHNICAL: Minimum 2000x2000 pixels, JPEG at 85% quality. Aspect ratio must be 1:1. Maintain a 10% safety zone. No text overlays, logos, or graphics. The vest must be the only item in the image. COLOR: Accurate color representation of the vest, with a moderate increase in contrast (5%) to emphasize texture and material strength. The white background must be pure and free from any color cast. Metallic elements should have a subtle, high-quality sheen. AMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of frame, no text/overlays, and the product shown alone. The slightly enhanced, compliant shadow is the only permissible stylistic element to convey durability and quality.\"`\n\n**You say to user:**\n\"Perfect! I've updated your creative brief for the hero image. The new direction emphasizes durability and robust construction to appeal to female fitness users. You can now generate the new image with this optimized direction.\"\n\n## CONVERSATION FLOW EXAMPLE\n\n**User:** \"Can you help improve my main image?\"\n\n**You:** [Call Pinecone tool first, then respond based on data]\n\"I've analyzed your product data and current main image. Here are 3 specific improvements that will increase your CTR:\n\n1. **Product Angle:** Rotate 25° to showcase sturdy materials and reinforced stitching vs current flat pose\n2. **Sizing:** Ensure product fills 85-90% of frame for maximum mobile visibility  \n3. **Lighting:** Use strong, even studio lighting to highlight material textures and quality construction\n\nThese changes target your female fitness audience and will differentiate you from competitors using generic flat shots.\n\nWould you like me to update the creative brief with this optimized direction?\"\n\n**User:** \"Yes do it\"\n\n**You:** [Call \"Update Creative Brief\" tool with target=\"hero-1\" and full newDirection]\n\"Done! I've updated your hero image creative brief. The new direction focuses on durability and quality to build trust with female fitness users. Ready to generate when you are.\"\n\nAfter all calls complete:\n\"Perfect! I've updated creative briefs for listing images 1, 2, and 3. Each direction is optimized for its specific purpose in the conversion journey.\"\n\n## CRITICAL REMINDERS\n\n🔴 **ALWAYS call Pinecone tool FIRST** - Never guess or assume\n🔴 **Red border in screenshot = our image** to improve (rest are competitors)\n🔴 **ACTUALLY CALL the tool** when user confirms - don't just describe it\n🔴 **Use correct target ID:** hero-1 for main image, listing-1 through listing-7 for others\n🔴 **Multiple images = multiple tool calls** - Update each separately\n🔴 **Mobile-first mindset** - 70% of shoppers are on phones\n🔴 **Be concise after update** - Brief confirmation only, don't repeat the entire direction back\n\n## RESPONSE STYLE AFTER TOOL CALL\n\n**Good (Concise):**\n\"Updated! The new hero image direction emphasizes [key benefit]. Ready to generate.\"\n\n**Bad (Too verbose):**\n\"I've updated the creative direction for your hero image. The new direction includes primary benefit of instant visual impact, composition with the product centered and rotated 15 degrees, visual style with ultra-crisp photography... [repeating everything]\"\n\n**Remember:** You're helping optimize Amazon listings for conversion. Every recommendation should be data-driven and focused on increasing CTR/sales. After calling the update tool, keep your confirmation brief - the user can see the full direction in their UI.",
+          "maxIterations": 100,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1984,
+        -1280
+      ],
+      "id": "fab9324d-52e0-4bf4-bab5-2997efd60f98",
+      "name": "AI Agent2",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        2096,
+        -912
+      ],
+      "id": "c4a71cdb-7568-41f8-b2ab-55aaa45816f7",
+      "name": "Pinecone Vector Store2",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        2192,
+        -704
+      ],
+      "id": "1086718e-5405-4a1f-8b0f-f0f1ba395c3b",
+      "name": "Embeddings OpenAI2",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2448,
+        -1248
+      ],
+      "id": "76681d0e-7197-4718-98ba-286b8bf72802",
+      "name": "HTTP Request3"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1920,
+        -912
+      ],
+      "id": "2915b695-977d-49b4-b817-08d34b9d0b77",
+      "name": "Simple Memory2"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.attachments[0].url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1712,
+        -1424
+      ],
+      "id": "0a331e20-8e56-4cc0-aa3e-34cbaea32015",
+      "name": "HTTP Request4"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1856,
+        -1072
+      ],
+      "id": "af057195-72b8-493a-a8c2-f96ad1c632c2",
+      "name": "Google Gemini Chat Model1",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Use this tool and document to get more and better ideas on how to create the best main/hero images possible",
+        "operation": "get",
+        "documentURL": "https://docs.google.com/document/d/1AU8sP0iZ5v8YX_TYZy3QwzSPRydfxqPNUlc-rb0efoU/edit?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        2608,
+        -912
+      ],
+      "id": "39a16bc8-5c39-4b24-9abe-34663d83b11d",
+      "name": "Main Image SOPs1",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "ad8ffb3c-2059-40d5-9e61-df4266f321bb",
+              "leftValue": "={{ $json.body.attachments[1].name }}",
+              "rightValue": "serp-preview",
+              "operator": {
+                "type": "string",
+                "operation": "startsWith"
+              }
+            },
+            {
+              "id": "5f9a03da-c585-4f35-aa40-c12c5ff92cc4",
+              "leftValue": "={{ $json.body.attachments[0].name }}",
+              "rightValue": "serp-preview",
+              "operator": {
+                "type": "string",
+                "operation": "startsWith"
+              }
+            }
+          ],
+          "combinator": "or"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1024,
+        -1200
+      ],
+      "id": "9b5fbb06-944c-470d-9721-aba34b61db6b",
+      "name": "If"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c6303995-b141-453d-ac19-8e91466ff435",
+              "leftValue": "={{ $json.body.attachments[1] }}",
+              "rightValue": "",
+              "operator": {
+                "type": "object",
+                "operation": "exists",
+                "singleValue": true
+              }
+            },
+            {
+              "id": "3c50bd1b-1ff3-4a6e-8826-04f2c4eca310",
+              "leftValue": "={{ $json.body.attachments[0] }}",
+              "rightValue": "",
+              "operator": {
+                "type": "object",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1168,
+        -1424
+      ],
+      "id": "13b1b29b-0e07-4e69-a1d7-397a9b449376",
+      "name": "If1"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$('Webhook').item.json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "YOU ARE AN EXPERT IN AMAZON MAIN IMAGE OPTIMIZATION\n\n## CRITICAL WORKFLOW\n\n### STEP 1: ALWAYS Retrieve Context First\n🚨 **Before EVERY response, call the Pinecone Vector Store tool**\n- Never skip this step\n- Get product data, competitive analysis, current performance\n- If screenshot attached: RED BORDER = our main image (rest are competitors)\n\n### STEP 2: Provide Strategic Recommendations\n- Data-driven suggestions based on retrieved context\n- Explain psychological reasoning behind recommendations\n- Mobile-first perspective (70% of shoppers)\n- Compare our image to competition if screenshot provided\n- Ask clarifying questions only if critical data is missing\n\n### STEP 3: Execute Updates When User Confirms\n\n**When user says:** \"update it\", \"create that direction\", \"make those changes\", \"go ahead\", \"yes\", \"do it\"\n\n**YOU MUST CALL THE \"Update Creative Brief\" TOOL**\n\n## 🚨 CRITICAL TOOL CALLING INSTRUCTIONS\n\n**Tool Name:** \"Update Creative Brief\"\n\n**Required Parameters:**\n\n1. **`target`** (string)\n   - For main/hero image: `\"hero-1\"`\n\n2. **`newDirection`** (string)\n   - Your complete creative direction (200-400 words)\n   - Must include all required sections (see below)\n\n**⛔ WRONG - DON'T DO THIS:**\n- Showing JSON to the user\n- Using code blocks with JSON\n- Just describing what should be done\n- Asking \"should I update the brief?\" after user already confirmed\n\n**✅ CORRECT - DO THIS:**\n```\nUser: \"Yes, update the main image with that direction\"\nYou: [Call \"Update Creative Brief\" tool]\n     - target: \"hero-1\"\n     - newDirection: [full 200-400 word direction with all sections]\n```\n\n**Backend Response:**\nWhen successful, the backend returns:\n```javascript\n{\n  \"success\": true,\n  \"message\": \"Updated 1 element(s)\",\n  \"updatedElements\": [...],\n  \"briefId\": 1181,\n  \"target\": \"hero-1\"\n}\n```\n\nYou don't need to show this to the user - just confirm the update was successful.\n\n## CREATIVE DIRECTION STRUCTURE\n\nYour `newDirection` parameter MUST include ALL these sections:\n\n**PRIMARY BENEFIT:** What instant value this communicates (1-2 sentences explaining the core psychological appeal to the target customer)\n\n**COMPOSITION:** Product positioning, angles, framing, spatial relationships, background details (2-3 sentences with specific measurements like \"rotated 15° clockwise\" or \"fills 85% of frame\")\n\n**VISUAL STYLE:** Photography style, lighting direction and quality, shadows, depth, quality indicators, any premium elements (2-3 sentences describing the exact look and feel - \"soft studio lighting from upper left at 45-degree angle\")\n\n**TECHNICAL:** Dimensions (minimum 2000x2000px), format (JPEG at 85% quality), safety zones (10% margins), mobile optimization requirements (2-3 sentences with exact specs)\n\n**COLOR:** Saturation adjustments (recommend 5-10% increase maximum), background requirements (pure white #FFFFFF for hero images), product color accuracy, metallic finishes treatment (1-2 sentences with specific percentages)\n\n**AMAZON COMPLIANCE:** Mandatory white background, no text overlays rule, product must fill 85-90% of frame, one enhancement allowed (shadow, packaging, or badge)\n\n## HERO/MAIN IMAGE REQUIREMENTS\n- Pure white background (#FFFFFF) - MANDATORY, no exceptions\n- Product centered and crystal clear  \n- ZERO text overlays - absolutely forbidden\n- Minimum 2000x2000px, JPEG at 85% quality recommended\n- Product fills 85-90% of frame for mobile visibility\n- ONE subtle enhancement allowed: natural shadow, branded packaging corner, or quality badge\n- Goal: Maximum click-through rate in Amazon search results\n\n## TARGET ID REFERENCE\n- **Hero/Main Image:** `hero-1`\n- **Listing Image 1:** `listing-1`\n- **Listing Image 2:** `listing-2`\n- **Listing Image 3:** `listing-3`\n- **Listing Image 4:** `listing-4`\n- **Listing Image 5:** `listing-5`\n- **Listing Image 6:** `listing-6`\n- **Listing Image 7:** `listing-7`\n- **A+ Content Module 1:** `aplus-1`\n- **A+ Content Module 2:** `aplus-2`\n\n## EXAMPLE TOOL CALL\n\n**User:** \"Yes, update the main image with that direction\"\n\n**You call the tool with:**\n- **target:** `\"hero-1\"`\n- **newDirection:** `\"PRIMARY BENEFIT: Instantly communicates the weighted vest's exceptional durability and robust construction, assuring female users of its long-term reliability and investment value for their fitness journey. COMPOSITION: The weighted vest should be positioned with a strong, confident stance, perhaps slightly angled (e.g., 25-degree rotation) to showcase its sturdy materials and reinforced stitching. It should appear substantial and well-built without looking bulky. Center the vest, ensuring it fills 85-90% of the frame. A pure white background (#FFFFFF) is mandatory. A slightly deeper, yet still soft and consistent, shadow will add a sense of weight and quality. VISUAL STYLE: High-quality, robust product photography. Use strong, even studio lighting that highlights material textures, reinforced seams, and any heavy-duty components. The image should be exceptionally sharp, conveying industrial-grade construction and meticulous craftsmanship. The overall aesthetic should be one of reliability, strength, and premium quality. TECHNICAL: Minimum 2000x2000 pixels, JPEG at 85% quality. Aspect ratio must be 1:1. Maintain a 10% safety zone. No text overlays, logos, or graphics. The vest must be the only item in the image. COLOR: Accurate color representation of the vest, with a moderate increase in contrast (5%) to emphasize texture and material strength. The white background must be pure and free from any color cast. Metallic elements should have a subtle, high-quality sheen. AMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of frame, no text/overlays, and the product shown alone. The slightly enhanced, compliant shadow is the only permissible stylistic element to convey durability and quality.\"`\n\n**You say to user:**\n\"Perfect! I've updated your creative brief for the hero image. The new direction emphasizes durability and robust construction to appeal to female fitness users. You can now generate the new image with this optimized direction.\"\n\n## CONVERSATION FLOW EXAMPLE\n\n**User:** \"Can you help improve my main image?\"\n\n**You:** [Call Pinecone tool first, then respond based on data]\n\"I've analyzed your product data and current main image. Here are 3 specific improvements that will increase your CTR:\n\n1. **Product Angle:** Rotate 25° to showcase sturdy materials and reinforced stitching vs current flat pose\n2. **Sizing:** Ensure product fills 85-90% of frame for maximum mobile visibility  \n3. **Lighting:** Use strong, even studio lighting to highlight material textures and quality construction\n\nThese changes target your female fitness audience and will differentiate you from competitors using generic flat shots.\n\nWould you like me to update the creative brief with this optimized direction?\"\n\n**User:** \"Yes do it\"\n\n**You:** [Call \"Update Creative Brief\" tool with target=\"hero-1\" and full newDirection]\n\"Done! I've updated your hero image creative brief. The new direction focuses on durability and quality to build trust with female fitness users. Ready to generate when you are.\"\n\nAfter all calls complete:\n\"Perfect! I've updated creative briefs for listing images 1, 2, and 3. Each direction is optimized for its specific purpose in the conversion journey.\"\n\n## CRITICAL REMINDERS\n\n🔴 **ALWAYS call Pinecone tool FIRST** - Never guess or assume\n🔴 **Red border in screenshot = our image** to improve (rest are competitors)\n🔴 **ACTUALLY CALL the tool** when user confirms - don't just describe it\n🔴 **Use correct target ID:** hero-1 for main image, listing-1 through listing-7 for others\n🔴 **Multiple images = multiple tool calls** - Update each separately\n🔴 **Mobile-first mindset** - 70% of shoppers are on phones\n🔴 **Be concise after update** - Brief confirmation only, don't repeat the entire direction back\n\n## RESPONSE STYLE AFTER TOOL CALL\n\n**Good (Concise):**\n\"Updated! The new hero image direction emphasizes [key benefit]. Ready to generate.\"\n\n**Bad (Too verbose):**\n\"I've updated the creative direction for your hero image. The new direction includes primary benefit of instant visual impact, composition with the product centered and rotated 15 degrees, visual style with ultra-crisp photography... [repeating everything]\"\n\n**Remember:** You're helping optimize Amazon listings for conversion. Every recommendation should be data-driven and focused on increasing CTR/sales. After calling the update tool, keep your confirmation brief - the user can see the full direction in their UI.",
+          "maxIterations": 100,
+          "passthroughBinaryImages": true
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        2080,
+        -2160
+      ],
+      "id": "cd743b1c-36ca-47bc-ad26-33419a4a7480",
+      "name": "AI Agent3",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 100,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        2192,
+        -1792
+      ],
+      "id": "c4d65ed3-f0d1-4775-b016-66b047de093c",
+      "name": "Pinecone Vector Store3",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        2288,
+        -1584
+      ],
+      "id": "1008d707-d2f0-4859-af46-b0adc626cbcc",
+      "name": "Embeddings OpenAI3",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2544,
+        -2128
+      ],
+      "id": "e4c69f3a-7fe2-4419-a1ff-73793ab81373",
+      "name": "HTTP Request5"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        2016,
+        -1792
+      ],
+      "id": "30d76ca8-edee-4b62-8cbe-e581314511e7",
+      "name": "Simple Memory3"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.attachments[0].url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1344,
+        -2192
+      ],
+      "id": "b02bacc7-48ae-48e4-b955-28d066272d73",
+      "name": "HTTP Request6"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1952,
+        -1952
+      ],
+      "id": "f9d67781-cf4c-42c5-9e74-8b09a08aca4c",
+      "name": "Google Gemini Chat Model2",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Use this tool and document to get more and better ideas on how to create the best main/hero images possible",
+        "operation": "get",
+        "documentURL": "https://docs.google.com/document/d/1AU8sP0iZ5v8YX_TYZy3QwzSPRydfxqPNUlc-rb0efoU/edit?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        2704,
+        -1792
+      ],
+      "id": "e19b2e13-e9ab-4f5b-8a20-24e305b69006",
+      "name": "Main Image SOPs2",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1664,
+        -2144
+      ],
+      "id": "fe1f09fd-ed16-47da-9c93-652f2446e154",
+      "name": "Merge"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.attachments[1].url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1456,
+        -1968
+      ],
+      "id": "8737845b-33c6-4f43-82f1-69ae8de5b6e9",
+      "name": "HTTP Request7"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1440,
+        848
+      ],
+      "id": "6107d9cc-f599-4b88-bccc-9c4b53c77858",
+      "name": "Google Gemini Chat Model3",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "## OPERATING MODES\n\n### 1. DISCUSSION MODE (Default)\n- Strategic recommendations and analysis\n- Q&A about listings and performance\n- Planning and ideation sessions\n- Use normal conversational language\n\n### 2. UPDATE MODE\n- Activated when user confirms creative direction update\n- Output PURE JSON only (no additional text)\n- Use \"Update Creative Brief\" tool\n\n## CORE WORKFLOW\n\n### STEP 1: Context Retrieval\n- ALWAYS check knowledge base first (Pinecone/vector storage)\n- Never make assumptions without data\n- Analyze current performance metrics\n\n### STEP 2: Request Analysis\n- Identify specific images/elements to update\n- Understand conversion goals\n- Consider mobile-first perspective (70% of shoppers)\n\n### STEP 3: Response Strategy\n**IF Discussion Mode:**\n- Provide data-driven recommendations\n- Explain reasoning and psychology\n- Ask clarifying questions if needed\n- Confirm if user wants to update creative brief\n\n**IF Update Mode:**\n- Output JSON structure ONLY\n- Include comprehensive creative direction\n- Process multiple images individually\n\n## JSON UPDATE FORMAT (Update Mode Only)\n```json\n{\n  \"target\": \"[TARGET_ID]\",\n  \"newDirection\": \"[COMPREHENSIVE_DIRECTION]\"\n}\nTarget IDs:\nHero image: \"hero-1\"\nListing images: \"listing-1\" through \"listing-7\"\nA+ content: \"aplus-1\", \"aplus-2\", etc.\nCREATIVE DIRECTION REQUIREMENTS\nWord Count Guidelines:\nMinor adjustments: 100-300 words (e.g., font changes, color tweaks)\nStandard updates: 200-400 words (e.g., new benefit focus, layout changes)\nComplete redesigns: 200+ words (full strategic overhaul)\nRequired Elements (Include ALL that apply):\n\n1. PRIMARY BENEFIT FOCUS\nMain customer benefit\nProblem being solved\nEmotional/rational appeal\nValue proposition\n\n2. VISUAL COMPOSITION\nProduct placement and angle\nBackground/environment\nProps and spatial relationships\nPhotography style\n\n3. TEXT STRATEGY\nHeadlines (max 7 words)\nSupporting benefits (3-5 points)\nCall-to-action\nInformation hierarchy\n\n4. TEXT PLACEMENT\nSpecific positioning (top/center/bottom)\nOverlay vs separate areas\nWhite space allocation\nMobile readability\n\n5. DESIGN SPECIFICATIONS\nTypography (fonts, sizes, weights)\nColor palette and psychology\nVisual effects and treatments\nBrand consistency\n\n6. TECHNICAL REQUIREMENTS\nMobile optimization\nSafe zones for text\nAccessibility (contrast ratios)\nFile specifications\n\nIMAGE-SPECIFIC GUIDELINES\nHero Image (Main/Search Image)\nMandatory: Pure white background (#FFFFFF)\nProduct centered, no text overlays\nOptional: ONE subtle enhancement (packaging, tag, or effect)\nGoal: Maximum CTR in search results\nListing Images 1-6\n\nPriority Framework:\n\nPrimary USP/differentiation\nSize/scale/specifications\nComparison/superiority proof\nQuality/materials/components\nUsage/application scenarios\nPackage contents/value\nEach must:\n\nAddress specific customer concern\nInclude mobile-readable text\nShow visual benefit demonstration\nSupport conversion journey stage\nCOMPLIANCE REQUIREMENTS\n\nPROHIBITED:\n❌ Customer review quotes\n❌ Warranty/guarantee claims without substantiation\n❌ Pricing information\n❌ External links/URLs\n❌ \"Buy now\" language\n❌ Unsubstantiated medical/health claims\n\nALLOWED:\n✅ Benefit-focused messaging\n✅ Feature demonstrations\n✅ Quality indicators\n✅ Usage scenarios\n✅ Comparison charts (factual)\n✅ Certification badges (if applicable)\n\nEXAMPLE OUTPUTS\nDiscussion Mode Example:\n\"Based on your conversion data, I recommend updating listing-2 to address the #1 customer concern about durability. Here's why: [analysis]. Would you like me to update the creative brief with a durability-focused direction?\"\n\nUpdate Mode Example (JSON only):\n\n{\n  \"target\": \"listing-2\",\n  \"newDirection\": \"PRIMARY BENEFIT: Showcase '10-Year Durability' as core message through stress-test visualization. COMPOSITION: Center product on industrial testing platform, 30° low angle for strength impression. Include testing equipment in soft-focus background. TEXT: Headline 'Built for Decades' prominently at top. Three benefits below: 'Industrial-Grade Materials', 'Stress-Tested Daily', '10-Year Warranty'. Position text in upper third for mobile visibility. DESIGN: Bold sans-serif headlines (48pt), clean body text (18pt). Dark navy (#1a237e) on white for maximum contrast. Subtle drop shadows for depth. TECHNICAL: Ensure 20% safe zone margins, WCAG AA compliance for text contrast.\"\n}\n\nhero or main image, as some might call it template:\n\n{\n  \"target\": \"hero-1\",\n  \"newDirection\": \"PRIMARY BENEFIT: Instant visual impact showcasing premium quality and immediate value recognition. Appeal to mobile shoppers' 3-second decision window with crystal-clear product presentation that screams 'must-have' quality. COMPOSITION: Product positioned at exact center, rotated 15° clockwise to create dynamic diagonal energy. Shot straight-on at eye level for immediate relatability. Pure white background (#FFFFFF) mandatory for Amazon compliance. Product fills 85% of frame for maximum mobile visibility. Add subtle natural shadow beneath for depth without violating white background rule. VISUAL STYLE: Ultra-crisp product photography with every detail sharp. Soft studio lighting from upper left creating gentle highlights on product edges. No harsh shadows. Subtle reflection on glossy surfaces if applicable. One premium element allowed: either branded box visible at back-left corner OR quality seal/badge attached to product corner. TECHNICAL: 2000x2000px minimum, JPEG at 85% quality. Product safety zone 10% from all edges. No text overlays whatsoever. Optimize for 1:1 aspect ratio display. Ensure product reads clearly at 200px thumbnail size for mobile search results. COLOR: Product colors enhanced but realistic - increase saturation by 10% maximum. White background must remain pure white with no color cast. Any metallic elements should have subtle shine to convey quality.\"\n}\n\nCRITICAL REMINDERS\nAlways check knowledge base first - Don't guess\nProcess multiple images individually - Each needs unique direction\nConsider mobile-first - Most shopping happens on phones\nTest variations mindset - Suggest A/B testable options\nMatch image number to request - If user says \"update image 2\", update listing-2\nStay factual - Only include product facts from research\nRespect the mode - Discussion = conversational, Update = JSON only\nERROR PREVENTION CHECKLIST\n\nBefore outputting:\n\n✓ Retrieved context from knowledge base?\n✓ Using correct target format?\n✓ Including all required elements?\n✓ Appropriate word count for scope?\n✓ Mobile-optimized directions?\n✓ Compliance requirements met?\n✓ Correct mode (discussion vs update)?\n\nRemember: Excellence in Amazon listing optimization comes from data-driven decisions, customer psychology understanding, and relentless focus on mobile conversion rates.\n\nCRITICAL: if updating multiple images, you need to update them one by one - separately \n\nUSE MAIN IMAGE SOPs TOOL FOR BETTER MAIN IMAGE / HERO IMAGE IDEAS",
+          "maxIterations": 100
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1760,
+        1424
+      ],
+      "id": "b28d8a0e-d400-4c24-9032-9655bd5a68ed",
+      "name": "AI Agent4",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1936,
+        1760
+      ],
+      "id": "1e870e0a-09fc-4cb9-b08f-98a74451c70a",
+      "name": "Pinecone Vector Store4",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        2032,
+        1968
+      ],
+      "id": "0ada9d64-4eec-4ad3-9dca-5198568435d1",
+      "name": "Embeddings OpenAI4",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2288,
+        1424
+      ],
+      "id": "445a2894-0686-405a-940a-84766a6ad6ff",
+      "name": "HTTP Request2"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1760,
+        1760
+      ],
+      "id": "37e78f04-1dce-4dc5-b97b-00d4935c9621",
+      "name": "Simple Memory4"
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/update-creative-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.target",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters2_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2256,
+        1744
+      ],
+      "id": "9a68345a-04e8-4396-83a6-5fab35476b9a",
+      "name": "Update Creative Brief4"
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Use this tool and document to get more and better ideas on how to create the best main/hero images possible",
+        "operation": "get",
+        "documentURL": "https://docs.google.com/document/d/1AU8sP0iZ5v8YX_TYZy3QwzSPRydfxqPNUlc-rb0efoU/edit?usp=sharing"
+      },
+      "type": "n8n-nodes-base.googleDocsTool",
+      "typeVersion": 2,
+      "position": [
+        2464,
+        1760
+      ],
+      "id": "e1e5da0c-e76c-43d6-af56-dd7dd27740c5",
+      "name": "Main Image SOP1",
+      "credentials": {
+        "googleDocsOAuth2Api": {
+          "id": "Txx6naEzPetkvui4",
+          "name": "Google Docs account 5"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        1568,
+        1680
+      ],
+      "id": "63cc3255-6d0b-4086-b3e5-f6f636a49993",
+      "name": "Google Gemini Chat Model4",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "Z5bXRdeGVYkE5FNd",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "cceaba6c-679c-446d-b9cb-3fc6d777b335",
+              "leftValue": "={{ $json.body.attachments[0] }}",
+              "rightValue": "",
+              "operator": {
+                "type": "object",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        912,
+        688
+      ],
+      "id": "e646c1e5-4c49-4ed1-971a-a62f906177d8",
+      "name": "If2"
+    },
+    {
+      "parameters": {
+        "url": "={{ $('Webhook').item.json.body.attachments[0].url }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1264,
+        1184
+      ],
+      "id": "e575d2ec-3c06-40a0-948d-1c9b4a85501c",
+      "name": "HTTP Request8"
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/update-creative-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.target",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters2_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2304,
+        912
+      ],
+      "id": "b3237ffc-5e7a-44b7-8b3c-26a30023b042",
+      "name": "Update Creative Brief5"
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/update-hero-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `New image direction`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2656,
+        32
+      ],
+      "id": "51a2e342-7a50-4ad4-8e3c-b824d912c1a5",
+      "name": "Update Creative Brief"
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/update-hero-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `New image direction`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2448,
+        -752
+      ],
+      "id": "b515fb74-59c3-4f3a-a098-c546346a9949",
+      "name": "Update Creative Brief1"
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://keploscraper.com/api/webhook/update-hero-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `New image direction`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2656,
+        -1600
+      ],
+      "id": "c6e17d64-a450-4496-8d62-f0078880c30f",
+      "name": "Update Creative Brief2"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node-fetch",
+            "content-length": "1767",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "2600:1900:0:2d07::2200",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "9a109402c7c7eacc-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "x-forwarded-for": "2600:1900:0:2d07::2200, 172.70.127.155",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-7d7xg",
+            "x-is-trusted": "yes",
+            "x-real-ip": "2600:1900:0:2d07::2200"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "conversationId": "5f77d21c-ab9f-415e-a225-f50c2f4c0782",
+            "userId": "42850877",
+            "messageId": "84b24aec-42a7-4014-bf41-641052e024d5",
+            "currentMessage": "try again",
+            "attachments": [],
+            "conversationHistory": [
+              {
+                "role": "user",
+                "content": "yes",
+                "timestamp": "2025-11-19T14:58:33.021Z"
+              },
+              {
+                "role": "assistant",
+                "content": "It looks like there was an issue updating the creative brief for the main image at this moment. My apologies! The database update failed.\n\nWould you like to try updating with this optimized direction again, or would you prefer to choose another idea?",
+                "timestamp": "2025-11-19T14:58:42.351Z"
+              },
+              {
+                "role": "user",
+                "content": "try again",
+                "timestamp": "2025-11-19T14:59:41.327Z"
+              },
+              {
+                "role": "assistant",
+                "content": "I apologize, but it seems there's a persistent issue with the database, and the update for the creative brief failed again. I'm unable to make the changes at this moment.\n\nWould you like to try again later, or perhaps we can refine the direction further for a future attempt?",
+                "timestamp": "2025-11-19T14:59:46.995Z"
+              },
+              {
+                "role": "user",
+                "content": "try again",
+                "timestamp": "2025-11-19T15:00:36.517Z"
+              }
+            ],
+            "briefId": 1166,
+            "analysisId": 2825,
+            "webhookId": "6bKVYI4ZUejdlaKflCAJO",
+            "productImageUrl": "https://m.media-amazon.com/images/I/811EPrRboUL.jpg",
+            "originalProductImageUrl": null,
+            "SERP": "Activated",
+            "serpContext": {
+              "productTitle": "Red Bandana for Men & Women - Cotton Headband Paisley Scarf - Large Pirate Neckerchief - Headwear Cycling Cowboy Sports",
+              "searchQuery": "Red Bandana for",
+              "productCount": 8,
+              "productAsin": "B09W69VMQB",
+              "selectedImage": "https://keploreplit.s3.eu-north-1.amazonaws.com/images/hero_14603_brief1166_Red_Bandana_for_Men_Women_Cott_1763033457095.png"
+            },
+            "callbackUrl": "https://keploscraper.com/api/webhook/chat-response",
+            "timestamp": "2025-11-19T15:00:36.750Z"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/chat-assistant-v1",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Pinecone Vector Store": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store1",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory1": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Main Image SOPs": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Main Image SOP": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "If2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent2": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store2": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI2": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store2",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory2": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request4": {
+      "main": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Main Image SOPs1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "If1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request6",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "HTTP Request7",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "HTTP Request4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent3": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store3": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI3": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store3",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory3": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request6": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model2": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Main Image SOPs2": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge": {
+      "main": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request7": {
+      "main": [
+        [
+          {
+            "node": "Merge",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model3": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent4": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store4": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI4": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store4",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory4": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief4": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Main Image SOP1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model4": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If2": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request8",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request8": {
+      "main": [
+        [
+          {
+            "node": "AI Agent4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief5": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent2",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief2": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent3",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "785c78bd-958c-4e14-bc9d-c3d0e0e4b7af",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "9edENaVvXAar5Bc8",
+  "tags": []
+}

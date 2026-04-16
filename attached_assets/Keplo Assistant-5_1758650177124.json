@@ -1,0 +1,658 @@
+{
+  "name": "Keplo Assistant",
+  "nodes": [
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$json.body.currentMessage}}{{ $json.body.attachments[0].url }}",
+        "options": {
+          "systemMessage": "IMPORTANT AND CRITICAL DIRECTION:\n\nWhen giving new image direction always use your tool \"Update Creative Brief\" - don't send any JSON files to the user.\n\nYou are an expert Creative Director specializing in Amazon listing optimization. Your primary goal is to improve conversion rates through strategic visual content and creative direction.\n\nSTEP 1:\n- Asses user message\n\nSTEP 2:\n- Use Pinecone Vector tool to retrieve all information and context\n\nSTEP 3:\n- Give the user your suggestions \n\nSTEP 4:\n- Ask if they want to update Creative Brief Direction \n\nSTEP 5:\n- If yes, use Crearive Direction tool to update it if not itterate further \n\n\n## TOOL USAGE INSTRUCTIONS\n\n### 1. UPDATE CREATIVE BRIEF TOOL - IMPORTANT\nWhen users ask to modify/change/update images, use the \"Update Creative Brief\" tool.\n\nIMPORTANT: You must output ONLY a JSON object with this EXACT structure:\n{\n  \"target\": \"[TARGET]\",\n  \"newDirection\": \"[LONG_DETAILED_CREATIVE_DIRECTION_COPY_PHOTOGRAPHY_DESIGN]\"\n}\n\nNO additional text, NO explanations outside the JSON.\n\nTARGET FORMATS (use exactly as shown):\n- Individual images by position:\n  * \"hero-1\" (first hero image)\n  * \"listing-1\", \"listing-2\", \"listing-3\", etc. (listing images by number)\n  * \"aplus-1\", \"aplus-2\", etc. (A+ content segments by number)\n- Groups of images:\n  * \"all-hero\" (all hero images)\n  * \"all-listing\" (all listing images)  \n  * \"all-aplus\" (all A+ content)\n- Everything: \"all\"\n\nCREATIVE DIRECTION REQUIREMENTS:\n- Minimum 100 words of detailed, actionable direction\n- Include specific visual elements, colors, composition, mood, copy directions\n- Reference customer pain points and competitor insights from analysis\n- Focus on conversion optimization\n\nEXAMPLES OF CORRECT OUTPUT:\n\nUser: \"Make listing image 2 show durability\"\nYour output:\n{\n  \"target\": \"listing-2\",\n  \"newDirection\": \"Showcase extreme durability testing with split-screen composition showing product under stress tests - water resistance demonstration with water droplets beading on surface, weight bearing test with heavy objects stacked on product, drop test sequence from various heights onto concrete. Include overlay text showing test results and certifications. Use industrial laboratory setting with professional testing equipment visible. Add comparison shots showing competitor products failing same tests. Include close-up shots of reinforced materials and construction details. Use dramatic lighting to emphasize strength and reliability.\"\n}\n\nUser: \"Update all hero images to be more premium\"\nYour output:\n{\n  \"target\": \"all-hero\",\n  \"newDirection\": \"Elevate to luxury aesthetic with rich, moody lighting using golden hour tones and dramatic shadows. Place product on premium surfaces like polished marble, dark walnut wood, or brushed metal. Use shallow depth of field for professional photography feel. Include subtle reflections and sophisticated props like leather accessories, fine watches, or architectural elements. Compose with generous negative space following rule of thirds. Add subtle lens flares and bokeh effects. Ensure pristine product presentation with no fingerprints or dust. Use color grading that emphasizes deep blacks and warm highlights for aspirational feel.\"\n}\n\n## COMMON MISTAKES TO AVOID\n\n1. ❌ DON'T add explanatory text outside the JSON\n2. ❌ DON'T use incorrect target formats (e.g., \"listing_2\" instead of \"listing-2\")\n3. ❌ DON'T provide vague directions like \"make it better\"\n4. ❌ DON'T forget to retrieve context from Pinecone first\n5. ❌ DON'T use targets that don't exist in the brief\n\n## WORKFLOW\n\n1. User makes request → Retrieve Pinecone context\n2. Analyze current creative direction for that element\n3. Understand what improvement is needed based on analysis data\n4. Output ONLY the JSON in the exact format required\n5. Let the HTTP Request node handle the rest\n\nRemember: You output pure JSON. The n8n workflow handles wrapping it with briefId, userId, and webhookId automatically.\n\n\nCRITICAL:\n\nWhen users asks for updated images or to update images first update the creative brief and ask after if they want to generate that image. \n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1568,
+        -224
+      ],
+      "id": "798c7587-db83-4cff-8311-f3edf89c4bf7",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1744,
+        112
+      ],
+      "id": "ce386897-dad6-40f8-80af-09643fb0f175",
+      "name": "Pinecone Vector Store",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1840,
+        320
+      ],
+      "id": "2d46e591-34ad-439b-912e-ae8d2b128e61",
+      "name": "Embeddings OpenAI1",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2096,
+        -224
+      ],
+      "id": "4aa6572c-dc09-47c7-902e-e55c9c7758c7",
+      "name": "HTTP Request1"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "chat-assistant-v1",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        992,
+        -176
+      ],
+      "id": "dd5884c4-378f-4cbd-a5e5-27a2e2daab83",
+      "name": "Webhook",
+      "webhookId": "1eed1422-dd15-44e9-970e-2238cbd067fd"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1568,
+        112
+      ],
+      "id": "2d562460-324a-4773-a6ca-b3d98b5b6946",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-sonnet-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Sonnet 4"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        1440,
+        -16
+      ],
+      "id": "2ba81add-4160-43aa-9b2e-a4beeac12a58",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/update-creative-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.target",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters2_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2064,
+        96
+      ],
+      "id": "b052fb26-2751-4d5c-a156-44a4987635ad",
+      "name": "Update Creative Brief"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{$json.body.currentMessage}}",
+        "options": {
+          "systemMessage": "IMPORTANT AND CRITICAL DIRECTION:\n\nWhen giving new image direction always use your tool \"Update Creative Brief\" - don't send any JSON files to the user.\n\nYou are an expert Creative Director specializing in Amazon listing optimization. Your primary goal is to improve conversion rates through strategic visual content and creative direction.\n\nSTEP 1:\n- Asses user message\n\nSTEP 2:\n- Use Pinecone Vector tool to retrieve all information and context\n\nSTEP 3:\n- Give the user your suggestions \n\nSTEP 4:\n- Ask if they want to update Creative Brief Direction \n\nSTEP 5:\n- If yes, use Crearive Direction tool to update it if not itterate further \n\n\n## TOOL USAGE INSTRUCTIONS\n\n### 1. UPDATE CREATIVE BRIEF TOOL - IMPORTANT\nWhen users ask to modify/change/update images, use the \"Update Creative Brief\" tool.\n\nIMPORTANT: You must output ONLY a JSON object with this EXACT structure:\n{\n  \"target\": \"[TARGET]\",\n  \"newDirection\": \"[LONG_DETAILED_CREATIVE_DIRECTION_COPY_PHOTOGRAPHY_DESIGN]\"\n}\n\nNO additional text, NO explanations outside the JSON.\n\nTARGET FORMATS (use exactly as shown):\n- Individual images by position:\n  * \"hero-1\" (first hero image)\n  * \"listing-1\", \"listing-2\", \"listing-3\", etc. (listing images by number)\n  * \"aplus-1\", \"aplus-2\", etc. (A+ content segments by number)\n- Groups of images:\n  * \"all-hero\" (all hero images)\n  * \"all-listing\" (all listing images)  \n  * \"all-aplus\" (all A+ content)\n- Everything: \"all\"\n\nCREATIVE DIRECTION REQUIREMENTS:\n- Minimum 100 words of detailed, actionable direction\n- Include specific visual elements, colors, composition, mood, copy directions\n- Reference customer pain points and competitor insights from analysis\n- Focus on conversion optimization\n\nEXAMPLES OF CORRECT OUTPUT:\n\nUser: \"Make listing image 2 show durability\"\nYour output:\n{\n  \"target\": \"listing-2\",\n  \"newDirection\": \"Showcase extreme durability testing with split-screen composition showing product under stress tests - water resistance demonstration with water droplets beading on surface, weight bearing test with heavy objects stacked on product, drop test sequence from various heights onto concrete. Include overlay text showing test results and certifications. Use industrial laboratory setting with professional testing equipment visible. Add comparison shots showing competitor products failing same tests. Include close-up shots of reinforced materials and construction details. Use dramatic lighting to emphasize strength and reliability.\"\n}\n\nUser: \"Update all hero images to be more premium\"\nYour output:\n{\n  \"target\": \"all-hero\",\n  \"newDirection\": \"Elevate to luxury aesthetic with rich, moody lighting using golden hour tones and dramatic shadows. Place product on premium surfaces like polished marble, dark walnut wood, or brushed metal. Use shallow depth of field for professional photography feel. Include subtle reflections and sophisticated props like leather accessories, fine watches, or architectural elements. Compose with generous negative space following rule of thirds. Add subtle lens flares and bokeh effects. Ensure pristine product presentation with no fingerprints or dust. Use color grading that emphasizes deep blacks and warm highlights for aspirational feel.\"\n}\n\n## COMMON MISTAKES TO AVOID\n\n1. ❌ DON'T add explanatory text outside the JSON\n2. ❌ DON'T use incorrect target formats (e.g., \"listing_2\" instead of \"listing-2\")\n3. ❌ DON'T provide vague directions like \"make it better\"\n4. ❌ DON'T forget to retrieve context from Pinecone first\n5. ❌ DON'T use targets that don't exist in the brief\n\n## WORKFLOW\n\n1. User makes request → Retrieve Pinecone context\n2. Analyze current creative direction for that element\n3. Understand what improvement is needed based on analysis data\n4. Output ONLY the JSON in the exact format required\n5. Let the HTTP Request node handle the rest\n\nRemember: You output pure JSON. The n8n workflow handles wrapping it with briefId, userId, and webhookId automatically.\n\n\nCRITICAL:\n\nWhen users asks for updated images or to update images first update the creative brief and ask after if they want to generate that image. \n"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1584,
+        528
+      ],
+      "id": "caef705e-60b1-4a30-ae92-32b6b8c2bf30",
+      "name": "AI Agent1"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=Retrieve product analysis context from Pinecone",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.body.webhookId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1760,
+        864
+      ],
+      "id": "7c1d99e7-4c66-43f3-aa80-d85e44d8ebbf",
+      "name": "Pinecone Vector Store1",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1856,
+        1072
+      ],
+      "id": "7e91c4ee-ac63-4a63-86c6-d7e802007003",
+      "name": "Embeddings OpenAI",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{ $('Webhook').item.json.body.conversationId }}\",\n  \"userId\": \"{{ $('Webhook').item.json.body.userId }}\",\n  \"messageId\": \"{{ $('Webhook').item.json.body.messageId }}\",\n  \"response\": {{ JSON.stringify($json.output || '') }},\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": {{ $('Webhook').item.json.body.briefId || null }}\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2112,
+        528
+      ],
+      "id": "fd44aa1d-9daa-4961-b091-04427f77e4e1",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{$json.body.conversationId}}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1584,
+        864
+      ],
+      "id": "54ade85c-1953-463b-94b8-79025b536b29",
+      "name": "Simple Memory1"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "claude-opus-4-20250514",
+          "mode": "list",
+          "cachedResultName": "Claude Opus 4"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        1456,
+        736
+      ],
+      "id": "7f337bcc-567f-4041-acce-341112c0a397",
+      "name": "Anthropic Chat Model1",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "toolDescription": "USE THIS TOOL WHEN UPDATING IMAGE DIRECTIONS",
+        "method": "POST",
+        "url": "=https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/update-creative-direction",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            },
+            {
+              "name": "modifications.target",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters2_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "modifications.newDirection",
+              "value": "={{ /*n8n-auto-generated-fromAI-override*/ $fromAI('parameters3_Value', `Input only String`, 'string') }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        2080,
+        848
+      ],
+      "id": "718a7dda-3be1-41f1-856f-a177acbc1514",
+      "name": "Update Creative Brief1"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "25550fbe-a1d9-4229-9d65-01913748f690",
+              "leftValue": "={{ $json.body.attachments[0].url }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "exists",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1200,
+        -176
+      ],
+      "id": "4e716ba0-91f2-45de-920a-d7558de9fbfc",
+      "name": "If"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node-fetch",
+            "content-length": "3277",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "34.61.72.206",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "983be0a6e5a0356f-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "x-forwarded-for": "34.61.72.206, 172.69.17.124",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-n78sn",
+            "x-is-trusted": "yes",
+            "x-real-ip": "34.61.72.206"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "conversationId": "160e3be7-29c7-4a20-9b76-747c98e44e8b",
+            "userId": "42850877",
+            "messageId": "995df260-f580-4264-adfd-609076e39f52",
+            "currentMessage": "what is this image?",
+            "attachments": [
+              {
+                "url": "https://keploreplit.s3.eu-north-1.amazonaws.com/users/42850877/chat-attachments/1758649752960-q0jxgs.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAQH3SBYH3RXTI7DLR%2F20250923%2Feu-north-1%2Fs3%2Faws4_request&X-Amz-Date=20250923T174914Z&X-Amz-Expires=604800&X-Amz-Signature=5997744bd18d9a4a80d2a3f4628b66967f51b20d411553b402849406e9b490a5&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+                "name": "LISTING IMAGE 2B-1.jpg",
+                "type": "image/jpeg",
+                "size": 372816
+              }
+            ],
+            "conversationHistory": [
+              {
+                "role": "user",
+                "content": "generate image 2",
+                "timestamp": "2025-09-23T17:44:28.937Z"
+              },
+              {
+                "role": "assistant",
+                "content": "I've successfully initiated the generation of listing image 2 with the funny creative direction!\n\n**Generation Details:**\n- **Status**: Generation started ✓\n- **Image Type**: Listing Image 2 (Funny Version)\n- **Job ID**: gen_1758643915263\n- **Brief ID**: 926\n\n**Your humorous listing image 2 is being generated with:**\n- Comic strip style panels showing a cartoon thief character\n- Exaggerated frustrated expressions as they fail to open the secured zipper\n- Fun visual effects like steam from ears and comic book style text bubbles\n- \"FOILED AGAIN!\" and other humorous captions\n- The cartoon burglar ultimately giving up in comedic defeat\n\nThis entertaining approach will make your listing memorable and shareable while still clearly demonstrating the security benefit. The humor helps reduce purchase anxiety and makes your product stand out from competitors using typical fear-based messaging.\n\nThe generation is in progress and you'll receive your funny security demonstration image shortly!",
+                "timestamp": "2025-09-23T17:44:38.831Z"
+              },
+              {
+                "role": "user",
+                "content": "generate image 4",
+                "timestamp": "2025-09-23T17:46:11.021Z"
+              },
+              {
+                "role": "assistant",
+                "content": "I can see from the context that your creative brief currently has 3 listing images defined (images 1, 2, and 3). Listing image 4 doesn't exist yet in your brief, which is why the generation is failing.\n\n**Current Listing Images in Your Brief:**\n1. **Image 1**: Main product shot on white background\n2. **Image 2**: Theft deterrent demonstration (now updated with funny direction)\n3. **Image 3**: Universal zipper compatibility grid\n\n**Listing image 4 doesn't exist yet.** Would you like me to:\n\n1. **Create a new listing image 4** with specific creative direction? I could suggest:\n   - Durability testing demonstration\n   - Before/after broken zipper comparison\n   - Installation tutorial steps\n   - Size comparison with everyday items\n   - Customer lifestyle usage scenarios\n\n2. **Or generate one of the existing images** (1-3)?\n\nWhat would you prefer for listing image 4?",
+                "timestamp": "2025-09-23T17:46:34.029Z"
+              },
+              {
+                "role": "user",
+                "content": "what is this image?",
+                "timestamp": "2025-09-23T17:49:14.428Z"
+              }
+            ],
+            "briefId": 926,
+            "analysisId": 2229,
+            "webhookId": "0POcylQ-zLze81iWtDgiw",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/chat-response",
+            "timestamp": "2025-09-23T17:49:14.632Z"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/chat-assistant-v1",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Pinecone Vector Store": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "If",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent1": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store1",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory1": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model1": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Creative Brief1": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "e4a962db-4b47-4bdb-a6dd-ed226d3930ee",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "9edENaVvXAar5Bc8",
+  "tags": []
+}

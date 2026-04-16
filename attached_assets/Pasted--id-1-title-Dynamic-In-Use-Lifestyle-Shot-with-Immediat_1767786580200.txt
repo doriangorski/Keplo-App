@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Dynamic In-Use Lifestyle Shot with Immediate Results",
+    "prompt": "Professional Amazon product photography, pure white background (RGB 255,255,255), realistic human hand with natural skin tone gently dipping a Varify 7 in 1 Pool and Spa Test Strip into a pristine, sparkling blue swimming pool. The test strip's colored pads are visibly reacting and starting to change colors, indicating immediate results for water hardness, chlorine, bromine, pH, alkalinity, and cyanuric acid. The Varify white plastic bottle, clearly identifiable with its multi-colored comparison chart label and white cap, is positioned in the soft-focus foreground or background. Shot from a dynamic 35-degree elevated angle, capturing the interaction between hand, strip, and water. Product fills 85% of frame. Soft studio lighting with bright highlights on the water surface and gentle rim light on the hand and bottle, photorealistic commercial product photography, e-commerce style, soft diffused drop shadow, 8K resolution, sharp focus on the reacting test strip and water surface"
+  },
+  {
+    "id": 2,
+    "title": "Clear Results Comparison: Good vs. Needs Attention",
+    "prompt": "Professional Amazon product photography, pure white background (RGB 255,255,255), two Varify 7 in 1 Pool and Spa Test Strips displayed side-by-side on a clean, smooth white surface. One test strip perfectly matches the 'IDEAL' range on the Varify bottle's color chart, showing balanced water. The other test strip clearly shows 'out of range' colors for parameters like high Total Chlorine and low pH, indicating water issues. The Varify white plastic bottle with its full, clear, and legible multi-colored comparison chart label and white cap is prominently positioned slightly behind and between the two strips, allowing for easy, direct comparison. Shot from a dynamic 25-degree elevated angle, product fills 88% of frame. Premium studio lighting with gentle rim lights highlighting the edges of the strips and bottle, ensuring vibrant, accurate colors for comparison, photorealistic commercial product photography, e-commerce style, soft diffused drop shadow, 8K resolution, sharp focus on the test strip colors and bottle chart"
+  },
+  {
+    "id": 3,
+    "title": "User-Focused Close-Up with Hand and Bottle",
+    "prompt": "Professional Amazon product photography, pure white background (RGB 255,255,255), close-up shot of a realistic human hand with natural skin tone gently holding a single Varify 7 in 1 Pool and Spa Test Strip. The white test strip is held vertically, showing its colored pads clearly, poised as if just removed from water or about to be dipped. The Varify white plastic bottle with a multi-colored comparison chart label and white cap, clearly identifiable, is visible in the background, slightly out of focus to maintain crisp focus on the test strip and hand. Eye-level shot, product (hand and strip) fills 90% of frame. Soft, natural studio lighting, photorealistic commercial product photography, e-commerce style, soft diffused drop shadow, 8K resolution, sharp focus on the test strip and the details of the hand"
+  },
+  {
+    "id": 4,
+    "title": "Dynamic Product Shot with Elegant Water Interaction",
+    "prompt": "Professional Amazon product photography, pure white background (RGB 255,255,255), Varify 7 in 1 Pool and Spa Test Strips white plastic bottle with a multi-colored comparison chart label and white cap, and a single white test strip fanned out elegantly. A subtle, clean water ripple or gentle splash effect emanates gracefully around the base of the bottle and test strip, visually connecting the product to its intended use in pool or spa water testing. Shot from a dynamic 30-degree elevated angle with a slight rotation to emphasize dimensionality. Product fills 88% of frame. Premium studio lighting with soft highlights on the bottle and strip, and subtle reflections from the water, photorealistic commercial product photography, e-commerce style, soft diffused drop shadow with a natural gradient, 8K resolution, sharp focus on the product and the artistic water effect"
+  },
+  {
+    "id": 5,
+    "title": "Optimized Product Presentation for Mobile Clarity",
+    "prompt": "Professional Amazon product photography, pure white background (RGB 255,255,255), Varify 7 in 1 Pool and Spa Test Strips product box (white with blue accents and clear black text listing '7in1', '100 TEST STRIPS', and specific parameters like 'Total Hardness, Chlorine, pH, Alkalinity, Cyanuric Acid') and the Varify white plastic bottle with a multi-colored comparison chart label and white cap. The product box is angled at 15 degrees to the left, prominently displaying its key features and textual information in clear, readable font. The bottle is positioned slightly behind and to the right of the box, angled at 20 degrees, with its full multi-colored comparison chart clearly legible. A single white Varify test strip is visible extending slightly from behind the bottle. Product fills 92% of frame, meticulously composed for optimal mobile legibility. Premium studio lighting, emphasizing sharp detail and contrast, photorealistic commercial product photography, e-commerce style, soft diffused drop shadow, 8K resolution, ultra sharp focus on all text and color details on both packaging and bottle"
+  }
+]

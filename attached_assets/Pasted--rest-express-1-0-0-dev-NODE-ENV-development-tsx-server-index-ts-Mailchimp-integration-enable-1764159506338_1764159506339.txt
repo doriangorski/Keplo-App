@@ -1,0 +1,2237 @@
+
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+✅ Mailchimp integration enabled
+✅ Stripe initialized in LIVE mode (key: sk_live_51O2...)
+✅ Uploads directory ensured at: /home/runner/workspace/uploads
+📁 Static file serving configured for: /home/runner/workspace/uploads
+Session configuration: {
+  isDevelopment: true,
+  isProduction: false,
+  nodeEnv: 'development',
+  replitDeployment: undefined,
+  databaseUrl: 'production-db'
+}
+Setting up authentication strategies for domains: [
+  'keploscraper.com',
+  'a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev'
+]
+✅ Auth strategy configured for domain: keploscraper.com
+✅ Auth strategy configured for domain: a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev
+🔒 SSL certificates loaded successfully
+📜 Certificate details:
+   - Domains: keplo.com, www.keplo.com (both supported)
+   - Issuer: GoDaddy Secure Certificate Authority - G2
+   - Valid until: August 11, 2026
+🔒 HTTPS server created with SSL certificates
+🚀 HTTPS Server running on port 8443
+🌐 Secure access: https://keplo.com:8443
+📡 WebSocket service initialized
+📡 WebSocket service initialized for real-time analysis updates
+🔒 SSL certificates loaded successfully
+📜 Certificate details:
+   - Domains: keplo.com, www.keplo.com (both supported)
+   - Issuer: GoDaddy Secure Certificate Authority - G2
+   - Valid until: August 11, 2026
+Starting aggressive background processor (checks every 1 minute)
+📊 Starting Google Sheets AI Club sync scheduler...
+📅 Schedule: Every 10 minutes (*/10 * * * *)
+✅ Google Sheets sync scheduler started successfully
+🚀 Starting Stripe webhook reliability monitor
+🔍 Starting payment reconciliation check...
+🚀 Server running on port 5000
+📱 Access your app at: http://localhost:5000
+🌍 External access: http://0.0.0.0:5000
+⚠️  HTTPS port 8443 is in use, HTTPS disabled for development
+🔄 Initializing background services...
+Background timeout processor already running
+📅 Starting Anniversary-based Credits scheduler...
+   Current time: 2025-11-26T12:10:21.153Z
+   Environment: development
+✅ Anniversary Credits scheduler initialized successfully
+📅 Schedule: Daily at 9:00 AM UTC (checks for AI Club member anniversaries)
+📊 Next run will be at 9:00 AM UTC tomorrow
+🔄 Running initial credit check on startup...
+🔍 Checking AI Club members for monthly credit allocation at 2025-11-26T12:10:21.158Z
+🔍 Starting N8N completion monitor...
+❌ Failed to initialize N8N monitor (is './n8n-monitor' correctly imported?): Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/home/runner/workspace/server/n8n-monitor' imported from /home/runner/workspace/server/index.ts
+    at finalizeResolution (node:internal/modules/esm/resolve:283:11)
+    at moduleResolve (node:internal/modules/esm/resolve:952:10)
+    at defaultResolve (node:internal/modules/esm/resolve:1188:11)
+    at nextResolve (node:internal/modules/esm/hooks:864:28)
+    at resolveBase (file:///home/runner/workspace/node_modules/tsx/dist/esm/index.mjs?1764159015885:2:3744)
+    at async resolveDirectory (file:///home/runner/workspace/node_modules/tsx/dist/esm/index.mjs?1764159015885:2:4237)
+    at async resolve (file:///home/runner/workspace/node_modules/tsx/dist/esm/index.mjs?1764159015885:2:5355)
+    at async nextResolve (node:internal/modules/esm/hooks:864:22)
+    at async Hooks.resolve (node:internal/modules/esm/hooks:306:24)
+    at async handleMessage (node:internal/modules/esm/worker:196:18) {
+  code: 'ERR_MODULE_NOT_FOUND',
+  url: 'file:///home/runner/workspace/server/n8n-monitor'
+}
+✅ All background services started successfully
+🔐 Initializing Token Security Scheduler...
+✅ Token Security Scheduler initialized
+   - Daily audit: 2:00 AM
+   - Hourly checks: Every hour
+✅ Token Security scheduler started successfully
+📡 EXTERNAL REQUEST: GET /
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔍 Found 1 pending payments to check
+⚠️ Purchase 680 has no payment intent ID
+🔍 Attempting recovery via session ID: cs_live_a1espk5QvRHKvt0tIxGCKlyQRFKGbsnTBMQYfcJRcjB8EFLDoXADA0W0cv
+   Found 60 total AI Club members
+   Eligibility check complete:
+   - 0 members eligible for credits
+   - 60 members not yet due
+✅ Initial credit check completed:
+   - Updated: 0 AI Club members
+📡 EXTERNAL REQUEST: GET /
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+✅ Payment reconciliation complete: 1 checked, 0 recovered
+📡 EXTERNAL REQUEST: GET /@vite/client
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/main.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@react-refresh
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/node_modules/vite/dist/client/env.mjs
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/App.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/queryClient.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/toaster.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/tooltip.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/landing.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/account-choice.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useAuth.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/pricing.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-error-reports.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-n8n-workflow.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-analysis.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/analysis.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignBriefPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SharedProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/shared-analysis.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignBriefsPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SharedBriefPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOptimizationPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOptimizationDashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/buy-tokens.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout-success.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/payment-history.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/UserSettings.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOnboarding.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageDashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ProjectDetail.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignerPortal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/product-development.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/EnhancedProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/PaymentSuccessPage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/public-demo.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout-debug.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/public-analysis-demo.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/admin-polls.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/forum-post.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/MainImageOptimiserDashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ZapierUserHelp.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SessionInit.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/polls-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/not-found.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/poll-detail.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/forum-new.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/request-queue.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/rate-limit-handler.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/toast.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/use-toast.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/utils.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/layout/navigation.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/dashboard/streamlined-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/announcement-banner.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/button.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/tabs.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/card.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/admin-analyses-panel.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/badge.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/user-management.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/financial-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/ConsecutiveTimeoutMonitor.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/mailchimp-sync-panel.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-design-briefs.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/AdminAnnouncements.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/system-settings.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/StripeErrorsDashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/n8n-production-manager.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/comprehensive-analysis-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/scroll-area.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/textarea.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/select.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/Profile%20Picture%20Circle_1750447992040.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/Unit6StudioPromotion.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/design-brief-dashboard-v2.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/chat/MasterAssistant.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/form.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/image-optimization/image-optimization-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/progress.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/share-button.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/alert.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/table.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/switch.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/label.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/input.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/alert-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/SubscriptionPlans.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/NewProjectModal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ProjectCard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/OnboardingWizard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/collapsible.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754649614837.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/1_1754648264474.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/3_1754648264474.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-08%20at%2012.26.07%20(0)_1754649012841.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754649614838.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754649614838.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754649614838.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754649614838.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754649614838.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/pd-brief.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/product-analysis-share-button.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/FeatureMatrixSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.54%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.36.34%20(0)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.38.12%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.13%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754494540017.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/confirm-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-post-detail.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/sessionInit.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/my-polls-management.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-post-list.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/active-polls-grid.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-beta-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/serp-test-voting.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/create-post-form.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/avatar.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/dropdown-menu.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/feedback-modal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/main-image-optimiser-coming-soon.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/special-welcome-modal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useWebSocket.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/keplo-polls-section.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/payment-monitor.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/RawReviewsSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DeepResearchSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/PriorityActionsSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DemographicsSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/RufusAnalysisSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/ContentPlanSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/CompetitorsSection.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/analysis-chatbot.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/comprehensive-review-analysis-enhanced.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-storyboard-loading.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-request-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/create-brief-button.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-storyboard-viewer.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/error-report-modal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/persistent-image-generation.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/radio-group.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/BusinessProfileStep.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/BrandGuidelinesStep.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/ProductSetupStep.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/CreativePreferencesStep.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/CompletionStep.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/aplus-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/design-brief-share-button.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/more-ideas-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/optimized-image.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/hero-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/revision/ContentRevisionModal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/listing-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/revision/RevisionLoadingStage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/shared-brief-comments.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/owner-comment-panel.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/CustomImageUpload.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useBulkImageLoader.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/product-image-replacer.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useImagePreloader.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useWebSocketQueue.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/elementUtils.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/image-editor/ImageEditor.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.16%20(2)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.44.10%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.13%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.38.12%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.54%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.36.34%20(0)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754556438227.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/skeleton.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/poll-results-view.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/voting-dialog.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/websocket-manager.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/raw-reviews-dashboard.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DashboardOverview.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/KeywordResearchPanel.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useReviewData.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useReviewModal.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/EnhancedReviewModal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/checkbox.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/aws-loading-stage.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/n8n-sanitization.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/global-generation-state.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/ai-club-restriction-modal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🎯 WEBHOOK-RELATED REQUEST DETECTED
+Headers: {
+  host: 'a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev',
+  'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36',
+  accept: '*/*',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  'accept-language': 'en-GB,en-US;q=0.9,en;q=0.8',
+  cookie: 'connect.sid=s%3AFP6ALY0wLEI1fNUicTxzPQeXNMhDCaRp.emcee11yEjlRATbGfnrw328a9r3oLF9ydfR005YnrVA',
+  'if-none-match': 'W/"3153-R8Tjf9QvtWGGjvKGL4pMwZ5wcX4"',
+  origin: 'https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev',
+  referer: 'https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/components/revision/ContentRevisionModal.tsx',
+  'sec-ch-ua': '"Chromium";v="142", "Google Chrome";v="142", "Not_A Brand";v="99"',
+  'sec-ch-ua-mobile': '?0',
+  'sec-ch-ua-platform': '"macOS"',
+  'sec-fetch-dest': 'script',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-site': 'same-origin',
+  'sec-fetch-storage-access': 'active',
+  'x-forwarded-for': '90.68.28.128, 10.81.9.28',
+  'x-forwarded-proto': 'https',
+  'x-replit-user-bio': '',
+  'x-replit-user-id': '',
+  'x-replit-user-name': '',
+  'x-replit-user-profile-image': '',
+  'x-replit-user-roles': '',
+  'x-replit-user-teams': '',
+  'x-replit-user-url': ''
+}
+Body: {}
+📡 EXTERNAL REQUEST: GET /src/components/brief/SerpPreviewModal.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/sheet.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/pagination.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/slider.tsx
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/screenshot-capture.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/image-url-utils.ts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /api/auth/user
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/auth/user - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/auth/user
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+=== ROBUST AUTH SYSTEM ===
+Email: dorian@keplo.com
+Replit ID: 42850877
+Session cached email issue detected for: dorian@keplo.com
+12:10:47 PM [express] GET /api/auth/user 200 in 275ms :: {"id":"42850877","email":"dorian@keplo.com",…
+📡 EXTERNAL REQUEST: GET /api/design-briefs
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/design-briefs - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/announcements
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/announcements - Processing in production mode
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/Profile%20Picture%20Circle_1750447992040.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/tokens/purchases
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/tokens/purchases - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/design-briefs
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+=== DESIGN BRIEFS FETCH START ===
+Primary auth userId: 42850877
+Fetching design briefs for user: 42850877
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔐 AUTH CHECK: {
+  timestamp: '2025-11-26T12:10:47.398Z',
+  path: '/api/tokens/purchases',
+  method: 'GET',
+  sessionId: 'FP6ALY0wLEI1fNUicTxzPQeXNMhDCaRp',
+  hasSession: true,
+  hasUser: true,
+  isAuthenticated: true,
+  userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36',
+  referer: 'https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/',
+  origin: undefined,
+  ip: '10.81.8.170'
+}
+✅ Standard authentication successful
+🔍 Checking if authenticated user has Zapier account: dorian@keplo.com
+12:10:47 PM [express] GET /api/announcements 304 in 281ms :: []
+🔌 WebSocket connection attempt
+🔍 Connection details: {
+  url: '/ws',
+  origin: 'https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev',
+  userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.',
+  hasAuthHeader: false,
+  hasCookie: true,
+  remoteAddress: '172.31.117.130'
+}
+🔍 WebSocket: Found session cookie, validating...
+✅ Token still valid
+🪙 Token purchases request from user: 42850877
+Found 206 design briefs for user ID: 42850877
+📦 WebSocket: Session found, checking authentication...
+✅ WebSocket: Validated Replit auth session: { sub: '42850877', email: 'dorian@keplo.com' }
+✅ WebSocket authenticated for user: 42850877 (dorian@keplo.com) via session
+📊 Current WebSocket connections for user 42850877: 1
+📊 Total unique users with connections: 1
+12:10:47 PM [express] GET /api/design-briefs 200 in 546ms :: {"briefs":[{"id":1257,"userId":"42850877…
+✅ Found 90 token purchases
+12:10:47 PM [express] GET /api/system-status/analysis-enabled 304 in 550ms :: {"enabled":true}
+✅ WebSocket auth confirmation for user: 42850877
+12:10:47 PM [express] GET /api/tokens/purchases 304 in 565ms :: [{"id":657,"tokens":5,"amount":27.8,"…
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:10:51 PM [express] GET /api/analyses 304 in 3442ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754495538865.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.44.10%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@vite/client
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/main.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@react-refresh
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/App.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/node_modules/vite/dist/client/env.mjs
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/queryClient.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/toaster.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/tooltip.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useAuth.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/landing.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/account-choice.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/pricing.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-error-reports.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-n8n-workflow.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-analysis.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/analysis.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/shared-analysis.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignBriefPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SharedBriefPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SharedProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignBriefsPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOptimizationPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOptimizationDashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/buy-tokens.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout-success.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/payment-history.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/UserSettings.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageDashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ImageOnboarding.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ProjectDetail.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/DesignerPortal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/product-development.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/MainImageOptimiserDashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/EnhancedProductAnalysisPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/PaymentSuccessPage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/checkout-debug.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/public-demo.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/public-analysis-demo.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/ZapierUserHelp.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/admin-polls.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/SessionInit.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/polls-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/poll-detail.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/forum-post.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/forum-new.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/not-found.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/rate-limit-handler.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/request-queue.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/use-toast.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/toast.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/utils.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/layout/navigation.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/dashboard/streamlined-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/announcement-banner.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/button.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/card.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/badge.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/textarea.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/select.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/tabs.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/user-management.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/admin-analyses-panel.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/financial-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/ConsecutiveTimeoutMonitor.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/n8n-production-manager.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin-design-briefs.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/mailchimp-sync-panel.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/admin/AdminAnnouncements.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/system-settings.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/pages/StripeErrorsDashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/Profile%20Picture%20Circle_1750447992040.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/scroll-area.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/comprehensive-analysis-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/progress.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/share-button.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/alert.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/design-brief-dashboard-v2.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/Unit6StudioPromotion.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/chat/MasterAssistant.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/image-optimization/image-optimization-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/form.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/table.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/switch.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/label.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/input.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/alert-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/SubscriptionPlans.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/OnboardingWizard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ProjectCard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/NewProjectModal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-08%20at%2012.26.07%20(0)_1754649012841.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/3_1754648264474.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754649614837.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/1_1754648264474.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754649614838.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754649614838.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754649614838.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754649614838.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754649614838.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/collapsible.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/FeatureMatrixSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/pd-brief.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/product-analysis-share-button.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.54%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.36.34%20(0)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.38.12%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.13%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754492917005.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754494540017.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/confirm-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/active-polls-grid.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/my-polls-management.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-post-list.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-beta-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/sessionInit.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/serp-test-voting.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/forum-post-detail.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/forum/create-post-form.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/avatar.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/dropdown-menu.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/feedback-modal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/special-welcome-modal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/main-image-optimiser-coming-soon.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useWebSocket.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/keplo-polls-section.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/admin/payment-monitor.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/RawReviewsSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/PriorityActionsSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DeepResearchSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/ContentPlanSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DemographicsSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/RufusAnalysisSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/comprehensive-review-analysis-enhanced.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/CompetitorsSection.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/analysis-chatbot.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-request-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-storyboard-loading.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/error-report-modal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/video-storyboard-viewer.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/create-brief-button.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/design-brief-share-button.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/hero-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/listing-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/aplus-image-generator-v5.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/more-ideas-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/revision/ContentRevisionModal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/revision/RevisionLoadingStage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/optimized-image.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/shared-brief-comments.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/owner-comment-panel.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/image-editor/ImageEditor.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/CustomImageUpload.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/product-image-replacer.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useWebSocketQueue.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useBulkImageLoader.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useImagePreloader.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/elementUtils.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/radio-group.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/persistent-image-generation.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/BusinessProfileStep.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/BrandGuidelinesStep.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/ProductSetupStep.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/CreativePreferencesStep.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/onboarding/CompletionStep.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.16%20(2)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.51.49%20(2)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.04%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.13%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.52.23%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.44.10%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.24.54%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.38.12%20(3)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.36.34%20(0)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.29.00%20(4)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.33.04%20(1)_1754556413643.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/OpenAI%20Playground%202025-08-06%20at%2012.39.35%20(4)_1754556438227.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/skeleton.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/voting-dialog.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/polls/poll-results-view.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/lib/websocket-manager.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/raw-reviews-dashboard.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/KeywordResearchPanel.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useReviewData.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/hooks/useReviewModal.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/EnhancedReviewModal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/analysis/DashboardOverview.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/aws-loading-stage.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/global-generation-state.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/n8n-sanitization.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/brief/SerpPreviewModal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/ai-club-restriction-modal.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+🎯 WEBHOOK-RELATED REQUEST DETECTED
+Headers: {
+  host: '127.0.0.1:5000',
+  connection: 'keep-alive',
+  origin: 'http://127.0.0.1:5000',
+  'sec-ch-ua-platform': '"Linux"',
+  'user-agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36',
+  'sec-ch-ua': '"Not=A?Brand";v="24", "Chromium";v="140"',
+  'sec-ch-ua-mobile': '?0',
+  accept: '*/*',
+  'sec-fetch-site': 'same-origin',
+  'sec-fetch-mode': 'cors',
+  'sec-fetch-dest': 'script',
+  referer: 'http://127.0.0.1:5000/src/components/revision/ContentRevisionModal.tsx',
+  'accept-encoding': 'gzip, deflate, br, zstd',
+  'accept-language': 'en-US,en;q=0.9'
+}
+Body: {}
+📡 EXTERNAL REQUEST: GET /src/components/ui/sheet.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/slider.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/checkbox.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/components/ui/pagination.tsx
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/screenshot-capture.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /src/utils/image-url-utils.ts
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+📡 EXTERNAL REQUEST: GET /api/auth/user
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/auth/user - Processing in production mode
+🔐 AUTH CHECK: {
+  timestamp: '2025-11-26T12:11:38.274Z',
+  path: '/api/auth/user',
+  method: 'GET',
+  sessionId: 's1dGF1Pr0bIUBL-2zA4I7-68LyJWFQ3k',
+  hasSession: true,
+  hasUser: false,
+  isAuthenticated: false,
+  userAgent: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36',
+  referer: 'http://127.0.0.1:5000/',
+  origin: undefined,
+  ip: '127.0.0.1'
+}
+🔄 Attempting database session lookup
+✅ Session store exists, allowing access
+Extracted session data { userId: undefined, userEmail: '', sessionData: undefined }
+Setting req.user for session-based auth { userId: undefined, userEmail: '' }
+🔄 remapZapierSession middleware triggered for: /api/auth/user
+❌ No valid user object from authentication
+12:11:38 PM [express] GET /api/auth/user 401 in 2ms :: {"message":"Unauthorized"}
+📡 EXTERNAL REQUEST: GET /@fs/home/runner/workspace/attached_assets/Profile%20Picture%20Circle_1750447992040.png
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.0.0 Safari/537.36
+✅ No timed-out analyses found
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:11:48 PM [express] GET /api/system-status/analysis-enabled 304 in 238ms :: {"enabled":true}
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:11:55 PM [express] GET /api/analyses 304 in 2494ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+✅ No timed-out analyses found
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:12:49 PM [express] GET /api/system-status/analysis-enabled 304 in 334ms :: {"enabled":true}
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:12:58 PM [express] GET /api/analyses 304 in 1256ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+✅ No timed-out analyses found
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:13:50 PM [express] GET /api/system-status/analysis-enabled 304 in 360ms :: {"enabled":true}
+✅ No timed-out analyses found
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:14:01 PM [express] GET /api/analyses 304 in 1016ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:14:52 PM [express] GET /api/system-status/analysis-enabled 304 in 436ms :: {"enabled":true}
+✅ No timed-out analyses found
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:15:05 PM [express] GET /api/analyses 304 in 1120ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:15:53 PM [express] GET /api/system-status/analysis-enabled 304 in 382ms :: {"enabled":true}
+✅ No timed-out analyses found
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:16:08 PM [express] GET /api/analyses 304 in 1285ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/system-status/analysis-enabled
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/system-status/analysis-enabled - Processing in production mode
+12:16:54 PM [express] GET /api/system-status/analysis-enabled 304 in 369ms :: {"enabled":true}
+✅ No timed-out analyses found
+📡 EXTERNAL REQUEST: GET /api/analyses
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎭 Fetching demo analysis 1411 for all users...
+✅ Demo analysis 1411 found: DEMO - Anker USB C Charger Block, 33W 2 Port Compact Charger with Foldable Plug for iPhone 16/15, Galaxy, and More (Cable Not Included, White)
+🎭 Fetching demo analysis 9999 for all users...
+⚠️ Demo analysis 9999 not found in database! Cannot show demo to users.
+12:17:12 PM [express] GET /api/analyses 304 in 1298ms :: [{"id":2980,"userId":"42850877","asin":"B00H…
+🔍 Checking for timed-out analyses and active completions...
+📡 EXTERNAL REQUEST: GET /api/analyses/2980
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/analyses/2980 - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses/2980
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 Analysis 2980 access attempt - Replit ID: 42850877, Email: dorian@keplo.com, Analysis owner: 42850877
+🔄 Normalizing data structure for analysis 2980
+🔍 Analysis 2980 format check: {
+  hasReviewAnalysis: true,
+  hasSeparateTypes: true,
+  hasPositive: true,
+  hasNegative: true,
+  hasUsage: true,
+  hasBuyer: true
+}
+🔄 Processing review analysis data - hasReviewAnalysis: true, hasSeparateTypes: true
+✅ Successfully normalized data structure - preserved all sections
+12:17:46 PM [express] GET /api/analyses/2980 304 in 546ms :: {"id":2980,"userId":"42850877","asin":"B…
+📡 EXTERNAL REQUEST: GET /api/auth/user
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/auth/user - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/auth/user
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+=== ROBUST AUTH SYSTEM ===
+Email: dorian@keplo.com
+Replit ID: 42850877
+Session cached email issue detected for: dorian@keplo.com
+12:17:47 PM [express] GET /api/auth/user 304 in 120ms :: {"id":"42850877","email":"dorian@keplo.com",…
+📡 EXTERNAL REQUEST: POST /api/analyses/2980/create-brief
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: POST /api/analyses/2980/create-brief - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/analyses/2980/create-brief
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+=== AUTHENTICATED DESIGN BRIEF CREATION START ===
+Primary auth userId: 42850877
+Session data: {
+  "cookie": {
+    "originalMaxAge": 604800000,
+    "expires": "2025-12-03T12:07:25.224Z",
+    "secure": false,
+    "httpOnly": true,
+    "path": "/",
+    "sameSite": "lax"
+  },
+  "passport": {
+    "user": {
+      "claims": {
+        "aud": "a1f983bf-2bf2-4f9c-9266-c540c8cc925c",
+        "exp": 1764162445,
+        "iat": 1764158845,
+        "iss": "https://replit.com/oidc",
+        "sub": "42850877",
+        "email": "dorian@keplo.com",
+        "at_hash": "_3MnPN38NXT-6w0C_4WBdw",
+        "username": "dorian43",
+        "auth_time": 1764148954,
+        "last_name": "Gorski",
+        "first_name": "Dorian"
+      },
+      "expires_at": 1764162445,
+      "access_token": "fUFNshuTjI2VjmKipzN74ZQr7dtFt-INVcWV-22JPKE",
+      "refresh_token": "U4226CCoktgQXCAQGWEAK1x3dI_WQpRWhw7TpeXaNCK"
+    }
+  }
+}
+Final Analysis ID: 2980, User ID: 42850877
+Step 1: Checking user and token balance...
+Step 2: Checking token balance...
+🔓 Skipping rate limit check for admin user dorian@keplo.com
+🚨 SUSPICIOUS TOKEN ACTIVITY DETECTED:
+   User: dorian@keplo.com (42850877)
+   Current Tokens: 99321
+   Reasons: Created 6 briefs in 24 hours
+   Detection Count: 1
+⚠️ TOKEN VALIDATION WARNING: Suspicious activity detected
+   User: dorian@keplo.com (42850877)
+   Reasons: Created 6 briefs in 24 hours
+✅ TOKEN VALIDATION PASSED:
+   User: dorian@keplo.com (42850877)
+   Resource Type: brief
+   Required: 10 tokens
+   Current Balance: 99321 tokens
+   New Balance Will Be: 99311 tokens
+✅ Token balance sufficient: 99321 tokens
+Step 2b: Deducting 10 tokens...
+💰 TOKEN DEDUCTION: User 42850877 (dorian@keplo.com) - Current balance: 99321 tokens
+✅ TOKEN DEDUCTION SUCCESS: User 42850877 now has 99311 tokens
+💰 10 tokens deducted for design brief creation
+💰 TOKEN TRANSACTION LOG:
+   User: dorian@keplo.com (42850877)
+   Change: -10 tokens
+   New Balance: 99311 tokens
+   Reason: Design Brief Creation
+   Metadata: {"analysisId":2980,"email":"dorian@keplo.com"}
+   Timestamp: 2025-11-26T12:17:49.999Z
+Step 3: Fetching analysis...
+Analysis found: Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag
+Step 2: Verifying ownership...
+Ownership verified
+Step 3: Generating AI summary...
+AI summary generated: Product Analysis & Content Strategy Summary for Sport-Brella Reclining Beach Chair (Midnight Blue) -...
+Step 4: Creating design brief...
+Brief data prepared: {
+  userId: '42850877',
+  analysisId: 2980,
+  title: 'Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag - Design Brief',
+  summary: 'Product Analysis & Content Strategy Summary for Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag\n' +
+    '\n' +
+    'Performance Overview: Multiple customer reviews analyzed with N/A/5 star average rating.\n' +
+    '\n' +
+    'Primary Messaging Strategy: The only beach chair that adapts to you - featuring 3-way swiveling shade that follows the sun and 3-position reclining comfort\n' +
+    '\n' +
+    'Listing Image Plan: 7 strategic images focusing on key benefits, 3-Way Swiveling Sun Protection, Premium Reclining System.\n' +
+    '\n' +
+    'Priority Improvements: [object Object] (9.5/10 impact), [object Object] (8.8/10 impact), [object Object] (8.2/10 impact).\n' +
+    '\n' +
+    'Quick Win Opportunities: Enhanced optimization, Enhanced optimization.\n' +
+    '\n' +
+    'Design Direction: All creative elements synchronized with content plan analysis. Hero image emphasizes The only beach chair that adapts to you - featuring 3-way swiveling shade that follows the sun and 3-position reclining comfort. Listing images strategically address key benefits and customer concerns. A+ modules build comprehensive conversion story through structured content presentation.',
+  productTitle: 'Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag',
+  productImageUrl: 'https://m.media-amazon.com/images/I/317F2X85g7L.jpg',
+  asin: 'B00HXDSXE2'
+}
+🎨 DESIGN BRIEF CREATION INITIATED:
+   User ID: 42850877
+   Analysis ID: 2980
+   Title: Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag - Design Brief
+   Timestamp: 2025-11-26T12:17:50.030Z
+💰 USER TOKEN STATUS at brief creation:
+   User Email: dorian@keplo.com
+   Current Token Balance: 99311
+   AI Club Member: Yes
+✅ Design brief created successfully with ID: 1258
+Design brief created with ID: 1258
+Step 5: Creating brief elements...
+Creating hero image element...
+Creating listing image elements...
+Creating A+ content modules...
+Found 6 A+ modules
+Step 6: Creating 13 elements...
+All elements created successfully
+=== DESIGN BRIEF CREATION SUCCESS ===
+12:17:50 PM [express] POST /api/analyses/2980/create-brief 200 in 668ms :: {"brief":{"id":1258,"userI…
+📡 EXTERNAL REQUEST: GET /api/auth/user
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/auth/user - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/auth/user
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+12:17:50 PM [express] GET /api/auth/user 304 in 60ms :: {"id":"42850877","email":"dorian@keplo.com","…
+📡 EXTERNAL REQUEST: GET /api/design-briefs/1258/all-images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/design-briefs/1258/all-images - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/design-briefs/1258/all-images
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🖼️ BULK API: Fetching all images for brief 1258 by user 42850877
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+📋 BULK API: Found 13 elements for brief 1258
+🖼️ BULK API: Returning 0 total images across 13 elements for brief 1258
+12:17:50 PM [express] GET /api/design-briefs/1258/all-images 200 in 170ms :: [{"elementId":15798,"ele…
+📡 EXTERNAL REQUEST: GET /api/design-briefs/1258
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/design-briefs/1258 - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/images/editor/access
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/images/editor/access - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/chat/conversations
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/chat/conversations - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/design-briefs/1258
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+📋 Design brief access check - Brief ID: 1258, Brief owner: 42850877, Current user: 42850877, Effective user: 42850877, User is admin: true
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+✅ Access granted - User 42850877 (admin: true) accessing brief 1258
+🔄 remapZapierSession middleware triggered for: /api/chat/conversations
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔐 AUTH CHECK: {
+  timestamp: '2025-11-26T12:17:51.059Z',
+  path: '/api/images/editor/access',
+  method: 'GET',
+  sessionId: 'FP6ALY0wLEI1fNUicTxzPQeXNMhDCaRp',
+  hasSession: true,
+  hasUser: true,
+  isAuthenticated: true,
+  userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36',
+  referer: 'https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/design-briefs/1258?autoGenerate=true',
+  origin: undefined,
+  ip: '10.81.6.139'
+}
+✅ Standard authentication successful
+🔍 Checking if authenticated user has Zapier account: dorian@keplo.com
+📅 Analysis 2980 created at: Wed Nov 26 2025 09:38:10 GMT+0000 (Coordinated Universal Time)
+🔍 ADMIN DEBUG - Brief 1258 data: {
+  briefExists: true,
+  briefTitle: 'Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag - Design Brief',
+  briefUserId: '42850877',
+  analysisId: 2980,
+  analysisCreatedAt: 2025-11-26T09:38:10.927Z,
+  elementsCount: 13,
+  elementTypes: [
+    'hero',          'listing_image',
+    'listing_image', 'listing_image',
+    'listing_image', 'listing_image',
+    'listing_image', 'aplus_module',
+    'aplus_module',  'aplus_module',
+    'aplus_module',  'aplus_module',
+    'aplus_module'
+  ],
+  elementTitles: [
+    'Hero Image',      'Listing Image 1',
+    'Listing Image 2', 'Listing Image 3',
+    'Listing Image 4', 'Listing Image 5',
+    'Listing Image 6', 'Module 1',
+    'Module 2',        'Module 3',
+    'Module 4',        'Module 5',
+    'Module 6'
+  ],
+  feedbackCount: 0
+}
+🔍 ADMIN DEBUG - Element 15798: {
+  type: 'hero',
+  title: 'Hero Image',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15809: {
+  type: 'listing_image',
+  title: 'Listing Image 1',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15804: {
+  type: 'listing_image',
+  title: 'Listing Image 2',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15808: {
+  type: 'listing_image',
+  title: 'Listing Image 3',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15803: {
+  type: 'listing_image',
+  title: 'Listing Image 4',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15805: {
+  type: 'listing_image',
+  title: 'Listing Image 5',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15806: {
+  type: 'listing_image',
+  title: 'Listing Image 6',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15810: {
+  type: 'aplus_module',
+  title: 'Module 1',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15807: {
+  type: 'aplus_module',
+  title: 'Module 2',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15799: {
+  type: 'aplus_module',
+  title: 'Module 3',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15800: {
+  type: 'aplus_module',
+  title: 'Module 4',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15801: {
+  type: 'aplus_module',
+  title: 'Module 5',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15802: {
+  type: 'aplus_module',
+  title: 'Module 6',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+✅ Token still valid
+12:17:51 PM [express] GET /api/design-briefs/1258 200 in 280ms :: {"brief":{"id":1258,"userId":"42850…
+✅ Image editor access granted to user 42850877 (dorian@keplo.com): {
+  isAdmin: true,
+  isAiClubMember: true,
+  ai_club_verified: undefined,
+  hasImageSubscription: false
+}
+12:17:51 PM [express] GET /api/chat/conversations 304 in 286ms :: [{"id":"5f77d21c-ab9f-415e-a225-f50…
+12:17:51 PM [express] GET /api/images/editor/access 200 in 349ms :: {"hasAccess":true,"tokens":99311,…
+📡 EXTERNAL REQUEST: GET /api/design-briefs/1258
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/design-briefs/1258 - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/design-briefs/1258
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+📋 Design brief access check - Brief ID: 1258, Brief owner: 42850877, Current user: 42850877, Effective user: 42850877, User is admin: true
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+✅ Access granted - User 42850877 (admin: true) accessing brief 1258
+📡 EXTERNAL REQUEST: GET /api/briefs/1258/revision/draft
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/briefs/1258/revision/draft - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/briefs/1258/comment-counts
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/briefs/1258/comment-counts - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15798/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15798/images - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/design-briefs/1258/wild-card-usage
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/design-briefs/1258/wild-card-usage - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/briefs/1258/revision/draft
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 PRODUCTION DEBUG: Fetching images for element 15798
+🔍 Database lookup for element 15798: FOUND
+🔍 Element data - type: hero, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15798: []
+🔍 No orphaned files found, checking database for element 15798
+✅ Element found: hero for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15798 images
+File system: Found 0 images for element 15798
+✅ PRODUCTION: Returning 0 images for element 15798 (source: none)
+12:17:51 PM [express] GET /api/briefs/1258/revision/draft 200 in 65ms :: {"uploadedFiles":[]}
+12:17:51 PM [express] GET /api/brief-elements/15798/images 200 in 68ms :: {"images":[],"elementId":15…
+12:17:51 PM [express] GET /api/briefs/1258/comment-counts 200 in 95ms :: {"success":true,"counts":[],…
+📅 Analysis 2980 created at: Wed Nov 26 2025 09:38:10 GMT+0000 (Coordinated Universal Time)
+🔍 ADMIN DEBUG - Brief 1258 data: {
+  briefExists: true,
+  briefTitle: 'Sport-Brella Reclining Beach Chair (Midnight Blue) - 3-Position Adjustability, Detachable Footrest - 3-Way Swiveling UPF 50+ Umbrella - Insulated Drink Pocket, Cup Holder, Zippered Storage & Carry Bag - Design Brief',
+  briefUserId: '42850877',
+  analysisId: 2980,
+  analysisCreatedAt: 2025-11-26T09:38:10.927Z,
+  elementsCount: 13,
+  elementTypes: [
+    'hero',          'listing_image',
+    'listing_image', 'listing_image',
+    'listing_image', 'listing_image',
+    'listing_image', 'aplus_module',
+    'aplus_module',  'aplus_module',
+    'aplus_module',  'aplus_module',
+    'aplus_module'
+  ],
+  elementTitles: [
+    'Hero Image',      'Listing Image 1',
+    'Listing Image 2', 'Listing Image 3',
+    'Listing Image 4', 'Listing Image 5',
+    'Listing Image 6', 'Module 1',
+    'Module 2',        'Module 3',
+    'Module 4',        'Module 5',
+    'Module 6'
+  ],
+  feedbackCount: 0
+}
+🔍 ADMIN DEBUG - Element 15798: {
+  type: 'hero',
+  title: 'Hero Image',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15809: {
+  type: 'listing_image',
+  title: 'Listing Image 1',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15804: {
+  type: 'listing_image',
+  title: 'Listing Image 2',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15808: {
+  type: 'listing_image',
+  title: 'Listing Image 3',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15803: {
+  type: 'listing_image',
+  title: 'Listing Image 4',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15805: {
+  type: 'listing_image',
+  title: 'Listing Image 5',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15806: {
+  type: 'listing_image',
+  title: 'Listing Image 6',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15810: {
+  type: 'aplus_module',
+  title: 'Module 1',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15807: {
+  type: 'aplus_module',
+  title: 'Module 2',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15799: {
+  type: 'aplus_module',
+  title: 'Module 3',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15800: {
+  type: 'aplus_module',
+  title: 'Module 4',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15801: {
+  type: 'aplus_module',
+  title: 'Module 5',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+🔍 ADMIN DEBUG - Element 15802: {
+  type: 'aplus_module',
+  title: 'Module 6',
+  hasDescription: true,
+  hasDirection: true,
+  hasUploadedImage: false
+}
+12:17:51 PM [express] GET /api/design-briefs/1258 304 in 336ms :: {"brief":{"id":1258,"userId":"42850…
+🔄 remapZapierSession middleware triggered for: /api/design-briefs/1258/wild-card-usage
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🎰 Wild Card API: Checking usage for brief 1258 by user 42850877
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15798/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15798/direction-history - Processing in production mode
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🎰 Wild Card API: Brief 1258 has used 0/3 Wild Cards
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15809/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15809/images - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15798/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+12:17:51 PM [express] GET /api/design-briefs/1258/wild-card-usage 200 in 218ms :: {"wildCardUsageCoun…
+🔍 PRODUCTION DEBUG: Fetching images for element 15809
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15809/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15809/direction-history - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15809/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 Database lookup for element 15809: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15809: []
+🔍 No orphaned files found, checking database for element 15809
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15809 images
+File system: Found 0 images for element 15809
+✅ PRODUCTION: Returning 0 images for element 15809 (source: none)
+12:17:51 PM [express] GET /api/brief-elements/15809/images 200 in 88ms :: {"images":[],"elementId":15…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15804/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15804/images - Processing in production mode
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔍 PRODUCTION DEBUG: Fetching images for element 15804
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔍 Database lookup for element 15804: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15804: []
+🔍 No orphaned files found, checking database for element 15804
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15804 images
+File system: Found 0 images for element 15804
+✅ PRODUCTION: Returning 0 images for element 15804 (source: none)
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15804/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15804/direction-history - Processing in production mode
+12:17:51 PM [express] GET /api/brief-elements/15798/direction-history 200 in 177ms :: {"success":true…
+12:17:51 PM [express] GET /api/brief-elements/15804/images 200 in 68ms :: {"images":[],"elementId":15…
+12:17:51 PM [express] GET /api/brief-elements/15809/direction-history 200 in 147ms :: {"success":true…
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15804/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15808/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15808/images - Processing in production mode
+🔍 PRODUCTION DEBUG: Fetching images for element 15808
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15808/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15808/direction-history - Processing in production mode
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15808/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 Database lookup for element 15808: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15808: []
+🔍 No orphaned files found, checking database for element 15808
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15808 images
+File system: Found 0 images for element 15808
+✅ PRODUCTION: Returning 0 images for element 15808 (source: none)
+12:17:51 PM [express] GET /api/brief-elements/15808/images 200 in 74ms :: {"images":[],"elementId":15…
+12:17:51 PM [express] GET /api/brief-elements/15804/direction-history 200 in 140ms :: {"success":true…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15803/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15803/images - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15803/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15803/direction-history - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15805/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15805/images - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15803/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 PRODUCTION DEBUG: Fetching images for element 15803
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔍 PRODUCTION DEBUG: Fetching images for element 15805
+🔍 Database lookup for element 15805: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15805: []
+🔍 No orphaned files found, checking database for element 15805
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15805 images
+File system: Found 0 images for element 15805
+✅ PRODUCTION: Returning 0 images for element 15805 (source: none)
+🔍 Database lookup for element 15803: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15803: []
+🔍 No orphaned files found, checking database for element 15803
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15803 images
+File system: Found 0 images for element 15803
+✅ PRODUCTION: Returning 0 images for element 15803 (source: none)
+12:17:51 PM [express] GET /api/brief-elements/15805/images 200 in 70ms :: {"images":[],"elementId":15…
+12:17:51 PM [express] GET /api/brief-elements/15808/direction-history 200 in 150ms :: {"success":true…
+12:17:51 PM [express] GET /api/brief-elements/15803/images 200 in 74ms :: {"images":[],"elementId":15…
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15805/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15805/direction-history - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15806/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15806/images - Processing in production mode
+12:17:52 PM [express] GET /api/brief-elements/15803/direction-history 200 in 135ms :: {"success":true…
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15805/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 PRODUCTION DEBUG: Fetching images for element 15806
+🔍 Database lookup for element 15806: FOUND
+🔍 Element data - type: listing_image, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15806: []
+🔍 No orphaned files found, checking database for element 15806
+✅ Element found: listing_image for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15806 images
+File system: Found 0 images for element 15806
+✅ PRODUCTION: Returning 0 images for element 15806 (source: none)
+12:17:52 PM [express] GET /api/brief-elements/15806/images 200 in 68ms :: {"images":[],"elementId":15…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15806/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15806/direction-history - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15810/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15810/images - Processing in production mode
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15810/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15810/direction-history - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15806/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 PRODUCTION DEBUG: Fetching images for element 15810
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15810/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 Database lookup for element 15810: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15810: []
+🔍 No orphaned files found, checking database for element 15810
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15810 images
+File system: Found 0 images for element 15810
+✅ PRODUCTION: Returning 0 images for element 15810 (source: none)
+12:17:52 PM [express] GET /api/brief-elements/15805/direction-history 200 in 148ms :: {"success":true…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15807/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15807/images - Processing in production mode
+12:17:52 PM [express] GET /api/brief-elements/15810/images 200 in 73ms :: {"images":[],"elementId":15…
+🔍 PRODUCTION DEBUG: Fetching images for element 15807
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔍 Database lookup for element 15807: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15807: []
+🔍 No orphaned files found, checking database for element 15807
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15807 images
+File system: Found 0 images for element 15807
+✅ PRODUCTION: Returning 0 images for element 15807 (source: none)
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+12:17:52 PM [express] GET /api/brief-elements/15807/images 200 in 67ms :: {"images":[],"elementId":15…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15807/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15807/direction-history - Processing in production mode
+12:17:52 PM [express] GET /api/brief-elements/15806/direction-history 200 in 167ms :: {"success":true…
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15807/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+12:17:52 PM [express] GET /api/brief-elements/15810/direction-history 200 in 159ms :: {"success":true…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15799/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15799/images - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15799/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15799/direction-history - Processing in production mode
+🔍 PRODUCTION DEBUG: Fetching images for element 15799
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15799/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15800/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15800/images - Processing in production mode
+🔍 Database lookup for element 15799: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15799: []
+🔍 No orphaned files found, checking database for element 15799
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15799 images
+File system: Found 0 images for element 15799
+✅ PRODUCTION: Returning 0 images for element 15799 (source: none)
+🔍 PRODUCTION DEBUG: Fetching images for element 15800
+12:17:52 PM [express] GET /api/brief-elements/15807/direction-history 200 in 167ms :: {"success":true…
+12:17:52 PM [express] GET /api/brief-elements/15799/images 200 in 91ms :: {"images":[],"elementId":15…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15800/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15800/direction-history - Processing in production mode
+🔍 Database lookup for element 15800: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15800: []
+🔍 No orphaned files found, checking database for element 15800
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15800 images
+File system: Found 0 images for element 15800
+✅ PRODUCTION: Returning 0 images for element 15800 (source: none)
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15801/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15801/images - Processing in production mode
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15800/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+12:17:52 PM [express] GET /api/brief-elements/15800/images 200 in 94ms :: {"images":[],"elementId":15…
+🔍 PRODUCTION DEBUG: Fetching images for element 15801
+🔍 Database lookup for element 15801: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15801: []
+🔍 No orphaned files found, checking database for element 15801
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15801 images
+File system: Found 0 images for element 15801
+✅ PRODUCTION: Returning 0 images for element 15801 (source: none)
+12:17:52 PM [express] GET /api/brief-elements/15799/direction-history 200 in 182ms :: {"success":true…
+12:17:52 PM [express] GET /api/brief-elements/15801/images 200 in 68ms :: {"images":[],"elementId":15…
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15801/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15801/direction-history - Processing in production mode
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15802/images
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15802/images - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15801/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔍 PRODUCTION DEBUG: Fetching images for element 15802
+12:17:52 PM [express] GET /api/brief-elements/15800/direction-history 200 in 134ms :: {"success":true…
+🔍 Database lookup for element 15802: FOUND
+🔍 Element data - type: aplus_module, briefId: 1258
+🔍 No base64 data found, checking generated images URLs: []
+🔍 Found 0 orphaned files for element 15802: []
+🔍 No orphaned files found, checking database for element 15802
+✅ Element found: aplus_module for brief 1258
+📊 Raw element.generatedImages: []
+📊 Type of generatedImages: object
+📊 Is Array: true
+🔄 FALLBACK: Found 0 file URLs in generatedImages array
+🔄 Fallback: Scanning file system for element 15802 images
+File system: Found 0 images for element 15802
+✅ PRODUCTION: Returning 0 images for element 15802 (source: none)
+12:17:52 PM [express] GET /api/brief-elements/15802/images 200 in 64ms :: {"images":[],"elementId":15…
+📡 EXTERNAL REQUEST: GET /api/brief-elements/15802/direction-history
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36
+🔄 API REQUEST DETECTED: GET /api/brief-elements/15802/direction-history - Processing in production mode
+🔄 remapZapierSession middleware triggered for: /api/brief-elements/15802/direction-history
+🔐 STANDARD AUTHENTICATION: {
+  userId: '42850877',
+  userEmail: 'dorian@keplo.com',
+  isZapierUser: false
+}
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+12:17:52 PM [express] GET /api/brief-elements/15801/direction-history 200 in 136ms :: {"success":true…
+🔐 checkUserOwnership called: {
+  userId: '42850877',
+  ownerId: '42850877',
+  userIdType: 'string',
+  ownerIdType: 'string',
+  userIdStartsWithZapier: false,
+  ownerIdStartsWithZapier: false
+}
+✅ Direct ID match: 42850877 === 42850877
+12:17:52 PM [express] GET /api/brief-elements/15802/direction-history 200 in 130ms :: {"success":true…

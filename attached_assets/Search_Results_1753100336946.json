@@ -1,0 +1,179 @@
+{
+  "name": "Search Results",
+  "nodes": [
+    {
+      "parameters": {
+        "url": "https://api.sellerapp.com/sellmetricsv2/keyword_search_result?geo=us&search=mobile&pagenumber=1&extended_response=1&sort=low-to-high",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "GEO",
+              "value": "={{ $json.body.marketplace }}"
+            },
+            {
+              "name": "search",
+              "value": "={{ $json.body.keyword }}"
+            },
+            {
+              "name": "sort",
+              "value": "best-seller"
+            }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "client-id",
+              "value": "wrsav-keplo"
+            },
+            {
+              "name": "token",
+              "value": "4792f837-95a2-4cf6-8d99-386437c78956"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1480,
+        -300
+      ],
+      "id": "1a877b7e-6262-4bc5-8f28-2d4b921c3979",
+      "name": "Search For Competition",
+      "retryOnFail": true
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "5e19e971-543a-41a6-8155-5896bd1a3858",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1740,
+        -300
+      ],
+      "id": "4c8b0f9a-93e2-4459-acb8-33ef788b9a8b",
+      "name": "Webhook",
+      "webhookId": "5e19e971-543a-41a6-8155-5896bd1a3858"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "search_results",
+              "value": "={{ $json.search_results }}"
+            },
+            {
+              "name": "webhookId",
+              "value": "={{ $('Webhook').item.json.body.webhookId }}"
+            },
+            {
+              "name": "analysisId",
+              "value": "={{ $('Webhook').item.json.body.analysisId }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1180,
+        -300
+      ],
+      "id": "21056594-4feb-4be0-86cd-7e1d87288a0e",
+      "name": "HTTP Request"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node",
+            "content-length": "312",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "*",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "34.55.124.32",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "962a9187b63aead7-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "sec-fetch-mode": "cors",
+            "x-forwarded-for": "34.55.124.32, 172.70.127.156",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-kgsrg",
+            "x-is-trusted": "yes",
+            "x-real-ip": "34.55.124.32"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "analysisId": 1057,
+            "keyword": "gatsby costume",
+            "asin": "B0D5R2455Z",
+            "marketplace": "us",
+            "userId": "42850877",
+            "webhookId": "mw0xdiKn5G_n3OQq3jis7",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/competitors-completed",
+            "requestedAt": "2025-07-21T12:05:46.748Z"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/5e19e971-543a-41a6-8155-5896bd1a3858",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Search For Competition": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Search For Competition",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "cebbf08c-750c-45f3-8c51-5a1c1f7f5563",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "2W77YsA9CktmVbH1",
+  "tags": []
+}

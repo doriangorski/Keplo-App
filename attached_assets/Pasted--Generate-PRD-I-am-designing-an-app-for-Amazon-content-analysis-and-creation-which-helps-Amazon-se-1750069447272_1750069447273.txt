@@ -1,0 +1,99 @@
+# Generate PRD
+
+I am designing an app for Amazon content analysis and creation which helps Amazon sellers increase conversions. Help me design a comprehensive PRD document based on the output attached. Do not add anything from yourself in terms of additional analysis. All i need is to clean it up and structure it. The app will work as :
+
+Landing Page: 
+
+- simple landing page page called Keplo Content Planner
+- It will mention all the analysis and process
+- Login page for clients and admins
+- Price ( free for AI Club members or 39 usd per analysis - free trial of first analysis , one token)
+- Sign Up
+- AI club members will need a manual verification, they will need to tick a box during sign up. This will then showmin the admin panel as pending verification
+- The only admin email allowed is [dorian@keplo.com](mailto:dorian@keplo.com) with a password Atmalden75.
+
+Dashboard Admin: 
+
+- Report page, create report, list of reports, status of reports
+- List of signups: emails, names, token management, AI club member or Regular member)
+- Verification for AI Club members if they ticked the box during sign up. Oncce verified they will have unlimited access to as many analysis as possible
+- Unlimited analysis tokens
+- Status of reports, how many successful and how many failed with data why failed
+- Failed analysis notification
+- Messages from the users with their information
+- Revenue generated, total, per day, per week, per month and top users
+- Features requests
+
+User Dashboard (Regular or AI Club)
+
+- Report list with status
+- If failed analysis return token
+- Amount of tokens
+- Create analysis - provide ASIN, Geo (marketplace)
+- Stripe data, purchases, invoices and ability to change data for invoices and download them
+- Buy tokens
+- Send feedback to the admin
+- Request features
+
+Analysis Page: 
+
+Based on the JSON provided, mobile optimised with clean ui that has easy to navigate tabs 
+
+Additional information: 
+
+Process: 
+
+1. Client storage information and their analysis needs to be robust, nothing disappears during refresh or when they log out 
+2. If analysis failed apologise return token and say that error was sent to admin
+3. If data is processing, send information that it will take around 10 minutes. Confirmation email will be sent
+4. Sendgrid integration to send email (design process and email flow for any type of email needed) 
+5. Credit purchase using Stripe integration using API. You can buy multiple credits at once. Incremental discounts (design the process) 
+6. Option to send feedback to the Admin
+
+N8N integration: 
+
+The analysis process takes place using N8N and webhooks. Client sends ASIN and GEO and Replit app creates a json with unique ID. N8N processes the request and returns the analysis in JSON format to populate the analysis for individual customers. 
+
+During processing we should show estimated time and make sure it stops and data is available straight after N8N returns the data plus conformation email is sent 
+
+Client registration should have two step verification if using regular email sign up. Create the process using Sendgrid API and design the email flow. 
+
+We should also have google sign up and login without the two step verification process. 
+
+During signups send email data to our Mailchimp API to register them in our audience. 
+
+Apps used: 
+
+Replit for app design
+
+N8N for workflow and analysis 
+
+Stripe for payments 
+
+Sendgrid for emails 
+
+Mailchimp for newsletters 
+
+Design elements: 
+
+Bright and airy 
+
+White, blue and black 
+
+Modern typeface 
+
+Mobile and iPad optimised
+
+Google Chrome and Safari 
+
+Generate a comprehensive PRD document for the replit app. Do not any functionality as long as its not critical or very useful then you can add it but let me know what wa added. 
+
+Create a step by step deployment. Focus on data handling, API integration and workflows as replit app has issues with that. Also UI structure, especially layouts and mobile optimisation. Biggest issues with Replit are data structures and storage. 
+
+I provided you with 
+
+- example JSON output from N8N - review it and design a beautiful and intuitive dashboard
+- Examples of branding elements
+- Webhook URL for N8N
+
+APIs will be added as keys in Replit. Let me know if you have any follow up questions, otherwise generate the PRD

@@ -1,0 +1,284 @@
+Product Requirements Document (PRD)
+Product Development Analysis Dashboard - Replit App
+1. Project Overview
+Project Name: Product Development Analysis Dashboard
+Platform: Replit Web Application
+Purpose: Display comprehensive product analysis data from n8n workflow for Amazon product development insights
+Target Users: Product managers, e-commerce analysts, business owners
+2. Technical Stack
+Frontend:
+
+React.js (Create React App)
+Tailwind CSS for styling
+Recharts for data visualization
+Axios for API calls
+React Router for navigation
+
+Backend:
+
+Node.js/Express.js
+CORS enabled for n8n webhook integration
+
+Deployment:
+
+Replit hosting
+Environment variables for API endpoints
+
+3. Core Features
+3.1 Dashboard Layout
+
+Single-page application with scrollable sections
+Responsive design (desktop-first, mobile-optimized)
+Fixed header with report metadata
+Sticky navigation for section jumping
+
+3.2 Data Display Components
+Header Section
+javascript{
+  reportTitle: "Product Development Analysis Report",
+  metadata: {
+    analysisDate: "ISO timestamp",
+    marketplace: "us/uk/de/etc",
+    searchKeyword: "string",
+    analysisId: "number"
+  }
+}
+Executive Summary Cards
+
+4 metric cards in a grid layout
+Animated number counters
+Icons for visual clarity
+
+Revenue Comparison Chart
+
+Horizontal bar chart
+Color differentiation for original vs competitors
+Hover tooltips with exact values
+Click to scroll to product details
+
+4. Component Structure
+src/
+├── components/
+│   ├── Header/
+│   │   ├── Header.jsx
+│   │   └── Header.css
+│   ├── Dashboard/
+│   │   ├── ExecutiveSummary.jsx
+│   │   ├── RevenueChart.jsx
+│   │   └── Dashboard.css
+│   ├── ProductAnalysis/
+│   │   ├── OriginalProduct.jsx
+│   │   ├── CompetitorGrid.jsx
+│   │   └── ProductCard.jsx
+│   ├── Insights/
+│   │   ├── InsightsTabs.jsx
+│   │   ├── ComplaintsTab.jsx
+│   │   ├── UsagePatternsTab.jsx
+│   │   ├── PurchaseDriversTab.jsx
+│   │   └── DesiredFeaturesTab.jsx
+│   ├── ProductDetails/
+│   │   ├── ProductAccordion.jsx
+│   │   └── KeyPointsTable.jsx
+│   └── Common/
+│       ├── LoadingSpinner.jsx
+│       ├── ErrorBoundary.jsx
+│       └── Tooltip.jsx
+├── services/
+│   └── api.js
+├── utils/
+│   ├── formatters.js
+│   └── constants.js
+└── App.jsx
+5. API Integration
+Webhook Endpoint
+javascriptPOST /api/analysis-complete
+Body: {
+  // Full JSON output from n8n workflow
+}
+Data Flow
+
+n8n workflow completes analysis
+Sends webhook to Replit app
+App stores data in memory/state
+Frontend fetches and displays data
+
+6. Detailed Component Specifications
+6.1 Executive Summary Cards
+javascriptconst summaryData = {
+  productsAnalyzed: number,
+  reviewsAnalyzed: number,
+  revenueRange: { low: number, high: number },
+  bestBSR: { rank: number, category: string }
+}
+6.2 Product Card Component
+javascriptconst productData = {
+  asin: string,
+  title: string,
+  mainImageUrl: string,
+  price: string,
+  rating: string,
+  revenue: { low: number, high: number },
+  bsr: array,
+  isOriginalProduct: boolean
+}
+6.3 Insights Tab Data Structure
+javascriptconst insightsData = {
+  complaints: [{
+    complaint: string,
+    mention_count: number,
+    severity: string,
+    sourceProducts: [{ asin: string, title: string }]
+  }],
+  // Similar structure for other insight types
+}
+7. UI/UX Specifications
+Color Scheme
+
+Primary: #3B82F6 (Blue)
+Secondary: #10B981 (Green for positive metrics)
+Warning: #EF4444 (Red for complaints)
+Background: #F3F4F6
+Text: #1F2937
+
+Typography
+
+Headers: Inter/System Font (Bold)
+Body: Inter/System Font (Regular)
+Monospace: Courier New (for IDs/ASINs)
+
+Spacing
+
+Section padding: 2rem
+Card padding: 1.5rem
+Grid gap: 1rem
+
+8. Data Handling
+State Management
+javascriptconst [analysisData, setAnalysisData] = useState(null);
+const [loading, setLoading] = useState(true);
+const [error, setError] = useState(null);
+const [activeTab, setActiveTab] = useState('complaints');
+Error States
+
+Loading spinner during data fetch
+Error message with retry button
+Empty states for missing data
+
+9. Responsive Breakpoints
+
+Desktop: 1024px+
+Tablet: 768px - 1023px
+Mobile: < 768px
+
+10. Performance Requirements
+
+Initial load: < 3 seconds
+Chart rendering: < 1 second
+Smooth scrolling between sections
+Lazy load images
+
+11. Development Phases
+Phase 1: Core Structure (Week 1)
+
+ Setup React app on Replit
+ Create component structure
+ Implement routing and navigation
+ Setup API endpoint
+
+Phase 2: Data Integration (Week 2)
+
+ Connect to n8n webhook
+ Implement data parsing
+ Create state management
+ Add error handling
+
+Phase 3: UI Components (Week 3)
+
+ Build executive summary cards
+ Implement revenue chart
+ Create product cards
+ Build insights tabs
+
+Phase 4: Polish & Testing (Week 4)
+
+ Responsive design
+ Performance optimization
+ Cross-browser testing
+ Bug fixes
+
+12. Sample Implementation Code
+App.jsx
+javascriptimport React, { useState, useEffect } from 'react';
+import Header from './components/Header/Header';
+import Dashboard from './components/Dashboard/Dashboard';
+import ProductAnalysis from './components/ProductAnalysis/ProductAnalysis';
+import Insights from './components/Insights/Insights';
+import './App.css';
+
+function App() {
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    fetchAnalysisData();
+  }, []);
+
+  const fetchAnalysisData = async () => {
+    try {
+      const response = await fetch('/api/latest-analysis');
+      const result = await response.json();
+      setData(result);
+      setLoading(false);
+    } catch (error) {
+      console.error('Error fetching data:', error);
+      setLoading(false);
+    }
+  };
+
+  if (loading) return <div>Loading...</div>;
+  if (!data) return <div>No data available</div>;
+
+  return (
+    <div className="App">
+      <Header metadata={data.metadata} />
+      <Dashboard summary={data.summary} insights={data.aggregateInsights} />
+      <ProductAnalysis 
+        originalProduct={data.originalProduct}
+        competitors={data.competitors}
+      />
+      <Insights aggregateInsights={data.aggregateInsights} />
+    </div>
+  );
+}
+
+export default App;
+13. Environment Variables
+REACT_APP_API_ENDPOINT=https://your-replit-app.repl.co/api
+REACT_APP_N8N_WEBHOOK_KEY=your-webhook-key
+14. Success Criteria
+
+✅ Successfully receives and displays n8n webhook data
+✅ All charts and visualizations render correctly
+✅ Responsive on mobile devices
+✅ Page loads in under 3 seconds
+✅ No console errors in production
+✅ Handles edge cases (missing data, failed API calls)
+
+15. Future Enhancements (Not in MVP)
+
+Real-time data updates
+Historical analysis comparison
+Export functionality
+User authentication
+Multi-language support
+
+16. Deployment Instructions
+
+Fork Replit template
+Install dependencies: npm install
+Set environment variables
+Configure n8n webhook URL
+Run development server: npm start
+Deploy using Replit's Always On feature
+
+This PRD provides a complete blueprint for building the Product Development Analysis Dashboard on Replit, focusing on core display functionality without email, AI recommendations, or export features.RetryClaude can make mistakes. Please double-check responses.Research Opus 4

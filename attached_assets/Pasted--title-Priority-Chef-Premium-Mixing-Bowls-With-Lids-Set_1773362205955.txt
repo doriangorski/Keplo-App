@@ -1,0 +1,712 @@
+[
+  {
+    "title": "Priority Chef Premium Mixing Bowls With Lids Set  Airtight Lids  Thicker Stainless Steel  Non Slip Base  5 Nesting Steel Bowls for Kitchen  Large Prep Metal Bowl Set 1 5 2 3 4 5 Qt  Black",
+    "keyword_list": [
+      {
+        "keyword": "mixing bowls with lids set stainless steel non slip",
+        "cpc": 0.625,
+        "search_volume": "422",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls with lids set stainless steel",
+        "cpc": 0.625,
+        "search_volume": "351",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "priority chef premium mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "396",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel nesting mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls with lids - airtight",
+        "cpc": 0.625,
+        "search_volume": "447",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls stainless steel with lids",
+        "cpc": 0.625,
+        "search_volume": "1863",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel nesting mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "244",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel nesting bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "232",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "206",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "350",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "708",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "nesting stainless steel mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "1",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids non slip bottom",
+        "cpc": 0.625,
+        "search_volume": "489",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "565",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "premium stainless steel mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "377",
+        "relative_score": "Very High",
+        "competition_index": 0.9
+      },
+      {
+        "keyword": "steel mixing bowls set",
+        "cpc": 0.625,
+        "search_volume": "469",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0.95
+      },
+      {
+        "keyword": "stainless steel prep bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel kitchen mixing bowls w/ lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "metal mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "1428",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "meal prep stainless steel mixing bowls set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "3107",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls with lids set",
+        "cpc": 1.05,
+        "search_volume": "30883",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowl set with lids",
+        "cpc": 0.625,
+        "search_volume": "232",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "large stainless steel mixing bowls",
+        "cpc": 0.1775,
+        "search_volume": "242",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls with airtight lids",
+        "cpc": 0.625,
+        "search_volume": "992",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls lids",
+        "cpc": 0.625,
+        "search_volume": "318",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "steel nesting bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls for mixing with lids",
+        "cpc": 0.625,
+        "search_volume": "266",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls stainless steel",
+        "cpc": 1.05,
+        "search_volume": "5378",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowls",
+        "cpc": 0.348,
+        "search_volume": "3438",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "large metal mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "197",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel nesting bowls",
+        "cpc": 0.2659,
+        "search_volume": "170",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls set",
+        "cpc": 0.625,
+        "search_volume": "386",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls set with lids",
+        "cpc": 0.625,
+        "search_volume": "193",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "steel nesting mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless prep bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "kitchen mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "180",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel kitchen bowls set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel non slip mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel mixing bowl set with lids",
+        "cpc": 0.625,
+        "search_volume": "597",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls set of 5, wildone stainless steel nesting bowls with khaki lids",
+        "cpc": 0.625,
+        "search_volume": "311",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel prep bowls",
+        "cpc": 0.625,
+        "search_volume": "454",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "black mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "1",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel serving bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel bowls with lids",
+        "cpc": 0.4564,
+        "search_volume": "414",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids set of 5",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting stainless mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids set of 6",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "High",
+        "competition_index": 0
+      }
+    ]
+  },
+  {
+    "title": "Priority Chef Premium Mixing Bowls With Lids Set  Airtight Lids  Thicker Stainless Steel  Non Slip Base  5 Nesting Steel Bowls for Kitchen  Large Prep Metal Bowl Set 1 5 2 3 4 5 Qt  Black",
+    "keyword_list": [
+      {
+        "keyword": "mixing bowls with lids set stainless steel non slip",
+        "cpc": 0.625,
+        "search_volume": "422",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls with lids set stainless steel",
+        "cpc": 0.625,
+        "search_volume": "351",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "priority chef premium mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "396",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel nesting mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls with lids - airtight",
+        "cpc": 0.625,
+        "search_volume": "447",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls stainless steel with lids",
+        "cpc": 0.625,
+        "search_volume": "1863",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel nesting mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "244",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel nesting bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "232",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "206",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "350",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "708",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "nesting stainless steel mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "1",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids non slip bottom",
+        "cpc": 0.625,
+        "search_volume": "489",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "565",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "premium stainless steel mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "377",
+        "relative_score": "Very High",
+        "competition_index": 0.9
+      },
+      {
+        "keyword": "steel mixing bowls set",
+        "cpc": 0.625,
+        "search_volume": "469",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0.95
+      },
+      {
+        "keyword": "stainless steel prep bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel kitchen mixing bowls w/ lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "metal mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "1428",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "meal prep stainless steel mixing bowls set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "3107",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls with lids set",
+        "cpc": 1.05,
+        "search_volume": "30883",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowl set with lids",
+        "cpc": 0.625,
+        "search_volume": "232",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "large stainless steel mixing bowls",
+        "cpc": 0.1775,
+        "search_volume": "242",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls with airtight lids",
+        "cpc": 0.625,
+        "search_volume": "992",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls lids",
+        "cpc": 0.625,
+        "search_volume": "318",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "steel nesting bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel bowls for mixing with lids",
+        "cpc": 0.625,
+        "search_volume": "266",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "mixing bowls stainless steel",
+        "cpc": 1.05,
+        "search_volume": "5378",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel mixing bowls",
+        "cpc": 0.348,
+        "search_volume": "3438",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "large metal mixing bowls stainless steel",
+        "cpc": 0.625,
+        "search_volume": "197",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel nesting bowls",
+        "cpc": 0.2659,
+        "search_volume": "170",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "stainless steel bowls set",
+        "cpc": 0.625,
+        "search_volume": "386",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls set with lids",
+        "cpc": 0.625,
+        "search_volume": "193",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "steel nesting mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless prep bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "kitchen mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "180",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel kitchen bowls set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel non slip mixing bowls",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel mixing bowl set with lids",
+        "cpc": 0.625,
+        "search_volume": "597",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "mixing bowls set of 5, wildone stainless steel nesting bowls with khaki lids",
+        "cpc": 0.625,
+        "search_volume": "311",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel prep bowls",
+        "cpc": 0.625,
+        "search_volume": "454",
+        "relative_score": "Very High",
+        "competition_index": 1
+      },
+      {
+        "keyword": "black mixing bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "1",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel serving bowls with lids set",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "steel bowls with lids",
+        "cpc": 0.4564,
+        "search_volume": "414",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids set of 5",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "nesting stainless mixing bowls with lids",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "Very High",
+        "competition_index": 0
+      },
+      {
+        "keyword": "stainless steel mixing bowls with lids set of 6",
+        "cpc": 0.625,
+        "search_volume": "<100",
+        "relative_score": "High",
+        "competition_index": 0
+      }
+    ]
+  }
+]

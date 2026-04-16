@@ -1,0 +1,50 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "1743",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.251.133",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "955355fed72ecce9-WAW",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev",
+      "referer": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.251.133, 172.69.155.62",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.251.133"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 1410,
+      "elementTitle": "Hero Image",
+      "productTitle": "Brightup 5 in 1 High-Speed Hot Air Styler, 1400W Powerful 120000RPM Hair Dryer Brush, Negative Ions Thermal Brush, Cool Shot Button, Curler, Volumizer, Straighter, No Heat Damage, with Travel Bag",
+      "asin": "B0DDKSNWCG",
+      "aiImageDirection": "HERO IMAGE DIRECTION - CONTENT PLAN SYNC:\nProfessional hero image for Brightup 5 in 1 High-Speed Hot Air Styler, 1400W Powerful 120000RPM Hair Dryer Brush, Negative Ions Thermal Brush, Cool Shot Button, Curler, Volumizer, Straighter, No Heat Damage, with Travel Bag\n\nCONTENT PLAN SPECIFICATIONS:\nPrimary customer value: Dyson alternative at lower price\nMain message: Premium Dyson alternative that delivers salon results in half the time without heat damage\n\n\nVISUAL DIRECTION:\nCreate premium hero image emphasizing \"Premium Dyson alternative that delivers salon results in half the time without heat damage\". Professional studio lighting with clean background positioning product at dynamic angle.\n\nPRODUCT FOCUS:\n• Primary benefit: Dyson alternative at lower price\n• Secondary benefit: All-in-one styling solution\n• Target appeal: quality-conscious consumers\n• Quality emphasis and craftsmanship details\n\nCOMPOSITION GUIDELINES:\n• Product prominence with strategic messaging space\n• Professional lighting and clean background\n• High-resolution detail showcasing quality\n• Trust-building elements and quality indicators\n\nBRAND POSITIONING: Premium Dyson alternative that delivers salon results in half the time without heat damage",
+      "mainImageUrl": "https://m.media-amazon.com/images/I/71Vxq+1SXtL.jpg",
+      "elementType": "hero",
+      "briefId": 130,
+      "briefID": 130,
+      "userId": "auto-detect",
+      "batchIndex": 3,
+      "batchSize": 3
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/39018867-94f1-499c-a8b7-8dfdcbc9ffad",
+    "executionMode": "production"
+  }
+]

@@ -1,0 +1,235 @@
+{
+  "name": "Generate Preview Images",
+  "nodes": [
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Webhook').item.json.body.callbackUrl }}",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "N8N-Hero-Image-Workflow"
+            }
+          ]
+        },
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "parameterType": "formBinaryData",
+              "name": "image",
+              "inputDataFieldName": "data"
+            },
+            {
+              "name": "elementId",
+              "value": "={{ $('Webhook').item.json.body.elementId }}"
+            },
+            {
+              "name": "briefId",
+              "value": "={{ $('Webhook').item.json.body.briefId }}"
+            },
+            {
+              "name": "status",
+              "value": "completed"
+            },
+            {
+              "name": "requestId",
+              "value": "={{ $('Webhook').item.json.body.requestId }}"
+            },
+            {
+              "name": "ideaId",
+              "value": "={{ $('Webhook').item.json.body.ideaId }}"
+            },
+            {
+              "name": "elementType",
+              "value": "={{ $('Webhook').item.json.body.elementType }}"
+            },
+            {
+              "name": "userId",
+              "value": "={{ $('Webhook').item.json.body.userId }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1280,
+        32
+      ],
+      "id": "95492cc4-f420-49de-aca0-dc7ae029efcf",
+      "name": "HTTP Request2",
+      "retryOnFail": true,
+      "maxTries": 2
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.productImageUrl }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        336,
+        32
+      ],
+      "id": "381ad457-c4b2-4d63-ace3-a03bf1a08ad6",
+      "name": "Download Image1"
+    },
+    {
+      "parameters": {
+        "resource": "image",
+        "operation": "edit",
+        "modelId": {
+          "__rl": true,
+          "value": "models/gemini-3.1-flash-image-preview",
+          "mode": "list",
+          "cachedResultName": "models/gemini-3.1-flash-image-preview (Nano Banana 2)"
+        },
+        "prompt": "={{ $('Webhook').item.json.body.prompt }}",
+        "images": {
+          "values": [
+            {}
+          ]
+        },
+        "options": {
+          "binaryPropertyOutput": "data"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1,
+      "position": [
+        720,
+        32
+      ],
+      "id": "9322c8a9-90be-42ae-b200-c1e2cfd779f8",
+      "name": "Remove ",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "FW6M21BpHCwmhIc3",
+          "name": "Google Gemini(PaLM) Api account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "220bf0f9-e65c-4c3e-806d-bd4a9f15161f",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -96,
+        32
+      ],
+      "id": "9505a07f-9e3c-46ef-846e-d396c16d0542",
+      "name": "Webhook",
+      "webhookId": "220bf0f9-e65c-4c3e-806d-bd4a9f15161f"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "n8n.keplo.dev",
+            "user-agent": "node-fetch",
+            "content-length": "2316",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "cdn-loop": "cloudflare; loops=1",
+            "cf-connecting-ip": "34.133.73.8",
+            "cf-ipcountry": "US",
+            "cf-ray": "9e2ffd0068a76881-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-warp-tag-id": "9284d930-6612-4ac7-abe3-8ea8a69b16c5",
+            "connection": "keep-alive",
+            "content-type": "application/json",
+            "x-forwarded-for": "34.133.73.8",
+            "x-forwarded-proto": "https"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "requestId": "preview_4_1774631214112_v4lzeb",
+            "prompt": "PHOTOGRAPHY\nN/A\n\nLAYOUT\nN/A\n\nTYPOGRAPHY\nN/A\n\nPROMPT\n### 1. Product Position\nThe primary white bottle stands in the foreground, sharp and in focus. Behind it and slightly to the right, the branded rectangular outer box is visible, angled at forty-five degrees to show both its front face and side panel, creating a sense of depth and a 'complete kit' feel.\n\n### 2. Angle\nThree-quarter front view showing the left side and front face of the bottle, with the box mirroring the angle behind it. This perspective showcases the depth of the packaging and the comprehensive information provided on both.\n\n### 3. Lighting\nClean, even illumination with soft highlights along the vertical edges of the bottle and the box. This lighting style emphasizes the crisp matte finish of the cardboard box and the smooth, glossy texture of the plastic bottle.\n\n### 4. Extra Items\nThe branded outer box serves as the secondary item. It features the Varify logo and clearly highlights '100 Test Strips' in a bold, easy-to-read font. The blue and aqua color palette of the packaging provides a professional contrast against the white bottle.\n\n### 5. White Background (CRITICAL)\nSurrounded by generous pure white space on all sides, product occupies 60-70% of frame with clean white margins. There are no distracting shadows between the two items.\n\n### 6. Square Format (CRITICAL)\nComposed for square 1:1 format, balanced composition within square frame.\n\npure white background, e-commerce product photography, hyper-realistic, ultra-sharp, 8k, square 1:1 format\n\nBRAND GUIDELINES\n{\"fonts\":[\"Montserrat\",\"Open Sans\"],\"brandingStyle\":\"Modern Minimalist\",\"colors\":{\"accent\":\"#2E3A59\",\"primary\":\"#50C8C8\",\"secondary\":\"#FFFFFF\"},\"logoUrl\":null,\"guidelineFileUrl\":null,\"notes\":\"The brand's visual DNA is rooted in clarity, simplicity, and reliability...\"}\n\nFORMAT\nSquare 1:1 aspect ratio. 2000x2000px. sRGB. JPEG. Mobile-optimized.",
+            "ideaId": 4,
+            "productImageUrl": "https://m.media-amazon.com/images/I/51p-yMx6d6S.jpg",
+            "elementType": "hero",
+            "elementId": 17566,
+            "briefId": 1394,
+            "userId": "42850877",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/preview-image-completed"
+          },
+          "webhookUrl": "http://localhost:5678/webhook/220bf0f9-e65c-4c3e-806d-bd4a9f15161f",
+          "executionMode": "production"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Download Image1": {
+      "main": [
+        [
+          {
+            "node": "Remove ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Remove ": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Download Image1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "versionId": "818bdeb3-bb60-4c38-a4fa-750de7bbd42e",
+  "meta": {
+    "instanceId": "8ed34a3fd85dc8c7e577683581bad2159b297a8406abe2096338b7801f783b91"
+  },
+  "id": "P9JsOpFFf7mEgdbO",
+  "tags": []
+}

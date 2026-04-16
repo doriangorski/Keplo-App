@@ -1,0 +1,27 @@
+
+DOMException {line: 2, column: 218742, sourceURL: "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/dev…"}
+
+Can't find variable: useEffect
+Can't find variable: useEffect
+The above error occurred in the <DemographicsSection> component:
+
+DemographicsSection@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/pages/ProductAnalysisPage.tsx:2520:69
+div
+div
+div
+ProductAnalysisPage@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/pages/ProductAnalysisPage.tsx:1189:35
+Route@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js:324:27
+Switch@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js:380:27
+Router@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/App.tsx:56:55
+TooltipProviderProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js:38:42
+TooltipProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tooltip.js:68:43
+QueryClientProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js:2805:9
+App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+t@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12639
+value@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32772
+@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34410
+wrappedCallback@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/main.tsx:216:30
+Can't find variable: useEffect

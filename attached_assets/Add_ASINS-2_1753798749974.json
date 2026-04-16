@@ -1,0 +1,127 @@
+{
+  "name": "Add ASINS",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -1920,
+        -300
+      ],
+      "id": "dde8b884-625d-4606-9c03-39bf41f45425",
+      "name": "Webhook",
+      "webhookId": "02907b45-65ec-490a-b65c-860934ccd501"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1180,
+        -300
+      ],
+      "id": "31c8f5b8-9605-437d-accb-2c391e06eb96",
+      "name": "HTTP Request"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -1540,
+        -300
+      ],
+      "id": "c6c708df-1be7-4a95-bc6d-1605a8b25e47",
+      "name": "Product Data & Images",
+      "retryOnFail": true
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+            "content-length": "335",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "en-GB,en;q=0.9",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "89.65.11.219",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "PL",
+            "cf-ray": "966cee530256c008-WAW",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "origin": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev",
+            "referer": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site",
+            "x-forwarded-for": "89.65.11.219, 162.158.103.125",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+            "x-is-trusted": "yes",
+            "x-real-ip": "89.65.11.219"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "asins": [
+              "B099F558S1"
+            ],
+            "analysisId": 1412,
+            "webhookId": "manual-asin-1753795407537-y2dkep1ie",
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/manual-asin-completed",
+            "requestType": "manual_asin_lookup",
+            "userId": "42850877",
+            "timestamp": "2025-07-29T13:23:27.537Z",
+            "marketplace": "US"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/02907b45-65ec-490a-b65c-860934ccd501",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Product Data & Images",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Product Data & Images": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "e6cfeaaf-be3c-4e20-b364-2acf17a6c8eb",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "l5HHrnfUph8psWcc",
+  "tags": []
+}

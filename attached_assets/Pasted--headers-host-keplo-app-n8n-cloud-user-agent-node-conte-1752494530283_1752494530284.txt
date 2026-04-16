@@ -1,0 +1,195 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node",
+      "content-length": "7352",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "*",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "34.55.14.248",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "95f0da00a1b1e239-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "sec-fetch-mode": "cors",
+      "x-forwarded-for": "34.55.14.248, 108.162.216.102",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+      "x-is-trusted": "yes",
+      "x-real-ip": "34.55.14.248"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "briefId": "421",
+      "webhookId": "PsykBGF1tS26st4IJb1dg",
+      "userId": "42850877",
+      "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+      "asin": "B08CY92YHP",
+      "marketplace": "us",
+      "briefTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+      "images": [
+        {
+          "imageId": "5141",
+          "imageType": "aplus_module",
+          "imageTitle": "Superior Liquid Absorption for Maximum Results",
+          "currentCreativeDirection": "Scientific diagram showing liquid vs capsule absorption with arrows and timing (3x faster), including bloodstream visualization and clock elements",
+          "originalContentPlan": "Clinical studies show liquid vitamins absorb 3x faster than capsules, delivering nutrients directly to your bloodstream in minutes, not hours.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5145",
+          "imageType": "aplus_module",
+          "imageTitle": "4-in-1 Complete Wellness Formula",
+          "currentCreativeDirection": "Infographic style image showing four key ingredients (D3, K2, MCT Oil, Omega-3) with icons and arrows pointing to single dropper bottle",
+          "originalContentPlan": "Each drop contains Vitamin D3 5000 IU, Vitamin K2 MK7, MCT Oil, and Omega-3 - eliminating the need for multiple supplements.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5146",
+          "imageType": "aplus_module",
+          "imageTitle": "Why Choose Liquid Over Capsules?",
+          "currentCreativeDirection": "Comparison image showing liquid drops vs pills with digestive system diagram highlighting faster absorption and bioavailability benefits",
+          "originalContentPlan": "Liquid vitamins bypass digestion, absorb faster, and provide consistent potency - perfect for those who struggle with pills.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5137",
+          "imageType": "aplus_module",
+          "imageTitle": "Third-Party Lab Tested Quality",
+          "currentCreativeDirection": "Modern laboratory testing scene with vitamin bottles, scientific equipment, and quality certification badges, emphasizing safety and purity testing",
+          "originalContentPlan": "Every batch undergoes rigorous testing for purity, potency, and safety - ensuring you get exactly what's on the label.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5138",
+          "imageType": "aplus_module",
+          "imageTitle": "Organic Ingredients You Can Trust",
+          "currentCreativeDirection": "Split-screen image showing USDA Organic certification seal alongside fresh, natural ingredients (coconut oil, vitamin sources) with green checkmarks and \"No GMO\" text overlay",
+          "originalContentPlan": "USDA Organic certified with no fillers, artificial ingredients, or GMOs - just pure, premium nutrition for your family.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5139",
+          "imageType": "aplus_module",
+          "imageTitle": "Easy Daily Integration",
+          "currentCreativeDirection": "Lifestyle image showing vitamin drops being added to morning coffee, smoothie bowl, and water glass with happy person in kitchen setting",
+          "originalContentPlan": "Tasteless drops mix seamlessly into your morning coffee, smoothie, or water - making healthy habits effortless.",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5135",
+          "imageType": "hero",
+          "imageTitle": "Hero Image",
+          "currentCreativeDirection": "Professional product photo of organic vitamin D3 K2 drops bottle on white background with natural lighting, highlighting the organic certification badge and premium dropper cap",
+          "originalContentPlan": "Main product hero image for listing",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5136",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 2",
+          "currentCreativeDirection": "Product lifestyle image showing vitamin bottle with fresh organic ingredients (coconut, leafy greens) and morning sunlight, emphasizing natural wellness and daily nutrition",
+          "originalContentPlan": "Secondary product image 2 using content plan image 2 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5144",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 3",
+          "currentCreativeDirection": "Before/after comparison showing energy levels - tired person vs energetic person with vitamin bottle prominently displayed, highlighting vitality boost",
+          "originalContentPlan": "Secondary product image 3 using content plan image 3 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5147",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 4",
+          "currentCreativeDirection": "Close-up macro shot of precise vitamin dropper with golden oil drop, showcasing premium quality and exact dosing with elegant lighting",
+          "originalContentPlan": "Secondary product image 4 using content plan image 4 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5140",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 5",
+          "currentCreativeDirection": "Family wellness scene with parents and children using vitamin drops together, emphasizing safe family nutrition and healthy lifestyle habits",
+          "originalContentPlan": "Secondary product image 5 using content plan image 5 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5142",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 6",
+          "currentCreativeDirection": "Scientific credibility image showing lab certifications, third-party testing badges, and quality seals arranged around the product bottle",
+          "originalContentPlan": "Secondary product image 6 using content plan image 6 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        },
+        {
+          "imageId": "5143",
+          "imageType": "listing_image",
+          "imageTitle": "Listing Image 7",
+          "currentCreativeDirection": "Convenience lifestyle shot of vitamin bottle in gym bag, office desk, and kitchen counter, showing easy portability and daily integration",
+          "originalContentPlan": "Secondary product image 7 using content plan image 7 data",
+          "hasCreativeDirection": true,
+          "imageStatus": "has_direction"
+        }
+      ],
+      "totalImages": 13,
+      "imagesWithDirections": 13,
+      "imagesNeedingDirections": 0,
+      "revisionFeedback": "Feedbac: Make It Funny",
+      "elementsToAvoid": "Avoid: Medical Tersm",
+      "featuresBenefitsFocus": "Focus on: Greate Taste",
+      "brandingRequirements": {
+        "fonts": {
+          "primary": "Arial",
+          "secondary": "Helvetica",
+          "styleNotes": "ALL CAPS FONTS"
+        },
+        "colors": {
+          "accent": "",
+          "primary": "#b51a00",
+          "secondary": "#d95000"
+        }
+      },
+      "referenceFiles": [
+        {
+          "key": "users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+          "url": "/uploads/users/42850877/revisions/421/1752489668195-a81rhp.pdf",
+          "size": 15357,
+          "originalName": "Untitled document.pdf"
+        }
+      ],
+      "submissionTimestamp": "2025-07-14T11:59:00.974Z",
+      "revisionId": 3,
+      "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/revision-completed",
+      "briefContext": {
+        "title": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz - Design Brief",
+        "productTitle": "(2 Pack) Organic Vitamin D3 K2 Drops with MCT Oil, Omega 3, 5000 IU - Vitamin D Liquid, No Fillers, Non-GMO D3 for Body’s Defenses and Faster Absorption, Unflavored, 2 Fl Oz",
+        "asin": "B08CY92YHP",
+        "marketplace": "us"
+      }
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/525e27be-076e-4dc0-944b-1c1f6bbef29e",
+    "executionMode": "production"
+  }
+]

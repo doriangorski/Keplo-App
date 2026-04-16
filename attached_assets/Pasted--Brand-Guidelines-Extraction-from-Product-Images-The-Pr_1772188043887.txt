@@ -1,0 +1,125 @@
+# Brand Guidelines Extraction from Product Images
+
+## The Process (What's Actually Happening)
+
+### Step 1: Read the Visual DNA
+Before touching any form field, study the product images like a detective at a crime scene. You're looking for:
+
+- **Color palette** — What are the 3-4 dominant colors? Not what you *think* the brand colors are, but what the camera actually captured. The packaging, the product itself, the labels, any foil/metallic elements, and even the product *contents* (whisky amber, pink ice cream, etc.) all contribute.
+- **Typography style** — Serif or sans-serif? Heavy or light weight? All-caps or mixed case? Tight or loose tracking? This tells you the brand's personality faster than anything.
+- **Material language** — Glass, matte cardboard, velvet, kraft paper, silicone? The materials chosen are deliberate brand signals.
+- **Composition choices** — Is the photography moody and dramatic, or bright and airy? Tight crop or environmental? This reveals the target customer.
+
+### Step 2: Identify the Brand Archetype
+Based on the visual DNA, place the brand on a spectrum. The common archetypes are:
+
+| Archetype | Visual Signals | Example Brands |
+|-----------|---------------|----------------|
+| Heritage Luxury | Dark tones, gold foil, serif fonts, rich fabrics | Waterford, Johnnie Walker |
+| Modern Minimalist | Clean lines, sans-serif, white space, muted tones | Aesop, Byredo |
+| Playful/Approachable | Pastels, rounded fonts, bright lighting, lifestyle props | Starpack, Zoku |
+| Bold/Disruptive | High contrast, oversized type, neon or saturated color | Liquid Death, Who Gives A Crap |
+| Natural/Organic | Earth tones, kraft textures, handwritten fonts | Dr. Bronner's, Seed Phyto |
+| Professional/Clinical | Blue/white palette, clean sans-serif, structured layout | CeraVe, The Ordinary |
+| Rustic/Artisan | Textured backgrounds, hand-drawn elements, warm tones | Brooklyn Brewery, Mast Brothers |
+| Elegant/Refined | Subtle gradients, thin serifs, muted metallics, restrained | Jo Malone, Le Labo |
+
+### Step 3: Extract Specific Colors
+Pull exact hex values from the images. Prioritize in this order:
+1. **Primary** = The dominant brand color (usually packaging/background)
+2. **Secondary** = The supporting color (usually text/label)
+3. **Accent** = The pop color or metallic (foil, badges, callouts)
+
+Pro tip: If the product comes in multiple variants (like Serendipity's BRN/RSE/PNK/GLD), find the *consistent* colors across all variants — that's the true brand palette. Variant-specific colors are seasonal, the shared elements are the DNA.
+
+### Step 4: Map to Font Category
+You rarely know the exact font, but you can identify the *category* confidently:
+- **Geometric sans-serif** (Montserrat, Futura, Gotham) → Modern, clean brands
+- **Humanist sans-serif** (Nunito, Poppins, Open Sans) → Friendly, approachable brands
+- **Traditional serif** (Playfair, Cormorant, Garamond) → Heritage, luxury brands
+- **Slab serif** (Roboto Slab, Rockwell) → Bold, authoritative brands
+- **Display/Script** → Usually accent fonts only, not primary
+
+### Step 5: Write Photography Directions
+This is the secret weapon most people skip. Study the existing hero image and reverse-engineer the setup:
+
+**Lighting:**
+- Direction (where are the highlights and shadows falling?)
+- Quality (hard/specular or soft/diffused?)
+- Color temperature (warm tungsten ~3500K, neutral daylight ~5500K, cool ~6500K)
+
+**Composition:**
+- Camera angle (eye-level, slightly above, overhead, 3/4?)
+- Depth of field (everything sharp, or selective focus?)
+- Product arrangement (single hero, grouped, in-use?)
+
+**Styling/Props:**
+- Background (seamless, textured, environmental?)
+- Supporting props (what's in frame besides the product?)
+- Product state (sealed, open, in-use, being poured?)
+
+**Post-production vibe:**
+- Contrast level (flat and airy, or deep and moody?)
+- Saturation (muted and sophisticated, or vibrant and energetic?)
+- Overall mood in 3 words
+
+---
+
+## The Prompt
+
+Use the following prompt with any AI model that can process images:
+
+```
+You are a brand strategist and art director analyzing product images to create comprehensive brand guidelines. 
+
+Study the attached product image(s) carefully and provide:
+
+## 1. BRANDING STYLE
+Select ONE primary style from: Modern, Classic, Bold, Minimalist, Playful, Elegant, Professional, Rustic.
+Justify your choice in one sentence referencing specific visual elements.
+
+## 2. FONT RECOMMENDATION  
+Based on the typography visible in the packaging/labels:
+- Primary font suggestion (specific Google Font name)
+- Backup option
+- Note the weight, case, and tracking style observed
+
+## 3. BRAND COLORS (Hex Values)
+Extract three colors from the actual product imagery:
+- **Primary** (dominant brand color — usually packaging/background): #______
+- **Secondary** (supporting color — usually text/labels): #______  
+- **Accent** (pop/metallic/badge color): #______
+
+Do NOT guess generic colors. Pull these directly from what you see in the image. If the product has multiple variants, identify the CONSISTENT colors across all variants.
+
+## 4. ADDITIONAL BRAND NOTES
+Write a concise brand positioning summary (2-3 sentences) covering:
+- Brand personality and target customer
+- Key visual identity elements that should stay consistent
+- Any trust signals or badges that appear on packaging
+
+## 5. PHOTOGRAPHY DIRECTIONS
+Reverse-engineer the photography setup from the existing image(s):
+
+**Lighting:** Describe direction, quality (hard/soft), and approximate color temperature.
+
+**Composition:** Camera angle, depth of field, product arrangement.
+
+**Styling:** Background treatment, props used, product state (sealed/open/in-use).
+
+**Mood:** Describe the overall photographic mood in exactly 3 words, then expand with specific technical direction for recreating this look.
+
+**What to always include in future shots:** [specific recurring elements]
+
+**What to avoid:** [things that would break the brand's visual language]
+```
+
+---
+
+## Quick Reference: Common Mistakes
+
+1. **Using generic defaults** — Every field should be pulled from the ACTUAL product, not assumed.
+2. **Confusing variant colors for brand colors** — If a product comes in pink, blue, and green variants, none of those might be the "brand" color. The consistent elements (logo color, typography color, packaging structure) are the brand.
+3. **Skipping photography direction** — This is where 80% of brand consistency breaks down. Two photographers can shoot the same product and get completely different vibes without clear direction.
+4. **Over-specifying** — Don't list 8 colors. Three is the constraint, so pick the three that matter most.
+5. **Ignoring the product contents** — The whisky inside the glass, the ice cream in the container, the liquid in the perfume bottle — these ARE part of the visual identity even though they're not "branding."

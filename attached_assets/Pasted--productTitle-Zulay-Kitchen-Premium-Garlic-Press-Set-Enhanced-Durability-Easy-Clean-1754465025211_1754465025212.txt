@@ -1,0 +1,149 @@
+[
+  {
+    "productTitle": "Zulay Kitchen Premium Garlic Press Set - Enhanced Durability & Easy-Clean Professional Garlic Mincer Tool",
+    "criticalProductDevelopmentFixes": [
+      {
+        "id": 1,
+        "fix": "Handle Structural Reinforcement System",
+        "priority": 1,
+        "reason": "Handle breaking is the most critical failure point with 0.91 review correlation impact. Current soft ergonomic handle design creates weak points at attachment joints. Market data shows handle durability is the top complaint destroying value proposition, with customers immediately returning products that break during normal use. This single issue prevents premium positioning despite other quality features.",
+        "designSolution": {
+          "approach": "Dual-material overmold construction with internal steel core reinforcement and stress distribution geometry",
+          "materials": [
+            {
+              "component": "Handle core structure",
+              "material": "304 Stainless Steel with 2mm wall thickness",
+              "specification": "Yield strength 205 MPa minimum, continuous through hinge pivot point",
+              "reason": "Eliminates weak joint failure points while maintaining corrosion resistance"
+            },
+            {
+              "component": "Ergonomic grip overmold",
+              "material": "TPE (Thermoplastic Elastomer) Shore A 40-50",
+              "specification": "2.5mm thick overmold with micro-textured surface, chemically bonded to steel",
+              "reason": "Provides comfort and grip while transferring stress loads to steel core"
+            }
+          ],
+          "manufacturingProcess": "Insert molding with pre-heated steel cores, followed by mechanical interlocking features",
+          "testingRequirements": "10,000 cycle fatigue testing at 50kg force loads, drop testing from 1.5m height"
+        },
+        "processed_at": "2025-08-06T05:51:46.800Z",
+        "source": "ai_analysis"
+      },
+      {
+        "id": 2,
+        "fix": "Detachable Chamber Architecture Implementation",
+        "priority": 2,
+        "reason": "Easy cleaning ranks as the highest sales correlation factor (0.92) yet current fixed chamber design traps garlic residue in holes, creating the #1 customer pain point. Top competitors with removable baskets achieve superior BSR rankings and customer loyalty. Without detachable components, the product cannot compete effectively in the premium segment where thorough cleaning is expected.",
+        "designSolution": {
+          "approach": "Quarter-turn bayonet lock system with removable perforated basket and self-cleaning ejector mechanism",
+          "materials": [
+            {
+              "component": "Removable pressing chamber",
+              "material": "Food-grade 316L stainless steel",
+              "specification": "0.8mm perforations in hexagonal pattern, 15-degree draft angles",
+              "reason": "Superior corrosion resistance with easy-release geometry for thorough cleaning"
+            },
+            {
+              "component": "Bayonet lock housing",
+              "material": "Investment cast 304 stainless steel",
+              "specification": "Precision machined locking grooves with 0.05mm tolerances",
+              "reason": "Ensures secure attachment while enabling effortless removal for cleaning"
+            }
+          ],
+          "manufacturingProcess": "Deep drawing for chamber, investment casting for housing, precision CNC finishing",
+          "features": [
+            "Tool-free chamber removal in single quarter-turn motion",
+            "Nested ejector pins that auto-clear garlic residue during removal",
+            "Dishwasher-safe modular components with no trapped debris zones"
+          ]
+        },
+        "processed_at": "2025-08-06T05:51:46.800Z",
+        "source": "ai_analysis"
+      },
+      {
+        "id": 3,
+        "fix": "Chamber Capacity Expansion Engineering",
+        "priority": 3,
+        "reason": "Current capacity limitations conflict with primary usage pattern of processing 2-5 cloves simultaneously for meal prep efficiency. Large chamber capacity shows 0.71 sales correlation, and customers specifically seek 'multiple cloves in one press' functionality. Meal preppers and frequent users abandon products that require multiple pressing cycles, directly impacting retention and repeat purchases.",
+        "designSolution": {
+          "approach": "Oval chamber geometry optimization with graduated pressing zones for 2-6 clove capacity",
+          "specifications": {
+            "chamberVolume": "45ml internal volume (baseline 28ml)",
+            "clovesCapacity": "2-6 large cloves simultaneous processing"
+          },
+          "materials": [
+            {
+              "component": "Expanded pressing chamber",
+              "material": "Deep-drawn 316L stainless steel",
+              "specification": "65mm x 35mm oval profile with 25mm depth, variable perforation density",
+              "reason": "Maximizes garlic contact area while maintaining structural integrity under high loads"
+            }
+          ],
+          "manufacturingProcess": "Progressive die forming with secondary piercing operations for optimized hole patterns",
+          "features": [
+            "Graduated zone design processes different clove sizes efficiently",
+            "Center-focused perforation pattern prevents edge waste"
+          ]
+        },
+        "processed_at": "2025-08-06T05:51:46.800Z",
+        "source": "ai_analysis"
+      },
+      {
+        "id": 4,
+        "fix": "Force Reduction Mechanical Optimization",
+        "priority": 4,
+        "reason": "Excessive force requirements create accessibility barriers for users with arthritis or limited grip strength, representing an underserved market segment. Current easy-squeeze claims are undermined by reviews mentioning difficulty in operation. Mechanical advantage optimization could reduce required pressing force by 40% while maintaining performance, expanding addressable market and improving user experience across all demographics.",
+        "designSolution": {
+          "approach": "Compound leverage system with 3.2:1 mechanical advantage and progressive force multiplication",
+          "performanceRatio": "40% force reduction from 25kg to 15kg required pressing force",
+          "materials": [
+            {
+              "component": "Extended leverage arms",
+              "material": "Forged 6061-T6 aluminum alloy",
+              "specification": "180mm effective length with optimized I-beam cross-section",
+              "reason": "Lightweight yet rigid construction maximizes mechanical advantage while reducing user fatigue"
+            },
+            {
+              "component": "Pivot mechanism",
+              "material": "Hardened steel bushings with PTFE washings",
+              "specification": "Self-lubricating bearing system with 0.02mm radial clearance",
+              "reason": "Minimizes friction losses while maintaining smooth operation over product lifetime"
+            }
+          ],
+          "manufacturingProcess": "Precision forging followed by CNC machining of pivot points and bearing surfaces"
+        },
+        "processed_at": "2025-08-06T05:51:46.800Z",
+        "source": "ai_analysis"
+      }
+    ],
+    "manufacturingBrief": {
+      "primaryManufacturingProcesses": [
+        "Investment casting for main body components with precision machining",
+        "Progressive die forming for chamber components with secondary piercing",
+        "Insert overmolding for handle assemblies with automated core positioning",
+        "Multi-stage assembly with torque-controlled fastening and leak testing"
+      ],
+      "qualityControlRequirements": [
+        "Dimensional inspection using CMM for all critical tolerances ±0.05mm",
+        "Material certification for food-grade compliance and corrosion resistance",
+        "Functional testing including 5,000-cycle durability and force measurement",
+        "Surface finish verification Ra 0.8μm maximum for food contact surfaces"
+      ],
+      "estimatedDevelopmentTimeline": "16-20 weeks from design freeze to production samples"
+    },
+    "investmentSummary": {
+      "toolingInvestment": "$85,000-$120,000",
+      "developmentCosts": "$25,000-$35,000",
+      "targetRetailPricePoint": "$35-$45",
+      "projectedMargin": "45-52%"
+    },
+    "total_fixes": 4,
+    "highest_priority": 1,
+    "processing_status": "success",
+    "processed_at": "2025-08-06T06:52:40.093Z",
+    "merge_status": "combined_from_two_outputs",
+    "debug_info": {
+      "input_structure": "Items: 2, Has reason output: true, Has design output: true"
+    }
+  }
+]

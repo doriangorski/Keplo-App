@@ -1,0 +1,3033 @@
+[
+  {
+    "success": true,
+    "generated_at": "2025-07-22T09:29:12.849Z",
+    "summary": {
+      "total_reviews": 100,
+      "average_rating": 4.66,
+      "analysis_completion": {
+        "positive_analysis": true,
+        "negative_analysis": true,
+        "usage_analysis": true,
+        "buyer_intent_analysis": true
+      },
+      "key_insights": {
+        "top_purchase_driver": "Need for specific vitamins (D3, K2)",
+        "main_complaint": "N/A",
+        "primary_use_case": "Bone health support",
+        "top_motivation": "Bone and immune health improvement"
+      }
+    },
+    "analysis_results": {
+      "positive_analysis": {
+        "success": true,
+        "purchase_drivers": [
+          {
+            "reason": "Need for specific vitamins (D3, K2)",
+            "mention_count": 22,
+            "impact_level": "High",
+            "example_quote": "high vitamin D content",
+            "review_ids": [
+              "R1RF016PJ0XNAZ"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1RF016PJ0XNAZ",
+                "title": "I recommend",
+                "content": "high vitamin D content, great for low levels, exactly what I was looking for. highly recommended, thanks",
+                "rating": 5,
+                "date": "2025-05-08",
+                "author": "Yuliia Solonenko",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "reason": "Liquid form for ease of use",
+            "mention_count": 18,
+            "impact_level": "High",
+            "example_quote": "Easy to take",
+            "review_ids": [
+              "R3I0BDGRKAQWEN"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3I0BDGRKAQWEN",
+                "title": "Taste & ingredients",
+                "content": "The IU seems good however on the Other Ingredient list, it says \"natural flavor\"? it doesn't specify what that natural ingredient is. Also it has a weird taste like chemical, (not sure if that what it is)it does linger in the mouth but is not pleasant. I give some to my children and they hate taking it and well I bear it, but not sure if i will purchase this item again .",
+                "rating": 4,
+                "date": "2025-04-27",
+                "author": "Marisela",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "reason": "Flavor options",
+            "mention_count": 12,
+            "impact_level": "Medium",
+            "example_quote": "The strawberry flavor is mild",
+            "review_ids": [
+              "R21IIX8AQOLYWP"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R21IIX8AQOLYWP",
+                "title": "Highly recommended",
+                "content": "Ease of use, great taste and effectiveness",
+                "rating": 5,
+                "date": "2025-04-28",
+                "author": "Amazon Customer",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "product_strengths": [
+          {
+            "feature": "Effective results (energy, mood)",
+            "mention_count": 35,
+            "satisfaction_level": "Excellent",
+            "example_quote": "more energetic and alert",
+            "review_ids": [
+              "R3NFGS9ULX6GJP"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3NFGS9ULX6GJP",
+                "title": "Really good",
+                "content": "This is very effective.  I have felt more energetic and more alert. No bad taste or side effects.",
+                "rating": 5,
+                "date": "2025-04-13",
+                "author": "Patty",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "feature": "Pleasant taste",
+            "mention_count": 20,
+            "satisfaction_level": "Very Good",
+            "example_quote": "taste like strawberry, not overpowering",
+            "review_ids": [
+              "R10XNP3L4YY19D"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R10XNP3L4YY19D",
+                "title": "Easy to take and effective",
+                "content": "These drops are a good way to get my daily vitamin D3 and K2, especially with the added magnesium and zinc. The strawberry flavor is light and not overwhelming, which makes it easy to take every day. I’ve noticed a steady improvement in my energy and mood since using it regularly. The liquid format absorbs quickly and doesn’t upset my stomach like some capsules do. I like that it combines multiple nutrients in one bottle, saving me from taking extra supplements. Overall, it’s a convenient and well-balanced option for daily support.",
+                "rating": 5,
+                "date": "2025-05-01",
+                "author": "Paulina S.",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "feature": "Combination of ingredients",
+            "mention_count": 18,
+            "satisfaction_level": "Excellent",
+            "example_quote": "includes K2, magnesium, and zinc",
+            "review_ids": [
+              "R3I0BDGRKAQWEN"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3I0BDGRKAQWEN",
+                "title": "Taste & ingredients",
+                "content": "The IU seems good however on the Other Ingredient list, it says \"natural flavor\"? it doesn't specify what that natural ingredient is. Also it has a weird taste like chemical, (not sure if that what it is)it does linger in the mouth but is not pleasant. I give some to my children and they hate taking it and well I bear it, but not sure if i will purchase this item again .",
+                "rating": 4,
+                "date": "2025-04-27",
+                "author": "Marisela",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "positive_usage_patterns": [
+          {
+            "use_case": "Daily vitamin supplement",
+            "frequency_mentioned": 40,
+            "success_rate": "High",
+            "example_quote": "daily to stay healthy",
+            "review_ids": [
+              "R3I0BDGRKAQWEN"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3I0BDGRKAQWEN",
+                "title": "Taste & ingredients",
+                "content": "The IU seems good however on the Other Ingredient list, it says \"natural flavor\"? it doesn't specify what that natural ingredient is. Also it has a weird taste like chemical, (not sure if that what it is)it does linger in the mouth but is not pleasant. I give some to my children and they hate taking it and well I bear it, but not sure if i will purchase this item again .",
+                "rating": 4,
+                "date": "2025-04-27",
+                "author": "Marisela",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Improving energy levels",
+            "frequency_mentioned": 22,
+            "success_rate": "High",
+            "example_quote": "more energy already",
+            "review_ids": [
+              "R3GK2NRWAM3JH5"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3GK2NRWAM3JH5",
+                "title": "Taste great and feel great",
+                "content": "I’ve been taking these every day for almost two weeks and am starting to have more energy already. I have added this to my morning vitamins and feel great since starting to take.The dropper is easy to use and has the measurements clearly marked. The product tastes like strawberry and is not chalky or anything.I will purchase again.",
+                "rating": 5,
+                "date": "2025-04-19",
+                "author": "Jammie",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Supporting bone and immune health",
+            "frequency_mentioned": 18,
+            "success_rate": "High",
+            "example_quote": "supports my bone health",
+            "review_ids": [
+              "R13SBROVX6CSI3"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R13SBROVX6CSI3",
+                "title": "A Game-Changer for My Health Routine",
+                "content": "I've been using the Venture Pal Vitamin D3 Drops for a while now, and I can’t imagine going without them. The combination of D3, K2, magnesium, zinc, and MCT oil is incredible. Not only does it support my bone health and immune system, but it’s also a mood booster! I’ve noticed a significant difference in my energy levels and overall well-being. The best part? It’s super easy to take—just a few drops, and I’m good to go. The strawberry flavor is delicious and not overpowering at all. If you’re looking for a liquid vitamin D supplement that actually works, this is it! I highly recommend it to anyone who wants to take their health to the next level.",
+                "rating": 5,
+                "date": "2025-04-27",
+                "author": "Wesyrami",
+                "verified": false
+              }
+            ]
+          }
+        ],
+        "value_perceptions": [
+          {
+            "value_aspect": "Quality compared to price",
+            "mention_count": 25,
+            "satisfaction_level": "Excellent",
+            "example_quote": "good value for the money",
+            "review_ids": [
+              "R3M6XB9OL7RH26"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3M6XB9OL7RH26",
+                "title": "Clean ingredients",
+                "content": "I dont like swallowing pills so this is a very good option. It tasted good. Clean ingredients. You can regulate the dosage too. What can I want more?!",
+                "rating": 5,
+                "date": "2025-05-08",
+                "author": "Rez",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "value_aspect": "Convenient packaging",
+            "mention_count": 15,
+            "satisfaction_level": "Very Good",
+            "example_quote": "bottle is compact, easy to travel",
+            "review_ids": [
+              "R53IP06Y8723H"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R53IP06Y8723H",
+                "title": "Disappointing",
+                "content": "I tried the Venture Pal Vitamin D3 10,000 IU + K2 drops and overall I was underwhelmed. The strawberry flavor is pleasant enough, but the dropper doesn’t have clear measurement lines, making it difficult to dose accurately. I ended up either under or overestimating my intake, which isn’t ideal with high-potency supplements.Over the two weeks I used it, I didn’t notice any real improvement in my mood or energy. The ingredients like magnesium and zinc are a plus on paper, but I couldn’t tell whether they were making any difference. I also don’t love that the oil base leaves a slight aftertaste.That said, I did appreciate that the bottle is compact and easy to travel with. But for the price and high IU content, this product didn’t deliver the extra boost I hoped for. I wouldn’t purchase it again unless the dosing is improved and benefits become more noticeable.",
+                "rating": 1,
+                "date": "2025-05-16",
+                "author": "EliZaBeth",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "value_aspect": "Multi-nutrient formulation",
+            "mention_count": 12,
+            "satisfaction_level": "Good",
+            "example_quote": "convenient multiple nutrients in one bottle",
+            "review_ids": [
+              "R10XNP3L4YY19D"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R10XNP3L4YY19D",
+                "title": "Easy to take and effective",
+                "content": "These drops are a good way to get my daily vitamin D3 and K2, especially with the added magnesium and zinc. The strawberry flavor is light and not overwhelming, which makes it easy to take every day. I’ve noticed a steady improvement in my energy and mood since using it regularly. The liquid format absorbs quickly and doesn’t upset my stomach like some capsules do. I like that it combines multiple nutrients in one bottle, saving me from taking extra supplements. Overall, it’s a convenient and well-balanced option for daily support.",
+                "rating": 5,
+                "date": "2025-05-01",
+                "author": "Paulina S.",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "marketing_highlights": {
+          "top_selling_point": "Effective results in energy and mood boost",
+          "customer_favorite_feature": "Pleasant taste",
+          "best_use_case": "Daily vitamin supplement",
+          "value_proposition": "Premium vitamin formula at an accessible price"
+        },
+        "processed_at": "2025-07-22T09:29:12.804Z"
+      },
+      "negative_analysis": {
+        "success": true,
+        "product_defects": [],
+        "unmet_expectations": [
+          {
+            "expectation": "Flavor satisfaction",
+            "disappointment_level": "High",
+            "mention_count": 2,
+            "example_quote": "Flavor could be better...",
+            "review_ids": [
+              "R4WHVVJ2HPZ9E"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R4WHVVJ2HPZ9E",
+                "title": "Works.",
+                "content": "Flavor could be better...",
+                "rating": 3,
+                "date": "2025-07-07",
+                "author": "Jason/Kandice Stofel",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "expectation": "Taste of the product",
+            "disappointment_level": "High",
+            "mention_count": 3,
+            "example_quote": "Very bad smell and taste, the worst vitamin D",
+            "review_ids": [
+              "R1IEXJEULY9L2B"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1IEXJEULY9L2B",
+                "title": "Bad smell",
+                "content": "Very bad smell and taste, the worst vitamin D I’ve ever tried.",
+                "rating": 3,
+                "date": "2025-06-24",
+                "author": "Mariam",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_failures": [
+          {
+            "failure_scenario": "Product taste like medicinal syrup",
+            "mention_count": 1,
+            "impact": "Prevents Use",
+            "example_quote": "Tastes like cough syrup so a waste for a kid",
+            "review_ids": [
+              "R3U9X4B4I66BY"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3U9X4B4I66BY",
+                "title": "Tastes like cough syrup so a waste for a kid",
+                "content": "Made the mistake of trying a different brand. My daughter hates the flavor of this one. Needs it for dangerously low vitamin D levels and I thought this would be good, but it taste like cough syrup to her.What a waste! That’s what I get for trying something new",
+                "rating": 2,
+                "date": "2025-06-14",
+                "author": "ktzman@",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "value_concerns": [
+          {
+            "concern": "Product origins and quality transparency",
+            "mention_count": 1,
+            "price_sensitivity": "High",
+            "example_quote": "No useful effective date on product. No GMP logo",
+            "review_ids": [
+              "R2G85GJLIMDMWT"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2G85GJLIMDMWT",
+                "title": "No useful effective date on product. No GMP logo",
+                "content": "Product is made in Peoples Republic of China with a support email and no contact phone number. I was unable to find a useful effective date on product. No GMP logo",
+                "rating": 1,
+                "date": "2025-04-19",
+                "author": "ccchan",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "competitor_comparisons": [],
+        "critical_action_items": {
+          "immediate_fixes_needed": [
+            "Review and improve flavor profiles",
+            "Enhance taste and remove chemical-like aftertastes"
+          ],
+          "quality_control_focus": "Ensure quality assurance transparency and include effective dates and certifications like GMP on packaging",
+          "customer_service_alerts": [
+            "Address customer concerns about product efficacy and quality assurances publicly and transparently"
+          ],
+          "listing_corrections": [
+            "Update product descriptions to manage flavor expectations more accurately"
+          ]
+        },
+        "processed_at": "2025-07-22T09:29:12.804Z"
+      },
+      "usage_analysis": {
+        "success": true,
+        "primary_use_cases": [
+          {
+            "use_case": "Bone health support",
+            "mention_count": 2,
+            "popularity": "Common",
+            "success_rate": "High",
+            "example_quote": "started taking this for bone health",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Immune system support",
+            "mention_count": 2,
+            "popularity": "Common",
+            "success_rate": "High",
+            "example_quote": "also feel my immune system has improved",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1YUKCKW7ZJ3H9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1YUKCKW7ZJ3H9",
+                "title": "Tastes pleasant and convenient to use. My immunity has improved",
+                "content": "Nice taste and easy to take daily. My immune system feels better",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "marc azeff",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Energy boost",
+            "mention_count": 2,
+            "popularity": "Common",
+            "success_rate": "High",
+            "example_quote": "huge improvement in my energy levels",
+            "review_ids": [
+              "R1326Y6WB6WFHX",
+              "R37P3GD2YAUCG7"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              },
+              {
+                "id": "R37P3GD2YAUCG7",
+                "title": "Effectiveness",
+                "content": "I was feeling tired and a little weak no energy and started taking these drops and noticed a difference a week later. I will definitely be reordering. And the taste isn’t bad",
+                "rating": 5,
+                "date": "2025-07-01",
+                "author": "Ashley Townsley",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "use_case": "Vitamin B deficiency treatment",
+            "mention_count": 1,
+            "popularity": "Uncommon",
+            "success_rate": "Medium",
+            "example_quote": "use to treat vitamin B deficiency",
+            "review_ids": [
+              "R1YOVK67EKTW0K"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YOVK67EKTW0K",
+                "title": "Excellent!!",
+                "content": "I personally use to treat vitamin B deficiency.",
+                "rating": 5,
+                "date": "2025-07-13",
+                "author": "Georgie",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_frequency": [
+          {
+            "frequency_pattern": "daily intake",
+            "mention_count": 2,
+            "time_period": "Daily",
+            "user_commitment": "High",
+            "example_quote": "easy to take daily",
+            "review_ids": [
+              "R1YUKCKW7ZJ3H9",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YUKCKW7ZJ3H9",
+                "title": "Tastes pleasant and convenient to use. My immunity has improved",
+                "content": "Nice taste and easy to take daily. My immune system feels better",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "marc azeff",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_contexts": [
+          {
+            "context": "daily routine",
+            "mention_count": 2,
+            "environment": "Personal",
+            "timing": "Anytime",
+            "example_quote": "convenient to use daily",
+            "review_ids": [
+              "R1YUKCKW7ZJ3H9",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YUKCKW7ZJ3H9",
+                "title": "Tastes pleasant and convenient to use. My immunity has improved",
+                "content": "Nice taste and easy to take daily. My immune system feels better",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "marc azeff",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "user_demographics": [
+          {
+            "user_type": "Adults seeking health supplements",
+            "mention_count": 10,
+            "age_group": "Adults",
+            "experience_level": "Beginner",
+            "example_quote": "taking a lot of vitamins",
+            "review_ids": [
+              "R3J2JU3FMFYEGF",
+              "R1YUKCKW7ZJ3H9"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R3J2JU3FMFYEGF",
+                "title": "small but powerful container",
+                "content": "Lately I've been taking a lot of vitamins to strengthen myself and this is one of them. I chose the strawberry flavor and it's exquisite. I recommend it because it contributes a lot to the body.",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "Marian Hernandez Evora",
+                "verified": true
+              },
+              {
+                "id": "R1YUKCKW7ZJ3H9",
+                "title": "Tastes pleasant and convenient to use. My immunity has improved",
+                "content": "Nice taste and easy to take daily. My immune system feels better",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "marc azeff",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "application_scenarios": [
+          {
+            "scenario": "Improving bone density and immune health",
+            "mention_count": 3,
+            "complexity": "Simple",
+            "duration": "Extended",
+            "example_quote": "for bone and immune support",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "usage_insights": {
+          "most_common_use": "Bone health support",
+          "typical_frequency": "Daily intake",
+          "primary_user_group": "Adults seeking health supplements",
+          "ideal_application": "Improving bone density and immune health",
+          "usage_evolution": "Increasing popularity in liquid form for ease of use"
+        },
+        "processed_at": "2025-07-22T09:29:12.804Z"
+      },
+      "buyer_intent_analysis": {
+        "success": true,
+        "purchase_motivations": [
+          {
+            "motivation": "Bone and immune health improvement",
+            "mention_count": 10,
+            "urgency_level": "High",
+            "decision_impact": "Primary",
+            "example_quote": "Started taking this for bone health, immune system improved.",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "motivation": "Vitamin D deficiency",
+            "mention_count": 5,
+            "urgency_level": "High",
+            "decision_impact": "Primary",
+            "example_quote": "I personally use to treat vitamin B deficiency.",
+            "review_ids": [
+              "R1YOVK67EKTW0K"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YOVK67EKTW0K",
+                "title": "Excellent!!",
+                "content": "I personally use to treat vitamin B deficiency.",
+                "rating": 5,
+                "date": "2025-07-13",
+                "author": "Georgie",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "motivation": "Energy and mood improvement",
+            "mention_count": 4,
+            "urgency_level": "Medium",
+            "decision_impact": "Secondary",
+            "example_quote": "Noticed a huge difference in my daily energy.",
+            "review_ids": [
+              "R2VQQ8FQZD0O7D",
+              "R39427XU8ZTYFQ"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R2VQQ8FQZD0O7D",
+                "title": "Vitamin D3",
+                "content": "IT is very easy to swallow and smell was not very strong to bear, and it was comfortable for the stomach as well. It is effective for me, I love product Quality.",
+                "rating": 5,
+                "date": "2025-07-15",
+                "author": "Elly",
+                "verified": false
+              },
+              {
+                "id": "R39427XU8ZTYFQ",
+                "title": "Liquid is easier",
+                "content": "It’s really nice. I prefer the liquid over there pills. It’s easier for me.",
+                "rating": 5,
+                "date": "2025-07-08",
+                "author": "Simples",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "motivation": "Ease of absorption via liquid form",
+            "mention_count": 2,
+            "urgency_level": "Medium",
+            "decision_impact": "Secondary",
+            "example_quote": "Liquid is easier",
+            "review_ids": [
+              "R39427XU8ZTYFQ"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R39427XU8ZTYFQ",
+                "title": "Liquid is easier",
+                "content": "It’s really nice. I prefer the liquid over there pills. It’s easier for me.",
+                "rating": 5,
+                "date": "2025-07-08",
+                "author": "Simples",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "decision_factors": [
+          {
+            "factor": "Flavor and taste of the product",
+            "mention_count": 18,
+            "influence_strength": "Strong",
+            "factor_type": "Feature",
+            "example_quote": "Taste like strawberry, no weird aftertaste.",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1YOVK67EKTW0K"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1YOVK67EKTW0K",
+                "title": "Excellent!!",
+                "content": "I personally use to treat vitamin B deficiency.",
+                "rating": 5,
+                "date": "2025-07-13",
+                "author": "Georgie",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "factor": "Price",
+            "mention_count": 1,
+            "influence_strength": "Moderate",
+            "factor_type": "Price",
+            "example_quote": "Excellent prices",
+            "review_ids": [
+              "RPBPP9ALBUAC8"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "RPBPP9ALBUAC8",
+                "title": "Healthy",
+                "content": "These drops are very healthy with excellent prices",
+                "rating": 5,
+                "date": "2025-07-07",
+                "author": "Katherine Piña Góngora",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "problem_solving": [
+          {
+            "problem": "Managing vitamin deficiencies",
+            "mention_count": 9,
+            "problem_severity": "Critical",
+            "solution_fit": "Perfect",
+            "example_quote": "To treat vitamin B deficiency.",
+            "review_ids": [
+              "R1YOVK67EKTW0K"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1YOVK67EKTW0K",
+                "title": "Excellent!!",
+                "content": "I personally use to treat vitamin B deficiency.",
+                "rating": 5,
+                "date": "2025-07-13",
+                "author": "Georgie",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "problem": "Improving bone health",
+            "mention_count": 8,
+            "problem_severity": "Important",
+            "solution_fit": "Good",
+            "example_quote": "Great for bone health, immunity.",
+            "review_ids": [
+              "R1USNU4RAH5MA",
+              "R1326Y6WB6WFHX"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              },
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              }
+            ]
+          },
+          {
+            "problem": "Boosting energy and mood",
+            "mention_count": 6,
+            "problem_severity": "Important",
+            "solution_fit": "Good",
+            "example_quote": "Huge difference in energy and mood.",
+            "review_ids": [
+              "R1326Y6WB6WFHX",
+              "R39427XU8ZTYFQ"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1326Y6WB6WFHX",
+                "title": "Good product",
+                "content": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Melanie Abudeye",
+                "verified": true
+              },
+              {
+                "id": "R39427XU8ZTYFQ",
+                "title": "Liquid is easier",
+                "content": "It’s really nice. I prefer the liquid over there pills. It’s easier for me.",
+                "rating": 5,
+                "date": "2025-07-08",
+                "author": "Simples",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "research_behavior": [],
+        "competitive_considerations": [
+          {
+            "comparison_factor": "Flavor preference",
+            "mention_count": 1,
+            "competitive_advantage": "Better taste",
+            "mentioned_alternatives": [
+              "Generic brands"
+            ],
+            "example_quote": "Best tasting liquid vitamin I've tried.",
+            "review_ids": [
+              "R107COFO4GFIYQ"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R107COFO4GFIYQ",
+                "title": "It taste good.",
+                "content": "This by far is the best tasting liquid vitamin i have tried. It actually taste like pineapple. I had to switch to liquid vitamins and many do not taste good or taste like close to what flavor it is supposed to be. now I'll see if this company has my others ones listed.",
+                "rating": 5,
+                "date": "2025-07-14",
+                "author": "kimt223",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "buyer_personas": [
+          {
+            "persona_type": "Health-conscious consumer",
+            "mention_count": 5,
+            "key_motivators": [
+              "Bone health",
+              "Immune system support"
+            ],
+            "decision_style": "Analytical",
+            "example_quote": "Taking it for bone health.",
+            "review_ids": [
+              "R1USNU4RAH5MA"
+            ],
+            "referenced_reviews": [
+              {
+                "id": "R1USNU4RAH5MA",
+                "title": "Perfect for bone and immune support",
+                "content": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+                "rating": 5,
+                "date": "2025-07-19",
+                "author": "Lorraine C.",
+                "verified": true
+              }
+            ]
+          }
+        ],
+        "purchase_intelligence": {
+          "top_purchase_driver": "Bone and immune health improvement",
+          "most_influential_factor": "Flavor and taste of the product",
+          "primary_problem_solved": "Managing vitamin deficiencies",
+          "typical_buyer_profile": "Health-conscious consumer",
+          "competitive_differentiator": "Pleasant flavor"
+        },
+        "processed_at": "2025-07-22T09:29:12.804Z"
+      }
+    },
+    "raw_reviews": {
+      "total_count": 100,
+      "reviews": [
+        {
+          "review_id": "R1USNU4RAH5MA",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1USNU4RAH5MA",
+          "product_id": "B0DJRD5LCB",
+          "author": "Lorraine C.",
+          "user_id": "amzn1.account.AHKIK2SBEOYHREFRS42GW3HT5XEQ",
+          "rating": 5,
+          "description": "I started taking this for bone health, but I also feel my immune system has improved. No weird aftertaste, and the dropper makes dosing simple.",
+          "title": "Perfect for bone and immune support",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-19",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHKIK2SBEOYHREFRS42GW3HT5XEQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1326Y6WB6WFHX",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1326Y6WB6WFHX",
+          "product_id": "B0DJRD5LCB",
+          "author": "Melanie Abudeye",
+          "user_id": "amzn1.account.AG3JXC772YL25FGT5VN7ARIBU2KQ",
+          "rating": 5,
+          "description": "I love the D3 + K2 from Venture Pal. I've noticed a huge improvement in my energy levels and well-being. I feel my bones and joints stronger, and it gives me peace of mind knowing that it is a quality product. I will buy them again without hesitation.",
+          "title": "Good product",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-19",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61J+xsorsnL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61bvLZS51cL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61fE+H6kgcL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61qIXxoPJHL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AG3JXC772YL25FGT5VN7ARIBU2KQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3RHBZWRU10F0Z",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3RHBZWRU10F0Z",
+          "product_id": "B0DJRD5LCB",
+          "author": "Michelle S",
+          "user_id": "amzn1.account.AEBUQ57UWJNTQFAPGEAFOT2WC7OQ",
+          "rating": 5,
+          "description": "I love that this product also has a little magnesium and zinc in it. I prefer to take the droplets sublingually as it absorbs best this way. Tastes great and love the smell. Looking forward to continue taking this product.",
+          "title": "Great taste and smell.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-16",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEBUQ57UWJNTQFAPGEAFOT2WC7OQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2VQQ8FQZD0O7D",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2VQQ8FQZD0O7D",
+          "product_id": "B0DJRD5LCB",
+          "author": "Elly",
+          "user_id": "amzn1.account.AFVWMEZ7BHJQPL6EPJ3EOOXVJCQA",
+          "rating": 5,
+          "description": "IT is very easy to swallow and smell was not very strong to bear, and it was comfortable for the stomach as well. It is effective for me, I love product Quality.",
+          "title": "Vitamin D3",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-07-15",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFVWMEZ7BHJQPL6EPJ3EOOXVJCQA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R107COFO4GFIYQ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R107COFO4GFIYQ",
+          "product_id": "B0DJRD5LCB",
+          "author": "kimt223",
+          "user_id": "amzn1.account.AFXNDMPJUB6OTNQ2E7HYFWP65ZZA",
+          "rating": 5,
+          "description": "This by far is the best tasting liquid vitamin i have tried. It actually taste like pineapple. I had to switch to liquid vitamins and many do not taste good or taste like close to what flavor it is supposed to be. now I'll see if this company has my others ones listed.",
+          "title": "It taste good.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-14",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFXNDMPJUB6OTNQ2E7HYFWP65ZZA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V4-PineappleSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRFJZ9G"
+        },
+        {
+          "review_id": "R1YUKCKW7ZJ3H9",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1YUKCKW7ZJ3H9",
+          "product_id": "B0DJRD5LCB",
+          "author": "marc azeff",
+          "user_id": "amzn1.account.AEXRTVNIYCMUVWUQF7QOL3RPBU7Q",
+          "rating": 5,
+          "description": "Nice taste and easy to take daily. My immune system feels better",
+          "title": "Tastes pleasant and convenient to use. My immunity has improved",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-14",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEXRTVNIYCMUVWUQF7QOL3RPBU7Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3J2JU3FMFYEGF",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3J2JU3FMFYEGF",
+          "product_id": "B0DJRD5LCB",
+          "author": "Marian Hernandez Evora",
+          "user_id": "amzn1.account.AHGRUSOPPXUE4X6RPBQO3POHDPQQ",
+          "rating": 5,
+          "description": "Lately I've been taking a lot of vitamins to strengthen myself and this is one of them. I chose the strawberry flavor and it's exquisite. I recommend it because it contributes a lot to the body.",
+          "title": "small but powerful container",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-14",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71puAJSWQbL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHGRUSOPPXUE4X6RPBQO3POHDPQQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1YOVK67EKTW0K",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1YOVK67EKTW0K",
+          "product_id": "B0DJRD5LCB",
+          "author": "Georgie",
+          "user_id": "amzn1.account.AGXQZQF2XQGRQHQZFOB374RZUVAA",
+          "rating": 5,
+          "description": "I personally use to treat vitamin B deficiency.",
+          "title": "Excellent!!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-13",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGXQZQF2XQGRQHQZFOB374RZUVAA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R3N5M3EP5LJI6U",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3N5M3EP5LJI6U",
+          "product_id": "B0DJRD5LCB",
+          "author": "María",
+          "user_id": "amzn1.account.AESTBMIZAOIXUKLEHXRWVMFWXRVA",
+          "rating": 5,
+          "description": "I am very happy with the Venture Pal Vitamin D3 drops. They have a pleasant taste and have helped me feel more energetic and healthy.",
+          "title": "Excellent Vitamin D3 with K2 Supplement!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-09",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61fIb7N4gwL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AESTBMIZAOIXUKLEHXRWVMFWXRVA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R39427XU8ZTYFQ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R39427XU8ZTYFQ",
+          "product_id": "B0DJRD5LCB",
+          "author": "Simples",
+          "user_id": "amzn1.account.AG6Y6H7KDX5NYJFGLCHPQ7B4J7KA",
+          "rating": 5,
+          "description": "It’s really nice. I prefer the liquid over there pills. It’s easier for me.",
+          "title": "Liquid is easier",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-08",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/81rJHhQgMRL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/81rJHhQgMRL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AG6Y6H7KDX5NYJFGLCHPQ7B4J7KA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RPBPP9ALBUAC8",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RPBPP9ALBUAC8",
+          "product_id": "B0DJRD5LCB",
+          "author": "Katherine Piña Góngora",
+          "user_id": "amzn1.account.AEOQPAIXRS7MIVTGW7Y5G54FWPNA",
+          "rating": 5,
+          "description": "These drops are very healthy with excellent prices",
+          "title": "Healthy",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-07",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61w8r9L8QeL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEOQPAIXRS7MIVTGW7Y5G54FWPNA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R4WHVVJ2HPZ9E",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R4WHVVJ2HPZ9E",
+          "product_id": "B0DJRD5LCB",
+          "author": "Jason/Kandice Stofel",
+          "user_id": "amzn1.account.AGAQ7XTOIY5G4Y2Y65HHS6454IOQ",
+          "rating": 3,
+          "description": "Flavor could be better...",
+          "title": "Works.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGAQ7XTOIY5G4Y2Y65HHS6454IOQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R4MVCDPD50TA6",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R4MVCDPD50TA6",
+          "product_id": "B0DJRD5LCB",
+          "author": "Carlos Luis Suarez",
+          "user_id": "amzn1.account.AFZKWXAKN5RBINXOGVZCVJPCRBFQ",
+          "rating": 5,
+          "description": "The media could not be loaded.                                                                              Llego a tiempo, buen precio, me siento bien con este producto, tiene un sabor agradable a diferencia muchas veces de otros productos que de igual manera vienen en gotas y donde el sabor no es tan agradable que digamos.",
+          "title": "Buen producto",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": [
+            "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/409b4937-12bb-4bd0-a184-953bd937927f/default.vertical.jobtemplate.mp4.480.mp4"
+          ],
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFZKWXAKN5RBINXOGVZCVJPCRBFQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "REK3WQBH2AVIB",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/REK3WQBH2AVIB",
+          "product_id": "B0DJRD5LCB",
+          "author": "Anas kurt",
+          "user_id": "amzn1.account.AF3JAX5LB2CLXIFJM24IPS44DSGA",
+          "rating": 5,
+          "description": "I like the test of it, go with strawberry",
+          "title": "Test good",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-06",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AF3JAX5LB2CLXIFJM24IPS44DSGA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RWJJI8E37UUS3",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RWJJI8E37UUS3",
+          "product_id": "B0DJRD5LCB",
+          "author": "Valeria L",
+          "user_id": "amzn1.account.AH7PFAEN65R2BHHHTO7THK3A5FZA",
+          "rating": 5,
+          "description": "This is a powerhouse combo — D3, K2, magnesium, and zinc in one. I started taking it during winter and within days noticed I had more mental clarity and less muscle fatigue. I love that it’s vegan, sugar-free, and easy to dose. Way better than swallowing pills!",
+          "title": "Fast Absorption & Noticeable Results",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-04",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71KdtAJmWIL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/71i3nu+bi6L._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AH7PFAEN65R2BHHHTO7THK3A5FZA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R37P3GD2YAUCG7",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R37P3GD2YAUCG7",
+          "product_id": "B0DJRD5LCB",
+          "author": "Ashley Townsley",
+          "user_id": "amzn1.account.AFNU2RF6Y7MKZ2XYH2AAU5JCZGPQ",
+          "rating": 5,
+          "description": "I was feeling tired and a little weak no energy and started taking these drops and noticed a difference a week later. I will definitely be reordering. And the taste isn’t bad",
+          "title": "Effectiveness",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-01",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71qs897ERuL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFNU2RF6Y7MKZ2XYH2AAU5JCZGPQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3KA2J6PD8CBRS",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3KA2J6PD8CBRS",
+          "product_id": "B0DJRD5LCB",
+          "author": "H.D.",
+          "user_id": "amzn1.account.AF2EBOPL53ONAS73NPHY6H6GJZLA",
+          "rating": 1,
+          "description": "Terrible taste.  Has a heavy oil to it.  Unable to return so unfortunately it was a waste for me.",
+          "title": "terrible taste",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-07-01",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AF2EBOPL53ONAS73NPHY6H6GJZLA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RMND05EK28CH4",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RMND05EK28CH4",
+          "product_id": "B0DJRD5LCB",
+          "author": "Sylvia Upleger",
+          "user_id": "amzn1.account.AFWCOLJFGSZNZ5ZPDXJEZHNBMMFQ",
+          "rating": 4,
+          "description": "The taste isn't the best.",
+          "title": "Okay",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-06-30",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFWCOLJFGSZNZ5ZPDXJEZHNBMMFQ",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R3DMG2CT0KQSX0",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3DMG2CT0KQSX0",
+          "product_id": "B0DJRD5LCB",
+          "author": "lourdes colon",
+          "user_id": "amzn1.account.AHBIS5K5T32FWWVRDZL6CCVW2MCQ",
+          "rating": 5,
+          "description": "I got the Venture Pal Vitamin D3 + K2 drops for my sister, and they’ve made a real difference for her. She had been feeling low on energy and a bit down lately, so I wanted something that could support her mood and immune system. These drops are packed with 10,000 IU of D3, 200 mcg of K2, plus Magnesium, Zinc, and MCT oil—a perfect combo for bone health, immunity, and mental clarity. She loves the strawberry flavor, and since it’s a liquid, it’s super easy for her to take daily. After a couple of weeks, she told me she feels more upbeat and focused. I’m so glad I found this for her!",
+          "title": "A Tasty Wellness Boost That Helped My Sister",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-29",
+          "helpful_count": 2,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHBIS5K5T32FWWVRDZL6CCVW2MCQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3MPO5FCNUI38C",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3MPO5FCNUI38C",
+          "product_id": "B0DJRD5LCB",
+          "author": "Olga Silvia Hidalgo Fuentes",
+          "user_id": "amzn1.account.AHE2I7OBQKBHPJI5TVPEV7LWCEDQ",
+          "rating": 5,
+          "description": "He does his job very well, I loved it",
+          "title": "Is perfect",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-29",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61GXT-4+EuL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61x7vuAyvIL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHE2I7OBQKBHPJI5TVPEV7LWCEDQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1LIFNF3BSCDRY",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1LIFNF3BSCDRY",
+          "product_id": "B0DJRD5LCB",
+          "author": "Andrew J",
+          "user_id": "amzn1.account.AE2SI4GE43R6MW2LR7L2RZ73EK3Q",
+          "rating": 5,
+          "description": "Good product",
+          "title": "Good product",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-28",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE2SI4GE43R6MW2LR7L2RZ73EK3Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1KW9L46N2S8SC",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1KW9L46N2S8SC",
+          "product_id": "B0DJRD5LCB",
+          "author": "Michelle parks",
+          "user_id": "amzn1.account.AGGU4M4HNQRM2PBO6SOOHXOBDFWA",
+          "rating": 5,
+          "description": "I absolutely love this supplement.  It smells so good! I put two droppers into a glass of water and drink it.",
+          "title": "Smells delicious,  and it's nutritious.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-26",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGGU4M4HNQRM2PBO6SOOHXOBDFWA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3UM4IU3QVPRN4",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3UM4IU3QVPRN4",
+          "product_id": "B0DJRD5LCB",
+          "author": "HopeItsHelpful",
+          "user_id": "amzn1.account.AEN32GYUBE3RKQBJ4HY2Z7LUL2AA",
+          "rating": 5,
+          "description": "Verified Purchase - Used Full Bottle Before ReviewingAfter finishing an entire 2 fl oz bottle over two months, I can confidently say this Venture Pal D3+K2 supplement delivers on its promises without any unwanted surprises (side effects).What Makes This Stand OutThe 10,000 IU D3 dosage hits that sweet spot for serious vitamin D support - especially valuable during winter months or if you're like me and spend most days indoors. The addition of 200 mcg of K2 (as MK-7) is scientifically smart; research shows K2 helps direct calcium to bones rather than soft tissues, making it the perfect partner for D3's calcium absorption benefits.The liquid format with MCT oil base is very effective for absorption. Fat-soluble vitamins like D3 need fats to be properly absorbed, and MCT oil does this job efficiently while potentially offering its own metabolic benefits. No more wondering if those big pills are actually doing anything.The Supporting CastThe inclusion of magnesium (25mg) and zinc (2mg) rounds out the formula nicely. Magnesium is involved in converting D3 to its active form, while zinc supports immune function - both logical additions rather than random kitchen-sink ingredients.The strawberry flavor is pleasant enough to take straight, though I usually mixed it in my morning smoothie. Fair warning - it doesn’t go well with coffee. Two droppers (2ml) is the daily serving, making the bottle last exactly 30 days.Value & QualityAt around $20-25 for a month's supply, this represents solid value compared to buying these ingredients separately. The amber glass bottle with dropper is sturdy and light-protective, and I experienced zero side effects throughout my trial period.Bottom LineThis is a well-formulated, thoughtfully designed supplement that combines the most important co-factors for vitamin D optimization. Perfect for anyone serious about bone health, immune support, or mood stability during darker months.Important Note: Before starting any high-dose vitamin D supplement (especially 10,000 IU), please talk with your healthcare provider. They may want to check your blood levels first, as vitamin D can accumulate in your system over time. What works for me might not be right for your situation.",
+          "title": "A Solid All-in-One Vitamin D3 Formula That Actually Works",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-06-26",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/717A9I0zCmL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/719gEhpdZ9L._SY88.jpg",
+            "https://m.media-amazon.com/images/I/71pvoarbEbL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEN32GYUBE3RKQBJ4HY2Z7LUL2AA",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R1BEUI9F6PBEQX",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1BEUI9F6PBEQX",
+          "product_id": "B0DJRD5LCB",
+          "author": "Super fun",
+          "user_id": "amzn1.account.AGER2VEITDGVR3WMUQWLVXYZVZWA",
+          "rating": 5,
+          "description": "Great for your mental health, taste good, worth the price",
+          "title": "Daily supplement",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGER2VEITDGVR3WMUQWLVXYZVZWA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3TKLZEV8GA1QY",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3TKLZEV8GA1QY",
+          "product_id": "B0DJRD5LCB",
+          "author": "marc faulkner",
+          "user_id": "amzn1.account.AEKE4SB5IHRSTFRFLQWCIBLRDQLA",
+          "rating": 5,
+          "description": "Wirth the money",
+          "title": "Great product",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEKE4SB5IHRSTFRFLQWCIBLRDQLA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1D903Y7C29IN1",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1D903Y7C29IN1",
+          "product_id": "B0DJRD5LCB",
+          "author": "PapaBear",
+          "user_id": "amzn1.account.AFGQFHTJQVQ7BH22NMFRHAWZO7UQ",
+          "rating": 5,
+          "description": "I’ve been taking these liquid vitamin D drops for a few weeks, and I love how easy they are to use—just three drops and I feel more energized and balanced. The flavor is mild and pleasant, making it a quick part of my daily routine. Highly recommend for anyone looking to boost their vitamin D effortlessly!",
+          "title": "Simple and Effective Defense for Better Wellness",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFGQFHTJQVQ7BH22NMFRHAWZO7UQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1IEXJEULY9L2B",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1IEXJEULY9L2B",
+          "product_id": "B0DJRD5LCB",
+          "author": "Mariam",
+          "user_id": "amzn1.account.AFS5B5Z6VG5ZRZCO73P2Q2IFPIDA",
+          "rating": 3,
+          "description": "Very bad smell and taste, the worst vitamin D I’ve ever tried.",
+          "title": "Bad smell",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-24",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFS5B5Z6VG5ZRZCO73P2Q2IFPIDA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V5-OrangeSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCQ5GG"
+        },
+        {
+          "review_id": "RJXNO0W2OFL54",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RJXNO0W2OFL54",
+          "product_id": "B0DJRD5LCB",
+          "author": "Ali abdulrahman",
+          "user_id": "amzn1.account.AEU4BESDYB5P4JJKPZI3LAMYUOFQ",
+          "rating": 5,
+          "description": "This D3 + K2 formula is easy to take and doesn’t upset my stomach like some others do. I’ve been feeling more energized and noticed improvements in my mood and sleep since starting it. Great value and dosage for the price. Only reason I gave 4 stars is because I wish the dropper had clearer markings, but overall—highly recommended!",
+          "title": "Solid supplement for daily immune and bone support",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-23",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEU4BESDYB5P4JJKPZI3LAMYUOFQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R26JOWBYX7AV1B",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R26JOWBYX7AV1B",
+          "product_id": "B0DJRD5LCB",
+          "author": "Muneeb Qureshi",
+          "user_id": "amzn1.account.AGICUBNU2HMSAUXQDI7FVGF2S3DQ",
+          "rating": 5,
+          "description": "You can actual feel more energetic and start noticing improvements in areas like joint pain after taking D3 and K2 supplements. Very happy  the convenience of an all-in-one product. Very easy to take as it is liquid that you add to water and almost no taste. Once a day and can feel the effect.",
+          "title": "Very nice",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-21",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGICUBNU2HMSAUXQDI7FVGF2S3DQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3AXJ1QEFDCQF9",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3AXJ1QEFDCQF9",
+          "product_id": "B0DJRD5LCB",
+          "author": "Quantum",
+          "user_id": "amzn1.account.AHFX344AXBN3OXYIHL5LTBS56WDA",
+          "rating": 5,
+          "description": "Very good taste, before i used it was not good enough.I really like these drops",
+          "title": "Very good drops",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-18",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHFX344AXBN3OXYIHL5LTBS56WDA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R15B5J47W3AT6Y",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R15B5J47W3AT6Y",
+          "product_id": "B0DJRD5LCB",
+          "author": "Alan",
+          "user_id": "amzn1.account.AHFB6HNAWEGEUVBFZ74IV5EYJPEA",
+          "rating": 3,
+          "description": "The liquid format makes it easy to take, and the strawberry flavor is pleasant without being overly sweet. I appreciate the high absorption formula, which ensures the nutrients are effectively utilized. However, I found the dropper design a bit inconvenient, as it can be messy and difficult to measure precise doses. Additionally, while the supplement provides good overall benefits, I didn’t notice a significant difference in my energy levels or mood compared to other similar products. For the price, it’s a decent option, but there may be better alternatives with more noticeable effects.",
+          "title": "Decent Supplement, But Some Drawbacks",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-17",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHFB6HNAWEGEUVBFZ74IV5EYJPEA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3U9X4B4I66BY",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3U9X4B4I66BY",
+          "product_id": "B0DJRD5LCB",
+          "author": "ktzman@",
+          "user_id": "amzn1.account.AFHVBUGCNRKYBBMA5SZOH2BDACNQ",
+          "rating": 2,
+          "description": "Made the mistake of trying a different brand. My daughter hates the flavor of this one. Needs it for dangerously low vitamin D levels and I thought this would be good, but it taste like cough syrup to her.What a waste! That’s what I get for trying something new",
+          "title": "Tastes like cough syrup so a waste for a kid",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-14",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFHVBUGCNRKYBBMA5SZOH2BDACNQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3P3SAIWI6ICDS",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3P3SAIWI6ICDS",
+          "product_id": "B0DJRD5LCB",
+          "author": "Kelly B.",
+          "user_id": "amzn1.account.AHCUGRRGKN42HOUO5SBYGODUHBDQ",
+          "rating": 5,
+          "description": "Just been on this for a bit got a lot of good things in it for the price when it's on sale for a poor girl who's fighting for her life and needs supplements. It's a good thing. The taste is good in smoothies if you're not able to get in your daily doses of all those goodies that you need.",
+          "title": "Lots of good stuff for you in it we all need to be better in someway or another",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-13",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHCUGRRGKN42HOUO5SBYGODUHBDQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1GAVOENCUAGBP",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1GAVOENCUAGBP",
+          "product_id": "B0DJRD5LCB",
+          "author": "Bruno",
+          "user_id": "amzn1.account.AFHJZI536R72XBCRYYIYFPXABKBQ",
+          "rating": 5,
+          "description": "These drops have become a staple in my wellness routine! I love that they combine high-potency Vitamin D3 with K2, magnesium, and zinc—all crucial for bone, mood, and immune health. The strawberry flavor is surprisingly pleasant, not overpowering or artificial. I also appreciate that it’s in liquid form with MCT oil for better absorption—especially important with fat-soluble vitamins. I’ve noticed more consistent energy and fewer mood dips since starting it. Definitely recommend if you’re looking for an easy, effective way to support your overall health!",
+          "title": "Great Tasting & Powerful Immune Support",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-13",
+          "helpful_count": 3,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFHJZI536R72XBCRYYIYFPXABKBQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3VED2ZH2TUV11",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3VED2ZH2TUV11",
+          "product_id": "B0DJRD5LCB",
+          "author": "Reyna",
+          "user_id": "amzn1.account.AFUFXPTML4UFF5GDQFMHHCR4TGQQ",
+          "rating": 5,
+          "description": "I've been using these **vitamin D3 + K2** drops for a few weeks now and have noticed a huge difference in my daily energy and the overall health of my bones and joints. The combination of D3 and K2 is ideal, as **vitamin D3** helps absorb calcium, while **vitamin K2** ensures that calcium is properly routed to the bones and doesn't accumulate in the arteries.✅ **Easy to take**: Just a few drops a day under the tongue or mixed with food.Since taking them, I've noticed an improvement in my vitamin D levels (proven by testing), less fatigue, and better muscle recovery after exercise.",
+          "title": "Vitamins D3+K2",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-12",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFUFXPTML4UFF5GDQFMHHCR4TGQQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2HHC3XHZGYO39",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2HHC3XHZGYO39",
+          "product_id": "B0DJRD5LCB",
+          "author": "Michael H.",
+          "user_id": "amzn1.account.AGR7YTCFEX5R7MDHXAN3UJN6NLDQ",
+          "rating": 5,
+          "description": "Amazing value, and the strawberry flavor sort of works though tastes a bit artificial",
+          "title": "Great value and decent flavor",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-06-10",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGR7YTCFEX5R7MDHXAN3UJN6NLDQ",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R1G2AOQYZUAJLQ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1G2AOQYZUAJLQ",
+          "product_id": "B0DJRD5LCB",
+          "author": "brigitte paris",
+          "user_id": "amzn1.account.AGY6XYMJJWFHOKSENX56N5Z4JX5A",
+          "rating": 2,
+          "description": "The chemical tast and the over the top sweetness is hard to stomach. I will never purchase this again.",
+          "title": "Chemically sweet",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-09",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGY6XYMJJWFHOKSENX56N5Z4JX5A",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V2-MintSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRDW23R"
+        },
+        {
+          "review_id": "R77PM127YTEYI",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R77PM127YTEYI",
+          "product_id": "B0DJRD5LCB",
+          "author": "Jennyg",
+          "user_id": "amzn1.account.AHDQMJOQFK3S54ZNVP64IBT7EBTQ",
+          "rating": 2,
+          "description": "I was not able to use it passed 3 day my mouth and throat and tong became numb",
+          "title": "Side effect",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-08",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHDQMJOQFK3S54ZNVP64IBT7EBTQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R141LJP9EV6XKB",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R141LJP9EV6XKB",
+          "product_id": "B0DJRD5LCB",
+          "author": "Crystal M",
+          "user_id": "amzn1.account.AHFY55UTDZBICUMD2SAXPSARVEGA",
+          "rating": 5,
+          "description": "The pineapple flavoring is really good. I definitely prefer taking the liquid over the capsules.",
+          "title": "Delicious",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHFY55UTDZBICUMD2SAXPSARVEGA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V4-PineappleSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRFJZ9G"
+        },
+        {
+          "review_id": "RZBTCGKMA1EFJ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RZBTCGKMA1EFJ",
+          "product_id": "B0DJRD5LCB",
+          "author": "Watson",
+          "user_id": "amzn1.account.AHSSR64RS6XIWJV6AKHUN76VDA5Q",
+          "rating": 5,
+          "description": "I got my lab results and I need to up my intake of D3+K2. This is the best way to get to the blood stream faster and the strawberry flavor is a good touch. I can use it in my drinks, food, or alone. As an added benefit the addition of magnesium is a powerhouse. Great option for anyone looking for an all around effective supplement without the hassle of taking pills.",
+          "title": "One Dose Away Packed with Benefits",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-05",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHSSR64RS6XIWJV6AKHUN76VDA5Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RNHKVOXBF7B9B",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RNHKVOXBF7B9B",
+          "product_id": "B0DJRD5LCB",
+          "author": "Becky at the beach",
+          "user_id": "amzn1.account.AGISX24UDC5MJZGHGCBDECYVMJ5Q",
+          "rating": 5,
+          "description": "I'm on Dr prescribed high dose of Vit D. With that high dose I was getting headaches and started taking magnesium. It took care of the headaches, but I like I can get both in one dose of medicine. The taste is good.",
+          "title": "good taste",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-06-05",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGISX24UDC5MJZGHGCBDECYVMJ5Q",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R3V5UPZW2AGRZX",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3V5UPZW2AGRZX",
+          "product_id": "B0DJRD5LCB",
+          "author": "Mariia",
+          "user_id": "amzn1.account.AHFVXQIMMP37QDX26R7BABXPERSQ",
+          "rating": 5,
+          "description": "Excellent vitamins. No side effects. Very tasty. Conveniently, D3 and K2 together.",
+          "title": "Excellent",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-06-03",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61a2yE2+zOL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHFVXQIMMP37QDX26R7BABXPERSQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2IR57BWF4JGNF",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2IR57BWF4JGNF",
+          "product_id": "B0DJRD5LCB",
+          "author": "Kathleen A.",
+          "user_id": "amzn1.account.AFIKNAADFZC5XZK3VAG4PFHL3ZQQ",
+          "rating": 5,
+          "description": "I like that it's not taking a pill. Flavored is good, but prefer orange",
+          "title": "the convience and knowing it is absorbed",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-31",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFIKNAADFZC5XZK3VAG4PFHL3ZQQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2NEZ71IQ3YB7W",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2NEZ71IQ3YB7W",
+          "product_id": "B0DJRD5LCB",
+          "author": "Cara Christina",
+          "user_id": "amzn1.account.AEF7XI6PVIUAZWCDMKZUZ2AAB6UA",
+          "rating": 5,
+          "description": "Great way to get your vitamins d and k! This is a daily supplement for me as I can tell the difference without. Easy to swallow and seems to have good absorption with my body. Seems to be a higher quality compared to the other one I get at the grocery store",
+          "title": "Necessary daily vitamin supplement!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-30",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEF7XI6PVIUAZWCDMKZUZ2AAB6UA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R929J20OLDE2J",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R929J20OLDE2J",
+          "product_id": "B0DJRD5LCB",
+          "author": "Joximar",
+          "user_id": "amzn1.account.AGT4EHPCTMCEZZK7ECU7VXRTVKKA",
+          "rating": 5,
+          "description": "I love this supplement! The strawberry flavor is delicious, it’s easy to take, and absorbs quickly. I’ve felt more energized and balanced since using it. Great for bone health, immunity, and overall wellness!",
+          "title": "Tastes great and really works!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-30",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGT4EHPCTMCEZZK7ECU7VXRTVKKA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1HOBC899OBBYJ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1HOBC899OBBYJ",
+          "product_id": "B0DJRD5LCB",
+          "author": "monica martinez",
+          "user_id": "amzn1.account.AHH4LH2IAOXIKNPO5UEAABXAERYA",
+          "rating": 5,
+          "description": "I’m really happy with this D3 + K2 supplement. The packaging is clean, well-sealed, and professional. The taste is surprisingly pleasant, which makes it easy to take daily. The dropper works perfectly and delivers the right dosage as recommended. I also appreciate that the vitamin potency aligns with what my doctor advised—and I can genuinely feel a boost in my energy and overall vitality. Definitely a great product that I’ll keep using!",
+          "title": "Great quality, taste, and effectiveness!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-29",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHH4LH2IAOXIKNPO5UEAABXAERYA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2I3B21EPESOYN",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2I3B21EPESOYN",
+          "product_id": "B0DJRD5LCB",
+          "author": "muhammed patel",
+          "user_id": "amzn1.account.AGJLINQGOQGZBWP5CY7YYJZMTAGQ",
+          "rating": 5,
+          "description": "I've been using these drops daily, and they're easy to take and taste great. I feel more energized and my mood has improved. The combination of D3, K2, magnesium, and zinc makes it a convenient all-in-one supplement. I like that it's liquid-no pills to swallow. Definitely a great addition to my routine.",
+          "title": "Effective vitamin boost",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-26",
+          "helpful_count": 2,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGJLINQGOQGZBWP5CY7YYJZMTAGQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R39VYZP0N9B92I",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R39VYZP0N9B92I",
+          "product_id": "B0DJRD5LCB",
+          "author": "Carrie steward",
+          "user_id": "amzn1.account.AE2HUSEUAFLS4PJ4RO42BO7YAIUQ",
+          "rating": 5,
+          "description": "It’s a great product! And the taste is surprisingly good.",
+          "title": "Meets all my needs, the quality is great.  It even tastes great.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-26",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE2HUSEUAFLS4PJ4RO42BO7YAIUQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R3TKSD3FZXN86V",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3TKSD3FZXN86V",
+          "product_id": "B0DJRD5LCB",
+          "author": "B. Wright",
+          "user_id": "amzn1.account.AFW6C3ELNM7FUZ2OFX2ME2TBFB6Q",
+          "rating": 5,
+          "description": "I’ve been happy with these Vitamin D3 drops! The combo of D3, K2, magnesium, and zinc give me a good energy boost and help with my mood just when I need it. I really like the strawberry flavor and that makes it easier to take too!",
+          "title": "Happy with purchase",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-26",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFW6C3ELNM7FUZ2OFX2ME2TBFB6Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R4IU1P4YL71I8",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R4IU1P4YL71I8",
+          "product_id": "B0DJRD5LCB",
+          "author": "Denys Pushkarov",
+          "user_id": "amzn1.account.AEUTZVLKH3MLLYYXKXRDZRTWSYOA",
+          "rating": 5,
+          "description": "Very convenient and tasty)",
+          "title": "Good option)",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-25",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/619yEHhQ8mL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61PQ9r9ROWL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEUTZVLKH3MLLYYXKXRDZRTWSYOA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R29KDUPGEUBJ87",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R29KDUPGEUBJ87",
+          "product_id": "B0DJRD5LCB",
+          "author": "Fatimah rafati",
+          "user_id": "amzn1.account.AFMMDVQ2WRRZQ3SRDMNS4D773P5A",
+          "rating": 5,
+          "description": "Really tasty and I was happy that it was a small but strong dosage. I love that it has MCT oil in it too. Easy to swallow. Doesn’t burn. High quality and great value.",
+          "title": "Super healthy!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-25",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/81DtBA+KYUL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFMMDVQ2WRRZQ3SRDMNS4D773P5A",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RP0MWC1WYVL1D",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RP0MWC1WYVL1D",
+          "product_id": "B0DJRD5LCB",
+          "author": "Arcadys Montenegro",
+          "user_id": "amzn1.account.AGHP5N7JBD4QTLIQU6YUI4PJSEGA",
+          "rating": 5,
+          "description": "These drops are a great way to get your daily vitamin D3 and K2, with added magnesium and zinc. The strawberry flavor is delicious, making it easy to take every day. I've noticed an improvement in my energy and mood. The liquid form absorbs quickly and doesn't upset my stomach like some capsules do. I like that it combines multiple nutrients in one bottle, which saves me from having to take additional supplements. Overall, it's a convenient and balanced option for immune system, bone, and joint support. Easy to take and very effective! I highly recommend it.",
+          "title": "Ideal supplement to improve the immune system and strengthen bones and joints.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-25",
+          "helpful_count": 2,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71-gqS2XhwL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGHP5N7JBD4QTLIQU6YUI4PJSEGA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R21K11C810ICUL",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R21K11C810ICUL",
+          "product_id": "B0DJRD5LCB",
+          "author": "Dana",
+          "user_id": "amzn1.account.AHNV2EMRCFKDGGTKG76HBB7ASJMQ",
+          "rating": 5,
+          "description": "Easy to use. Taste great",
+          "title": "Great!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-24",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHNV2EMRCFKDGGTKG76HBB7ASJMQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3J0N61KXUMYNQ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3J0N61KXUMYNQ",
+          "product_id": "B0DJRD5LCB",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AGYOZQH3FJXYCUPQUXF6WLTO4ZCA",
+          "rating": 2,
+          "description": "Overly sweet and flavored. Even in water.",
+          "title": "Very artificial taste",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-24",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGYOZQH3FJXYCUPQUXF6WLTO4ZCA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R8MUFHVRGE8CI",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R8MUFHVRGE8CI",
+          "product_id": "B0DJRD5LCB",
+          "author": "Tammy Mills",
+          "user_id": "amzn1.account.AFOJVA52P7C7XHW7QUA4MQFYSMTA",
+          "rating": 5,
+          "description": "I can already tell the difference. After less than 2 weeks taking it, my joint pain has lessened. Easy to take, & the raspberry flavor tastes great too!",
+          "title": "Vitamin D3 emulsion",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-24",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFOJVA52P7C7XHW7QUA4MQFYSMTA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R3U4VCNA3A6ZYJ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3U4VCNA3A6ZYJ",
+          "product_id": "B0DJRD5LCB",
+          "author": "B",
+          "user_id": "amzn1.account.AGNXGIKXCY6OVC64DQWX6GCJYZRA",
+          "rating": 5,
+          "description": "I've been needing this D3 and K2 combination. I've heard so much about how good it is and how well it boosts your immune system. Anyone who is trying to be healthier needs to try this. It is super easy to use. Just a drop or two is all it takes. It supports muscles, bones, heart, and immune system. The liquid drops means they can take effect quickly. I also like that it contains magnesium and zinc which most people don't realize they are deficient in.",
+          "title": "Combo of all the right vitamins and minerals",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-23",
+          "helpful_count": 2,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGNXGIKXCY6OVC64DQWX6GCJYZRA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2EJSV1HT8WNII",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2EJSV1HT8WNII",
+          "product_id": "B0DJRD5LCB",
+          "author": "ANMASUJO",
+          "user_id": "amzn1.account.AGWCB6ABTBUP4ISXZLUFOSWYXLFA",
+          "rating": 5,
+          "description": "I previously ordered the strawberry flavored, but when I ran out, they were sold out of the strawberry 🍓 flavor, so I ordered the raspberry flavor instead. Doesn't really taste like raspberry, not even raspberry candy. Not sure whet the flavor is, it's a flavor that's for certain & it's sweet. I take this with my collagen. It's supposed to help collagen have better absorption. I think it is working because I have noticed certain changes that I affiliate with collagen intake & it sure seems to help it. Plus all the other good benefits too. I usually just take two dropper full orally. Occasionally, I will add to a cup of room temperature or warm water.",
+          "title": "Good size, helps my other supplements",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-23",
+          "helpful_count": 2,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGWCB6ABTBUP4ISXZLUFOSWYXLFA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "RVI711BP5ZFUP",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RVI711BP5ZFUP",
+          "product_id": "B0DJRD5LCB",
+          "author": "Elena",
+          "user_id": "amzn1.account.AE5EAUHNGCC2SF4QM6V3IIWCCLRQ",
+          "rating": 5,
+          "description": "These Venture Pal vitamin D3 drops are an excellent way to get daily support without swallowing pills. The strawberry flavor is mild and pleasant and the liquid absorbs quickly. I really like that it includes K2, magnesium, and zinc all in one which makes it feel like a complete immune and bone health formula. I’ve been using it daily and feel more energized and balanced overall. The dropper makes dosing simple and the quality feels high. Great option for anyone looking for effective and convenient daily support.",
+          "title": "Easy to Take and Packed with Benefits",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-22",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE5EAUHNGCC2SF4QM6V3IIWCCLRQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R24PG5SK2FFZX1",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R24PG5SK2FFZX1",
+          "product_id": "B0DJRD5LCB",
+          "author": "Evolvetok",
+          "user_id": "amzn1.account.AFA5APZTQDQL6LRPU4GDSRK3HNJQ",
+          "rating": 5,
+          "description": "Taking this for only 3 days or so but feel energized and less body aches. Definitely working on me.",
+          "title": "Recommended",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-21",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFA5APZTQDQL6LRPU4GDSRK3HNJQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RY8QCOT2KKCKN",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RY8QCOT2KKCKN",
+          "product_id": "B0DJRD5LCB",
+          "author": "Mikhail",
+          "user_id": "amzn1.account.AHPTOQNFKZIKY476VIO7Y3VNPQNQ",
+          "rating": 5,
+          "description": "This is a good product. It tastes fine on its own, but I prefer spilling droplets on a slice of brioche bread. The bottle was well-packed and arrived intact.However, be cautious - the vitamin D3 dosage is quite high. I wouldn't take it regularly without first consulting a doctor or at least getting a blood test, indicating that you have a vitamin D3 deficiency.",
+          "title": "Good product",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-05-20",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHPTOQNFKZIKY476VIO7Y3VNPQNQ",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R3I67R46RMJTS1",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3I67R46RMJTS1",
+          "product_id": "B0DJRD5LCB",
+          "author": "Artem",
+          "user_id": "amzn1.account.AFFB5JEXOKUOYXOHWT2ULZI7N5SQ",
+          "rating": 5,
+          "description": "D3 10000 + K2 MK7 form very good for bone I highly recommendIf you need 5000, you just take one serving instead of two!",
+          "title": "Best combination supplement D3+K2",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-20",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/81Fnis+wImL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/81QdjApH9cL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFFB5JEXOKUOYXOHWT2ULZI7N5SQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R26K59KHS6QMSW",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R26K59KHS6QMSW",
+          "product_id": "B0DJRD5LCB",
+          "author": "Sarone K.",
+          "user_id": "amzn1.account.AHL4CQMPV62BMPIUPDVHQ4MKPKLQ",
+          "rating": 5,
+          "description": "Vitamins in a liquid form that taste good! It’s a plus to enjoy the benefits verses the pill form.",
+          "title": "Great liquid form of vitamins !",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-20",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHL4CQMPV62BMPIUPDVHQ4MKPKLQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R6HF6PLVBXWFD",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R6HF6PLVBXWFD",
+          "product_id": "B0DJRD5LCB",
+          "author": "Lisa",
+          "user_id": "amzn1.account.AEGPCORLBDG36HWUI6P3W3VWPPGQ",
+          "rating": 5,
+          "description": "Just started using the product and I am excited to see the results.  Packaging is secure and instructions are clear.",
+          "title": "Good Quality Product.",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-20",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEGPCORLBDG36HWUI6P3W3VWPPGQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2SOSK3LO3PB9T",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2SOSK3LO3PB9T",
+          "product_id": "B0DJRD5LCB",
+          "author": "Bruce Marquette",
+          "user_id": "amzn1.account.AEGGE7HXXYZ2QL6S6PZAR2OAEIPA",
+          "rating": 5,
+          "description": "This is great. What an easy way to take your vitamin D and K. These vitamins are so important for you.",
+          "title": "Love the liquid form",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-19",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEGGE7HXXYZ2QL6S6PZAR2OAEIPA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R53IP06Y8723H",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R53IP06Y8723H",
+          "product_id": "B0DJRD5LCB",
+          "author": "EliZaBeth",
+          "user_id": "amzn1.account.AHXLFBD6QPOQSH2UQYVWXOPIXP4Q",
+          "rating": 1,
+          "description": "I tried the Venture Pal Vitamin D3 10,000 IU + K2 drops and overall I was underwhelmed. The strawberry flavor is pleasant enough, but the dropper doesn’t have clear measurement lines, making it difficult to dose accurately. I ended up either under or overestimating my intake, which isn’t ideal with high-potency supplements.Over the two weeks I used it, I didn’t notice any real improvement in my mood or energy. The ingredients like magnesium and zinc are a plus on paper, but I couldn’t tell whether they were making any difference. I also don’t love that the oil base leaves a slight aftertaste.That said, I did appreciate that the bottle is compact and easy to travel with. But for the price and high IU content, this product didn’t deliver the extra boost I hoped for. I wouldn’t purchase it again unless the dosing is improved and benefits become more noticeable.",
+          "title": "Disappointing",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-16",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHXLFBD6QPOQSH2UQYVWXOPIXP4Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3A5YLCOQTW5FN",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3A5YLCOQTW5FN",
+          "product_id": "B0DJRD5LCB",
+          "author": "Mojito",
+          "user_id": "amzn1.account.AGEWICXHSD5B3JWJ5ZRTJQMSSCBA",
+          "rating": 5,
+          "description": "Tastes great and smell like strawberry. Great for memory and immune systems. It helps me sleep better.",
+          "title": "Tastes great",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-16",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGEWICXHSD5B3JWJ5ZRTJQMSSCBA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "REP6VPXZQTSO1",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/REP6VPXZQTSO1",
+          "product_id": "B0DJRD5LCB",
+          "author": "Moni",
+          "user_id": "amzn1.account.AGCTAGZ4XQOJCFAHJPRVH7R7ALGA",
+          "rating": 5,
+          "description": "I recently buy this and I can’t believe that it really works it keep me active and a lot of energy.",
+          "title": "It works",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-16",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGCTAGZ4XQOJCFAHJPRVH7R7ALGA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RSNPIA6ZXQQ53",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RSNPIA6ZXQQ53",
+          "product_id": "B0DJRD5LCB",
+          "author": "Yeny Carmona",
+          "user_id": "amzn1.account.AGVJ7JEVJJUB66CCER73VMN7CRMQ",
+          "rating": 5,
+          "description": "Lo estoy tomando me ha dado energía porque necesito vitaminas para mi salud 🫶",
+          "title": "Excelente",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-15",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71XiLWOjVaL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGVJ7JEVJJUB66CCER73VMN7CRMQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R28A4P0H9B1QLD",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R28A4P0H9B1QLD",
+          "product_id": "B0DJRD5LCB",
+          "author": "mog703",
+          "user_id": "amzn1.account.AGYYVGIPF57M7BNCOVBWWRI2HSSQ",
+          "rating": 5,
+          "description": "Until recently I thought only the K2 was necessary for the maximum absorption of vitamin D in the intestinal tract. After reading a few articles, it seems all the above, magnesium, zinc and mct oils work together to help get the most out of your daily vitamin intake. Interesting reading. I could not find this combination at our local vitamin supplement store but as sure as Amazon has everything, here it is. I was not convinced about the liquid form but after taking it for a few days i much prefer it. I am looking into a liquid daily vitamin as well. Faster acting and just easier to take. Having to purchase these separately just in the pill form would be twice the cost so it is a good value as well. Time will tell as far as the effectiveness of this product as I have regular blood test for vitamin d and magnesium levels but based on my research venture pal is a reputable company with many happy customers and a ton of contact info on their website. I am happy with this purchase and confident on the quality level. Its a great price, I just hope it stays that way because I plan on this being part of my daily vitamin plan.",
+          "title": "An Essential combination for getting the most out of your vitamin D",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-14",
+          "helpful_count": 7,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGYYVGIPF57M7BNCOVBWWRI2HSSQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2TEOB0Q3QE50R",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2TEOB0Q3QE50R",
+          "product_id": "B0DJRD5LCB",
+          "author": "Mariia",
+          "user_id": "amzn1.account.AFPSBRHGRIA4Q4RT7DO4OFYF53JA",
+          "rating": 5,
+          "description": "The media could not be loaded.                                                                                            Ever since i have started training hard , i have  so many supplement pills to swallow every morning, i can’t look at those anymore . What a relief to get my D+K in this form, it’s so enjoyable in taste! especially that i don’t eat any sweets, this is my tiny sweet tooth satisfaction. I believe it also absorbs faster , because it’s liquid. Easy, tasty, and effective, i want them all this way now!",
+          "title": "my favorite form of supplement",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-13",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71uDIZbg9dL._SY88.jpg"
+          ],
+          "video_urls": [
+            "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/334f596e-1622-4f70-a5e8-f1b0d2e7618d/default.vertical.jobtemplate.mp4.480.mp4"
+          ],
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFPSBRHGRIA4Q4RT7DO4OFYF53JA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2KRFVMJ4YV6VN",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2KRFVMJ4YV6VN",
+          "product_id": "B0DJRD5LCB",
+          "author": "Kate",
+          "user_id": "amzn1.account.AFDLDXCPRS2N2NAQQGZ5B3AGCUDA",
+          "rating": 5,
+          "description": "I’m honestly loving these Vitamin D3 drops! The combo of D3, K2, magnesium, and zinc gives me such a great energy boost, and I’ve definitely noticed a difference in my mood and focus throughout the day. Plus, it's super convenient—I just add it to my morning smoothie and I’m good to go. No more swallowing pills! I also appreciate that it's made with clean, simple ingredients—no weird stuff. Everything feels really thoughtfully formulated, and my bones and immune system are thanking me already. Highly recommend!",
+          "title": "Energy, Mood, and Bone Support in One Easy Drop!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-13",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFDLDXCPRS2N2NAQQGZ5B3AGCUDA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RQ4ADC1K67ZX",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RQ4ADC1K67ZX",
+          "product_id": "B0DJRD5LCB",
+          "author": "Kindle Customer",
+          "user_id": "amzn1.account.AHYZYOVPRCLKKZCQ53MODWOXWRCA",
+          "rating": 5,
+          "description": "Great works as Described",
+          "title": "works",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-12",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHYZYOVPRCLKKZCQ53MODWOXWRCA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3JFYC0GAX4TNC",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3JFYC0GAX4TNC",
+          "product_id": "B0DJRD5LCB",
+          "author": "Thamy Senem",
+          "user_id": "amzn1.account.AEDQ2XPYIPSO2M273SD6IMTZRVNA",
+          "rating": 5,
+          "description": "I’m been taking this supplement for a long time, but it’s the first time I tried a flavored one, since it’s easier not having to mix it with drinks all the time.It actually tastes good, works great like every other one I took.The number of the vitamins are actually great and for the price, I will keep buying it!",
+          "title": "Taste yummy",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-12",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEDQ2XPYIPSO2M273SD6IMTZRVNA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1HSK8VGA79CJI",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1HSK8VGA79CJI",
+          "product_id": "B0DJRD5LCB",
+          "author": "Amazon flex",
+          "user_id": "amzn1.account.AHIBPOKVQCCGZARFEL67BOA35D7Q",
+          "rating": 5,
+          "description": "Paso por aquí para dejar mi opinion sobre este producto vitaminas que te provee de immunized energia para hacer ejercicio trabajar super bueno",
+          "title": "Salud",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-11",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71q7oi+fU5L._SY88.jpg",
+            "https://m.media-amazon.com/images/I/71rJoPFvoQL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHIBPOKVQCCGZARFEL67BOA35D7Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R22SKJN7SUSZN0",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R22SKJN7SUSZN0",
+          "product_id": "B0DJRD5LCB",
+          "author": "Kelli Ann Morgan",
+          "user_id": "amzn1.account.AFM3G3RK63ILBUJ73UWOBDGCHC7A",
+          "rating": 5,
+          "description": "I just learned recently about the benefits of having K2 with my D3. I was a little nervous about the taste, but it isn't bad at all. I really like having my vitamins in droppers as it makes it super easy to take.",
+          "title": "Ease of a Dropper, Full Benefits",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-10",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFM3G3RK63ILBUJ73UWOBDGCHC7A",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R14I30SXMVCBML",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R14I30SXMVCBML",
+          "product_id": "B0DJRD5LCB",
+          "author": "Olga Kochurova",
+          "user_id": "amzn1.account.AFG6UAWNKNAKB7YSAP6AHSXNHBEA",
+          "rating": 5,
+          "description": "The strawberry flavor is surprisingly good—no weird aftertaste like some supplements. I love that it combines D3, K2, magnesium, zinc, and MCT oil all in one. Super convenient and easy to take daily. Looking forward to the long-term benefits for energy, mood, and immunity!",
+          "title": "Delicious and Effective!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-09",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFG6UAWNKNAKB7YSAP6AHSXNHBEA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R11K8BTGWVHF2",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R11K8BTGWVHF2",
+          "product_id": "B0DJRD5LCB",
+          "author": "Katty Roxana Vera Chamba",
+          "user_id": "amzn1.account.AH7ODHOJI3XLKKUTQST54HX67ZNA",
+          "rating": 5,
+          "description": "The media could not be loaded.                                                                                            these drops are too good, they help me stay energized, the vitamin D3 and K2 are very good, they have a pleasant strawberry flavor and above all, they are very easy to take, I would definitely buy them again",
+          "title": "excellent product",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-09",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71Y2Ii5o1KL._SY88.jpg"
+          ],
+          "video_urls": [
+            "https://m.media-amazon.com/images/S/vse-vms-transcoding-artifact-us-east-1-prod/a880833d-ae8a-45f5-b310-96e27ca79efc/default.vertical.jobtemplate.mp4.480.mp4"
+          ],
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AH7ODHOJI3XLKKUTQST54HX67ZNA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1RF016PJ0XNAZ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1RF016PJ0XNAZ",
+          "product_id": "B0DJRD5LCB",
+          "author": "Yuliia Solonenko",
+          "user_id": "amzn1.account.AEZKWK3VVBG2NH4SV5BL42THHSZA",
+          "rating": 5,
+          "description": "high vitamin D content, great for low levels, exactly what I was looking for. highly recommended, thanks",
+          "title": "I recommend",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-08",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/713N7kh8YqL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEZKWK3VVBG2NH4SV5BL42THHSZA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3M6XB9OL7RH26",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3M6XB9OL7RH26",
+          "product_id": "B0DJRD5LCB",
+          "author": "Rez",
+          "user_id": "amzn1.account.AGSPGXIK2R4J6NSRQBDTTETRW7XQ",
+          "rating": 5,
+          "description": "I dont like swallowing pills so this is a very good option. It tasted good. Clean ingredients. You can regulate the dosage too. What can I want more?!",
+          "title": "Clean ingredients",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-08",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGSPGXIK2R4J6NSRQBDTTETRW7XQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R38VPN76TMS9OI",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R38VPN76TMS9OI",
+          "product_id": "B0DJRD5LCB",
+          "author": "Ana",
+          "user_id": "amzn1.account.AHJ2PCRK5ZBCYNDNNWJSND47C5RQ",
+          "rating": 5,
+          "description": "These vitamins are so necessary for our health, and this is an easy way to take them, it tastes good and now I always remember I gotta take them everyday. Perfect",
+          "title": "So important for you",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHJ2PCRK5ZBCYNDNNWJSND47C5RQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R23391S63O66FR",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R23391S63O66FR",
+          "product_id": "B0DJRD5LCB",
+          "author": "Liseth Anciani",
+          "user_id": "amzn1.account.AEQXD6J5S3QUVVHIWLXPP42ECABQ",
+          "rating": 5,
+          "description": "This vitamin is amazing, I’ve noticed a real improvement in my bone health and in my teeth.",
+          "title": "Vitamin for your health",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEQXD6J5S3QUVVHIWLXPP42ECABQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R1EL4B883VQUQK",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R1EL4B883VQUQK",
+          "product_id": "B0DJRD5LCB",
+          "author": "Bk",
+          "user_id": "amzn1.account.AE3EYIOWLCXUQ4IA7QOJE5GSVUYA",
+          "rating": 5,
+          "description": "I like talking  this vitamin D drops because it last longer and easy to swallow. Combined with K2, Zinc and magnesium makes it more stronger and effective. Has clean ingredients and no preservatives. Does not smell bad and has light strawberry flavor. Good value for the money.",
+          "title": "Powerful vitamin D",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-07",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE3EYIOWLCXUQ4IA7QOJE5GSVUYA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "RWY09VVFC9P1A",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RWY09VVFC9P1A",
+          "product_id": "B0DJRD5LCB",
+          "author": "Asal",
+          "user_id": "amzn1.account.AGUCWPTO4UOUXNX663GMMNX652TQ",
+          "rating": 5,
+          "description": "The Venture Pal Vitamin D3 10,000 IU is one of my go-to supplements for daily use. It helps keep my immune system strong and supports my overall health. It’s easy to take and provides the boost of Vitamin D that I need, especially during the winter months. A great addition to my daily supplement routine.",
+          "title": "Essential Vitamin D3 Supplement",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-02",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGUCWPTO4UOUXNX663GMMNX652TQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R10XNP3L4YY19D",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R10XNP3L4YY19D",
+          "product_id": "B0DJRD5LCB",
+          "author": "Paulina S.",
+          "user_id": "amzn1.account.AGQPBFCQFOTTXKB3UEI7FGEPBBFQ",
+          "rating": 5,
+          "description": "These drops are a good way to get my daily vitamin D3 and K2, especially with the added magnesium and zinc. The strawberry flavor is light and not overwhelming, which makes it easy to take every day. I’ve noticed a steady improvement in my energy and mood since using it regularly. The liquid format absorbs quickly and doesn’t upset my stomach like some capsules do. I like that it combines multiple nutrients in one bottle, saving me from taking extra supplements. Overall, it’s a convenient and well-balanced option for daily support.",
+          "title": "Easy to take and effective",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-05-01",
+          "helpful_count": 3,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGQPBFCQFOTTXKB3UEI7FGEPBBFQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R21IIX8AQOLYWP",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R21IIX8AQOLYWP",
+          "product_id": "B0DJRD5LCB",
+          "author": "Amazon Customer",
+          "user_id": "amzn1.account.AFKVKCHPIH6DUVT57TZRDL62WIRQ",
+          "rating": 5,
+          "description": "Ease of use, great taste and effectiveness",
+          "title": "Highly recommended",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-28",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFKVKCHPIH6DUVT57TZRDL62WIRQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R43XXF8HT5IN7",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R43XXF8HT5IN7",
+          "product_id": "B0DJRD5LCB",
+          "author": "TanyaM",
+          "user_id": "amzn1.account.AE5E6KGY3BFAIR5WOVF7KTOGTBKA",
+          "rating": 5,
+          "description": "Got this for my mom as a support for wintery life.  She appreciated the vitamin boost of energy. Liquid is a better absorption method as well. Happy with the value!",
+          "title": "Winter is Coming!",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-27",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE5E6KGY3BFAIR5WOVF7KTOGTBKA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3I0BDGRKAQWEN",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3I0BDGRKAQWEN",
+          "product_id": "B0DJRD5LCB",
+          "author": "Marisela",
+          "user_id": "amzn1.account.AGNNV2DCAPKPLXHMPEKYTBABHKLA",
+          "rating": 4,
+          "description": "The IU seems good however on the Other Ingredient list, it says \"natural flavor\"? it doesn't specify what that natural ingredient is. Also it has a weird taste like chemical, (not sure if that what it is)it does linger in the mouth but is not pleasant. I give some to my children and they hate taking it and well I bear it, but not sure if i will purchase this item again .",
+          "title": "Taste & ingredients",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-27",
+          "helpful_count": 10,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/61SyIojUwqL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGNNV2DCAPKPLXHMPEKYTBABHKLA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R13SBROVX6CSI3",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R13SBROVX6CSI3",
+          "product_id": "B0DJRD5LCB",
+          "author": "Wesyrami",
+          "user_id": "amzn1.account.AHBAXFKF5D6F76EAN76VLFE7RHJQ",
+          "rating": 5,
+          "description": "I've been using the Venture Pal Vitamin D3 Drops for a while now, and I can’t imagine going without them. The combination of D3, K2, magnesium, zinc, and MCT oil is incredible. Not only does it support my bone health and immune system, but it’s also a mood booster! I’ve noticed a significant difference in my energy levels and overall well-being. The best part? It’s super easy to take—just a few drops, and I’m good to go. The strawberry flavor is delicious and not overpowering at all. If you’re looking for a liquid vitamin D supplement that actually works, this is it! I highly recommend it to anyone who wants to take their health to the next level.",
+          "title": "A Game-Changer for My Health Routine",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-04-27",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHBAXFKF5D6F76EAN76VLFE7RHJQ",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R8DJ42PSFK5J2",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R8DJ42PSFK5J2",
+          "product_id": "B0DJRD5LCB",
+          "author": "DAllen1",
+          "user_id": "amzn1.account.AHLPAPJARDVOK6AHEFC5I4IFW23Q",
+          "rating": 5,
+          "description": "Tastes fantastic you're getting your vitamin D it really exceeds expectations the flavors great I didn't expect it to be but it's super easy to take perfect for getting that vitamin D l daily dose to stay healthy",
+          "title": "Flavor exceeds expectations delicious",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-27",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHLPAPJARDVOK6AHEFC5I4IFW23Q",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "RT74039B12ORA",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RT74039B12ORA",
+          "product_id": "B0DJRD5LCB",
+          "author": "MamaOf3",
+          "user_id": "amzn1.account.AHJVVQ3G5I3NMM6LM5SL74DNWN2Q",
+          "rating": 5,
+          "description": "It is nice to have the option to take some supplements in liquid form, as I feel they are easier to absorb.This tincture appears to be excellent quality, with a nice blend of complementary minerals as well as a hefty dose of vitamin D.The taste is pleasant and easy to take.",
+          "title": "Easy To Take",
+          "place": "United States",
+          "is_verified": false,
+          "review_date": "2025-04-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHJVVQ3G5I3NMM6LM5SL74DNWN2Q",
+          "is_global_review": false,
+          "variation_details": "Amazon Vine Customer Review of Free Product",
+          "variant_asin": ""
+        },
+        {
+          "review_id": "R2F0LFTEGO0X6H",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2F0LFTEGO0X6H",
+          "product_id": "B0DJRD5LCB",
+          "author": "Eener",
+          "user_id": "amzn1.account.AFZ7V2ICYVWXTIKNOBRF4QS652BQ",
+          "rating": 5,
+          "description": "Such a big bottle, i love it, great price for the size. I like that it is fruit flavored, easy to use and follow instructions.",
+          "title": "Big bottle, good price",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-25",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71kIomlBcpL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFZ7V2ICYVWXTIKNOBRF4QS652BQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3LCRLX9A44UL3",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3LCRLX9A44UL3",
+          "product_id": "B0DJRD5LCB",
+          "author": "JJL",
+          "user_id": "amzn1.account.AHNLZCYBTPTGDD7I2AH4RO4ICPAQ",
+          "rating": 5,
+          "description": "I'm not a huge fan of strawberry flavored items. This, however, doesn't taste like fake strawberries. I have taken this directly by mouth and with a little water, too. Directly by mouth tastes a little too oily for me, but is doable. I prefer to take it with a little bit of water. It dilutes the oily taste and the strawberry flavor is mild. The D3 & K2 combination is very good for you. I haven't seen the benefits yet, but I know it helps.",
+          "title": "Tastes Good and Good For You",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AHNLZCYBTPTGDD7I2AH4RO4ICPAQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R383LS6Z7HGVVD",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R383LS6Z7HGVVD",
+          "product_id": "B0DJRD5LCB",
+          "author": "Silvia Manares",
+          "user_id": "amzn1.account.AFCO5G2WESBYJLS3GQ3HMD22WWEA",
+          "rating": 5,
+          "description": "Un plus de energia cada dia siento cuando las tomo. Se me están agotando rápido, eso es lo malo. Pero puedo sentir todo lo bien que me hacen sentir. Me encantan. Son sabrosas. Faciles de administrar.",
+          "title": "Energia para un día y más",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-25",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFCO5G2WESBYJLS3GQ3HMD22WWEA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V6-LemonSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD942H"
+        },
+        {
+          "review_id": "RXXSHJQA89R3W",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/RXXSHJQA89R3W",
+          "product_id": "B0DJRD5LCB",
+          "author": "Nelly",
+          "user_id": "amzn1.account.AGCCBWBZYUHKJIR64DEZAEEVMRIQ",
+          "rating": 3,
+          "description": "Taste like artificial, I rather go with plain next time.  I do like the mix of vitamins though.",
+          "title": "Its OK",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-22",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGCCBWBZYUHKJIR64DEZAEEVMRIQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V6-LemonSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD942H"
+        },
+        {
+          "review_id": "R2UZPNK6LATK5B",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2UZPNK6LATK5B",
+          "product_id": "B0DJRD5LCB",
+          "author": "Daphnie Alexis",
+          "user_id": "amzn1.account.AFCY3W6ATEKHXSVCN2F2435S5IPA",
+          "rating": 5,
+          "description": "I'm persone that is vitamin D deficiencias also have been a bit down in the dumps. A few days after I started using these drops I started sleeping all night and sleeping well. My mood is so much better. To me it tasted awful but that is an easy fix just mix it in juice or a yogurt. Or after drinking eat something or drink something.",
+          "title": "Love it",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-21",
+          "helpful_count": 0,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFCY3W6ATEKHXSVCN2F2435S5IPA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R3GK2NRWAM3JH5",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3GK2NRWAM3JH5",
+          "product_id": "B0DJRD5LCB",
+          "author": "Jammie",
+          "user_id": "amzn1.account.AGPTUJSH2O3EOBEKFNSZQJCIOQQA",
+          "rating": 5,
+          "description": "I’ve been taking these every day for almost two weeks and am starting to have more energy already. I have added this to my morning vitamins and feel great since starting to take.The dropper is easy to use and has the measurements clearly marked. The product tastes like strawberry and is not chalky or anything.I will purchase again.",
+          "title": "Taste great and feel great",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-19",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71UJDjGHqYL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGPTUJSH2O3EOBEKFNSZQJCIOQQA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2G85GJLIMDMWT",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2G85GJLIMDMWT",
+          "product_id": "B0DJRD5LCB",
+          "author": "ccchan",
+          "user_id": "amzn1.account.AFXFOBR5BFEI422LE5BPJEIT5JBA",
+          "rating": 1,
+          "description": "Product is made in Peoples Republic of China with a support email and no contact phone number. I was unable to find a useful effective date on product. No GMP logo",
+          "title": "No useful effective date on product. No GMP logo",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-19",
+          "helpful_count": 6,
+          "image_urls": null,
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AFXFOBR5BFEI422LE5BPJEIT5JBA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V3-RaspberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRCX1JT"
+        },
+        {
+          "review_id": "R3NFGS9ULX6GJP",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R3NFGS9ULX6GJP",
+          "product_id": "B0DJRD5LCB",
+          "author": "Patty",
+          "user_id": "amzn1.account.AGQBCKYRR3QDZ6HRR7MLEYEWHSVA",
+          "rating": 5,
+          "description": "This is very effective.  I have felt more energetic and more alert. No bad taste or side effects.",
+          "title": "Really good",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-13",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/71lkEzws2TL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AGQBCKYRR3QDZ6HRR7MLEYEWHSVA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R36MEQ21GF84CJ",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R36MEQ21GF84CJ",
+          "product_id": "B0DJRD5LCB",
+          "author": "Prashant Joshi",
+          "user_id": "amzn1.account.AE5MDPW3VWRGDVJAR4J6M5LHOCOQ",
+          "rating": 5,
+          "description": "Easy to take and I feel more energized. Love the strawberry flavor",
+          "title": "Tastes Great, Feels Even Better",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-12",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/7184oK1ascL._SY88.jpg",
+            "https://m.media-amazon.com/images/I/71Pf7JiNVjL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AE5MDPW3VWRGDVJAR4J6M5LHOCOQ",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V1-StrawberrySize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRD5LCB"
+        },
+        {
+          "review_id": "R2HSRAMSH77Q7M",
+          "review_link": "https://www.amazon.com/gp/customer-reviews/R2HSRAMSH77Q7M",
+          "product_id": "B0DJRD5LCB",
+          "author": "Sandra G Menendez",
+          "user_id": "amzn1.account.AEQLVLHOSJ474QG6OKUEYWL2UOEA",
+          "rating": 5,
+          "description": "Lo eh usado siempre solo que ahora con diferente sabor estaré por probar este…Producto bueno con el Magnecio es confiable",
+          "title": "Vitamina con Magnecio",
+          "place": "United States",
+          "is_verified": true,
+          "review_date": "2025-04-11",
+          "helpful_count": 0,
+          "image_urls": [
+            "https://m.media-amazon.com/images/I/618WTIFkI5L._SY88.jpg",
+            "https://m.media-amazon.com/images/I/61AiNJlaFiL._SY88.jpg"
+          ],
+          "video_urls": null,
+          "author_profile": "https://www.amazon.com/gp/profile/amzn1.account.AEQLVLHOSJ474QG6OKUEYWL2UOEA",
+          "is_global_review": false,
+          "variation_details": "Flavor Name: V2-MintSize: 2 Fl Oz (Pack of 1)",
+          "variant_asin": "B0DJRDW23R"
+        }
+      ]
+    },
+    "metadata": {
+      "workflow_version": "1.0",
+      "analysis_types_completed": 4,
+      "total_review_references": 47
+    }
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Secure, spill-free beverage transport for active travelers—UK-made stability meets everyday convenience with proven anti-slip technology and 2-year durability guarantee.",
+      "top_3_benefits": [
+        "Anti-slip rubber feet prevent spills on uneven surfaces—perfect for caravans, camping, and travel",
+        "Carries 4 cups (up to 500ml) securely in one hand—frees both hands for doors, railings, and gear",
+        "UK-manufactured with 2-year warranty—durable food-safe plastic rated for hot beverages to 80°C"
+      ],
+      "addresses_concerns": [
+        "Cup size compatibility—clearly specifies 500ml maximum capacity with internal diameter details",
+        "Stability on uneven terrain—demonstrates non-slip grip technology preventing movement and spills",
+        "Material safety—confirms food-safe polypropylene and heat resistance for hot drinks",
+        "Value justification—emphasizes UK manufacturing, warranty protection, and durability versus cheap alternatives",
+        "Product authenticity—removes confusing warranty language and establishes brand credibility",
+        "Language consistency—aligns French product description with English A+ content strategy"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Muldale 4-cup carrier on pure white background (#ffffff). Product centered, perfectly lit. Four standard white ceramic mugs (500ml capacity, ~7-8cm diameter) positioned in four compartments. Central compartment empty and visible. Anti-slip rubber feet clearly visible on bottom. Handle grip cutouts prominent. Professional studio lighting. No lifestyle elements, no people, no text overlays.",
+        "requirements": "1500px minimum longest side. Pure white background (#ffffff) mandatory. Product only. Perfectly centered. High resolution. Shows all four mug slots filled with standard mugs. Anti-slip rubber feet visible and in focus. No shadows or background elements."
+      },
+      {
+        "image": 2,
+        "title": "Spill Prevention Technology in Action",
+        "type": "Benefit - Primary USP",
+        "visual": "Product positioned on 25-30 degree tilted surface (wooden board angled sharply). Four full mugs with dark liquid (coffee/tea). Liquid level visibly horizontal despite severe tilt. Close-up of rubber feet gripping surface. Optional: water droplets on table around carrier base showing liquid contained, not spilled. Minimal background, product dominant.",
+        "text_overlay": {
+          "headline": "Stays level. Zero spills.",
+          "points": [
+            "Anti-slip feet grip uneven surfaces",
+            "Stable on angles and movement",
+            "Caravan and RV tested"
+          ]
+        },
+        "addresses": "Primary customer concern about stability during travel. Visually proves core benefit. Demonstrates performance on RV/caravan floors and moving vehicles."
+      },
+      {
+        "image": 3,
+        "title": "Compatible With Your Mugs",
+        "type": "Feature - Size Compatibility",
+        "visual": "Product displaying four different mug types simultaneously: (1) Standard ceramic coffee mug, (2) Travel mug/tumbler with lid, (3) Glass mug, (4) Insulated stainless steel cup. Each mug comfortably seated in compartment. Central compartment shows spoon and straw storage. Top-down angle showing all four cups and center compartment clearly. Clean background, product focused.",
+        "text_overlay": {
+          "headline": "Fits 4 cups. All styles.",
+          "points": [
+            "Standard mugs up to 500ml",
+            "Travel mugs, glasses, tumblers fit",
+            "Center slot holds spoons, straws"
+          ]
+        },
+        "addresses": "Critical concern about cup size compatibility. Eliminates purchase hesitation by showing real-world variety. Answers 'will my mugs fit?' objection."
+      },
+      {
+        "image": 4,
+        "title": "Food-Safe Materials. Heat Resistant.",
+        "type": "Feature - Safety & Durability",
+        "visual": "Close-up detail shots: (1) Non-slip rubber feet texture and grip surface, (2) Product material detail showing quality finish and manufacturing, (3) Hand holding hot beverage mug within carrier showing safe handling. Minimal background. Product details clearly visible. Professional macro-style photography. No lifestyle blur or people-centric framing.",
+        "text_overlay": {
+          "headline": "Heat resistant. UK made.",
+          "points": [
+            "Holds beverages up to 80°C safely",
+            "Food-safe recyclable materials",
+            "Superior UK manufacturing quality"
+          ]
+        },
+        "addresses": "Safety concerns about material composition and heat resistance. Justifies UK manufacturing premium. Removes concern about handling hot beverages."
+      },
+      {
+        "image": 5,
+        "title": "One Hand. Four Drinks. Ready.",
+        "type": "Use Case - Primary Scenario",
+        "visual": "Close-up of hand gripping carrier handle with four full mugs inside. Background shows caravan/RV interior (blurred but recognizable as compact travel space). Product and grip are in sharp focus. Mugs are full, hand grip appears comfortable and secure. Natural interior lighting. Focus on ergonomic ease of carrying.",
+        "text_overlay": {
+          "headline": "Carry 4 drinks one handed.",
+          "points": [
+            "Frees hands while traveling",
+            "Perfect for caravan morning runs",
+            "Designed for tight RV spaces"
+          ]
+        },
+        "addresses": "Primary use case validation for RV/caravan demographic. Demonstrates ergonomic benefit and convenience factor. Shows real-world application in target scenario."
+      },
+      {
+        "image": 6,
+        "title": "UK Quality. Built to Last.",
+        "type": "Feature - Durability & Warranty",
+        "visual": "Product photographed on neutral background. Optional subtle 'Made in UK' text or flag indicator. Show product's substantial construction, quality finish, durable appearance. Close-up detail of reinforced handle, non-slip feet pattern, material quality. Visual contrast suggests durability vs. flimsy alternatives. Professional product photography emphasizing quality and craftsmanship.",
+        "text_overlay": {
+          "headline": "UK quality guaranteed.",
+          "points": [
+            "2-year warranty included",
+            "Made in UK superior materials",
+            "Replaces cheap alternatives"
+          ]
+        },
+        "addresses": "Price objection and competitor comparison. Justifies premium pricing through warranty, UK manufacturing heritage, and durability promise. Removes doubt about value."
+      },
+      {
+        "image": 7,
+        "title": "What You Get. Complete & Ready.",
+        "type": "Feature - Package Contents & Details",
+        "visual": "Flat-lay product photography: (1) Assembled carrier with four mugs inside, (2) Empty carrier top-down view showing compartment layout, (3) Central compartment with spoon/straw storage in use, (4) Bottom view clearly showing anti-slip rubber feet pattern. Clean professional layout. Minimal shadows. Clear visibility of all components and features.",
+        "text_overlay": {
+          "headline": "Everything included. Ready go.",
+          "points": [
+            "Four 500ml cup compartments",
+            "Center storage for spoons, straws",
+            "Anti-slip feet pre-installed ready"
+          ]
+        },
+        "addresses": "Final reassurance image. Answers 'what exactly do I get?' question. Removes last-minute purchase hesitation. Shows complete, ready-to-use product with no missing pieces."
+      }
+    ],
+    "bullets": [],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "Four Drinks. Two Hands Free. Zero Spills.",
+        "subheadline": "Anti-slip UK-made cup holder engineered for travel, camping, and everyday stability.",
+        "content": "The Muldale Plateau is designed for active travelers who refuse to sacrifice convenience or safety. With non-slip rubber feet gripping securely to any surface—from tilted caravan floors to damp grass—this UK-made holder keeps your four cups (up to 500ml each) level and stable, even on uneven terrain. Whether you're managing a camping trip breakfast or delivering office coffee runs, both your hands stay free for opening doors, holding railings, and managing gear. This is spill-free beverage transport, engineered for real-world movement and built to last.",
+        "visual_direction": "Full-width lifestyle image: Person carrying loaded Muldale holder confidently through caravan interior on slight incline, four filled mugs secure and level, warm natural light, cozy travel setting. Free hand gripping doorframe, showing hands-free convenience in realistic scenario. Smile and relaxed posture convey confidence and ease.",
+        "addresses": "Primary benefit positioning, travel scenario relevance, spill prevention confidence, hand-free convenience, UK manufacturing trust signal"
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Four Smart Features. One Simple Solution.",
+        "subheadline": "Engineered stability features work together to eliminate spills and simplify beverage transport.",
+        "content": "Anti-Slip Rubber Feet: Grips securely on any surface—tilted caravan floors, wet grass, sloped picnic tables—preventing unwanted movement and spills. Holds 4 Standard Cups: Accommodates ceramic mugs and travel cups up to 500ml (17 oz) with handles fully accessible for easy removal. Heat-Resistant Design: Food-safe polypropylene rated to 80°C safely carries hot tea and coffee without melting or warping. Ergonomic Handle: Contoured grip ensures comfortable, secure transport when fully loaded or on uneven ground—one-handed carrying frees your other hand completely.",
+        "visual_direction": "Four-panel feature grid with product in center: (1) Close-up of non-slip feet firmly planted on 30-degree angled surface with cups secure, (2) Overhead view showing four filled cups with mug size scale reference, (3) Hand demonstrating heat-resistant design holding holder with steam rising from beverages inside, (4) Hand gripping handle showing ergonomic design and control. Clean white or neutral background for clarity.",
+        "addresses": "Stability and spill prevention proof, cup compatibility specifications, material safety verification, ergonomic usability confidence, practical effectiveness"
+      },
+      "module_3": {
+        "type": "Comparison",
+        "headline": "Muldale vs. Disposable Alternatives: Why Quality Matters",
+        "subheadline": "See why investing in a durable carrier saves money, waste, and frustration over time.",
+        "content": "Muldale Plateau: Non-slip rubber feet (prevents sliding), food-safe plastic to 80°C (heat safe), 2-year durability guarantee, ergonomic handle design (comfortable grip), holds 4 cups securely with zero movement, UK-manufactured quality control. Disposable Cardboard Carriers: Feet deteriorate within weeks, basic cardboard warps from heat and moisture, no durability assurance, flimsy handles cause hand strain, collapse under full load, mass-produced with inconsistent quality. Cheap Plastic Competitors: Thin feet slip on uneven surfaces, plastic warps at lower temperatures, limited or unclear guarantees, poor handle ergonomics, holds 2-3 cups at best, manufactured overseas with variable quality control. The Muldale Plateau costs slightly more upfront because it's engineered to last through hundreds of trips—protecting your beverages, reducing waste, and delivering peace of mind. Over years of use, the value significantly outweighs the initial investment.",
+        "visual_direction": "Comparison matrix with three columns: Left shows Muldale (professional product photo), center shows deteriorating cardboard holder, right shows cheap plastic holder tipped over with spilled beverage. Green checkmarks for Muldale features, red X marks for competitor failures. Timeline graphic showing: Muldale 2+ years reliable use, cardboard holder 2-4 weeks before failure, cheap plastic 3-6 months before damage. Emphasize durability and environmental impact.",
+        "addresses": "Price sensitivity and premium positioning, competitive differentiation, long-term value justification, durability and reliability concerns, waste and environmental consciousness, quality assurance and peace of mind"
+      },
+      "module_4": {
+        "type": "Process",
+        "headline": "Three Simple Steps to Perfect Transport",
+        "subheadline": "From kitchen to caravan—secure your drinks in seconds using intuitive design.",
+        "content": "Step 1 - Position Your Cups: Place mugs upright into the four contoured cup slots with handles facing outward for easy access. Add spoon or straw in the central compartment. Takes seconds—no special technique required. Step 2 - Grip the Handle: Secure your ergonomic handle with your dominant hand. The wide, stable base and non-slip rubber feet automatically grip any surface—grass, carpet, caravan floor, tilted picnic table. The physics do the work for you. Step 3 - Transport with Confidence: Carry freely with one hand holding the handle, other hand completely free for opening doors, holding railings, or managing other gear. The secure cup positioning eliminates sloshing even on bumpy terrain or moving vehicles. Clean in seconds with warm water—dishwasher safe for convenience.",
+        "visual_direction": "Three-step sequential infographic with icons and real-world photos: (1) Top-down view showing cups being positioned into compartments with directional arrows, spoon placement in center, hands demonstrating proper positioning, (2) Side profile showing loaded holder with rubber feet planted firmly on 20-degree angled surface, grip demonstration showing confident hand position, (3) Action shot of person carrying loaded holder through caravan doorway one-handed, other hand free gripping door frame, confident smiling expression, steam visible from hot beverages. Use consistent color palette and arrow flows.",
+        "addresses": "Usage clarity and simplicity, ease of use confidence, practical application in real scenarios, spill prevention in realistic conditions, maintenance and care convenience, accessibility for all users"
+      },
+      "module_5": {
+        "type": "Text",
+        "headline": "Proudly Made in the UK. Built to Last Years.",
+        "subheadline": "Premium manufacturing, food-safe materials, and 2-year guarantee back our commitment to quality.",
+        "content": "The Muldale Plateau is manufactured in the UK using food-safe polypropylene that meets strict safety and quality standards. Unlike mass-produced imports, every unit undergoes durability testing to withstand repeated use, temperature changes, and outdoor conditions. Your comprehensive 2-year guarantee reflects our confidence in this product's longevity—if defects occur under normal use, we replace it at no cost. UK manufacturing means reduced environmental impact, consistent quality control, and support for local employment. When you choose Muldale, you're investing in a product designed to accompany you through countless camping trips, caravan adventures, weekend picnics, and everyday moments—backed by a manufacturer committed to reliability, sustainability, and customer satisfaction."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

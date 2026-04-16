@@ -1,0 +1,166 @@
+[
+  {
+    "success": true,
+    "data": {
+      "primary_use_cases": [
+        {
+          "use_case": "Drying hair",
+          "mention_count": 55,
+          "popularity": "Very Common",
+          "success_rate": "High",
+          "example_quote": "Dries hair super fast.",
+          "review_ids": [
+            "R21PS2HIIFRYCE",
+            "R4XOQQ3I80TRZ",
+            "R3GYQGIPJ6YXV1",
+            "R33QRWHT6NJ7ZJ",
+            "RDWEBQWPHCVPR",
+            "R3BP3VSY4OBSXU",
+            "R1NAG6ZI5FRP0O",
+            "R2760IFH6UWBG9",
+            "R3IE45X23E709Q",
+            "R1G1BGG776DV88"
+          ]
+        },
+        {
+          "use_case": "Styling with attachments",
+          "mention_count": 12,
+          "popularity": "Common",
+          "success_rate": "Medium",
+          "example_quote": "comb snaps off every time.",
+          "review_ids": [
+            "RDGXACYNBYIWL",
+            "R20SZPE1Q8FQ29",
+            "R2JO2BP7KZUOFW",
+            "RFITQOWT8SWVK",
+            "RZ0N4K46P9S12",
+            "R1VISJJB9E0GAM"
+          ]
+        },
+        {
+          "use_case": "Professional salon use",
+          "mention_count": 5,
+          "popularity": "Uncommon",
+          "success_rate": "High",
+          "example_quote": "Perfect for salon use.",
+          "review_ids": [
+            "R3HNGBSDMQEV1H",
+            "R21PS2HIIFRYCE",
+            "RDWEBQWPHCVPR",
+            "RDGXACYNBYIWL",
+            "DIS2IYGM21G0N"
+          ]
+        }
+      ],
+      "usage_frequency": [
+        {
+          "frequency_pattern": "Occasional use",
+          "mention_count": 15,
+          "time_period": "Occasional",
+          "user_commitment": "Low",
+          "example_quote": "used maybe 5 times",
+          "review_ids": [
+            "RSY3D8FX06E0M",
+            "R357JMAQDSKG4K",
+            "RHAQXXCFTGMAP",
+            "RHAQXXCFTGMAP",
+            "RXUFU69EWG33Y"
+          ]
+        }
+      ],
+      "usage_contexts": [
+        {
+          "context": "At home",
+          "mention_count": 45,
+          "environment": "Personal",
+          "timing": "Anytime",
+          "example_quote": "I use it at home",
+          "review_ids": [
+            "R3BP3VSY4OBSXU",
+            "R1NAG6ZI5FRP0O",
+            "R32H0IFH6UWBG9",
+            "R1VISJJB9E0GAM",
+            "R2DA0IFH6UWBGA"
+          ]
+        },
+        {
+          "context": "Traveling",
+          "mention_count": 4,
+          "environment": "Outdoor",
+          "timing": "Anytime",
+          "example_quote": "great for travel",
+          "review_ids": [
+            "R7L6MM05UMZEB",
+            "RDGXACYNBYIWL",
+            "RDWEBQWPHCVPR",
+            "R35IERLEQ47E6H"
+          ]
+        }
+      ],
+      "user_demographics": [
+        {
+          "user_type": "Professional hair stylists",
+          "mention_count": 5,
+          "age_group": "Adults",
+          "experience_level": "Professional",
+          "example_quote": "Perfect for salon use.",
+          "review_ids": [
+            "R3HNGBSDMQEV1H",
+            "R21PS2HIIFRYCE",
+            "RDWEBQWPHCVPR",
+            "RDGXACYNBYIWL",
+            "R2I2IYGM21G0N"
+          ]
+        }
+      ],
+      "application_scenarios": [
+        {
+          "scenario": "Quick style adjustments",
+          "mention_count": 8,
+          "complexity": "Simple",
+          "duration": "Quick",
+          "example_quote": "straightens and dries fast",
+          "review_ids": [
+            "R2JO2BP7ZUOFW",
+            "RDGXACYNBYIWL",
+            "R20SZPE1Q8FQ29",
+            "R1G1BGG776DV88"
+          ]
+        },
+        {
+          "scenario": "Complete hair styling sessions",
+          "mention_count": 20,
+          "complexity": "Moderate",
+          "duration": "Extended",
+          "example_quote": "takes time with thick hair",
+          "review_ids": [
+            "RDWEBQWPHCVPR",
+            "R2A7YM07T77G8Y",
+            "R33QRWHT6NJ7ZJ",
+            "R3GYQGIPJ6YXV1"
+          ]
+        }
+      ],
+      "usage_insights": {
+        "most_common_use": "Drying hair",
+        "typical_frequency": "Occasional",
+        "primary_user_group": "Home users and some professionals",
+        "ideal_application": "Quick style adjustments and complete sessions",
+        "usage_evolution": "Shift from solely home use to include some professional environments"
+      }
+    },
+    "analysis_type": "usage_patterns",
+    "processed_at": "2025-07-22T12:16:10.303Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "primary_use_cases",
+        "usage_frequency",
+        "usage_contexts",
+        "user_demographics",
+        "application_scenarios",
+        "usage_insights"
+      ]
+    }
+  }
+]

@@ -1,0 +1,502 @@
+# Double Your Conversion Challenge - Technical Spec
+
+## Overview
+
+A landing page and onboarding flow that funnels users into the Double Your Conversion Challenge. The challenge runs inside the Keplo app and requires Conversion Club membership.
+
+**Two user paths:**
+1. **Existing CC members** → Straight to onboarding
+2. **Non-members** → Education → CC signup → Polling for confirmation → Onboarding
+
+---
+
+## User Flow Diagram
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                      LANDING PAGE                           │
+│                  /challenge                                 │
+│                                                             │
+│   "Double Your Conversion Challenge"                        │
+│   4 months. 4 levers. Fix what actually matters.           │
+│                                                             │
+│   [Email Input] [Start the Challenge →]                    │
+└─────────────────────────────────────────────────────────────┘
+                            │
+                            ▼
+┌─────────────────────────────────────────────────────────────┐
+│                   VERIFICATION CHECK                        │
+│                                                             │
+│   Loading state: "Checking your access..."                 │
+│   API call: Check email against CC member list             │
+└─────────────────────────────────────────────────────────────┘
+                            │
+              ┌─────────────┴─────────────┐
+              ▼                           ▼
+┌──────────────────────┐    ┌──────────────────────────────────┐
+│   ✅ IS MEMBER       │    │   ❌ NOT MEMBER                  │
+│                      │    │                                  │
+│   Redirect to        │    │   Redirect to                    │
+│   /challenge/setup   │    │   /challenge/join                │
+└──────────────────────┘    └──────────────────────────────────┘
+              │                           │
+              ▼                           ▼
+┌──────────────────────┐    ┌──────────────────────────────────┐
+│   ONBOARDING FLOW    │    │   EDUCATION PAGE                 │
+│                      │    │                                  │
+│   1. Welcome         │    │   "The Challenge runs inside     │
+│   2. Connect Amazon  │    │    Conversion Club"              │
+│   3. Select ASIN     │    │                                  │
+│   4. Dashboard       │    │   - What is CC                   │
+└──────────────────────┘    │   - What's included              │
+                            │   - $159/month                   │
+                            │                                  │
+                            │   [Join Conversion Club →]       │
+                            │   ↓                              │
+                            │   Redirect to stan.store/keplo  │
+                            └──────────────────────────────────┘
+                                          │
+                                          ▼
+                            ┌──────────────────────────────────┐
+                            │   WAITING FOR CONFIRMATION       │
+                            │   /challenge/verify              │
+                            │                                  │
+                            │   "Completing your registration" │
+                            │   [Progress indicator]           │
+                            │                                  │
+                            │   Polling: Check member list     │
+                            │   every 2 min for 30 min         │
+                            │                                  │
+                            │   If timeout: Show message +     │
+                            │   manual retry option            │
+                            └──────────────────────────────────┘
+                                          │
+                              ┌───────────┴───────────┐
+                              ▼                       ▼
+                    ┌─────────────────┐    ┌─────────────────┐
+                    │   CONFIRMED     │    │   TIMEOUT       │
+                    │                 │    │                 │
+                    │   "You're in!"  │    │   Send reminder │
+                    │   → Onboarding  │    │   email #1      │
+                    └─────────────────┘    │                 │
+                                           │   24hr later:   │
+                                           │   reminder #2   │
+                                           └─────────────────┘
+```
+
+---
+
+## Page Specifications
+
+### Page 1: Landing Page
+
+**Route:** `/challenge`
+
+**Purpose:** Capture email and check membership status
+
+**Content:**
+
+```
+[HERO SECTION]
+
+Headline: Double Your Conversion Challenge
+
+Subhead: 4 months. 4 levers. Fix what actually matters.
+
+Body: Most Amazon brands optimize randomly. This challenge is different. 
+Each month, we focus on one conversion lever until it's fixed.
+
+[THE 4 MONTHS - Visual grid or list]
+
+January: Main Image
+Stop the scroll. Win the click.
+
+February: Title Optimization  
+Relevance + CTR. Rank and convert.
+
+March: Listing Images
+Tell the story. Handle objections.
+
+April: A+ Content
+Build trust. Close the sale.
+
+[WHAT YOU GET]
+
+→ Training video each month (strategy + real examples)
+→ Scorecard to audit your listing
+→ Templates for immediate implementation
+→ Live workshop to review your work
+
+[CTA SECTION]
+
+"Enter your email to start the challenge"
+
+[Email input field]
+[Button: Start the Challenge →]
+
+[FOOTER]
+Small text: "The challenge runs inside Conversion Club ($159/month)"
+```
+
+**Design notes:**
+- Clean, minimal, lots of white space
+- Mobile-first (single column on mobile)
+- No navigation bar (reduce distractions)
+- Brand colors from Keplo
+- Optional: Preview image of dashboard/content
+
+**Functionality:**
+- Email validation (format check)
+- On submit: Call Keplo API to check membership
+- Loading state while checking
+- Redirect based on result
+
+---
+
+### Page 2a: Member Onboarding
+
+**Route:** `/challenge/setup`
+
+**Purpose:** Set up the member for the challenge
+
+**Step 1: Welcome**
+```
+"You're in, [Name]!"
+
+The Double Your Conversion Challenge starts now.
+
+4 months. 4 levers. Let's fix what actually matters.
+
+[Continue →]
+```
+
+**Step 2: Connect Amazon (if not connected)**
+```
+"Connect your Amazon account"
+
+This lets us pull your listing data for the challenge.
+
+[Connect Amazon Seller Central →]
+
+[Skip for now]
+```
+
+**Step 3: Select Primary ASIN**
+```
+"Choose your challenge ASIN"
+
+Pick one product to focus on for the next 4 months.
+(You can optimize others too, but this is your primary focus.)
+
+[Dropdown or search: Select ASIN]
+[If connected: Show list of their ASINs]
+[If not connected: Manual ASIN input field]
+
+[Start the Challenge →]
+```
+
+**Step 4: Redirect to Dashboard**
+- Send to challenge dashboard inside Keplo app
+- January content unlocked
+
+---
+
+### Page 2b: Non-Member Education Page
+
+**Route:** `/challenge/join`
+
+**Purpose:** Explain CC value and redirect to signup
+
+**Content:**
+
+```
+[HEADER]
+
+"The Challenge runs inside Conversion Club"
+
+[BODY]
+
+Conversion Club is a membership for Amazon brands serious about 
+improving their conversion rate.
+
+The Double Your Conversion Challenge is just one part of what you get.
+
+[WHAT'S INCLUDED]
+
+→ Double Your Conversion Challenge (4-month program)
+→ Monthly training videos on CRO tactics
+→ Access to Keplo app (AI-powered listing optimization)
+→ Private community of Amazon sellers
+→ Monthly live workshops and Q&A
+
+[PRICING]
+
+$159/month
+Cancel anytime.
+
+[CTA]
+
+[Join Conversion Club →]
+Links to: https://stan.store/keplo/p/amazon-ai-club
+
+[SMALL TEXT]
+
+"After joining, return here and we'll verify your membership automatically."
+
+[Already a member? Check again →]
+Links to: /challenge (to re-enter email)
+```
+
+**Functionality:**
+- "Join Conversion Club" opens stan.store link in new tab
+- Store email in session/localStorage
+- Show option to check verification status
+
+---
+
+### Page 3: Verification Waiting Page
+
+**Route:** `/challenge/verify`
+
+**Purpose:** Poll for membership confirmation after signup
+
+**Content:**
+
+```
+[MAIN]
+
+"Completing your registration..."
+
+[Animated progress indicator]
+
+"We're checking your Conversion Club membership. 
+This usually takes 1-2 minutes."
+
+[AFTER 5 MINUTES - Show reassurance]
+
+"Still checking... This can take a few minutes after payment."
+
+[AFTER 15 MINUTES - Show manual option]
+
+"Taking longer than expected?"
+
+[Check manually →] (re-triggers API check)
+[Contact support →] (mailto: or support link)
+
+[TIMEOUT AFTER 30 MINUTES]
+
+"We couldn't verify your membership yet."
+
+If you completed payment, it can take up to 10 minutes to sync.
+
+[Try again →]
+[Contact support →]
+```
+
+**Functionality:**
+- Poll Keplo API every 2 minutes
+- Max polling duration: 30 minutes
+- On success: Redirect to `/challenge/setup`
+- On timeout: Show message + trigger reminder email flow
+
+---
+
+### Page 4: Challenge Dashboard (Inside Keplo App)
+
+**Route:** Inside existing Keplo app, new section
+
+**Purpose:** Deliver challenge content month by month
+
+**Layout:**
+
+```
+[HEADER]
+Double Your Conversion Challenge
+Month 1 of 4: Main Image
+
+[PROGRESS BAR]
+[■■□□] January | February | March | April
+
+[CURRENT MONTH CONTENT]
+
+January: Main Image
+"Stop the scroll. Win the click."
+
+[Video thumbnail] Training Video (23 min)
+↳ Unlocked ✓
+
+[Document icon] Main Image Scorecard
+↳ Download PDF
+
+[Template icon] Image Brief Template  
+↳ Download
+
+[Calendar icon] Live Workshop
+↳ January 15, 2026 at 3pm EST
+↳ [Add to calendar] [Join link - closer to date]
+
+[YOUR ASIN]
+[Show selected ASIN with current main image]
+[Run Main Image Audit →]
+
+[UPCOMING]
+
+February: Title Optimization - Unlocks Feb 1
+March: Listing Images - Unlocks Mar 1
+April: A+ Content - Unlocks Apr 1
+```
+
+**Functionality:**
+- Content unlocks on the 1st of each month
+- Progress saves per user
+- ASIN selection can be changed
+- Integrates with existing Keplo features (audit tools, etc.)
+
+---
+
+## Reminder Email Sequence (Non-Member Timeout)
+
+**Trigger:** User entered email, clicked join, but membership not confirmed within 30 minutes
+
+**Email 1: Sent immediately after timeout**
+
+```
+Subject: Did something go wrong?
+
+Hey,
+
+You started signing up for the Double Your Conversion Challenge but we couldn't confirm your Conversion Club membership.
+
+If you completed payment, sometimes it takes a few minutes to sync. 
+
+Click here to check again: [Verify my membership →]
+
+If you didn't complete signup, no worries. Here's the link when you're ready:
+
+[Join Conversion Club →]
+
+The challenge starts January 1st. Don't miss Main Image month.
+
+Dorian
+```
+
+**Email 2: Sent 24 hours later (if still not confirmed)**
+
+```
+Subject: Still want in?
+
+Hey,
+
+Just checking in. You started the Double Your Conversion Challenge signup yesterday but didn't complete it.
+
+The challenge kicks off January 1st with Main Image month, the single biggest CTR lever most brands get wrong.
+
+If you're still interested:
+
+[Complete your signup →]
+
+If not, no problem. I'll stop emailing about this.
+
+Dorian
+```
+
+---
+
+## API Requirements
+
+### Endpoint 1: Check Membership
+
+```
+GET /api/challenge/check-membership
+Query: ?email=user@example.com
+
+Response (member):
+{
+  "isMember": true,
+  "memberSince": "2024-03-15",
+  "name": "John Smith"
+}
+
+Response (non-member):
+{
+  "isMember": false
+}
+```
+
+### Endpoint 2: Create Pending User
+
+```
+POST /api/challenge/pending
+Body: { "email": "user@example.com" }
+
+Purpose: Store email for reminder sequence if they don't complete signup
+```
+
+### Endpoint 3: Get Challenge Progress
+
+```
+GET /api/challenge/progress
+Auth: Required (logged in user)
+
+Response:
+{
+  "currentMonth": 1,
+  "selectedAsin": "B00EXAMPLE",
+  "completedModules": ["jan-video", "jan-scorecard"],
+  "workshopRegistered": true
+}
+```
+
+---
+
+## Tech Stack Suggestion (Replit)
+
+- **Frontend:** React or Next.js (simple, fast)
+- **Styling:** Tailwind CSS (matches Keplo aesthetic)
+- **State:** localStorage for email persistence during flow
+- **API calls:** fetch to existing Keplo backend
+- **Hosting:** Replit or deploy to same domain as Keplo
+
+---
+
+## Files to Create
+
+```
+/challenge
+  ├── page.tsx (or index.jsx)      # Landing page
+  ├── join/page.tsx                 # Education page for non-members
+  ├── verify/page.tsx               # Polling/waiting page
+  ├── setup/page.tsx                # Member onboarding steps
+  └── components/
+      ├── EmailForm.tsx             # Email input component
+      ├── MonthCard.tsx             # Display each month's info
+      ├── ProgressBar.tsx           # 4-month progress indicator
+      └── LoadingSpinner.tsx        # Verification loading state
+```
+
+---
+
+## Launch Checklist
+
+- [ ] Landing page live at /challenge
+- [ ] API endpoint for membership check working
+- [ ] Stan.store link correct and tested
+- [ ] Polling logic tested (success + timeout paths)
+- [ ] Reminder emails set up in email system
+- [ ] Dashboard section added to Keplo app
+- [ ] January content uploaded (video, scorecard, template)
+- [ ] Workshop scheduled and calendar link ready
+- [ ] Mobile responsive testing
+- [ ] Analytics/tracking on key events
+
+---
+
+## Questions for Development
+
+1. Should `/challenge` be a subdomain (challenge.keplo.com) or path (app.keplo.com/challenge)?
+
+2. Do we need a "preview" mode for non-members to see locked content?
+
+3. Should the dashboard show other members' progress (social proof/leaderboard)?
+
+4. Do you want Slack/Discord notifications when someone completes signup?

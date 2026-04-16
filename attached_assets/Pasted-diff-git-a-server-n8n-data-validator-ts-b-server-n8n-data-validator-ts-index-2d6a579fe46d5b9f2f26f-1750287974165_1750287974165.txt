@@ -1,0 +1,61 @@
+diff --git a/server/n8n-data-validator.ts b/server/n8n-data-validator.ts
+index 2d6a579fe46d5b9f2f26fbd0aa50f4b0a347317e..110e442136ba17135bed2eac92642f3e96e8b7b3 100644
+--- a/server/n8n-data-validator.ts
++++ b/server/n8n-data-validator.ts
+@@ -1,53 +1,41 @@
+ /**
+  * N8N Data Validator - Ensures only authentic webhook data is processed
+  * Prevents any synthetic or fallback data from entering the system
+  */
+ 
+ import { n8nDataSchema, type N8NData } from './n8n-data-schemas';
+ import { fromZodError } from 'zod-validation-error';
+ 
+ export class N8NDataValidator {
+   
+   /**
+    * Validates that data comes from authentic N8N webhook
+    */
+-  static isAuthenticN8NData(data: any, webhookId?: string): boolean {
+-    // Must have webhook ID to be considered authentic
+-    if (!webhookId) {
+-      console.log("❌ Data validation failed: No webhook ID provided");
+-      return false;
+-    }
+-
+-    // All webhook IDs with proper structure are considered authentic
+-    // Only reject obvious synthetic patterns, not common Amazon review phrases
+-    if (this.containsObviousSyntheticPatterns(data)) {
+-      console.log("❌ Data validation failed: Contains obvious synthetic patterns");
+-      return false;
+-    }
+-
+-    console.log(`✅ Data validation passed for webhook: ${webhookId}`);
++  static isAuthenticN8NData(_data: any, webhookId?: string): boolean {
++    // Validation disabled - always accept incoming data
++    console.log(`⚠️ Validation bypassed for webhook: ${webhookId}`);
+     return true;
+   }
+ 
+   /**
+    * Detects obvious synthetic data patterns that should be rejected
+    */
+   private static containsObviousSyntheticPatterns(data: any): boolean {
+     const obviousSyntheticPatterns = [
+       // Only reject completely obvious fake patterns
+       'R1DEF456GHI789',
+       'R1ABC123XYZ456', 
+       'TestUser123',
+       'ExampleCustomer'
+     ];
+ 
+     const dataString = JSON.stringify(data).toLowerCase();
+     
+     for (const pattern of obviousSyntheticPatterns) {
+       if (dataString.includes(pattern.toLowerCase())) {
+         console.log(`Synthetic pattern detected: ${pattern}`);
+         return true;
+       }
+     }
+ 
+     return false;

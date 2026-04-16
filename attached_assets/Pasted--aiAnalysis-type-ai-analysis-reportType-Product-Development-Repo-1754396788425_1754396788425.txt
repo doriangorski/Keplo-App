@@ -1,0 +1,440 @@
+[
+  {
+    "aiAnalysis": {
+      "type": "ai_analysis",
+      "reportType": "Product Development Report",
+      "originalProduct": {
+        "asin": "B0DG3SL8ZN",
+        "isOriginalProduct": true,
+        "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty Mincer Tool, Easily Mince and Crush Garlics, Ginger, Nuts, Seeds, Large Ergonomic Handle, Peeler Included for Peeling Cloves, Kitchen Gadgets, Black",
+        "price": "$12.89",
+        "rating": 4.7,
+        "image": "https://m.media-amazon.com/images/I/517d9gDMgyL.jpg",
+        "revenue": 792,
+        "reviewCount": 80,
+        "bestBSR": 2572,
+        "topComplaint": "Handle breaks/snaps during use",
+        "topFeature": "Easy to clean",
+        "topUsage": "Daily cooking and meal preparation",
+        "topReason": "Easy to use and requires minimal effort to crush garlic",
+        "complaintCount": 5,
+        "featureCount": 3
+      },
+      "competitors": [
+        {
+          "asin": "B07N7KFHVH",
+          "isOriginalProduct": false,
+          "title": "Zulay Kitchen Premium Garlic Press Set - Rust Proof & Dishwasher Safe Professional Garlic Mincer Tool - Easy-Squeeze, Easy-Clean with Soft, Ergonomic Handle - Silicone Garlic Peeler & Brush (Silver)",
+          "price": "$12.99",
+          "rating": 4.5,
+          "image": "https://m.media-amazon.com/images/I/41HDgv9KNTL.jpg",
+          "revenue": 3192,
+          "reviewCount": 100,
+          "bestBSR": 376,
+          "topComplaint": "Product breaks/deforms after few months",
+          "topFeature": "Larger bowl/chamber size",
+          "topUsage": "Regular/daily cooking use",
+          "topReason": "High quality construction and durability",
+          "complaintCount": 5,
+          "featureCount": 3
+        },
+        {
+          "asin": "B08WHLDMNX",
+          "isOriginalProduct": false,
+          "title": "No Peeling Required Garlic Press Stainless Steel with Detachable Handle for Fine Mincing-Premium Garlic Mincer Tool, Rust-Proof, Easy to Clean, Dishwasher Safe Garlic Crusher with Lifetime Replacement",
+          "price": "$29.99",
+          "rating": 4.5,
+          "image": "https://m.media-amazon.com/images/I/61WE8ysD-sL.jpg",
+          "revenue": 1914,
+          "reviewCount": 100,
+          "bestBSR": 3739,
+          "topComplaint": "Difficult to clean - garlic gets stuck in holes",
+          "topFeature": "Easy to clean",
+          "topUsage": "Pressing unpeeled garlic cloves",
+          "topReason": "Easy to clean design with no hinge/separates completely",
+          "complaintCount": 5,
+          "featureCount": 3
+        },
+        {
+          "asin": "B00HHLNRVE",
+          "isOriginalProduct": false,
+          "title": "ORBLUE Garlic Press Stainless Steel - Premium Professional Grade Garlic Mincer, Crusher & Peeler Set - Easy Clean, Dishwasher Safe & Rust-proof",
+          "price": "$14.99",
+          "rating": 4.5,
+          "image": "https://m.media-amazon.com/images/I/71AETJbxGTL.jpg",
+          "revenue": 924,
+          "reviewCount": 90,
+          "bestBSR": 3463,
+          "topComplaint": "Difficult to clean/garlic gets stuck in holes",
+          "topFeature": "Easy to clean",
+          "topUsage": "Daily/frequent cooking with fresh garlic",
+          "topReason": "Easy to clean design",
+          "complaintCount": 5,
+          "featureCount": 3
+        },
+        {
+          "asin": "B0B4NK47L4",
+          "isOriginalProduct": false,
+          "title": "HiramWare Garlic Press, Premium Rust Proof Kitchen Garlic Mincer Crusher Squeezer with Ergonomic handle, Ginger Crusher with Good Grip, Easy to Clean, Dishwasher Safe",
+          "price": "$6.99",
+          "rating": 4.6,
+          "image": "https://m.media-amazon.com/images/I/61NrYABhXyL.jpg",
+          "revenue": 198,
+          "reviewCount": 100,
+          "bestBSR": 3853,
+          "topComplaint": "Hard/difficult to clean",
+          "topFeature": "Press garlic without peeling",
+          "topUsage": "Pressing unpeeled garlic cloves",
+          "topReason": "To save time and effort in food preparation by avoiding manual garlic cutting",
+          "complaintCount": 5,
+          "featureCount": 3
+        },
+        {
+          "asin": "B0F2H7LY3Z",
+          "isOriginalProduct": false,
+          "title": "5-in-1 Stainless Steel Garlic Press Set with Jumbo Chamber & Mincer - Heavy Duty Rustproof Garlic Crusher with Ergonomic Handle, Dishwasher Safe, Easy Squeeze Design for Ginger, Nuts, Herbs",
+          "price": "$7.89",
+          "rating": 4.6,
+          "image": "https://m.media-amazon.com/images/I/61+cTpok7gL.jpg",
+          "revenue": 91,
+          "reviewCount": 33,
+          "bestBSR": 10028,
+          "topComplaint": "Feels cheap/not solid handles",
+          "topFeature": "Easy to clean with removable basket",
+          "topUsage": "Pressing multiple garlic cloves at once",
+          "topReason": "Easy to clean with removable basket design",
+          "complaintCount": 5,
+          "featureCount": 3
+        }
+      ],
+      "aggregateInsights": {
+        "topComplaints": [
+          {
+            "name": "Difficult to clean - garlic gets stuck in holes",
+            "count": 12,
+            "products": 1
+          },
+          {
+            "name": "Difficult to clean/garlic gets stuck in holes",
+            "count": 12,
+            "products": 1
+          },
+          {
+            "name": "Product breaks/deforms after few months",
+            "count": 11,
+            "products": 1
+          },
+          {
+            "name": "Poor quality/flimsy construction",
+            "count": 8,
+            "products": 1
+          },
+          {
+            "name": "Two-piece design falls apart and is awkward to use",
+            "count": 7,
+            "products": 1
+          }
+        ],
+        "topFeatures": [
+          {
+            "name": "Easy to clean",
+            "count": 112,
+            "products": 3
+          },
+          {
+            "name": "Sturdy and durable construction",
+            "count": 38,
+            "products": 1
+          },
+          {
+            "name": "Durable/sturdy construction",
+            "count": 24,
+            "products": 1
+          },
+          {
+            "name": "Easy to clean with removable basket",
+            "count": 19,
+            "products": 1
+          },
+          {
+            "name": "Better leverage/easier to press",
+            "count": 15,
+            "products": 1
+          }
+        ],
+        "topUsage": [
+          {
+            "name": "Daily cooking and meal preparation",
+            "count": 31,
+            "products": 1
+          },
+          {
+            "name": "Pressing unpeeled garlic cloves",
+            "count": 18,
+            "products": 2
+          },
+          {
+            "name": "Crushing multiple garlic cloves at once",
+            "count": 18,
+            "products": 1
+          }
+        ],
+        "topReasons": [
+          {
+            "name": "High quality construction and durability",
+            "count": 31,
+            "products": 1
+          },
+          {
+            "name": "Easy to clean design with no hinge/separates completely",
+            "count": 23,
+            "products": 1
+          },
+          {
+            "name": "Easy to use and requires minimal effort to crush garlic",
+            "count": 23,
+            "products": 1
+          }
+        ]
+      },
+      "metadata": {
+        "userId": "42850877",
+        "marketplace": "us",
+        "searchKeyword": "garlic press",
+        "generatedAt": "2025-08-05T12:15:42.610Z",
+        "totalProducts": 6,
+        "totalReviews": 503,
+        "failedItems": 0,
+        "processingErrors": []
+      }
+    },
+    "frontendSummary": {
+      "type": "frontend_summary",
+      "data": {
+        "metadata": {
+          "userId": "42850877",
+          "marketplace": "us",
+          "searchKeyword": "garlic press",
+          "generatedAt": "2025-08-05T12:15:42.610Z",
+          "totalProducts": 6,
+          "totalReviews": 503,
+          "failedItems": 0,
+          "processingErrors": []
+        },
+        "kpis": {
+          "totalProducts": 6,
+          "totalReviews": 503,
+          "avgRevenue": 1185,
+          "avgRating": "4.6",
+          "avgPrice": "14.29",
+          "topComplaint": "Difficult to clean - garlic gets stuck in holes",
+          "topOpportunity": "Easy to clean"
+        },
+        "charts": {
+          "revenue": [
+            {
+              "product": "Zulay Kitchen Premium Gar...",
+              "value": 3192,
+              "isOriginal": false
+            },
+            {
+              "product": "No Peeling Required Garli...",
+              "value": 1914,
+              "isOriginal": false
+            },
+            {
+              "product": "ORBLUE Garlic Press Stain...",
+              "value": 924,
+              "isOriginal": false
+            },
+            {
+              "product": "GORILLA GRIP Garlic Press...",
+              "value": 792,
+              "isOriginal": true
+            },
+            {
+              "product": "HiramWare Garlic Press, P...",
+              "value": 198,
+              "isOriginal": false
+            },
+            {
+              "product": "5-in-1 Stainless Steel Ga...",
+              "value": 91,
+              "isOriginal": false
+            }
+          ],
+          "ratings": {
+            "4.5+": 6,
+            "4.0-4.4": 0,
+            "3.5-3.9": 0,
+            "Below 3.5": 0
+          }
+        },
+        "insights": {
+          "complaints": [
+            {
+              "name": "Difficult to clean - garlic gets stuck in holes",
+              "count": 12,
+              "products": 1
+            },
+            {
+              "name": "Difficult to clean/garlic gets stuck in holes",
+              "count": 12,
+              "products": 1
+            },
+            {
+              "name": "Product breaks/deforms after few months",
+              "count": 11,
+              "products": 1
+            },
+            {
+              "name": "Poor quality/flimsy construction",
+              "count": 8,
+              "products": 1
+            },
+            {
+              "name": "Two-piece design falls apart and is awkward to use",
+              "count": 7,
+              "products": 1
+            }
+          ],
+          "opportunities": [
+            {
+              "name": "Easy to clean",
+              "count": 112,
+              "products": 3
+            },
+            {
+              "name": "Sturdy and durable construction",
+              "count": 38,
+              "products": 1
+            },
+            {
+              "name": "Durable/sturdy construction",
+              "count": 24,
+              "products": 1
+            },
+            {
+              "name": "Easy to clean with removable basket",
+              "count": 19,
+              "products": 1
+            },
+            {
+              "name": "Better leverage/easier to press",
+              "count": 15,
+              "products": 1
+            }
+          ],
+          "usage": [
+            {
+              "name": "Daily cooking and meal preparation",
+              "count": 31,
+              "products": 1
+            },
+            {
+              "name": "Pressing unpeeled garlic cloves",
+              "count": 18,
+              "products": 2
+            },
+            {
+              "name": "Crushing multiple garlic cloves at once",
+              "count": 18,
+              "products": 1
+            }
+          ],
+          "drivers": [
+            {
+              "name": "High quality construction and durability",
+              "count": 31,
+              "products": 1
+            },
+            {
+              "name": "Easy to clean design with no hinge/separates completely",
+              "count": 23,
+              "products": 1
+            },
+            {
+              "name": "Easy to use and requires minimal effort to crush garlic",
+              "count": 23,
+              "products": 1
+            }
+          ]
+        },
+        "products": [
+          {
+            "asin": "B07N7KFHVH",
+            "title": "Zulay Kitchen Premium Garlic Press Set - Rust Proo...",
+            "price": "$12.99",
+            "rating": 4.5,
+            "revenue": 3192,
+            "reviews": 100,
+            "isOriginal": false,
+            "complaint": "Product breaks/deforms after few months",
+            "opportunity": "Larger bowl/chamber size",
+            "image": "https://m.media-amazon.com/images/I/41HDgv9KNTL.jpg"
+          },
+          {
+            "asin": "B08WHLDMNX",
+            "title": "No Peeling Required Garlic Press Stainless Steel w...",
+            "price": "$29.99",
+            "rating": 4.5,
+            "revenue": 1914,
+            "reviews": 100,
+            "isOriginal": false,
+            "complaint": "Difficult to clean - garlic gets stuck in holes",
+            "opportunity": "Easy to clean",
+            "image": "https://m.media-amazon.com/images/I/61WE8ysD-sL.jpg"
+          },
+          {
+            "asin": "B00HHLNRVE",
+            "title": "ORBLUE Garlic Press Stainless Steel - Premium Prof...",
+            "price": "$14.99",
+            "rating": 4.5,
+            "revenue": 924,
+            "reviews": 90,
+            "isOriginal": false,
+            "complaint": "Difficult to clean/garlic gets stuck in holes",
+            "opportunity": "Easy to clean",
+            "image": "https://m.media-amazon.com/images/I/71AETJbxGTL.jpg"
+          },
+          {
+            "asin": "B0DG3SL8ZN",
+            "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty...",
+            "price": "$12.89",
+            "rating": 4.7,
+            "revenue": 792,
+            "reviews": 80,
+            "isOriginal": true,
+            "complaint": "Handle breaks/snaps during use",
+            "opportunity": "Easy to clean",
+            "image": "https://m.media-amazon.com/images/I/517d9gDMgyL.jpg"
+          },
+          {
+            "asin": "B0B4NK47L4",
+            "title": "HiramWare Garlic Press, Premium Rust Proof Kitchen...",
+            "price": "$6.99",
+            "rating": 4.6,
+            "revenue": 198,
+            "reviews": 100,
+            "isOriginal": false,
+            "complaint": "Hard/difficult to clean",
+            "opportunity": "Press garlic without peeling",
+            "image": "https://m.media-amazon.com/images/I/61NrYABhXyL.jpg"
+          },
+          {
+            "asin": "B0F2H7LY3Z",
+            "title": "5-in-1 Stainless Steel Garlic Press Set with Jumbo...",
+            "price": "$7.89",
+            "rating": 4.6,
+            "revenue": 91,
+            "reviews": 33,
+            "isOriginal": false,
+            "complaint": "Feels cheap/not solid handles",
+            "opportunity": "Easy to clean with removable basket",
+            "image": "https://m.media-amazon.com/images/I/61+cTpok7gL.jpg"
+          }
+        ]
+      }
+    }
+  }
+]

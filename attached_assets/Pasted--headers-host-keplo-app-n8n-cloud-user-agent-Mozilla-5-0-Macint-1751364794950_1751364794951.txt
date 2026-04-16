@@ -1,0 +1,53 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "1652",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.253.213",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "958515cfc3975b3c-VIE",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://keploscraper.com",
+      "referer": "https://keploscraper.com/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.253.213, 141.101.105.91",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-8f96v",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.253.213"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 2952,
+      "elementTitle": "Listing Image",
+      "productTitle": "American Lifetime 【New 2025 Dementia Clock Large Digital Clock for Seniors, Large Display with Custom Alarms, Clock with Day & Date for Elderly, Clear Big Numbers Font Digital Clock White",
+      "asin": "B019G79V1Q",
+      "aiImageDirection": "Listing Images Strategy\n\nImage 2 - Feature\n\nVisual: Split screen showing clock during power outage still displaying correct time while room lights are off\n\nAddresses: Primary concern about power failures affecting dementia patients\nNever Loses Time During Outages\n\nCONTENT PLAN SYNC:\n• Image Type: Feature\n• Visual Direction: Split screen showing clock during power outage still displaying correct time while room lights are off\n• Strategic Purpose: Primary concern about power failures affecting dementia patients\n• Requirements: \n\nVISUAL EXECUTION:\nSplit screen showing clock during power outage still displaying correct time while room lights are off\n\nDESIGN SPECIFICATIONS:\n• Follow listing images strategy framework\n• Maintain content plan visual consistency\n• Professional product photography\n• Clear visual hierarchy and messaging\n\nSTRATEGIC ALIGNMENT:\nPurpose: Primary concern about power failures affecting dementia patients\nPositioning: Feature image for maximum conversion impact",
+      "productImageUrl": "https://m.media-amazon.com/images/I/71KvhQqHJ5L.jpg",
+      "elementType": "listing",
+      "briefId": 250,
+      "briefID": 250,
+      "batchIndex": 1,
+      "batchSize": 1,
+      "expectedImageId": "img_2952_1751364328741_j0xqsu6ce",
+      "webhookUrl": "https://keploscraper.com/api/webhook/image-completed",
+      "executionMode": "production",
+      "marketplace": "us"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/323ae4c8-492c-40ba-b7f5-392cf4817322",
+    "executionMode": "production"
+  }
+]

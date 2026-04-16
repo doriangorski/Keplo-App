@@ -1,0 +1,36 @@
+{
+  "requestID": "test-img-gen-001",
+  "webhookid": "KVh29xwpQXgUr1hWpYopa",
+  "asin": "B0CR8LKMVH",
+  "title": "SWIFTVEST™ Running Vest for Women Men, Hydration Vest with 500ml Running Water Bottle, Lightweight Reflective Running Phone Holder, Adjustable Unisex, Running Accessories",
+  "imageUrl": "https://m.media-amazon.com/images/I/61A7LcVTcTL.jpg",
+  "marketplace": "uk",
+  "userId": "42850877",
+  "email": "dorian@keplo.com",
+  "productInfo": {
+    "category": "Sports & Outdoors",
+    "brand": "SWIFTVEST",
+    "keyFeatures": [
+      "500ml water bottle included",
+      "Lightweight reflective design", 
+      "Phone holder compartment",
+      "Adjustable unisex fit",
+      "Hydration vest for running"
+    ],
+    "targetAudience": "runners, athletes, fitness enthusiasts",
+    "mainBenefits": [
+      "Hands-free hydration during runs",
+      "Enhanced visibility with reflective elements",
+      "Convenient phone storage",
+      "Comfortable lightweight design"
+    ]
+  },
+  "imageGenerationRequest": {
+    "elementType": "hero_image",
+    "elementIndex": 0,
+    "prompt": "Create a professional Amazon main image for the SWIFTVEST Running Vest. Show the hydration vest with the 500ml water bottle prominently displayed. Add dynamic motion effects with subtle speed lines. Include reflective light glints on the vest material to highlight the safety features. Show the phone holder compartment clearly. Use pure white background (#FFFFFF). Add energetic blue and orange gradient accents around the vest to convey speed and performance. Include water droplets or hydration effects near the bottle. Professional studio lighting with soft shadows.",
+    "style": "product_photography",
+    "enhancement": "motion_effects_with_hydration_focus"
+  },
+  "callbackUrl": "https://keplo-analytics.replit.app/api/webhook/image-generation-complete"
+}

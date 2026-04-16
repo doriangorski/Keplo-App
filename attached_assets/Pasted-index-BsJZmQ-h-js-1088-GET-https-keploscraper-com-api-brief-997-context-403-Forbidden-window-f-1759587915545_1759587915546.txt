@@ -1,0 +1,162 @@
+index-BsJZmQ_h.js:1088 
+ GET https://keploscraper.com/api/brief/997/context 403 (Forbidden)
+window.fetch	@	index-BsJZmQ_h.js:1088
+(anonymous)	@	index-BsJZmQ_h.js:48
+i	@	index-BsJZmQ_h.js:48
+f	@	index-BsJZmQ_h.js:48
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.then		
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.catch		
+f	@	index-BsJZmQ_h.js:48
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.then		
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.catch		
+f	@	index-BsJZmQ_h.js:48
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.then		
+(anonymous)	@	index-BsJZmQ_h.js:48
+Promise.catch		
+f	@	index-BsJZmQ_h.js:48
+start	@	index-BsJZmQ_h.js:48
+fetch	@	index-BsJZmQ_h.js:48
+ad	@	index-BsJZmQ_h.js:48
+onSubscribe	@	index-BsJZmQ_h.js:48
+subscribe	@	index-BsJZmQ_h.js:48
+(anonymous)	@	index-BsJZmQ_h.js:48
+A2	@	index-BsJZmQ_h.js:38
+up	@	index-BsJZmQ_h.js:40
+Do	@	index-BsJZmQ_h.js:40
+WP	@	index-BsJZmQ_h.js:40
+dl	@	index-BsJZmQ_h.js:40
+cj	@	index-BsJZmQ_h.js:40
+sl	@	index-BsJZmQ_h.js:38
+(anonymous)	@	index-BsJZmQ_h.js:40
+setTimeout		
+window.setTimeout	@	index-BsJZmQ_h.js:1088
+a	@	index-BsJZmQ_h.js:48
+l	@	index-BsJZmQ_h.js:48
+batch	@	index-BsJZmQ_h.js:48
+Da	@	index-BsJZmQ_h.js:48
+setData	@	index-BsJZmQ_h.js:48
+onSuccess	@	index-BsJZmQ_h.js:48
+u	@	index-BsJZmQ_h.js:48
+Promise.then		
+f	@	index-BsJZmQ_h.js:48
+start	@	index-BsJZmQ_h.js:48
+fetch	@	index-BsJZmQ_h.js:48
+ad	@	index-BsJZmQ_h.js:48
+onSubscribe	@	index-BsJZmQ_h.js:48
+subscribe	@	index-BsJZmQ_h.js:48
+(anonymous)	@	index-BsJZmQ_h.js:48
+A2	@	index-BsJZmQ_h.js:38
+up	@	index-BsJZmQ_h.js:40
+Do	@	index-BsJZmQ_h.js:40
+cj	@	index-BsJZmQ_h.js:40
+sl	@	index-BsJZmQ_h.js:38
+WP	@	index-BsJZmQ_h.js:40
+dl	@	index-BsJZmQ_h.js:40
+lk	@	index-BsJZmQ_h.js:40
+w	@	index-BsJZmQ_h.js:25
+O	@	index-BsJZmQ_h.js:25
+
+index-BsJZmQ_h.js:1088 
+ POST https://keploscraper.com/api/briefs/997/custom-images 403 (Forbidden)
+window.fetch	@	index-BsJZmQ_h.js:1088
+S	@	index-BsJZmQ_h.js:766
+_	@	index-BsJZmQ_h.js:766
+uE	@	index-BsJZmQ_h.js:37
+hE	@	index-BsJZmQ_h.js:37
+pE	@	index-BsJZmQ_h.js:37
+Tb	@	index-BsJZmQ_h.js:37
+h2	@	index-BsJZmQ_h.js:37
+(anonymous)	@	index-BsJZmQ_h.js:37
+ly	@	index-BsJZmQ_h.js:40
+O1	@	index-BsJZmQ_h.js:37
+Sx	@	index-BsJZmQ_h.js:37
+M0	@	index-BsJZmQ_h.js:37
+EE	@	index-BsJZmQ_h.js:37
+index-BsJZmQ_h.js:1088 Upload error: Error: Unauthorized
+    at S (index-BsJZmQ_h.js:766:149100)
+    at async _ (index-BsJZmQ_h.js:766:149612)
+console.error	@	index-BsJZmQ_h.js:1088
+S	@	index-BsJZmQ_h.js:766
+await in S		
+_	@	index-BsJZmQ_h.js:766
+uE	@	index-BsJZmQ_h.js:37
+hE	@	index-BsJZmQ_h.js:37
+pE	@	index-BsJZmQ_h.js:37
+Tb	@	index-BsJZmQ_h.js:37
+h2	@	index-BsJZmQ_h.js:37
+(anonymous)	@	index-BsJZmQ_h.js:37
+ly	@	index-BsJZmQ_h.js:40
+O1	@	index-BsJZmQ_h.js:37
+Sx	@	index-BsJZmQ_h.js:37
+M0	@	index-BsJZmQ_h.js:37
+EE	@	index-BsJZmQ_h.js:37
+index-BsJZmQ_h.js:766 Design Brief Dashboard user data: 
+{id: 'zapier_support_keplo_com_1759575080784', email: 'support@keplo.com', firstName: 'Dorian', lastName: 'Gorski', profileImageUrl: null, …}
+aiClubJoinedAt
+: 
+null
+aiClubVerified
+: 
+true
+createdAt
+: 
+"2025-10-04T10:51:20.784Z"
+email
+: 
+"support@keplo.com"
+emailNotifications
+: 
+true
+firstName
+: 
+"Dorian"
+hasImageSubscription
+: 
+false
+id
+: 
+"zapier_support_keplo_com_1759575080784"
+imageOnboardingCompleted
+: 
+false
+isAdmin
+: 
+false
+isAiClubMember
+: 
+true
+lastName
+: 
+"Gorski"
+legacyZapierId
+: 
+null
+monthlyCreditsAllocatedAt
+: 
+null
+profileImageUrl
+: 
+null
+specialUser
+: 
+false
+stripeCustomerId
+: 
+null
+stripeSubscriptionId
+: 
+null
+tokens
+: 
+85
+updatedAt
+: 
+"2025-10-04T11:30:00.109Z"
+[[Prototype]]
+: 
+Object

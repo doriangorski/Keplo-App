@@ -1,0 +1,20 @@
+{
+  "errorMessage": "source.on is not a function",
+  "errorDetails": {},
+  "n8nDetails": {
+    "n8nVersion": "1.97.1 (Cloud)",
+    "binaryDataMode": "filesystem",
+    "stackTrace": [
+      "TypeError: source.on is not a function",
+      "    at Function.DelayedStream.create (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/delayed-stream@1.0.0/node_modules/delayed-stream/lib/delayed_stream.js:33:10)",
+      "    at FormData.CombinedStream.append (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/combined-stream@1.0.8/node_modules/combined-stream/lib/combined_stream.js:45:37)",
+      "    at FormData.append (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/form-data@4.0.0/node_modules/form-data/lib/form_data.js:75:3)",
+      "    at prepareRequestBody (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-nodes-base@file+packages+nodes-base_@aws-sdk+credential-providers@3.808.0_asn1.js@5_12b981d6b49d407a163f4d5244314033/node_modules/n8n-nodes-base/nodes/HttpRequest/GenericFunctions.ts:272:13)",
+      "    at ExecuteContext.execute (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-nodes-base@file+packages+nodes-base_@aws-sdk+credential-providers@3.808.0_asn1.js@5_12b981d6b49d407a163f4d5244314033/node_modules/n8n-nodes-base/nodes/HttpRequest/V3/HttpRequestV3.node.ts:343:35)",
+      "    at WorkflowExecute.runNode (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_openai@4.78.1_encoding@0.1.13_zod@3.24.1_/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:1185:32)",
+      "    at /usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_openai@4.78.1_encoding@0.1.13_zod@3.24.1_/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:1534:38",
+      "    at processTicksAndRejections (node:internal/process/task_queues:95:5)",
+      "    at /usr/local/lib/node_modules/n8n/node_modules/.pnpm/n8n-core@file+packages+core_openai@4.78.1_encoding@0.1.13_zod@3.24.1_/node_modules/n8n-core/src/execution-engine/workflow-execute.ts:2098:11"
+    ]
+  }
+}

@@ -1,0 +1,670 @@
+# Keplo Main Image Integration - Step 3 Implementation Guide
+
+**Document:** Step 3 - Onboarding Flow & Asset Collection  
+**Platform:** Replit App Integration  
+**Date:** July 13, 2025  
+**Version:** 1.0
+
+-----
+
+## Overview
+
+This guide implements the multi-step onboarding flow for new Main Image subscribers. This step collects business information, brand assets, product details, and creative preferences needed to deliver professional images.
+
+-----
+
+## Step 1: Database Schema for Onboarding
+
+### 1.1 Add Onboarding Tables
+
+```sql
+-- Onboarding progress tracking
+CREATE TABLE onboarding_progress (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+  current_step INTEGER DEFAULT 1,
+  completed_steps INTEGER[] DEFAULT '{}',
+  business_profile JSONB DEFAULT '{}',
+  brand_guidelines JSONB DEFAULT '{}',
+  creative_preferences JSONB DEFAULT '{}',
+  is_completed BOOLEAN DEFAULT FALSE,
+  started_at TIMESTAMP DEFAULT NOW(),
+  completed_at TIMESTAMP,
+  updated_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Brand assets storage
+CREATE TABLE brand_assets (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+  asset_type VARCHAR(20) NOT NULL CHECK (asset_type IN ('logo', 'brand_colors', 'fonts', 'style_guide')),
+  file_name VARCHAR(255),
+  file_path VARCHAR(500),
+  file_size INTEGER,
+  metadata JSONB DEFAULT '{}',
+  uploaded_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Product setup for subscribers
+CREATE TABLE subscriber_products (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+  product_name VARCHAR(255) NOT NULL,
+  asin VARCHAR(20),
+  marketplace VARCHAR(10) DEFAULT 'US',
+  category VARCHAR(100),
+  selling_points TEXT[],
+  target_audience TEXT,
+  competitors TEXT[],
+  is_active BOOLEAN DEFAULT TRUE,
+  created_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Create indexes
+CREATE INDEX idx_onboarding_progress_user_id ON onboarding_progress(user_id);
+CREATE INDEX idx_brand_assets_user_id ON brand_assets(user_id);
+CREATE INDEX idx_subscriber_products_user_id ON subscriber_products(user_id);
+```
+
+### 1.2 Update Drizzle Schema (`server/db/schema.ts`)
+
+```typescript
+// Add to schema file
+export const onboardingProgress = pgTable('onboarding_progress', {
+  id: serial('id').primaryKey(),
+  userId: integer('user_id').references(() => users.id, { onDelete: 'cascade' }).notNull(),
+  currentStep: integer('current_step').default(1).notNull(),
+  completedSteps: integer('completed_steps').array().default([]),
+  businessProfile: json('business_profile').default({}),
+  brandGuidelines: json('brand_guidelines').default({}),
+  creativePreferences: json('creative_preferences').default({}),
+  isCompleted: boolean('is_completed').default(false).notNull(),
+  startedAt: timestamp('started_at').defaultNow().notNull(),
+  completedAt: timestamp('completed_at'),
+  updatedAt: timestamp('updated_at').defaultNow().notNull(),
+});
+
+export const brandAssets = pgTable('brand_assets', {
+  id: serial('id').primaryKey(),
+  userId: integer('user_id').references(() => users.id, { onDelete: 'cascade' }).notNull(),
+  assetType: varchar('asset_type', { length: 20 }).notNull(),
+  fileName: varchar('file_name', { length: 255 }),
+  filePath: varchar('file_path', { length: 500 }),
+  fileSize: integer('file_size'),
+  metadata: json('metadata').default({}),
+  uploadedAt: timestamp('uploaded_at').defaultNow().notNull(),
+});
+
+export const subscriberProducts = pgTable('subscriber_products', {
+  id: serial('id').primaryKey(),
+  userId: integer('user_id').references(() => users.id, { onDelete: 'cascade' }).notNull(),
+  productName: varchar('product_name', { length: 255 }).notNull(),
+  asin: varchar('asin', { length: 20 }),
+  marketplace: varchar('marketplace', { length: 10 }).default('US'),
+  category: varchar('category', { length: 100 }),
+  sellingPoints: text('selling_points').array(),
+  targetAudience: text('target_audience'),
+  competitors: text('competitors').array(),
+  isActive: boolean('is_active').default(true).notNull(),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+});
+```
+
+-----
+
+## Step 2: Onboarding Database Functions
+
+### 2.1 Create `server/db/onboarding.ts`
+
+```typescript
+import { db } from './index';
+import { onboardingProgress, brandAssets, subscriberProducts, users } from './schema';
+import { eq } from 'drizzle-orm';
+
+export interface OnboardingData {
+  currentStep: number;
+  completedSteps: number[];
+  businessProfile?: any;
+  brandGuidelines?: any;
+  creativePreferences?: any;
+}
+
+export async function getOnboardingProgress(userId: number) {
+  const [progress] = await db
+    .select()
+    .from(onboardingProgress)
+    .where(eq(onboardingProgress.userId, userId));
+  
+  if (!progress) {
+    // Create initial progress record
+    const [newProgress] = await db.insert(onboardingProgress).values({
+      userId,
+      currentStep: 1,
+      completedSteps: [],
+    }).returning();
+    return newProgress;
+  }
+  
+  return progress;
+}
+
+export async function updateOnboardingProgress(userId: number, data: Partial<OnboardingData>) {
+  const [updated] = await db
+    .update(onboardingProgress)
+    .set({ 
+      ...data,
+      updatedAt: new Date()
+    })
+    .where(eq(onboardingProgress.userId, userId))
+    .returning();
+  
+  return updated;
+}
+
+export async function completeOnboarding(userId: number) {
+  const [completed] = await db
+    .update(onboardingProgress)
+    .set({
+      isCompleted: true,
+      completedAt: new Date(),
+      currentStep: 8,
+      completedSteps: [1, 2, 3, 4, 5, 6, 7, 8],
+    })
+    .where(eq(onboardingProgress.userId, userId))
+    .returning();
+
+  // Update user flag
+  await db.update(users)
+    .set({ imageOnboardingCompleted: true })
+    .where(eq(users.id, userId));
+
+  return completed;
+}
+
+export async function saveBrandAsset(userId: number, assetData: {
+  assetType: string;
+  fileName: string;
+  filePath: string;
+  fileSize: number;
+  metadata?: any;
+}) {
+  const [asset] = await db.insert(brandAssets).values({
+    userId,
+    ...assetData,
+  }).returning();
+  
+  return asset;
+}
+
+export async function saveSubscriberProduct(userId: number, productData: {
+  productName: string;
+  asin?: string;
+  marketplace?: string;
+  category?: string;
+  sellingPoints?: string[];
+  targetAudience?: string;
+  competitors?: string[];
+}) {
+  const [product] = await db.insert(subscriberProducts).values({
+    userId,
+    ...productData,
+  }).returning();
+  
+  return product;
+}
+```
+
+-----
+
+## Step 3: Onboarding API Endpoints
+
+### 3.1 Create `server/routes/onboarding.ts`
+
+```typescript
+import { Router } from 'express';
+import { requireAuth } from '../middleware/auth';
+import { 
+  getOnboardingProgress, 
+  updateOnboardingProgress, 
+  completeOnboarding,
+  saveBrandAsset,
+  saveSubscriberProduct 
+} from '../db/onboarding';
+import { getUserImageSubscription } from '../db/imageSubscriptions';
+
+const router = Router();
+
+// Get onboarding progress
+router.get('/progress', requireAuth, async (req, res) => {
+  try {
+    // Check if user has subscription
+    const subscription = await getUserImageSubscription(req.user!.id);
+    if (!subscription) {
+      return res.status(403).json({ error: 'Active subscription required' });
+    }
+
+    const progress = await getOnboardingProgress(req.user!.id);
+    res.json(progress);
+  } catch (error) {
+    console.error('Error fetching onboarding progress:', error);
+    res.status(500).json({ error: 'Failed to fetch progress' });
+  }
+});
+
+// Update onboarding step
+router.post('/step/:stepNumber', requireAuth, async (req, res) => {
+  try {
+    const stepNumber = parseInt(req.params.stepNumber);
+    const stepData = req.body;
+    
+    const currentProgress = await getOnboardingProgress(req.user!.id);
+    const completedSteps = [...currentProgress.completedSteps];
+    
+    if (!completedSteps.includes(stepNumber)) {
+      completedSteps.push(stepNumber);
+    }
+
+    const updateData: any = {
+      currentStep: Math.max(stepNumber + 1, currentProgress.currentStep),
+      completedSteps,
+    };
+
+    // Save step-specific data
+    switch (stepNumber) {
+      case 1: // Business Profile
+        updateData.businessProfile = stepData;
+        break;
+      case 2: // Brand Guidelines
+        updateData.brandGuidelines = stepData;
+        break;
+      case 6: // Creative Preferences
+        updateData.creativePreferences = stepData;
+        break;
+    }
+
+    const updated = await updateOnboardingProgress(req.user!.id, updateData);
+    res.json(updated);
+  } catch (error) {
+    console.error('Error updating onboarding step:', error);
+    res.status(500).json({ error: 'Failed to update step' });
+  }
+});
+
+// Complete onboarding
+router.post('/complete', requireAuth, async (req, res) => {
+  try {
+    const completed = await completeOnboarding(req.user!.id);
+    res.json({ message: 'Onboarding completed successfully', progress: completed });
+  } catch (error) {
+    console.error('Error completing onboarding:', error);
+    res.status(500).json({ error: 'Failed to complete onboarding' });
+  }
+});
+
+// Save product information
+router.post('/product', requireAuth, async (req, res) => {
+  try {
+    const product = await saveSubscriberProduct(req.user!.id, req.body);
+    res.json(product);
+  } catch (error) {
+    console.error('Error saving product:', error);
+    res.status(500).json({ error: 'Failed to save product' });
+  }
+});
+
+export default router;
+```
+
+### 3.2 Add to main server (`server/index.ts`)
+
+```typescript
+import onboardingRoutes from './routes/onboarding';
+app.use('/api/onboarding', onboardingRoutes);
+```
+
+-----
+
+## Step 4: Onboarding Components
+
+### 4.1 Create `src/components/OnboardingWizard.tsx`
+
+```typescript
+import { useState, useEffect } from 'react';
+import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
+import { Button } from './ui/button';
+import { Card, CardContent, CardHeader, CardTitle } from './ui/card';
+import { Progress } from './ui/progress';
+import BusinessProfileStep from './onboarding/BusinessProfileStep';
+import BrandGuidelinesStep from './onboarding/BrandGuidelinesStep';
+import ProductSetupStep from './onboarding/ProductSetupStep';
+import CreativePreferencesStep from './onboarding/CreativePreferencesStep';
+
+const STEPS = [
+  { id: 1, title: 'Business Profile', component: BusinessProfileStep },
+  { id: 2, title: 'Brand Guidelines', component: BrandGuidelinesStep },
+  { id: 3, title: 'Product Setup', component: ProductSetupStep },
+  { id: 4, title: 'Creative Preferences', component: CreativePreferencesStep },
+];
+
+export default function OnboardingWizard() {
+  const [currentStepData, setCurrentStepData] = useState({});
+  const queryClient = useQueryClient();
+
+  const { data: progress, isLoading } = useQuery({
+    queryKey: ['onboardingProgress'],
+    queryFn: async () => {
+      const response = await fetch('/api/onboarding/progress');
+      return response.json();
+    },
+  });
+
+  const updateStepMutation = useMutation({
+    mutationFn: async ({ stepNumber, data }: { stepNumber: number; data: any }) => {
+      const response = await fetch(`/api/onboarding/step/${stepNumber}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      return response.json();
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['onboardingProgress'] });
+    },
+  });
+
+  const completeOnboardingMutation = useMutation({
+    mutationFn: async () => {
+      const response = await fetch('/api/onboarding/complete', { method: 'POST' });
+      return response.json();
+    },
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ['onboardingProgress'] });
+      // Redirect to dashboard
+      window.location.href = '/images';
+    },
+  });
+
+  const handleNextStep = (stepNumber: number, data: any) => {
+    updateStepMutation.mutate({ stepNumber, data });
+  };
+
+  const handleComplete = () => {
+    completeOnboardingMutation.mutate();
+  };
+
+  if (isLoading) {
+    return <div className="p-6">Loading onboarding...</div>;
+  }
+
+  if (progress?.isCompleted) {
+    return (
+      <div className="p-6 text-center">
+        <h2 className="text-2xl font-bold text-green-600 mb-4">Onboarding Complete!</h2>
+        <p className="mb-4">Your account is set up and ready for image projects.</p>
+        <Button onClick={() => window.location.href = '/images'}>Go to Dashboard</Button>
+      </div>
+    );
+  }
+
+  const currentStep = progress?.currentStep || 1;
+  const completedSteps = progress?.completedSteps || [];
+  const progressPercentage = (completedSteps.length / STEPS.length) * 100;
+
+  const CurrentStepComponent = STEPS.find(step => step.id === currentStep)?.component;
+
+  return (
+    <div className="max-w-4xl mx-auto p-6">
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-center">Main Images Setup</CardTitle>
+          <div className="space-y-2">
+            <div className="flex justify-between text-sm text-gray-600">
+              <span>Step {currentStep} of {STEPS.length}</span>
+              <span>{Math.round(progressPercentage)}% Complete</span>
+            </div>
+            <Progress value={progressPercentage} className="w-full" />
+          </div>
+        </CardHeader>
+        
+        <CardContent>
+          {CurrentStepComponent && (
+            <CurrentStepComponent
+              onNext={(data: any) => handleNextStep(currentStep, data)}
+              onComplete={handleComplete}
+              initialData={getStepData(progress, currentStep)}
+              isLastStep={currentStep === STEPS.length}
+            />
+          )}
+        </CardContent>
+      </Card>
+    </div>
+  );
+}
+
+function getStepData(progress: any, stepNumber: number) {
+  switch (stepNumber) {
+    case 1: return progress?.businessProfile || {};
+    case 2: return progress?.brandGuidelines || {};
+    case 4: return progress?.creativePreferences || {};
+    default: return {};
+  }
+}
+```
+
+### 4.2 Create `src/components/onboarding/BusinessProfileStep.tsx`
+
+```typescript
+import { useState } from 'react';
+import { Button } from '../ui/button';
+import { Input } from '../ui/input';
+import { Label } from '../ui/label';
+import { Textarea } from '../ui/textarea';
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '../ui/select';
+
+interface Props {
+  onNext: (data: any) => void;
+  initialData: any;
+}
+
+export default function BusinessProfileStep({ onNext, initialData }: Props) {
+  const [data, setData] = useState({
+    businessName: initialData.businessName || '',
+    contactName: initialData.contactName || '',
+    primaryMarketplace: initialData.primaryMarketplace || 'US',
+    businessType: initialData.businessType || '',
+    monthlyRevenue: initialData.monthlyRevenue || '',
+    productCategories: initialData.productCategories || '',
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    onNext(data);
+  };
+
+  return (
+    <form onSubmit={handleSubmit} className="space-y-6">
+      <div className="text-center mb-6">
+        <h3 className="text-xl font-semibold">Business Profile</h3>
+        <p className="text-gray-600">Tell us about your Amazon business</p>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-4">
+        <div>
+          <Label htmlFor="businessName">Business Name *</Label>
+          <Input
+            id="businessName"
+            value={data.businessName}
+            onChange={(e) => setData({...data, businessName: e.target.value})}
+            required
+          />
+        </div>
+        
+        <div>
+          <Label htmlFor="contactName">Contact Name *</Label>
+          <Input
+            id="contactName"
+            value={data.contactName}
+            onChange={(e) => setData({...data, contactName: e.target.value})}
+            required
+          />
+        </div>
+      </div>
+
+      <div className="grid md:grid-cols-2 gap-4">
+        <div>
+          <Label>Primary Marketplace *</Label>
+          <Select value={data.primaryMarketplace} onValueChange={(value) => setData({...data, primaryMarketplace: value})}>
+            <SelectTrigger>
+              <SelectValue />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="US">United States</SelectItem>
+              <SelectItem value="UK">United Kingdom</SelectItem>
+              <SelectItem value="CA">Canada</SelectItem>
+              <SelectItem value="DE">Germany</SelectItem>
+              <SelectItem value="FR">France</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+        
+        <div>
+          <Label>Monthly Revenue Range</Label>
+          <Select value={data.monthlyRevenue} onValueChange={(value) => setData({...data, monthlyRevenue: value})}>
+            <SelectTrigger>
+              <SelectValue placeholder="Select range" />
+            </SelectTrigger>
+            <SelectContent>
+              <SelectItem value="under-10k">Under $10k</SelectItem>
+              <SelectItem value="10k-25k">$10k - $25k</SelectItem>
+              <SelectItem value="25k-50k">$25k - $50k</SelectItem>
+              <SelectItem value="50k-100k">$50k - $100k</SelectItem>
+              <SelectItem value="over-100k">Over $100k</SelectItem>
+            </SelectContent>
+          </Select>
+        </div>
+      </div>
+
+      <div>
+        <Label htmlFor="productCategories">Product Categories</Label>
+        <Textarea
+          id="productCategories"
+          placeholder="e.g., Home & Kitchen, Electronics, Sports & Outdoors"
+          value={data.productCategories}
+          onChange={(e) => setData({...data, productCategories: e.target.value})}
+          rows={3}
+        />
+      </div>
+
+      <div className="flex justify-end">
+        <Button type="submit">Continue</Button>
+      </div>
+    </form>
+  );
+}
+```
+
+-----
+
+## Step 5: Update Routes and Dashboard
+
+### 5.1 Update `src/pages/ImageDashboard.tsx`
+
+```typescript
+import { useEffect, useState } from 'react';
+import { useQuery } from '@tanstack/react-query';
+import OnboardingWizard from '../components/OnboardingWizard';
+import SubscriptionPlans from '../components/SubscriptionPlans';
+
+export default function ImageDashboard() {
+  const { data: subscriptionData, isLoading: subLoading } = useQuery({
+    queryKey: ['imageSubscription'],
+    queryFn: async () => {
+      const response = await fetch('/api/images/subscription');
+      return response.json();
+    },
+  });
+
+  const { data: user } = useQuery({
+    queryKey: ['user'],
+    queryFn: async () => {
+      const response = await fetch('/api/auth/user');
+      return response.json();
+    },
+  });
+
+  if (subLoading) {
+    return <div className="p-6">Loading...</div>;
+  }
+
+  // No subscription - show plans
+  if (!subscriptionData?.hasSubscription) {
+    return (
+      <div className="p-6 max-w-7xl mx-auto">
+        <div className="text-center mb-8">
+          <h1 className="text-3xl font-bold mb-4">Professional Amazon Main Images</h1>
+          <p className="text-lg text-gray-600 mb-6">
+            Get professionally designed main image variations delivered monthly
+          </p>
+        </div>
+        <SubscriptionPlans onSelectPlan={handleSelectPlan} />
+      </div>
+    );
+  }
+
+  // Has subscription but onboarding not complete
+  if (!user?.imageOnboardingCompleted) {
+    return (
+      <div className="min-h-screen bg-gray-50 py-8">
+        <OnboardingWizard />
+      </div>
+    );
+  }
+
+  // Full dashboard (implement in Step 4)
+  return (
+    <div className="p-6">
+      <h1 className="text-2xl font-bold mb-6">Main Images Dashboard</h1>
+      <div className="text-center text-gray-500">
+        Project management coming in Step 4...
+      </div>
+    </div>
+  );
+}
+```
+
+-----
+
+## Verification Checklist
+
+- [ ] Database tables created for onboarding
+- [ ] API endpoints handle onboarding steps
+- [ ] Multi-step wizard displays correctly
+- [ ] Progress tracking works
+- [ ] Step data saves properly
+- [ ] Onboarding completion updates user status
+- [ ] Dashboard redirects to onboarding when needed
+- [ ] File upload preparation (basic structure)
+
+-----
+
+## Next Steps
+
+After completing Step 3:
+
+1. **Step 4:** Project management and file upload system
+1. **Step 5:** Designer workflow and delivery notifications
+
+-----
+
+**⚠️ Important Notes:**
+
+- Test each onboarding step thoroughly
+- Implement remaining step components (BrandGuidelinesStep, ProductSetupStep, CreativePreferencesStep)
+- Add file upload functionality for brand assets
+- Set up email reminders for incomplete onboarding
+
+-----
+
+**Estimated Time:** 6-7 hours  
+**Complexity:** Medium-High (Multi-step forms, progress tracking)  
+**Dependencies:** Steps 1 & 2 completed

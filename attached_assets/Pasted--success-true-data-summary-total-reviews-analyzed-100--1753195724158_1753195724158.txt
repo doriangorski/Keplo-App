@@ -1,0 +1,152 @@
+[
+  {
+    "success": true,
+    "data": {
+      "summary": {
+        "total_reviews_analyzed": 100,
+        "positive_reviews_count": 96,
+        "avg_rating": 4.71,
+        "date_range": "07/17 - 07/20"
+      },
+      "purchase_drivers": [
+        {
+          "reason": "Sharp blades",
+          "mention_count": 56,
+          "impact_level": "High",
+          "example_quote": "The blades are super sharp",
+          "review_ids": [
+            "R2S56IKQU0YLG0",
+            "RU95S2SQK7DXV",
+            "R3GFTV0H6YSI8W",
+            "R2E3BURB2WTQT7",
+            "R37PJF35TYCOVK"
+          ]
+        },
+        {
+          "reason": "Ease of use",
+          "mention_count": 52,
+          "impact_level": "High",
+          "example_quote": "Easy to assemble and use",
+          "review_ids": [
+            "RABCD1LQ93K87",
+            "RK8VCAQU6KFEK",
+            "R1SGHYWKQMWMKJ",
+            "R1C82E9UAZEK5F"
+          ]
+        },
+        {
+          "reason": "Multiple attachments",
+          "mention_count": 35,
+          "impact_level": "High",
+          "example_quote": "Lots of attachments",
+          "review_ids": [
+            "R3I3W2KSJMK8T9",
+            "R1IACQQF6WN5JL"
+          ]
+        }
+      ],
+      "product_strengths": [
+        {
+          "feature": "Sharpness",
+          "mention_count": 78,
+          "satisfaction_level": "Excellent",
+          "example_quote": "It is sharp",
+          "review_ids": [
+            "R23D5U63U8YNEA",
+            "RU95S2SQK7DXV",
+            "R1SGHYWKQMWMKJ",
+            "R36G4050DV4L3H"
+          ]
+        },
+        {
+          "feature": "Easy to clean",
+          "mention_count": 42,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Easy to clean",
+          "review_ids": [
+            "R8BP13ZCAVOJL",
+            "R36HM99C5W1NE8",
+            "R1RB2V5X0SD0EE"
+          ]
+        },
+        {
+          "feature": "Durability",
+          "mention_count": 39,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Very sturdy and durable",
+          "review_ids": [
+            "R17CLDNIF98KP8",
+            "R2HT3X0CU67M0R"
+          ]
+        }
+      ],
+      "positive_usage_patterns": [
+        {
+          "use_case": "Dicing onions",
+          "frequency_mentioned": 38,
+          "success_rate": "High",
+          "example_quote": "great for dicing onions",
+          "review_ids": [
+            "R2S56IKQU0YLG0",
+            "R1H8GQREO5SJEB",
+            "R38TT8G6OW4WO"
+          ]
+        },
+        {
+          "use_case": "Making salsa",
+          "frequency_mentioned": 34,
+          "success_rate": "High",
+          "example_quote": "perfect for making salsa",
+          "review_ids": [
+            "R1D655AJ3HTVHZ",
+            "R1H68XAYIKL9QJ",
+            "R30RDCVEGPY3HF"
+          ]
+        }
+      ],
+      "value_perceptions": [
+        {
+          "value_aspect": "Price to quality ratio",
+          "mention_count": 65,
+          "satisfaction_level": "Excellent",
+          "example_quote": "Great price and quality!",
+          "review_ids": [
+            "R2L3M80ZZ9JFV1",
+            "R44X48TDTDOXC",
+            "R1JO3SGTJENUOO"
+          ]
+        },
+        {
+          "value_aspect": "Versatility",
+          "mention_count": 42,
+          "satisfaction_level": "Very Good",
+          "example_quote": "Versatile & functional!",
+          "review_ids": [
+            "R2S56IKQU0YLG0",
+            "R2LOTO4DN6CQ8B",
+            "RTAPKV09T0OH4"
+          ]
+        }
+      ],
+      "marketing_highlights": {
+        "top_selling_point": "Sharp blades for effective cutting",
+        "customer_favorite_feature": "Ease of cleaning and maintenance",
+        "best_use_case": "Perfect for dicing onions and making salsa",
+        "value_proposition": "Excellent price-quality ratio with features enhancing kitchen efficiency"
+      }
+    },
+    "analysis_type": "positive_mentions",
+    "processed_at": "2025-07-22T13:56:45.680Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "summary",
+        "purchase_drivers",
+        "product_strengths",
+        "positive_usage_patterns",
+        "value_perceptions",
+        "marketing_highlights"
+      ]
+    }
+  }
+]

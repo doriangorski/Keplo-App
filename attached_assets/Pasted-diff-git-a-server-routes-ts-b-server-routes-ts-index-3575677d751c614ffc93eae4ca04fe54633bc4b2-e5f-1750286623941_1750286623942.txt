@@ -1,0 +1,321 @@
+diff --git a/server/routes.ts b/server/routes.ts
+index 3575677d751c614ffc93eae4ca04fe54633bc4b2..e5f445a75f6fc441cc6f3c1ac85ab55916250af8 100644
+--- a/server/routes.ts
++++ b/server/routes.ts
+@@ -827,150 +827,162 @@ export async function registerRoutes(app: Express): Promise<Server> {
+           }
+         }
+       }
+       
+       res.json({ 
+         message: `Checked for timeouts, found ${timeoutCount} analyses that exceeded 12 minutes`,
+         timeoutCount 
+       });
+     } catch (error) {
+       console.error("Error checking timeouts:", error);
+       res.status(500).json({ message: "Failed to check timeouts" });
+     }
+   });
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   // NEW: Primary endpoint for updated n8n workflow with form data structure
+   app.post('/api/webhook/processed', upload.none(), async (req, res) => {
+     try {
+-      console.log("Sequential Analysis Request received (new format)");
++      console.log("Sequential Analysis Request received");
+       console.log("Body:", req.body);
+ 
+       const {
+         webhookId,
+         requestId,
+         analysisType,
+         analysisNumber,
+         totalAnalyses,
+         data,
+         productInfo,
+         asin,
+         title,
+         imageUrl,
+         marketplace,
+-        callbackUrl
++        callbackUrl,
++        id
+       } = req.body;
+ 
++      const n8nId = id || webhookId || requestId;
++
+       // Validate required fields
+-      if (!webhookId || !analysisType || !analysisNumber) {
++      if (!n8nId || !analysisType || !analysisNumber) {
+         return res.status(400).json({
+           success: false,
+-          message: "Missing required fields: webhookId, analysisType, analysisNumber"
++          message: "Missing required fields: webhookId/requestId and analysisType"
+         });
+       }
+ 
+-      // Parse the data field (it comes as a JSON string)
++      // Parse the data field (it may arrive as a JSON string)
+       let analysisData;
+       try {
+         analysisData = typeof data === 'string' ? JSON.parse(data) : data;
+       } catch (parseError) {
+         console.error("Error parsing data:", parseError);
+         return res.status(400).json({
+           success: false,
+           message: "Invalid JSON data format"
+         });
+       }
+ 
++      // Basic authenticity check
++      if (!N8NDataValidator.isAuthenticN8NData(analysisData, n8nId)) {
++        console.log(`Data validation failed for N8N ID: ${n8nId}`);
++        return res.status(400).json({
++          success: false,
++          message: "Data validation failed"
++        });
++      }
++
+       // Extract product info from N8N v2.0 structure (handle both formats)
+       const extractedProductInfo = productInfo || {
+         asin: asin || 'UNKNOWN',
+         title: title || 'Product Title Missing',
+         imageUrl: imageUrl || null,
+         marketplace: marketplace || 'us'
+       };
+       
+       // Debug: Log product information received
+       console.log(`🔍 WEBHOOK: Product info received for ${webhookId}:`);
+       console.log(`📦 ASIN: ${extractedProductInfo.asin}, Title: ${extractedProductInfo.title}, ImageURL: ${extractedProductInfo.imageUrl}, Marketplace: ${extractedProductInfo.marketplace}`);
+ 
+       // For sequential processing, skip complete structure validation
+       // N8N sends data one section at a time, so we validate individual sections instead
+       console.log(`✅ Sequential webhook data accepted for ${analysisType} (${analysisNumber})`);
+       
+       // Use the parsed data directly without complete structure validation
+       const parsed = analysisData;
+ 
+       // Store this analysis part using the processor
+       await SequentialAnalysisProcessor.storeAnalysisPart(
+-        webhookId, // Using webhookId as the primary identifier
++        n8nId,
+         analysisType,
+         parseInt(analysisNumber.toString()),
+         parsed,
+         parseInt(totalAnalyses?.toString() || "7"),
+         extractedProductInfo
+       );
+ 
+-      console.log(`Stored analysis part ${analysisNumber}/${totalAnalyses} for webhook ${webhookId}`);
++      console.log(`Stored analysis part ${analysisNumber}/${totalAnalyses} for webhook ${n8nId}`);
+ 
+       // Check if analysis is complete
+-      const isComplete = SequentialAnalysisProcessor.checkIfAnalysisComplete(webhookId);
+-      
++      const isComplete = SequentialAnalysisProcessor.checkIfAnalysisComplete(n8nId);
++
+       if (isComplete) {
+-        console.log(`All analyses complete for webhook ${webhookId}, processing...`);
+-        await SequentialAnalysisProcessor.processCompleteAnalysis(webhookId);
++        console.log(`All analyses complete for webhook ${n8nId}, processing...`);
++        await SequentialAnalysisProcessor.processCompleteAnalysis(n8nId);
+         
+         // Optional: Call the original callback URL if provided
+         if (callbackUrl) {
+           try {
+             await fetch(callbackUrl, {
+               method: 'POST',
+               headers: { 'Content-Type': 'application/json' },
+               body: JSON.stringify({
+                 success: true,
+-                webhookId: webhookId,
++                webhookId: n8nId,
+                 message: 'Analysis completed successfully'
+               })
+             });
+             console.log(`Notified completion to callback URL: ${callbackUrl}`);
+           } catch (callbackError) {
+             console.error("Error calling callback URL:", callbackError);
+           }
+         }
+       }
+ 
+       // Always return success for each part
+       res.json({
+         success: true,
+         message: `Analysis ${analysisNumber} of ${totalAnalyses} received`,
+-        webhookId: webhookId,
++        webhookId: n8nId,
+         analysisType: analysisType,
+         isComplete: isComplete
+       });
+ 
+     } catch (error) {
+       console.error("Error in sequential analysis processing:", error);
+       res.status(500).json({
+         success: false,
+         message: "Failed to process sequential analysis",
+         error: error instanceof Error ? error.message : "Unknown error"
+       });
+     }
+   });
+ 
+   // Debug endpoint to check sequential processor storage
+   app.get('/api/debug/sequential-storage', async (req: any, res) => {
+     try {
+       const storageContents = SequentialAnalysisProcessor.getStorageContents();
+       console.log('Sequential Storage Contents:', JSON.stringify(storageContents, null, 2));
+       res.json({
+         success: true,
+         storageContents: storageContents,
+         totalActiveAnalyses: Object.keys(storageContents).length
+       });
+     } catch (error) {
+diff --git a/server/routes.ts b/server/routes.ts
+index 3575677d751c614ffc93eae4ca04fe54633bc4b2..e5f445a75f6fc441cc6f3c1ac85ab55916250af8 100644
+--- a/server/routes.ts
++++ b/server/routes.ts
+@@ -1092,136 +1104,50 @@ export async function registerRoutes(app: Express): Promise<Server> {
+       }
+ 
+       // IMPORTANT: Always return success if data was stored
+       res.json({ 
+         success: true, 
+         message: `Analysis ${analysisNumber} of ${totalAnalyses} received`,
+         analysisType: analysisType,
+         isComplete: isComplete
+       });
+ 
+     } catch (error: any) {
+       console.error('Error processing sequential analysis part:', error);
+       res.status(500).json({ 
+         success: false, 
+         error: error?.message || 'Unknown error' 
+       });
+     }
+   });
+ 
+   // DEBUG: Get status of sequential analysis
+   app.get('/api/webhook/sequential/status/:requestId', (req, res) => {
+     const status = SequentialAnalysisProcessor.getAnalysisStatus(req.params.requestId);
+     res.json(status || { error: 'Analysis not found' });
+   });
+ 
+-  // MAIN N8N WEBHOOK - Sequential analysis processing  
+-  app.post("/api/webhook/processed", async (req, res) => {
+-    try {
+-      console.log("=== N8N WEBHOOK RECEIVED ===");
+-      console.log("Request data:", JSON.stringify(req.body, null, 2));
+-      
+-      const {
+-        requestId,
+-        webhookId,
+-        analysisType,
+-        analysisNumber,
+-        totalAnalyses,
+-        data,
+-        productInfo,
+-        id
+-      } = req.body;
+-      
+-      const n8nId = id || webhookId || requestId;
+-      
+-      if (!n8nId || !analysisType || !data) {
+-        console.error("Missing required fields");
+-        return res.status(400).json({ 
+-          success: false, 
+-          message: `Missing required fields. Available: ${Object.keys(req.body).join(', ')}` 
+-        });
+-      }
+-      
+-      // Validate authentic N8N data (basic authenticity check only)
+-      if (!N8NDataValidator.isAuthenticN8NData(data, n8nId)) {
+-        console.log(`Data validation failed for N8N ID: ${n8nId}`);
+-        return res.status(400).json({
+-          success: false,
+-          message: "Data validation failed"
+-        });
+-      }
+-
+-      // For sequential processing, skip complete data structure validation
+-      // N8N sends data one section at a time, so we can't validate complete structure yet
+-      console.log(`✅ Sequential data accepted for ${analysisType} (${analysisNumber}/${totalAnalyses})`);
+-      
+-      // Parse the data directly without complete structure validation
+-      let parsedData;
+-      try {
+-        parsedData = typeof data === 'string' ? JSON.parse(data) : data;
+-      } catch (parseError) {
+-        console.error("Failed to parse N8N data:", parseError);
+-        return res.status(400).json({
+-          success: false,
+-          message: 'Invalid JSON data format'
+-        });
+-      }
+-
+-      console.log(`Processing: ${analysisType} (${analysisNumber}/${totalAnalyses}) for ${n8nId}`);
+-      
+-      // Store analysis part with proper product info
+-      await SequentialAnalysisProcessor.storeAnalysisPart(
+-        n8nId,
+-        analysisType,
+-        parseInt(analysisNumber?.toString() || '1'),
+-        parsedData,
+-        parseInt(totalAnalyses?.toString() || '7'),
+-        productInfo
+-      );
+-      
+-      // Check if complete
+-      const isComplete = SequentialAnalysisProcessor.checkIfAnalysisComplete(n8nId);
+-      
+-      if (isComplete) {
+-        console.log(`Analysis complete for ${n8nId}, processing final result`);
+-        await SequentialAnalysisProcessor.processCompleteAnalysis(n8nId);
+-      }
+-      
+-      return res.status(200).json({ 
+-        success: true, 
+-        message: `Analysis part ${analysisNumber} received`,
+-        isComplete: isComplete
+-      });
+-      
+-    } catch (error) {
+-      console.error("N8N webhook error:", error);
+-      return res.status(500).json({ 
+-        success: false, 
+-        message: "Failed to process analysis data" 
+-      });
+-    }
+-  });
+ 
+   // Reprocess existing analysis with comprehensive N8N data processor
+   app.post("/api/reprocess-analysis/:id", async (req, res) => {
+     try {
+       const analysisId = parseInt(req.params.id);
+       console.log(`=== REPROCESSING ANALYSIS ${analysisId} ===`);
+       
+       const analysis = await storage.getAnalysis(analysisId);
+       if (!analysis) {
+         return res.status(404).json({ message: "Analysis not found" });
+       }
+ 
+       // Parse existing results to extract raw N8N data
+       let existingResults;
+       try {
+         existingResults = typeof analysis.results === 'string' ? JSON.parse(analysis.results) : analysis.results;
+       } catch (error) {
+         return res.status(400).json({ message: "Invalid existing data format" });
+       }
+ 
+       // Use comprehensive N8N data processor
+       const processedData = N8NDataProcessor.processN8NData(existingResults);
+       
+       // Update analysis with comprehensive processed data
+       await storage.updateAnalysisStatus(analysisId, "completed", processedData);

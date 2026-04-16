@@ -1,0 +1,72 @@
+[
+  {
+    "bullet_strategy": {
+      "primary_focus": "Hair protection technology and professional results",
+      "key_benefits_highlighted": [
+        "Heat damage protection",
+        "30-second heating",
+        "8.2ft cord freedom",
+        "Professional temperature range",
+        "Complete styling kit"
+      ],
+      "concerns_addressed": [
+        "Heat damage fears",
+        "Cord length/movement",
+        "Hair type compatibility",
+        "Travel use",
+        "What's included"
+      ],
+      "keywords_targeted": [
+        "tourmaline ceramic",
+        "professional curling iron",
+        "dual voltage",
+        "heat protection",
+        "salon results"
+      ]
+    },
+    "bullets": [
+      {
+        "bullet": 1,
+        "text": "TOURMALINE CERAMIC PROTECTION - Shield hair from 450°F heat damage with advanced ceramic technology that seals moisture & creates smooth, lasting curls",
+        "character_count": 151,
+        "targets": "Primary purchase driver",
+        "keyword": "tourmaline ceramic"
+      },
+      {
+        "bullet": 2,
+        "text": "30-SECOND PROFESSIONAL HEATING - Featuring MCH technology for salon-grade results at home, delivering consistent temperature in just 30 seconds daily",
+        "character_count": 149,
+        "targets": "Quality concerns",
+        "keyword": "professional curling iron"
+      },
+      {
+        "bullet": 3,
+        "text": "8.2FT TANGLE-FREE CORD - Simply position anywhere with 360° swivel cord, allowing comfortable styling at any angle without restriction or tangling",
+        "character_count": 146,
+        "targets": "Ease of use",
+        "keyword": "tangle-free cord"
+      },
+      {
+        "bullet": 4,
+        "text": "WORLDWIDE DUAL VOLTAGE - Compatible with 110-220V outlets globally, suitable for all hair types with 122-450°F range, ideal for home & travel styling",
+        "character_count": 149,
+        "targets": "Compatibility questions",
+        "keyword": "dual voltage"
+      },
+      {
+        "bullet": 5,
+        "text": "COMPLETE STYLING KIT - Includes heat-resistant glove, 2 clips, styling comb plus 60-min auto-off safety feature, ensuring salon results every time",
+        "character_count": 146,
+        "targets": "Value perception",
+        "keyword": "salon results"
+      }
+    ],
+    "compliance_check": {
+      "no_competitor_mentions": true,
+      "no_warranty_claims": true,
+      "no_price_references": true,
+      "no_review_quotes": true,
+      "amazon_compliant": true
+    }
+  }
+]

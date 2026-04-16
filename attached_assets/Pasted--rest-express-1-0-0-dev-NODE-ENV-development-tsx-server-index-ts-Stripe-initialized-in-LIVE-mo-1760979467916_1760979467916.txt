@@ -1,0 +1,73 @@
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+✅ Stripe initialized in LIVE mode (key: sk_live_51O2...)
+✅ Uploads directory ensured at: /home/runner/workspace/uploads
+📁 Static file serving configured for: /home/runner/workspace/uploads
+Session configuration: {
+  isDevelopment: true,
+  hostname: 'replit-dev',
+  nodeEnv: 'development',
+  replitCluster: 'picard',
+  databaseUrl: 'production-db'
+}
+Setting up authentication strategies for domains: [
+  'keploscraper.com',
+  'a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev'
+]
+✅ Auth strategy configured for domain: keploscraper.com
+✅ Auth strategy configured for domain: a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev
+🔒 SSL certificates loaded successfully
+📜 Certificate details:
+   - Domains: keplo.com, www.keplo.com (both supported)
+   - Issuer: GoDaddy Secure Certificate Authority - G2
+   - Valid until: August 11, 2026
+🔒 HTTPS server created with SSL certificates
+❌ HTTPS server error: Error: listen EADDRINUSE: address already in use :::8443
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at Server.listen (node:net:2067:7)
+    at registerRoutes (/home/runner/workspace/server/routes.ts:21544:17)
+    at async <anonymous> (/home/runner/workspace/server/index.ts:1260:18) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '::',
+  port: 8443
+}
+📡 WebSocket service initialized
+📡 WebSocket service initialized for real-time analysis updates
+🔒 SSL certificates loaded successfully
+📜 Certificate details:
+   - Domains: keplo.com, www.keplo.com (both supported)
+   - Issuer: GoDaddy Secure Certificate Authority - G2
+   - Valid until: August 11, 2026
+Starting aggressive background processor (checks every 1 minute)
+📊 Starting Google Sheets AI Club sync scheduler...
+📅 Schedule: Every 10 minutes (*/10 * * * *)
+✅ Google Sheets sync scheduler started successfully
+📅 Starting Anniversary-based Credits scheduler...
+✅ Anniversary Credits scheduler started successfully
+📅 Schedule: Daily at 9:00 AM UTC (checks for AI Club anniversaries)
+🚀 Starting Stripe webhook reliability monitor
+🔍 Starting payment reconciliation check...
+Uncaught Exception: Error: listen EADDRINUSE: address already in use 0.0.0.0:5000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at doListen (node:net:2139:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 5000
+}
+⚠️  HTTPS port 8443 is in use, HTTPS disabled for development
+🔐 Initializing Token Security Scheduler...
+✅ Token Security Scheduler initialized
+   - Daily audit: 2:00 AM
+   - Hourly checks: Every hour
+✅ Token Security scheduler started successfully
+🔍 Found 0 pending payments to check
+✅ Payment reconciliation complete: 0 checked, 0 recovered
+🔍 Checking for timed-out analyses and active completions...

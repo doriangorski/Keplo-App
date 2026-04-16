@@ -1,0 +1,134 @@
+[
+  {
+    "status": "success",
+    "type": "feature_matrix",
+    "timestamp": "2025-08-05T16:54:03.240Z",
+    "data": {
+      "products": [
+        {
+          "metrics": {
+            "asin": "B0DG3SL8ZN",
+            "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty Mincer Tool, Easily Mince and Crush Garlics, Ginger, Nuts, Seeds, Large Ergonomic Handle, Peeler Included for Peeling Cloves, Kitchen Gadgets, Black",
+            "price": "$12.89",
+            "rating": 4.7,
+            "totalReviews": 100,
+            "bsr": "6 in Garlic Presses",
+            "revenue": "$744-$840",
+            "reviewVelocity": 8,
+            "pricePoint": "budget"
+          },
+          "features": [
+            {
+              "name": "Easy to clean",
+              "mentions": 31,
+              "sentiment": "positive",
+              "impact": "high",
+              "example": "Easy to use and clean"
+            }
+          ],
+          "problemAreas": [
+            {
+              "issue": "Handle breaks/snaps during use",
+              "severity": "critical",
+              "frequency": 3,
+              "example": "Don't buy. Used very little but handle snapped",
+              "solution": "Reinforce handle attachment points and use stronger materials"
+            },
+            {
+              "issue": "Too much garlic gets stuck/wasted in press",
+              "severity": "major",
+              "frequency": 2,
+              "example": "leaves a lot of garlic, stuck in the press",
+              "solution": "Improve pressing mechanism to extract more garlic"
+            },
+            {
+              "issue": "Requires too much grip strength",
+              "severity": "major",
+              "frequency": 2,
+              "example": "Few women will have the grip strength needed",
+              "solution": "Extend handle length for better leverage"
+            }
+          ],
+          "customerInsights": "Home cooks who use garlic daily, seeking time-saving kitchen tools with easy cleanup"
+        }
+      ],
+      "featureCorrelations": [
+        {
+          "feature": "Easy to clean",
+          "salesCorrelation": 0.85,
+          "reviewCorrelation": 0.92,
+          "significance": "high",
+          "explanation": "Most mentioned positive feature driving purchase decisions and satisfaction"
+        },
+        {
+          "feature": "Handle durability",
+          "salesCorrelation": -0.78,
+          "reviewCorrelation": -0.89,
+          "significance": "high",
+          "explanation": "Handle breaking is critical issue causing returns and negative reviews"
+        },
+        {
+          "feature": "Multiple clove capacity",
+          "salesCorrelation": 0.72,
+          "reviewCorrelation": 0.81,
+          "significance": "high",
+          "explanation": "Efficiency feature highly valued by frequent garlic users"
+        },
+        {
+          "feature": "Time saving efficiency",
+          "salesCorrelation": 0.68,
+          "reviewCorrelation": 0.76,
+          "significance": "medium",
+          "explanation": "Key driver for replacement purchases from manual chopping"
+        },
+        {
+          "feature": "Ergonomic grip strength",
+          "salesCorrelation": -0.62,
+          "reviewCorrelation": -0.71,
+          "significance": "medium",
+          "explanation": "Difficulty using impacts satisfaction, especially for users with limited hand strength"
+        }
+      ],
+      "keyInsights": {
+        "criticalSuccessFactors": [
+          "Easy cleanup drives repeat purchases and recommendations",
+          "Handle durability determines long-term customer satisfaction",
+          "Large capacity appeals to frequent garlic users"
+        ],
+        "competitiveAdvantages": [
+          "BSR rank 6 with strong 4.7 rating performance",
+          "Complete 3-piece set with peeler and brush",
+          "Budget price point with premium features"
+        ],
+        "marketGaps": [
+          "Need for stronger handle construction industry-wide",
+          "Better ergonomics for users with limited grip strength",
+          "Improved garlic extraction efficiency"
+        ],
+        "pricingInsights": [
+          "Budget positioning ($12.89) enables high volume sales",
+          "Price competitiveness vs premium alternatives drives adoption",
+          "Value perception enhanced by included accessories"
+        ]
+      },
+      "recommendations": {
+        "featurePriorities": [
+          "Strengthen handle attachment points to prevent breaking",
+          "Maintain easy-clean design as key differentiator",
+          "Extend handle length for better leverage",
+          "Improve garlic extraction efficiency"
+        ],
+        "competitiveStrategies": [
+          "Emphasize durability improvements in marketing messaging",
+          "Target daily garlic users with efficiency messaging",
+          "Leverage complete set value proposition"
+        ],
+        "marketingFocus": [
+          "Highlight easy cleanup and time-saving benefits",
+          "Target replacement buyers from inferior products",
+          "Emphasize ergonomic design improvements"
+        ]
+      }
+    }
+  }
+]

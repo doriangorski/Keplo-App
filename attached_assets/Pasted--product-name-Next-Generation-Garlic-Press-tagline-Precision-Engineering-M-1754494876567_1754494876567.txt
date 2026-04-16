@@ -1,0 +1,185 @@
+{
+  "product": {
+    "name": "Next-Generation Garlic Press",
+    "tagline": "Precision Engineering Meets Culinary Excellence",
+    "category": "Premium Kitchen Tools",
+    "targetPrice": "$35-$45",
+    "developmentTimeline": "16-20 weeks",
+    "investmentRequired": "$110,000-$155,000"
+  },
+  "executiveSummary": {
+    "overview": "Premium garlic press addressing four critical market failures through Apple/Braun design principles",
+    "philosophy": "Functional minimalism, premium materials, and engineering excellence",
+    "marketPosition": "Category-defining tool that transcends traditional kitchen gadgets"
+  },
+  "designVision": {
+    "principle": "Less but better - Dieter Rams philosophy",
+    "heroImage": "image_10",
+    "description": "Every element serves a purpose, every surface communicates quality"
+  },
+  "improvements": [
+    {
+      "priority": 1,
+      "title": "Handle Structural Reinforcement",
+      "problem": "Handle failure represents 91% of product returns",
+      "solution": "Dual-material overmold construction with internal steel core",
+      "images": ["image_1"],
+      "tagline": "Steel Core. Lifetime Strong.",
+      "specifications": {
+        "coreStructure": {
+          "material": "304 Stainless Steel",
+          "thickness": "2mm wall thickness"
+        },
+        "outerShell": {
+          "material": "TPE Shore A 40-50",
+          "bonding": "Chemically bonded"
+        },
+        "testing": "10,000 cycles at 50kg force"
+      },
+      "benefits": [
+        "Eliminates primary failure point",
+        "Maintains ergonomic comfort",
+        "Lifetime durability guarantee"
+      ]
+    },
+    {
+      "priority": 2,
+      "title": "Detachable Chamber Architecture",
+      "problem": "Fixed chambers trap debris, making cleaning impossible",
+      "solution": "Quarter-turn bayonet lock with magnetic alignment",
+      "images": ["image_2", "image_3"],
+      "tagline": "Quarter Turn. Completely Clean.",
+      "specifications": {
+        "chamber": {
+          "material": "316L stainless steel",
+          "perforations": "0.8mm hexagonal pattern"
+        },
+        "lockSystem": {
+          "type": "Precision-machined bayonet",
+          "tolerance": "0.05mm"
+        },
+        "cleaning": "Dishwasher-safe, zero trapped zones"
+      },
+      "benefits": [
+        "Complete disassembly in 2 seconds",
+        "MagSafe-inspired alignment",
+        "100% cleanable design"
+      ]
+    },
+    {
+      "priority": 3,
+      "title": "Chamber Capacity Expansion",
+      "problem": "Single-clove pressing wastes meal prep time",
+      "solution": "Optimized oval geometry for 2-6 cloves",
+      "images": ["image_4"],
+      "tagline": "6 Cloves. 1 Press.",
+      "specifications": {
+        "dimensions": {
+          "profile": "65mm x 35mm oval",
+          "depth": "25mm"
+        },
+        "capacity": "2-6 cloves simultaneously",
+        "efficiency": "300% throughput improvement"
+      },
+      "benefits": [
+        "Handles various clove sizes",
+        "Reduces prep time by 70%",
+        "Perfect for family cooking"
+      ]
+    },
+    {
+      "priority": 4,
+      "title": "Force Reduction Engineering",
+      "problem": "Excessive force excludes users with limited strength",
+      "solution": "Extended leverage arms with compound advantage",
+      "images": ["image_11"],
+      "tagline": "Effortless. For Everyone.",
+      "specifications": {
+        "leverage": "3.2:1 mechanical advantage",
+        "handleLength": "180mm effective length",
+        "material": "Forged 6061-T6 aluminum"
+      },
+      "benefits": [
+        "40% force reduction",
+        "Accessible to all users",
+        "Maintains compact form"
+      ]
+    }
+  ],
+  "productDetails": {
+    "images": ["image_5", "image_6"],
+    "finishDetails": [
+      "Bead-blasted aluminum matching MacBook Pro",
+      "Laser-etched serial numbers (0.5mm height)",
+      "Shadow gaps replacing visible joints",
+      "Zero visible fasteners"
+    ]
+  },
+  "packaging": {
+    "images": ["image_7", "image_8", "image_9"],
+    "description": "Apple-style unboxing experience",
+    "features": [
+      "Soft-touch black box with spot UV",
+      "Biodegradable molded pulp tray",
+      "Magnetic closure (3mm reveal)",
+      "Braun yellow accent tab"
+    ]
+  },
+  "lifestyle": {
+    "images": ["image_11"],
+    "positioning": "Statement piece for intentional living",
+    "values": "Quality over quantity, permanence over disposability"
+  },
+  "manufacturing": {
+    "processes": {
+      "body": "Investment casting with CNC finishing",
+      "chamber": "Progressive die forming",
+      "handles": "Insert overmolding",
+      "assembly": "Torque-controlled with 100% testing"
+    },
+    "qualityStandards": {
+      "tolerance": "±0.05mm critical features",
+      "surface": "Ra 0.8μm maximum",
+      "certification": "Food-grade compliance",
+      "durability": "5,000-cycle minimum"
+    }
+  },
+  "competitive": {
+    "heroImage": "image_12",
+    "positioning": "Category transformation, not competition",
+    "differentiators": [
+      "Lifetime-guaranteed steel core handles",
+      "MagSafe-inspired chamber alignment",
+      "6-clove capacity in compact form",
+      "40% force reduction without bulk"
+    ]
+  },
+  "investment": {
+    "timeline": {
+      "phase1": { "name": "Engineering Validation", "duration": "Weeks 1-4" },
+      "phase2": { "name": "Prototype Testing", "duration": "Weeks 5-8" },
+      "phase3": { "name": "Tooling Development", "duration": "Weeks 9-14" },
+      "phase4": { "name": "Production Validation", "duration": "Weeks 15-18" },
+      "phase5": { "name": "Launch Preparation", "duration": "Weeks 19-20" }
+    },
+    "costs": {
+      "tooling": "$85,000-$120,000",
+      "development": "$25,000-$35,000",
+      "projectedMargin": "45-52%"
+    }
+  },
+  "imageMap": {
+    "image_1": "Steel core X-ray visualization",
+    "image_2": "Quarter-turn rotation demonstration",
+    "image_3": "Magnetic alignment close-up",
+    "image_4": "6-clove capacity overhead view",
+    "image_5": "Four-panel detail compilation",
+    "image_6": "Serial number laser etching",
+    "image_7": "Packaging closed view",
+    "image_8": "Packaging open view 1",
+    "image_9": "Packaging open view 2",
+    "image_10": "Hero angle product shot",
+    "image_11": "Lifestyle context shot",
+    "image_12": "Floating product on white"
+  }
+}

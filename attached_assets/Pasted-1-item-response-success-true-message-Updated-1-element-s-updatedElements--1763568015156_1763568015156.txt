@@ -1,0 +1,29 @@
+1 item
+[
+{
+"response": 
+[
+{
+"success": 
+true,
+"message": 
+"Updated 1 element(s)",
+"updatedElements": 
+[
+{
+"id": 
+14797,
+"type": 
+"hero",
+"newDirection": 
+"PRIMARY BENEFIT: Instantly conveys the vest's exceptional comfort and seamless integration into daily activities, appealing to women looking to subtly enhance their workouts without compromising their routine or comfort.\n\nCOMPOSITION: The weighted vest should be presented in a way that emphasizes its soft, stretchy neoprene fabric and padded shoulders. Consider a slightly relaxed, yet still form-fitting, angle (e.g., a subtle 10-degree rotation) to suggest its adaptability to natural body movements. The unique X-shape design should be visible, reinforcing its ergonomic fit for women. The vest must fill 85-90% of the frame against a pure white (#FFFFFF) background. A very soft, natural shadow should be used to provide depth without distracting from the product.\n\nVISUAL STYLE: Use inviting, soft-focus product photography that highlights the texture of the neoprene and the quality of the stitching, conveying a sense of premium comfort rather than extreme athleticism. The lighting should be gentle and diffused, creating a welcoming and approachable aesthetic that aligns with \"transforming everyday activities.\" The image should evoke a feeling of ease and confidence.\n\nTECHNICAL: Minimum 2000x2000 pixels, JPEG at 85% quality. Aspect ratio must be 1:1. Maintain a 10% safety zone. Absolutely no text overlays, logos, or graphics. The vest must be the sole item in the image.\n\nCOLOR: Ensure accurate color representation of the vest, with a slight increase in saturation (5%) to make the material appear vibrant and appealing. The white background must be pristine and free from any color cast.\n\nAMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of frame, no text/overlays, and the product shown alone. The gentle, compliant shadow is the only permissible stylistic element, reinforcing the vest's comfortable and high-quality design."
+}
+],
+"briefId": 
+1181,
+"target": 
+"hero-1"
+}
+]
+}
+]

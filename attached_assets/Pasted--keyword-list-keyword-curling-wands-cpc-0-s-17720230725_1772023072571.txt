@@ -1,0 +1,3039 @@
+[
+  {
+    "keyword_list": [
+      {
+        "keyword": "curling wands",
+        "cpc": 0,
+        "search_volume": 520050,
+        "relative_score": "Very High",
+        "impressions": 541137,
+        "rank": 520050,
+        "ctr": 1.32,
+        "cvr": 5.4,
+        "demand_momentum": -0.07,
+        "seasonality_index": 1.26,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07D2JQMG1",
+            "share": 10.23
+          },
+          {
+            "asin": "B0BZ4N6B4N",
+            "share": 5.29
+          },
+          {
+            "asin": "B07XL3G6BR",
+            "share": 5.29
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07D2JQMG1",
+            "share": 10.87
+          },
+          {
+            "asin": "B0BZ4N6B4N",
+            "share": 6.52
+          },
+          {
+            "asin": "B07XL3G6BR",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "hair curling wands",
+        "cpc": 0,
+        "search_volume": 1230444,
+        "relative_score": "Very High",
+        "impressions": 41261026,
+        "rank": 1230444,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.09,
+        "seasonality_index": 1.11,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 10.8
+          },
+          {
+            "asin": "B0C2ZGQ15W",
+            "share": 6.4
+          },
+          {
+            "asin": "B0D3L88PKL",
+            "share": 3.6
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 9.52
+          },
+          {
+            "asin": "B0C2ZGQ15W",
+            "share": 4.76
+          },
+          {
+            "asin": "B0D3L88PKL",
+            "share": 4.76
+          }
+        ]
+      },
+      {
+        "keyword": "bedhead curling wands",
+        "cpc": 0,
+        "search_volume": 779575,
+        "relative_score": "Very High",
+        "impressions": 19758827,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "bedhead curling wands",
+        "cpc": 0,
+        "search_volume": 779575,
+        "relative_score": "Very High",
+        "impressions": 22744861,
+        "rank": 779575,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08HTNJFQX",
+            "share": 23.37
+          },
+          {
+            "asin": "B0092MCQZ4",
+            "share": 14.57
+          },
+          {
+            "asin": "B0CGF7KGTZ",
+            "share": 14.57
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B08HTNJFQX",
+            "share": 17.39
+          },
+          {
+            "asin": "B0092MCQZ4",
+            "share": 8.7
+          },
+          {
+            "asin": "B0CGF7KGTZ",
+            "share": 4.35
+          }
+        ]
+      },
+      {
+        "keyword": "curling iron curling wands",
+        "cpc": 0,
+        "search_volume": 660612,
+        "relative_score": "Very High",
+        "impressions": 18519788,
+        "rank": 660612,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07XL3G6BR",
+            "share": 25.72
+          },
+          {
+            "asin": "B0DDT2WG37",
+            "share": 14.42
+          },
+          {
+            "asin": "B0CCXRD4T7",
+            "share": 8.41
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07XL3G6BR",
+            "share": 10.34
+          },
+          {
+            "asin": "B0DDT2WG37",
+            "share": 10.34
+          },
+          {
+            "asin": "B0CCXRD4T7",
+            "share": 5.17
+          }
+        ]
+      },
+      {
+        "keyword": "wands curling",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "dry bar curling wands",
+        "cpc": 0,
+        "search_volume": 831094,
+        "relative_score": "High",
+        "impressions": 18350202,
+        "rank": 831094,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B074WNLK3Z",
+            "share": 33.51
+          },
+          {
+            "asin": "B00TK13IWW",
+            "share": 17.96
+          },
+          {
+            "asin": "B08JRYCR1C",
+            "share": 16.89
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B074WNLK3Z",
+            "share": 29.63
+          },
+          {
+            "asin": "B00TK13IWW",
+            "share": 7.41
+          },
+          {
+            "asin": "B08JRYCR1C",
+            "share": 7.41
+          }
+        ]
+      },
+      {
+        "keyword": "titanium curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "triangle curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "styling curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "7 curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "changeable curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curling wands hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "good curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "remmington curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "l'ange curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands target",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "cheap curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ghd curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 4306,
+        "rank": 0,
+        "ctr": 2.19,
+        "cvr": 3.33,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "bubble wands curling iron",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wands for curling hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wand changeable wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wand titanium curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wand ceramic curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "High",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair tools curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 1307382,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08YK5NGG7",
+            "share": 12.06
+          },
+          {
+            "asin": "B07D2JQMG1",
+            "share": 10.51
+          },
+          {
+            "asin": "B007ISRNJS",
+            "share": 6.23
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B007ISRNJS",
+            "share": 8.51
+          },
+          {
+            "asin": "B07D2JQMG1",
+            "share": 6.38
+          },
+          {
+            "asin": "B08YK5NGG7",
+            "share": 4.26
+          }
+        ]
+      },
+      {
+        "keyword": "professional titanium curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "holder for curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands bed head",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "titanium curling iron wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "oval hair curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "1.5 inch curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron wands 2 barrels",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands for medium hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands 1 inch cheap",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands for fine hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands with changing barrels",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curling wands hot tools",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands 1/2 inch",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curling wands for women",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling iron with different wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair curling irons multi wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling wands for big curls",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "hair styling accessories curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Moderate",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "wands",
+        "cpc": 0,
+        "search_volume": 246022,
+        "relative_score": "Low",
+        "impressions": 246268,
+        "rank": 246022,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.11,
+        "seasonality_index": 0.89,
+        "competition_index": 5.39,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08T1JK2JJ",
+            "share": 4.19
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 3.93
+          },
+          {
+            "asin": "B0B7D3JX4L",
+            "share": 3.68
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B7D3JX4L",
+            "share": 4.67
+          },
+          {
+            "asin": "B08T1JK2JJ",
+            "share": 1.87
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 0.93
+          }
+        ]
+      },
+      {
+        "keyword": "good curling wands for thick hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "best curling wands for thick hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "small curling wands for tight curls",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "heat protectant gloves for curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "best curling wands for long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "best curling wands for long hair",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 1084124,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09RRW33WF",
+            "share": 9.49
+          },
+          {
+            "asin": "B0BPB1X1YL",
+            "share": 9.49
+          },
+          {
+            "asin": "B06XQCRV6J",
+            "share": 9.49
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09RRW33WF",
+            "share": 14.29
+          },
+          {
+            "asin": "B0BPB1X1YL",
+            "share": 7.14
+          },
+          {
+            "asin": "B06XQCRV6J",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "bombay 5 in 1 curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "ghd curve professional hair curling irons & wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "vibrating wands",
+        "cpc": 0,
+        "search_volume": 1092424,
+        "relative_score": "Low",
+        "impressions": 25910199,
+        "rank": 1092424,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.17,
+        "seasonality_index": 1.02,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CP9DLDHZ",
+            "share": 13.15
+          },
+          {
+            "asin": "B0CH3TMK6F",
+            "share": 7.57
+          },
+          {
+            "asin": "B0CLDCC29G",
+            "share": 7.17
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CP9DLDHZ",
+            "share": 12.5
+          },
+          {
+            "asin": "B0CLDCC29G",
+            "share": 4.17
+          },
+          {
+            "asin": "B0CH3TMK6F",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "hair wands",
+        "cpc": 0,
+        "search_volume": 1075551,
+        "relative_score": "Low",
+        "impressions": 25949795,
+        "rank": 1075551,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.01,
+        "seasonality_index": 0.99,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07XL3G6BR",
+            "share": 11.11
+          },
+          {
+            "asin": "B08YK5NGG7",
+            "share": 9.21
+          },
+          {
+            "asin": "B07D2JQMG1",
+            "share": 6.98
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07D2JQMG1",
+            "share": 9.38
+          },
+          {
+            "asin": "B07XL3G6BR",
+            "share": 6.25
+          },
+          {
+            "asin": "B08YK5NGG7",
+            "share": 3.13
+          }
+        ]
+      },
+      {
+        "keyword": "traffic wands",
+        "cpc": 0,
+        "search_volume": 985265,
+        "relative_score": "Low",
+        "impressions": 23504867,
+        "rank": 985265,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.33,
+        "seasonality_index": 0.91,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B2NW58VS",
+            "share": 21.59
+          },
+          {
+            "asin": "B09MT1DZ2M",
+            "share": 15.28
+          },
+          {
+            "asin": "B07ZYX4F3K",
+            "share": 6.64
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B2NW58VS",
+            "share": 16.67
+          },
+          {
+            "asin": "B09MT1DZ2M",
+            "share": 16.67
+          },
+          {
+            "asin": "B07ZYX4F3K",
+            "share": 0.98
+          }
+        ]
+      },
+      {
+        "keyword": "wizard wands",
+        "cpc": 0,
+        "search_volume": 1351836,
+        "relative_score": "Low",
+        "impressions": 44393619,
+        "rank": 1351836,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.19,
+        "seasonality_index": 0.82,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08Y89G9X2",
+            "share": 12.25
+          },
+          {
+            "asin": "B08T1JK2JJ",
+            "share": 9.88
+          },
+          {
+            "asin": "B0CH8L9SRS",
+            "share": 4.35
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CH8L9SRS",
+            "share": 7.14
+          },
+          {
+            "asin": "B08T1JK2JJ",
+            "share": 4.76
+          },
+          {
+            "asin": "B08Y89G9X2",
+            "share": 2.38
+          }
+        ]
+      },
+      {
+        "keyword": "glitter wands",
+        "cpc": 0,
+        "search_volume": 944305,
+        "relative_score": "Low",
+        "impressions": 24404708,
+        "rank": 944305,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.03,
+        "seasonality_index": 0.89,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07XTS9HK3",
+            "share": 33.44
+          },
+          {
+            "asin": "B07SH16FP1",
+            "share": 17.2
+          },
+          {
+            "asin": "B07497RXDB",
+            "share": 5.1
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07SH16FP1",
+            "share": 29.63
+          },
+          {
+            "asin": "B07XTS9HK3",
+            "share": 18.52
+          },
+          {
+            "asin": "B07497RXDB",
+            "share": 3.7
+          }
+        ]
+      },
+      {
+        "keyword": "wine wands",
+        "cpc": 0,
+        "search_volume": 915179,
+        "relative_score": "Low",
+        "impressions": 29527267,
+        "rank": 915179,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.1,
+        "seasonality_index": 1.08,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0771H8V5H",
+            "share": 20.06
+          },
+          {
+            "asin": "B06XGP85LR",
+            "share": 13.89
+          },
+          {
+            "asin": "B0DNLVY8MS",
+            "share": 13.58
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B06XGP85LR",
+            "share": 12.87
+          },
+          {
+            "asin": "B0771H8V5H",
+            "share": 3.96
+          },
+          {
+            "asin": "B0DNLVY8MS",
+            "share": 2.97
+          }
+        ]
+      },
+      {
+        "keyword": "bubbles wands",
+        "cpc": 0,
+        "search_volume": 1059227,
+        "relative_score": "Low",
+        "impressions": 34263906,
+        "rank": 1059227,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.1,
+        "seasonality_index": 1.12,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 13.21
+          },
+          {
+            "asin": "B0791V329G",
+            "share": 10.36
+          },
+          {
+            "asin": "B0D1FSZ2W2",
+            "share": 6.79
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 15.56
+          },
+          {
+            "asin": "B0791V329G",
+            "share": 11.11
+          },
+          {
+            "asin": "B0D1FSZ2W2",
+            "share": 4.44
+          }
+        ]
+      },
+      {
+        "keyword": "violet wands",
+        "cpc": 0,
+        "search_volume": 969132,
+        "relative_score": "Low",
+        "impressions": 33054666,
+        "rank": 969132,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.06,
+        "seasonality_index": 1.14,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CQTQ93MS",
+            "share": 24.51
+          },
+          {
+            "asin": "B00767NBD8",
+            "share": 18.95
+          },
+          {
+            "asin": "B013L1XBXM",
+            "share": 8.5
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CQTQ93MS",
+            "share": 22.22
+          },
+          {
+            "asin": "B013L1XBXM",
+            "share": 11.11
+          },
+          {
+            "asin": "B00767NBD8",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "magnet wands",
+        "cpc": 0,
+        "search_volume": 651153,
+        "relative_score": "Low",
+        "impressions": 21529077,
+        "rank": 651153,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.2,
+        "seasonality_index": 0.9,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0BJH9PZMZ",
+            "share": 14.98
+          },
+          {
+            "asin": "B0BC57CLX9",
+            "share": 8.15
+          },
+          {
+            "asin": "B09H2J2X22",
+            "share": 7.71
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0BJH9PZMZ",
+            "share": 18.95
+          },
+          {
+            "asin": "B09H2J2X22",
+            "share": 6.32
+          },
+          {
+            "asin": "B0BC57CLX9",
+            "share": 4.21
+          }
+        ]
+      },
+      {
+        "keyword": "wooden wands",
+        "cpc": 0,
+        "search_volume": 929257,
+        "relative_score": "Low",
+        "impressions": 26604252,
+        "rank": 929257,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.02,
+        "seasonality_index": 1.1,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08Y89G9X2",
+            "share": 8.92
+          },
+          {
+            "asin": "B0B1595RGY",
+            "share": 7.06
+          },
+          {
+            "asin": "B08G5CK71T",
+            "share": 5.95
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B1595RGY",
+            "share": 11.11
+          },
+          {
+            "asin": "B08Y89G9X2",
+            "share": 5.56
+          },
+          {
+            "asin": "B08G5CK71T",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "eyelash wands",
+        "cpc": 0,
+        "search_volume": 597866,
+        "relative_score": "Low",
+        "impressions": 17894793,
+        "rank": 597866,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.08,
+        "seasonality_index": 1.04,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09Y1VMW8Q",
+            "share": 22.87
+          },
+          {
+            "asin": "B08QHWXR7J",
+            "share": 12.96
+          },
+          {
+            "asin": "B089Q6Q7BG",
+            "share": 6.28
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09Y1VMW8Q",
+            "share": 24.66
+          },
+          {
+            "asin": "B08QHWXR7J",
+            "share": 10.96
+          },
+          {
+            "asin": "B089Q6Q7BG",
+            "share": 7.76
+          }
+        ]
+      },
+      {
+        "keyword": "phoenix wands",
+        "cpc": 0,
+        "search_volume": 584950,
+        "relative_score": "Low",
+        "impressions": 16421104,
+        "rank": 584950,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0BW3RW2F5",
+            "share": 18.71
+          },
+          {
+            "asin": "B0BW3W4VK8",
+            "share": 13.72
+          },
+          {
+            "asin": "B0BWXXXFX6",
+            "share": 12.06
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0BWXXXFX6",
+            "share": 15.38
+          },
+          {
+            "asin": "B0BW3RW2F5",
+            "share": 7.69
+          },
+          {
+            "asin": "B0BW3W4VK8",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "dental wands",
+        "cpc": 0,
+        "search_volume": 792871,
+        "relative_score": "Low",
+        "impressions": 27397989,
+        "rank": 792871,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CGTJCMM3",
+            "share": 30.92
+          },
+          {
+            "asin": "B0BZP35QQ8",
+            "share": 20.52
+          },
+          {
+            "asin": "B0D6QVRTY3",
+            "share": 10.69
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CGTJCMM3",
+            "share": 20.75
+          },
+          {
+            "asin": "B0BZP35QQ8",
+            "share": 13.21
+          },
+          {
+            "asin": "B0D6QVRTY3",
+            "share": 1.89
+          }
+        ]
+      },
+      {
+        "keyword": "magic wands",
+        "cpc": 0,
+        "search_volume": 565510,
+        "relative_score": "Low",
+        "impressions": 13458644,
+        "rank": 565510,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.05,
+        "seasonality_index": 0.88,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07TJQTY1J",
+            "share": 9.58
+          },
+          {
+            "asin": "B07XTS9HK3",
+            "share": 5.94
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 4.79
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07TJQTY1J",
+            "share": 21.79
+          },
+          {
+            "asin": "B07XTS9HK3",
+            "share": 2.56
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "magnetic wands",
+        "cpc": 0,
+        "search_volume": 386729,
+        "relative_score": "Low",
+        "impressions": 10063794,
+        "rank": 386729,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.12,
+        "seasonality_index": 0.76,
+        "competition_index": 1.94,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09NQQWWL8",
+            "share": 16.25
+          },
+          {
+            "asin": "B0BC57CLX9",
+            "share": 9.51
+          },
+          {
+            "asin": "B09H2J2X22",
+            "share": 7.53
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09NQQWWL8",
+            "share": 14.63
+          },
+          {
+            "asin": "B0BC57CLX9",
+            "share": 9.76
+          },
+          {
+            "asin": "B09H2J2X22",
+            "share": 7.93
+          }
+        ]
+      },
+      {
+        "keyword": "glow wands",
+        "cpc": 0,
+        "search_volume": 367547,
+        "relative_score": "Low",
+        "impressions": 11892695,
+        "rank": 367547,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.24,
+        "seasonality_index": 1.03,
+        "competition_index": 2.33,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0F6YPK1RJ",
+            "share": 7.42
+          },
+          {
+            "asin": "B07DJBZW6F",
+            "share": 6.67
+          },
+          {
+            "asin": "B0DNPK5SNM",
+            "share": 6.54
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0F6YPK1RJ",
+            "share": 10.43
+          },
+          {
+            "asin": "B0DNPK5SNM",
+            "share": 4.91
+          },
+          {
+            "asin": "B07DJBZW6F",
+            "share": 4.29
+          }
+        ]
+      },
+      {
+        "keyword": "princess wands",
+        "cpc": 0,
+        "search_volume": 485892,
+        "relative_score": "Low",
+        "impressions": 13046791,
+        "rank": 485892,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.11,
+        "seasonality_index": 0.93,
+        "competition_index": 0.2,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B096KBMPNG",
+            "share": 19.14
+          },
+          {
+            "asin": "B0DMF5MNTC",
+            "share": 6.6
+          },
+          {
+            "asin": "B09DY9QL3S",
+            "share": 6.44
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B096KBMPNG",
+            "share": 10
+          },
+          {
+            "asin": "B0DMF5MNTC",
+            "share": 4
+          },
+          {
+            "asin": "B09DY9QL3S",
+            "share": 4
+          }
+        ]
+      },
+      {
+        "keyword": "fairy wands",
+        "cpc": 0,
+        "search_volume": 339335,
+        "relative_score": "Low",
+        "impressions": 418975,
+        "rank": 339335,
+        "ctr": 1.65,
+        "cvr": 6.16,
+        "demand_momentum": -0.06,
+        "seasonality_index": 0.99,
+        "competition_index": 2.94,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CT8PGC8H",
+            "share": 13.15
+          },
+          {
+            "asin": "B09DY9QL3S",
+            "share": 8.27
+          },
+          {
+            "asin": "B08Z8519Y9",
+            "share": 4.31
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CT8PGC8H",
+            "share": 9.92
+          },
+          {
+            "asin": "B09DY9QL3S",
+            "share": 7.44
+          },
+          {
+            "asin": "B08Z8519Y9",
+            "share": 4.96
+          }
+        ]
+      },
+      {
+        "keyword": "cat wands",
+        "cpc": 0,
+        "search_volume": 428472,
+        "relative_score": "Low",
+        "impressions": 14383466,
+        "rank": 428472,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0.92,
+        "competition_index": 1.16,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07F45GGPT",
+            "share": 14.01
+          },
+          {
+            "asin": "B09KXVPXGD",
+            "share": 6.57
+          },
+          {
+            "asin": "B09Y85LJFR",
+            "share": 6.28
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07F45GGPT",
+            "share": 14.98
+          },
+          {
+            "asin": "B09Y85LJFR",
+            "share": 4.45
+          },
+          {
+            "asin": "B09KXVPXGD",
+            "share": 3.24
+          }
+        ]
+      },
+      {
+        "keyword": "lash wands",
+        "cpc": 0,
+        "search_volume": 423370,
+        "relative_score": "Low",
+        "impressions": 15645732,
+        "rank": 423370,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.02,
+        "seasonality_index": 1,
+        "competition_index": 1.25,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09Y1VMW8Q",
+            "share": 14.72
+          },
+          {
+            "asin": "B08QHWXR7J",
+            "share": 11.11
+          },
+          {
+            "asin": "B089Q6Q7BG",
+            "share": 9.09
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09Y1VMW8Q",
+            "share": 11.38
+          },
+          {
+            "asin": "B089Q6Q7BG",
+            "share": 10.15
+          },
+          {
+            "asin": "B08QHWXR7J",
+            "share": 8.31
+          }
+        ]
+      },
+      {
+        "keyword": "toilet wands",
+        "cpc": 2.61,
+        "search_volume": 397612,
+        "relative_score": "Low",
+        "impressions": 397983,
+        "rank": 397612,
+        "ctr": 0.27,
+        "cvr": 100,
+        "demand_momentum": 0.05,
+        "seasonality_index": 1.01,
+        "competition_index": 1.73,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07ZGHZVRY",
+            "share": 15.6
+          },
+          {
+            "asin": "B0010B5EQS",
+            "share": 14.25
+          },
+          {
+            "asin": "B00U2T6SQ4",
+            "share": 11.67
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B00U2T6SQ4",
+            "share": 13.97
+          },
+          {
+            "asin": "B0010B5EQS",
+            "share": 11.73
+          },
+          {
+            "asin": "B07ZGHZVRY",
+            "share": 10.34
+          }
+        ]
+      },
+      {
+        "keyword": "light wands",
+        "cpc": 0,
+        "search_volume": 1140277,
+        "relative_score": "Low",
+        "impressions": 32129321,
+        "rank": 1140277,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.14,
+        "seasonality_index": 0.96,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07DJBZW6F",
+            "share": 7.69
+          },
+          {
+            "asin": "B09MT1DZ2M",
+            "share": 5
+          },
+          {
+            "asin": "B0D6K84CLK",
+            "share": 4.62
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0D6K84CLK",
+            "share": 6.25
+          },
+          {
+            "asin": "B07DJBZW6F",
+            "share": 3.13
+          },
+          {
+            "asin": "B09MT1DZ2M",
+            "share": 3.13
+          }
+        ]
+      },
+      {
+        "keyword": "crystal wands",
+        "cpc": 0,
+        "search_volume": 1030700,
+        "relative_score": "Low",
+        "impressions": 1060119,
+        "rank": 1030700,
+        "ctr": 1.16,
+        "cvr": 2.35,
+        "demand_momentum": 0.02,
+        "seasonality_index": 1.07,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0B687YL95",
+            "share": 12.92
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 6.64
+          },
+          {
+            "asin": "B09V2SDQYY",
+            "share": 4.8
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0B687YL95",
+            "share": 8.33
+          },
+          {
+            "asin": "B09JL8C6YB",
+            "share": 4.17
+          },
+          {
+            "asin": "B09V2SDQYY",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "ribbon wands",
+        "cpc": 0,
+        "search_volume": 231155,
+        "relative_score": "Low",
+        "impressions": 7729497,
+        "rank": 231155,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.05,
+        "seasonality_index": 0.99,
+        "competition_index": 5.86,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B073GT1GQ1",
+            "share": 11.35
+          },
+          {
+            "asin": "B07HJ1Q178",
+            "share": 6.44
+          },
+          {
+            "asin": "B09Y9531JW",
+            "share": 6.44
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B073GT1GQ1",
+            "share": 9.09
+          },
+          {
+            "asin": "B07HJ1Q178",
+            "share": 6.91
+          },
+          {
+            "asin": "B09Y9531JW",
+            "share": 6.55
+          }
+        ]
+      },
+      {
+        "keyword": "watering wands",
+        "cpc": 0,
+        "search_volume": 929911,
+        "relative_score": "Low",
+        "impressions": 26288208,
+        "rank": 929911,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.16,
+        "seasonality_index": 1.02,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09FXL84H6",
+            "share": 14.95
+          },
+          {
+            "asin": "B0C26VZ6G6",
+            "share": 9.3
+          },
+          {
+            "asin": "B0097CCSHA",
+            "share": 5.98
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09FXL84H6",
+            "share": 9.8
+          },
+          {
+            "asin": "B0097CCSHA",
+            "share": 6.86
+          },
+          {
+            "asin": "B0C26VZ6G6",
+            "share": 5.88
+          }
+        ]
+      },
+      {
+        "keyword": "lip wands",
+        "cpc": 0,
+        "search_volume": 196558,
+        "relative_score": "Low",
+        "impressions": 6005879,
+        "rank": 112629,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0.99,
+        "competition_index": 11.34,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07WMZS7KQ",
+            "share": 31.57
+          },
+          {
+            "asin": "B09J4H1DHH",
+            "share": 18.89
+          },
+          {
+            "asin": "B0DJSC7R9R",
+            "share": 9.68
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07WMZS7KQ",
+            "share": 30.11
+          },
+          {
+            "asin": "B09J4H1DHH",
+            "share": 18.96
+          },
+          {
+            "asin": "B0DJSC7R9R",
+            "share": 8.18
+          }
+        ]
+      },
+      {
+        "keyword": "feather wands",
+        "cpc": 0,
+        "search_volume": 218075,
+        "relative_score": "Low",
+        "impressions": 4498438,
+        "rank": 218075,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.31,
+        "seasonality_index": 1.03,
+        "competition_index": 6.31,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07F45GGPT",
+            "share": 18.98
+          },
+          {
+            "asin": "B071J1C289",
+            "share": 9.77
+          },
+          {
+            "asin": "B09Y85LJFR",
+            "share": 7.78
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07F45GGPT",
+            "share": 22.29
+          },
+          {
+            "asin": "B071J1C289",
+            "share": 8.14
+          },
+          {
+            "asin": "B09Y85LJFR",
+            "share": 7.56
+          }
+        ]
+      },
+      {
+        "keyword": "wedding wands",
+        "cpc": 0,
+        "search_volume": 455703,
+        "relative_score": "Low",
+        "impressions": 519502,
+        "rank": 455703,
+        "ctr": 1.67,
+        "cvr": 4.69,
+        "demand_momentum": -0.02,
+        "seasonality_index": 0.97,
+        "competition_index": 0.69,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DPZSRPM7",
+            "share": 11.63
+          },
+          {
+            "asin": "B0D6R62DGG",
+            "share": 10.7
+          },
+          {
+            "asin": "B07N2Z82X5",
+            "share": 8.84
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07N2Z82X5",
+            "share": 8.06
+          },
+          {
+            "asin": "B0DPZSRPM7",
+            "share": 6.45
+          },
+          {
+            "asin": "B0D6R62DGG",
+            "share": 4.84
+          }
+        ]
+      },
+      {
+        "keyword": "mira wands",
+        "cpc": 0,
+        "search_volume": 288600,
+        "relative_score": "Low",
+        "impressions": 314073,
+        "rank": 288600,
+        "ctr": 3.66,
+        "cvr": 22.94,
+        "demand_momentum": 0.02,
+        "seasonality_index": 0.93,
+        "competition_index": 4.17,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09ZLVQJXV",
+            "share": 81.18
+          },
+          {
+            "asin": "B0BSMS37W8",
+            "share": 6.18
+          },
+          {
+            "asin": "B08NWF2TQD",
+            "share": 3.09
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09ZLVQJXV",
+            "share": 85.71
+          },
+          {
+            "asin": "B08NWF2TQD",
+            "share": 2.98
+          },
+          {
+            "asin": "B0BSMS37W8",
+            "share": 0.6
+          }
+        ]
+      },
+      {
+        "keyword": "fire wands",
+        "cpc": 0,
+        "search_volume": 179655,
+        "relative_score": "Low",
+        "impressions": 4020854,
+        "rank": 179655,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 1,
+        "competition_index": 7.78,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0BRN3Y31Q",
+            "share": 28.97
+          },
+          {
+            "asin": "B0B7HN1X6Z",
+            "share": 14.42
+          },
+          {
+            "asin": "B0BW3W4VK8",
+            "share": 14.08
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0BRN3Y31Q",
+            "share": 10
+          },
+          {
+            "asin": "B0B7HN1X6Z",
+            "share": 0
+          },
+          {
+            "asin": "B0BW3W4VK8",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "mascara wands",
+        "cpc": 0,
+        "search_volume": 44497,
+        "relative_score": "Low",
+        "impressions": 1458101,
+        "rank": 33373,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.07,
+        "seasonality_index": 0.99,
+        "competition_index": 20.61,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08923VFPZ",
+            "share": 14.58
+          },
+          {
+            "asin": "B07GVCK92M",
+            "share": 13.55
+          },
+          {
+            "asin": "B09V15FR42",
+            "share": 13.18
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07GVCK92M",
+            "share": 14.49
+          },
+          {
+            "asin": "B08923VFPZ",
+            "share": 14.23
+          },
+          {
+            "asin": "B09V15FR42",
+            "share": 9.36
+          }
+        ]
+      },
+      {
+        "keyword": "bubble wands",
+        "cpc": 0,
+        "search_volume": 20445,
+        "relative_score": "Low",
+        "impressions": 450606,
+        "rank": 20445,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.14,
+        "seasonality_index": 1.24,
+        "competition_index": 24.35,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 13.9
+          },
+          {
+            "asin": "B0791V329G",
+            "share": 7.86
+          },
+          {
+            "asin": "B0CCRRNK9Z",
+            "share": 5.05
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 10.51
+          },
+          {
+            "asin": "B0791V329G",
+            "share": 9.83
+          },
+          {
+            "asin": "B0CCRRNK9Z",
+            "share": 2.71
+          }
+        ]
+      },
+      {
+        "keyword": "top products in hair dryers and curling wands",
+        "cpc": 0,
+        "search_volume": 0,
+        "relative_score": "Low",
+        "impressions": 0,
+        "rank": 0,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 100,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": null,
+        "top_products_by_conversions": null
+      },
+      {
+        "keyword": "curling",
+        "cpc": 0,
+        "search_volume": 314888,
+        "relative_score": "Low",
+        "impressions": 7018035,
+        "rank": 153950,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.07,
+        "seasonality_index": 0.99,
+        "competition_index": 8.96,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 17.7
+          },
+          {
+            "asin": "B0CZ9KJV5L",
+            "share": 9.32
+          },
+          {
+            "asin": "B09S4PVZ81",
+            "share": 7.76
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBZS6MHK",
+            "share": 14.29
+          },
+          {
+            "asin": "B0CZ9KJV5L",
+            "share": 4.76
+          },
+          {
+            "asin": "B09S4PVZ81",
+            "share": 4.76
+          }
+        ]
+      },
+      {
+        "keyword": "garden hose wands",
+        "cpc": 0,
+        "search_volume": 1181155,
+        "relative_score": "Low",
+        "impressions": 26986785,
+        "rank": 1181155,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.03,
+        "seasonality_index": 1.14,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09FXL84H6",
+            "share": 17.93
+          },
+          {
+            "asin": "B0C49J1DLT",
+            "share": 7.17
+          },
+          {
+            "asin": "B0C26VZ6G6",
+            "share": 5.18
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09FXL84H6",
+            "share": 17.39
+          },
+          {
+            "asin": "B0C49J1DLT",
+            "share": 7.25
+          },
+          {
+            "asin": "B0C26VZ6G6",
+            "share": 5.8
+          }
+        ]
+      },
+      {
+        "keyword": "disney bubble wands",
+        "cpc": 0,
+        "search_volume": 1064712,
+        "relative_score": "Low",
+        "impressions": 26000002,
+        "rank": 1064712,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.17,
+        "seasonality_index": 1.04,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B08YNNZRQV",
+            "share": 14.94
+          },
+          {
+            "asin": "B0CSDKCJRN",
+            "share": 12.26
+          },
+          {
+            "asin": "B0B69HD1GZ",
+            "share": 9.96
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B08YNNZRQV",
+            "share": 9.09
+          },
+          {
+            "asin": "B0CSDKCJRN",
+            "share": 4.55
+          },
+          {
+            "asin": "B0B69HD1GZ",
+            "share": 4.55
+          }
+        ]
+      },
+      {
+        "keyword": "heart bubble wands",
+        "cpc": 0,
+        "search_volume": 1013713,
+        "relative_score": "Low",
+        "impressions": 22856583,
+        "rank": 1013713,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B083N5MWPB",
+            "share": 14.12
+          },
+          {
+            "asin": "B0891QK1WK",
+            "share": 10.98
+          },
+          {
+            "asin": "B0CHMTQCP5",
+            "share": 9.02
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0CHMTQCP5",
+            "share": 11.11
+          },
+          {
+            "asin": "B0891QK1WK",
+            "share": 9.88
+          },
+          {
+            "asin": "B083N5MWPB",
+            "share": 7.41
+          }
+        ]
+      },
+      {
+        "keyword": "carrot bubble wands",
+        "cpc": 0,
+        "search_volume": 952286,
+        "relative_score": "Low",
+        "impressions": 34343589,
+        "rank": 952286,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CJ538P4B",
+            "share": 18.36
+          },
+          {
+            "asin": "B0DPRPBXK1",
+            "share": 12.5
+          },
+          {
+            "asin": "B09TYRGYTM",
+            "share": 8.59
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DPRPBXK1",
+            "share": 20
+          },
+          {
+            "asin": "B0CJ538P4B",
+            "share": 0
+          },
+          {
+            "asin": "B09TYRGYTM",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "pressure washer wands",
+        "cpc": 0,
+        "search_volume": 929482,
+        "relative_score": "Low",
+        "impressions": 30751095,
+        "rank": 929482,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.24,
+        "seasonality_index": 1.27,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07YC2QFJ9",
+            "share": 8.78
+          },
+          {
+            "asin": "B0D95JFX4J",
+            "share": 7.21
+          },
+          {
+            "asin": "B09XX854Y8",
+            "share": 5.33
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07YC2QFJ9",
+            "share": 11.76
+          },
+          {
+            "asin": "B0D95JFX4J",
+            "share": 4.41
+          },
+          {
+            "asin": "B09XX854Y8",
+            "share": 4.41
+          }
+        ]
+      },
+      {
+        "keyword": "dish scrubber wands",
+        "cpc": 0,
+        "search_volume": 909474,
+        "relative_score": "Low",
+        "impressions": 20892944,
+        "rank": 909474,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.06,
+        "seasonality_index": 0.87,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B093J8R9S8",
+            "share": 13.19
+          },
+          {
+            "asin": "B093JJM3LF",
+            "share": 7.36
+          },
+          {
+            "asin": "B07LGVV4M8",
+            "share": 5.21
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B093J8R9S8",
+            "share": 13.89
+          },
+          {
+            "asin": "B093JJM3LF",
+            "share": 8.33
+          },
+          {
+            "asin": "B07LGVV4M8",
+            "share": 6.25
+          }
+        ]
+      },
+      {
+        "keyword": "mira max wands",
+        "cpc": 0,
+        "search_volume": 865859,
+        "relative_score": "Low",
+        "impressions": 873612,
+        "rank": 865859,
+        "ctr": 4.5,
+        "cvr": 24.93,
+        "demand_momentum": 0.09,
+        "seasonality_index": 0.95,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09ZLVQJXV",
+            "share": 67.6
+          },
+          {
+            "asin": "B08NWF2TQD",
+            "share": 10.89
+          },
+          {
+            "asin": "B0CJZV12K4",
+            "share": 6.15
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09ZLVQJXV",
+            "share": 76
+          },
+          {
+            "asin": "B0CJZV12K4",
+            "share": 5
+          },
+          {
+            "asin": "B08NWF2TQD",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "small bubble wands",
+        "cpc": 0,
+        "search_volume": 858668,
+        "relative_score": "Low",
+        "impressions": 31299020,
+        "rank": 858668,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.09,
+        "seasonality_index": 1.03,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07DQDLP63",
+            "share": 15.07
+          },
+          {
+            "asin": "B0CWGN991H",
+            "share": 12.17
+          },
+          {
+            "asin": "B06X1G5JHS",
+            "share": 6.09
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07DQDLP63",
+            "share": 22.22
+          },
+          {
+            "asin": "B0CWGN991H",
+            "share": 8.08
+          },
+          {
+            "asin": "B06X1G5JHS",
+            "share": 4.04
+          }
+        ]
+      },
+      {
+        "keyword": "halo lighter wands",
+        "cpc": 0,
+        "search_volume": 857528,
+        "relative_score": "Low",
+        "impressions": 23033056,
+        "rank": 857528,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.06,
+        "seasonality_index": 1.11,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0DBXKWWCP",
+            "share": 30.42
+          },
+          {
+            "asin": "B0DBX175HK",
+            "share": 20.48
+          },
+          {
+            "asin": "B098VYV9WP",
+            "share": 13.25
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0DBX175HK",
+            "share": 22.73
+          },
+          {
+            "asin": "B098VYV9WP",
+            "share": 13.64
+          },
+          {
+            "asin": "B0DBXKWWCP",
+            "share": 2.27
+          }
+        ]
+      },
+      {
+        "keyword": "wedding ribbon wands",
+        "cpc": 0,
+        "search_volume": 1117689,
+        "relative_score": "Low",
+        "impressions": 30047811,
+        "rank": 1117689,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0.87,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B07N2Z82X5",
+            "share": 11.59
+          },
+          {
+            "asin": "B078KHH2PY",
+            "share": 10.87
+          },
+          {
+            "asin": "B09Y4NQY3H",
+            "share": 9.78
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B07N2Z82X5",
+            "share": 14.29
+          },
+          {
+            "asin": "B09Y4NQY3H",
+            "share": 14.29
+          },
+          {
+            "asin": "B078KHH2PY",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "big bubble wands",
+        "cpc": 0,
+        "search_volume": 1082004,
+        "relative_score": "Low",
+        "impressions": 34027234,
+        "rank": 1082004,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.25,
+        "seasonality_index": 1.27,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 14.23
+          },
+          {
+            "asin": "B0D2227DP2",
+            "share": 8.39
+          },
+          {
+            "asin": "B01CK78BLA",
+            "share": 4.74
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B0D2227DP2",
+            "share": 6.49
+          },
+          {
+            "asin": "B0CLSHKHM1",
+            "share": 3.9
+          },
+          {
+            "asin": "B01CK78BLA",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "bunny bubble wands",
+        "cpc": 0,
+        "search_volume": 771897,
+        "relative_score": "Low",
+        "impressions": 28122362,
+        "rank": 771897,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0,
+        "seasonality_index": 0,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09N9ZM342",
+            "share": 39.76
+          },
+          {
+            "asin": "B0CPLPR2VV",
+            "share": 6.53
+          },
+          {
+            "asin": "B0CNYXFKG3",
+            "share": 6.53
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09N9ZM342",
+            "share": 59.52
+          },
+          {
+            "asin": "B0CPLPR2VV",
+            "share": 4.76
+          },
+          {
+            "asin": "B0CNYXFKG3",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "ribbon dancing wands",
+        "cpc": 0,
+        "search_volume": 1051821,
+        "relative_score": "Low",
+        "impressions": 23033176,
+        "rank": 1051821,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": -0.09,
+        "seasonality_index": 0.82,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B073GT1GQ1",
+            "share": 14.18
+          },
+          {
+            "asin": "B0F8Q778NN",
+            "share": 9.93
+          },
+          {
+            "asin": "B07DGTXHJZ",
+            "share": 8.16
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B073GT1GQ1",
+            "share": 10.96
+          },
+          {
+            "asin": "B07DGTXHJZ",
+            "share": 4.11
+          },
+          {
+            "asin": "B0F8Q778NN",
+            "share": 0
+          }
+        ]
+      },
+      {
+        "keyword": "rainbow ribbon wands",
+        "cpc": 0,
+        "search_volume": 1049380,
+        "relative_score": "Low",
+        "impressions": 36792943,
+        "rank": 1049380,
+        "ctr": 0,
+        "cvr": 0,
+        "demand_momentum": 0.09,
+        "seasonality_index": 1.21,
+        "competition_index": 0,
+        "no_of_indexed_products": 0,
+        "top_products_by_clicks": [
+          {
+            "asin": "B09V2DD6LW",
+            "share": 15.79
+          },
+          {
+            "asin": "B09GFCGH7G",
+            "share": 12.78
+          },
+          {
+            "asin": "B0B7JRR8LL",
+            "share": 8.65
+          }
+        ],
+        "top_products_by_conversions": [
+          {
+            "asin": "B09V2DD6LW",
+            "share": 11.11
+          },
+          {
+            "asin": "B09GFCGH7G",
+            "share": 9.88
+          },
+          {
+            "asin": "B0B7JRR8LL",
+            "share": 3.7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "keyword_list": null
+  }
+]

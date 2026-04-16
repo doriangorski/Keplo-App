@@ -1,0 +1,19 @@
+{
+  "errorMessage": "Code doesn't return items properly",
+  "errorDescription": "Please return an array of objects, one for each item you would like to output.",
+  "errorDetails": {},
+  "n8nDetails": {
+    "n8nVersion": "1.109.1 (Cloud)",
+    "binaryDataMode": "filesystem",
+    "stackTrace": [
+      "Error: Code doesn't return items properly",
+      "    at validateRunForAllItemsOutput (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/js-task-runner/result-validation.js:80:15)",
+      "    at JsTaskRunner.runForAllItems (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/js-task-runner/js-task-runner.js:183:73)",
+      "    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)",
+      "    at async JsTaskRunner.executeTask (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/js-task-runner/js-task-runner.js:120:15)",
+      "    at async Object.waitingForSettings (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/task-runner.js:256:17)",
+      "    at async TaskState.caseOf (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/task-state.js:56:16)",
+      "    at async JsTaskRunner.receivedSettings (/usr/local/lib/node_modules/n8n/node_modules/.pnpm/@n8n+task-runner@file+packages+@n8n+task-runner_@opentelemetry+api@1.9.0_@opentelemetry_ed485fa0b1a1326123453df64763fbdd/node_modules/@n8n/task-runner/dist/task-runner.js:250:9)"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "conversion_impact": {
+      "questions_analyzed": 2,
+      "conversion_barriers": 2,
+      "estimated_impact": "10-20%",
+      "urgency": "Immediate"
+    },
+    "purchase_blockers": [
+      {
+        "customer_concern": "What are the main ingredients?",
+        "rufus_gap": "No clear dosage visibility or ingredient hierarchy",
+        "lost_sales_reason": "Buyers can't verify potency without clicking through",
+        "conversion_fix": "Add to title: '400mg Berberine + 2000mg Ceylon Cinnamon'",
+        "impact_score": 9
+      },
+      {
+        "customer_concern": "Do these gummies contain any common allergens?",
+        "rufus_gap": "No allergen or dietary restriction info visible",
+        "lost_sales_reason": "Allergy-conscious buyers abandon without safety info",
+        "conversion_fix": "Add to Bullet 1: 'Gluten-Free, Non-GMO, Vegan'",
+        "impact_score": 8
+      }
+    ],
+    "trust_builders": [
+      {
+        "buyer_question": "Is this really made in USA?",
+        "missing_proof": "No 3rd party testing or facility info",
+        "add_location": "Image2",
+        "trust_content": "GMP Certified USA Facility - 3rd Party Tested",
+        "conversion_lift": "High"
+      },
+      {
+        "buyer_question": "Does berberine really work for weight?",
+        "missing_proof": "No clinical backing or timeframe",
+        "add_location": "Bullet1",
+        "trust_content": "Clinical dose 400mg - Results in 4-8 weeks",
+        "conversion_lift": "High"
+      }
+    ],
+    "conversion_boosters": {
+      "title_power_words": [
+        "400mg",
+        "2-Month Supply",
+        "Doctor Formulated"
+      ],
+      "bullet_benefits": [
+        {
+          "position": 1,
+          "benefit": "No stomach upset like pills - Gentle watermelon gummies",
+          "addresses": "Common berberine side effect concern"
+        },
+        {
+          "position": 2,
+          "benefit": "Activates fat-burning AMPK in 30 days",
+          "addresses": "Speed of results question"
+        }
+      ],
+      "image_callouts": [
+        {
+          "image_num": 2,
+          "callout": "60 Gummies = Full 30-Day Supply",
+          "overcomes": "Value/quantity uncertainty"
+        },
+        {
+          "image_num": 3,
+          "callout": "Sugar-Free: 0g Sugar, 5 Calories",
+          "overcomes": "Keto compliance concerns"
+        }
+      ]
+    },
+    "revenue_actions": [
+      {
+        "action": "Add '400mg Berberine' to start of title",
+        "fixes_concern": "Ingredient potency uncertainty",
+        "conversion_gain": "5-10%",
+        "effort": "5min"
+      },
+      {
+        "action": "Add allergen-free badges to main image",
+        "fixes_concern": "Safety and dietary restrictions",
+        "conversion_gain": "3-5%",
+        "effort": "30min"
+      },
+      {
+        "action": "Update bullet 1: 'Gluten-Free, Vegan, Non-GMO'",
+        "fixes_concern": "Allergen/dietary questions",
+        "conversion_gain": "3-5%",
+        "effort": "5min"
+      }
+    ]
+  }
+]

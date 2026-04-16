@@ -1,0 +1,70 @@
+The ID jcLXlH-oV0lovp8t62kcT looks like a sequential webhook identifier. The backend collects individual analysis parts for each request and only updates the database when all parts arrive or a “loop complete” condition is met. The relevant logic is in SequentialAnalysisProcessor.checkIfAnalysisComplete, which checks how many parts have been received and whether the last activity timeout has expired:
+
+static checkIfAnalysisComplete(requestId: string): boolean {
+    const analysis = analysisStorage.get(requestId);
+    if (!analysis) return false;
+
+    const receivedCount = Object.keys(analysis.parts).length;
+    const isComplete = receivedCount === analysis.totalExpected;
+
+    // If no new data for 30 seconds and we have enough loops, treat as complete
+    const timeSinceLastActivity = Date.now() - analysis.lastActivity.getTime();
+    const hasSignificantData = analysis.loops.length >= 7; // Expected 7 analysis types
+    const loopComplete = timeSinceLastActivity > 30000 && hasSignificantData;
+
+    console.log(`Analysis ${requestId}: ${receivedCount}/${analysis.totalExpected} parts received.`);
+    console.log(`Loops: ${analysis.loops.length}, Time since last: ${timeSinceLastActivity}ms`);
+    console.log(`Complete: ${isComplete}, Loop Complete: ${loopComplete}`);
+
+    return isComplete || loopComplete;
+}
+
+If the analysis doesn’t have all required sections, the data integrity check flags missing pieces. N8NDataMonitor.validateN8NData verifies the presence of the six core sections:
+
+private static requiredSections = [
+  'reviewAnalysis',
+  'rawReviews',
+  'contentPlan',
+  'demographics',
+  'deepResearch',
+  'rufusAnalysis'
+];
+
+static validateN8NData(data: any): DataIntegrityReport {
+  const report: DataIntegrityReport = { ... };
+  ...
+  // Check each required section
+  for (const section of this.requiredSections) {
+    const sectionData = data[section];
+    if (sectionData && Object.keys(sectionData).length > 0) {
+      report.sectionsPresent.push(section);
+    } else {
+      report.missingData.push(section);
+    }
+  }
+  ...
+}
+
+You can inspect the current state of a request through the debug endpoints in server/routes.ts:
+
+  // Debug endpoint to check sequential processor storage
+  app.get('/api/debug/sequential-storage', async (req: any, res) => {
+    const storageContents = SequentialAnalysisProcessor.getStorageContents();
+    res.json({
+      success: true,
+      storageContents: storageContents,
+      totalActiveAnalyses: Object.keys(storageContents).length
+    });
+  });
+
+  // DEBUG: Get status of sequential analysis
+  app.get('/api/webhook/sequential/status/:requestId', (req, res) => {
+    const status = SequentialAnalysisProcessor.getAnalysisStatus(req.params.requestId);
+    res.json(status || { error: 'Analysis not found' });
+  });
+
+Why reports are missing
+
+If jcLXlH-oV0lovp8t62kcT never received all seven parts (or timed out before loopComplete triggered), the system would not update the analysis as “completed,” so some sections will remain empty. The debug endpoints above let you verify how many parts have been stored for that request and whether it reached the completion threshold.
+
+Use /api/webhook/sequential/status/jcLXlH-oV0lovp8t62kcT or /api/debug/sequential-storage to see the stored parts and loop count. If the loop count is below seven or the data integrity report lists missing sections, the incomplete data explains why your reports didn’t populate.

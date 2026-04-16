@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Create a premium Amazon listing image: Split-screen feature photography of RYVE Mandala Coloring Book for adult coloring enthusiasts. Setting: Clean, modern flat lay on white marble surface with soft natural lighting from above creating gentle shadows. Composition: Left panel shows elegant female hands using vibrant alcohol markers coloring an intricate mandala design, right panel shows the same page lifted revealing completely pristine reverse side with a precision thickness gauge displaying \"180gsm\" measurement. Product occupying 70% of frame with book spiral binding visible. Include premium coloring markers, soft ambient lighting suggesting relaxation. Typography: Montserrat Bold displaying \"NO-BLEED GUARANTEE\" positioned in upper third, 24pt, deep navy blue. Secondary elements: \"180gsm\" badge with thickness icon and \"Marker Safe\" certification symbol. Color grade: Warm, inviting palette with enhanced marker colors against neutral background. Background: Premium white marble texture with subtle veining. Mobile optimization: Ensure split-screen clarity and all text readable at 200px width. Deliver professional e-commerce quality matching brands like Moleskine or Prismacolor with sophisticated lifestyle appeal.",
+    "myNewField": 1,
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Keplo-Backend-Proxy/1.0",
+      "content-length": "1795",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "2600:1900:0:2d05::2b01",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "9afed10ab353620b-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "x-forwarded-for": "2600:1900:0:2d05::2b01, 172.69.6.181",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-5dgqt",
+      "x-is-trusted": "yes",
+      "x-real-ip": "2600:1900:0:2d05::2b01"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 17228,
+      "elementTitle": "Listing Image",
+      "productTitle": "RYVE Mandala Coloring Book for Adults – 50 Unique Designs, Spiral Bound, Stress Relief & Relaxation Mindfulness Art Therapy | No-Bleed Paper | Easy-to-Tear Pages for Framing",
+      "asin": "B0FCDT7373",
+      "aiImageDirection": "Listing Images Strategy Image 1 - Feature Visual: Split image: left shows hand coloring with markers, right shows paper lifted revealing completely clean reverse side, thickness gauge showing 180gsm measurement Addresses: Primary fear of markers bleeding through and ruining other pages 180gsm No-Bleed Guarantee CONTENT PLAN SYNC: • Image Type: Feature • Visual Direction: Split image: left shows hand coloring with markers, right shows paper lifted revealing completely clean reverse side, thickness gauge showing 180gsm measurement • Strategic Purpose: Primary fear of markers bleeding through and ruining other pages • Requirements: VISUAL EXECUTION: Split image: left shows hand coloring with markers, right shows paper lifted revealing completely clean reverse side, thickness gauge showing 180gsm measurement DESIGN SPECIFICATIONS: • Follow listing images strategy framework • Maintain content plan visual consistency • Professional product photography • Clear visual hierarchy and messaging STRATEGIC ALIGNMENT: Purpose: Primary fear of markers bleeding through and ruining other pages Positioning: Feature image for maximum conversion impact",
+      "productImageUrl": "",
+      "elementType": "listing",
+      "briefId": 1368,
+      "briefID": 1368,
+      "batchIndex": 1,
+      "batchSize": 3,
+      "expectedImageId": "img_17228_1766062547094_abtptjtxw",
+      "marketplace": "us",
+      "model": "gpt-image",
+      "text": "with text",
+      "originalProductImageUrl": null,
+      "webhookUrl": "https://keploscraper.com/api/webhook/image-completed",
+      "executionMode": "production"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/323ae4c8-492c-40ba-b7f5-392cf4817322",
+    "executionMode": "production"
+  }
+]

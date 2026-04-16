@@ -1,0 +1,39 @@
+~/workspace$ git branch -a
+* develop
+  main
+  replit-agent
+  remotes/origin/8vaepq-codex/investigate-zappier-integration-issue
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/codex/add-average-cost-calculation-and-admin-panel
+  remotes/origin/codex/add-confirmation-email-for-analysis-complete
+  remotes/origin/codex/add-export-handler-for-analysis
+  remotes/origin/codex/add-multi-asin-upload-and-analysis
+  remotes/origin/codex/add-n8n-data-validation-and-tests
+  remotes/origin/codex/add-readme.md-with-mailchimp-integration-details
+  remotes/origin/codex/add-tests-for-dashboard-tabs-and-interactions
+  remotes/origin/codex/add-warning-for-out-of-tokens
+  remotes/origin/codex/build-front-end-dashboards-for-analysis
+  remotes/origin/codex/confirm-emailselectionpage-necessity
+  remotes/origin/codex/create-and-use-ai_club_emails-module
+  remotes/origin/codex/create-separate-components-for-tabs
+  remotes/origin/codex/exclude-ai-club-members-from-key-metrics
+  remotes/origin/codex/find-reason-for-synthetic-data-generation
+  remotes/origin/codex/fix-brief-sharing-functionality
+  remotes/origin/codex/improve-ui-to-match-style-guide
+  remotes/origin/codex/improve-ux-and-ui-on-mobile
+  remotes/origin/codex/introduce-chart-library-in-comprehensiveanalysisdashboard
+  remotes/origin/codex/investigate-incomplete-reports-in-n8n-workflow
+  remotes/origin/codex/investigate-zappier-integration-issue
+  remotes/origin/codex/remove-ai-club-verification-from-admin-panel
+  remotes/origin/codex/remove-export-to-pdf-and-add-share-url
+  remotes/origin/codex/remove-unused-components-or-wire-them-in
+  remotes/origin/codex/remove-unused-imports-and-state
+  remotes/origin/codex/replace-map-with-virtualized-list-or-pagination
+  remotes/origin/codex/update-adminanalysespanel-feedback-posting
+  remotes/origin/codex/update-analysis-page-with-product-image
+  remotes/origin/codex/update-server/services/mailchimp.ts-to-use-basic-auth
+  remotes/origin/d80uac-codex/update-analysis-page-with-product-image
+  remotes/origin/develop
+  remotes/origin/main
+  remotes/origin/u8kwv3-codex/find-reason-for-synthetic-data-generation
+~/workspace$ 

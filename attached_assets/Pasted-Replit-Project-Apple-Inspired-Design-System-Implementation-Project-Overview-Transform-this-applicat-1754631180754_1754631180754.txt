@@ -1,0 +1,381 @@
+Replit Project: Apple-Inspired Design System Implementation
+Project Overview
+Transform this application into a premium, Apple-inspired web experience with clean layouts, exceptional typography, generous spacing, and subtle animations. Implement a complete design system that mirrors Apple's design philosophy of simplicity, clarity, and attention to detail.
+Core Design Principles to Follow
+1. Visual Hierarchy
+
+Large, bold headlines for primary content (80px display size on desktop, 48px on mobile)
+Clear content hierarchy with 6 distinct heading levels
+Generous white space between sections (96px-120px on desktop)
+Subtle color palette - primarily black, white, and grays with blue accents (#0071e3)
+
+2. Typography System
+Implement the following font stack and sizes:
+Font Family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', sans-serif
+
+Display XL: 80px (hero headlines)
+Display LG: 64px (section headlines) 
+Display MD: 48px (sub-headlines)
+Display SM: 40px (feature titles)
+Headline: 32px (card titles)
+Title LG: 28px (subsection titles)
+Title MD: 24px (component titles)
+Title SM: 21px (widget titles)
+Body LG: 19px (intro paragraphs)
+Body: 17px (standard text)
+Body SM: 15px (secondary text)
+Caption: 12px (metadata)
+
+Line Heights: 1.05 for display, 1.47 for body
+Letter Spacing: Negative for headlines (-0.015em), neutral for body
+3. Color Palette
+Primary Colors:
+- Black: #1d1d1f (primary text)
+- White: #ffffff (backgrounds)
+- Blue: #0071e3 (links, CTAs)
+- Blue Hover: #0077ed
+
+Grays (light to dark):
+- Gray 50: #fbfbfd (subtle backgrounds)
+- Gray 100: #f5f5f7 (cards, inputs)
+- Gray 200: #e8e8ed (borders)
+- Gray 300: #d2d2d7 (dividers)
+- Gray 400: #86868b (secondary text)
+- Gray 500: #6e6e73 (body text)
+- Gray 600: #424245 (dark mode)
+- Gray 700: #1d1d1f (headings)
+
+Accent Colors:
+- Green: #00c853 (success)
+- Red: #ff3b30 (errors)
+- Yellow: #ffcc00 (warnings)
+4. Spacing System
+Base unit: 4px
+Scale:
+- xs: 4px
+- sm: 8px  
+- md: 16px
+- lg: 24px
+- xl: 32px
+- 2xl: 48px
+- 3xl: 64px
+- 4xl: 80px
+- 5xl: 96px
+- 6xl: 120px
+
+Use consistently for padding, margins, and gaps
+5. Component Specifications
+Navigation Bar
+
+Fixed position with backdrop blur effect
+Height: 48px on mobile, 64px on desktop
+Background: rgba(255,255,255,0.8) with 20px backdrop blur
+Border: 1px bottom border with rgba(0,0,0,0.1)
+Logo: Left-aligned, 24px from edge
+Nav links: Centered, 32px spacing between items
+CTA button: Right-aligned, small rounded button
+
+Buttons
+Three variants with specific styles:
+Primary Button:
+
+Background: #0071e3
+Text: white, 17px, medium weight
+Padding: 8px vertical, 24px horizontal
+Border radius: 980px (pill shape)
+Hover: #0077ed background
+Active: scale(0.98)
+Transition: 200ms ease-out
+
+Secondary Button:
+
+Background: transparent
+Border: 2px solid #0071e3
+Text: #0071e3
+Same padding and radius as primary
+Hover: filled background
+
+Ghost Button:
+
+Background: transparent
+Text: #0071e3
+Hover: #f5f5f7 background
+No border
+
+Cards
+Two types:
+Standard Card:
+
+Background: white
+Border radius: 18px
+Padding: 48px
+Shadow: 0 4px 16px rgba(0,0,0,0.08)
+Hover: larger shadow
+
+Glass Card:
+
+Background: rgba(255,255,255,0.8)
+Backdrop blur: 20px
+Border: 1px solid rgba(0,0,0,0.05)
+Same radius and padding
+
+Input Fields
+
+Background: #f5f5f7
+Border: 1px solid #d2d2d7
+Border radius: 12px
+Padding: 16px
+Font size: 17px
+Focus: white background, blue border
+Placeholder: #86868b color
+
+6. Layout Structure
+Hero Section
+Container: max-width 980px, centered
+Headline: Display XL size, centered
+Subheadline: Body LG, max-width 720px, centered
+CTA Buttons: Centered, 16px gap
+Padding: 120px vertical on desktop, 80px on mobile
+Background: Gradient from #fbfbfd to white
+Feature Grid
+Container: max-width 1200px
+Grid: 3 columns desktop, 2 tablet, 1 mobile
+Gap: 32px
+Card padding: 48px
+Icon size: 48px
+Title: 24px, semibold
+Description: 17px, gray-500
+Content Sections
+Container: max-width 980px
+Padding: 96px vertical desktop, 64px mobile
+Heading: Display MD, centered or left-aligned
+Body: 17px, line-height 1.47
+Paragraph spacing: 24px
+Image border radius: 18px
+Image shadow: 0 8px 32px rgba(0,0,0,0.12)
+7. Animations and Interactions
+Scroll Animations
+
+Fade in: opacity 0 to 1, 800ms ease-out
+Slide up: translateY(20px) to 0, 600ms ease-out
+Scale in: scale(0.95) to 1, 500ms ease-out
+Trigger: When element enters viewport
+
+Hover Effects
+
+Links: Color transition 200ms
+Buttons: Background color change, scale(0.98) on click
+Cards: Lift with shadow, scale(1.02)
+Images: Slight zoom (1.05) with overflow hidden
+
+Page Transitions
+
+Route changes: Fade transition 300ms
+Smooth scroll: Native smooth behavior
+Parallax: Subtle 0.5 speed ratio for hero backgrounds
+
+8. Responsive Breakpoints
+Mobile: 0-639px
+Tablet: 640px-1023px  
+Desktop: 1024px-1279px
+Wide: 1280px+
+
+Font size scaling:
+- Display sizes: 60% on mobile
+- Body text: same across devices
+- Spacing: 75% on mobile
+- Container padding: 24px mobile, 48px desktop
+9. File Structure to Create
+/styles
+  globals.css           # Global styles and Tailwind directives
+  animations.css        # Custom animations
+  
+/components
+  /ui
+    Button.jsx         # Apple-style buttons
+    Card.jsx           # Card components
+    Input.jsx          # Form inputs
+    Navigation.jsx     # Nav bar
+    
+  /sections
+    Hero.jsx           # Hero section
+    Features.jsx       # Feature grid
+    Content.jsx        # Content blocks
+    Footer.jsx         # Footer
+    
+/lib
+  constants.js         # Design tokens
+  utils.js            # Helper functions
+  
+/public
+  /fonts              # Local font files if needed
+  /images             # Optimized images
+
+tailwind.config.js    # Tailwind configuration
+postcss.config.js     # PostCSS configuration
+10. Implementation Checklist
+Phase 1: Setup (Priority 1)
+
+ Install and configure Tailwind CSS
+ Add custom Tailwind configuration with Apple design tokens
+ Create global CSS file with base styles
+ Set up font loading and optimization
+ Configure PostCSS for production builds
+
+Phase 2: Core Components (Priority 2)
+
+ Build Navigation component with glass morphism
+ Create Button components (all three variants)
+ Implement Card components with hover effects
+ Design Input and Form components
+ Add Typography component for consistent text styles
+
+Phase 3: Layout Sections (Priority 3)
+
+ Create Hero section with gradient background
+ Build Feature grid with responsive columns
+ Implement Content sections with proper spacing
+ Design Footer with link columns
+ Add scroll animations to all sections
+
+Phase 4: Interactions (Priority 4)
+
+ Implement smooth scrolling behavior
+ Add intersection observer for animations
+ Create hover states for all interactive elements
+ Add micro-interactions (button clicks, form focus)
+ Implement loading states with skeleton screens
+
+Phase 5: Polish (Priority 5)
+
+ Optimize images with proper formats (WebP, AVIF)
+ Add dark mode support with system preference detection
+ Implement accessibility features (ARIA labels, keyboard nav)
+ Test responsive design on all breakpoints
+ Performance optimization (lazy loading, code splitting)
+
+11. Code Quality Standards
+CSS/Tailwind Best Practices
+
+Use Tailwind utilities first, custom CSS only when necessary
+Create component classes for repeated patterns
+Maintain consistent naming conventions (BEM for custom classes)
+Keep specificity low, avoid !important
+Use CSS variables for dynamic values
+
+Component Guidelines
+
+Keep components small and focused (< 150 lines)
+Use composition over inheritance
+Implement proper prop validation
+Include JSDoc comments for complex components
+Create Storybook stories for UI components
+
+Performance Targets
+
+Lighthouse score > 95 for all metrics
+First Contentful Paint < 1.2s
+Time to Interactive < 3.5s
+Cumulative Layout Shift < 0.1
+Bundle size < 200KB (excluding images)
+
+12. Accessibility Requirements
+
+WCAG 2.1 AA compliance
+Keyboard navigation for all interactive elements
+Proper ARIA labels and roles
+Color contrast ratio minimum 4.5:1 for body text
+Focus indicators visible and clear
+Screen reader compatibility tested
+
+13. Browser Support
+
+Chrome 90+
+Safari 14+
+Firefox 88+
+Edge 90+
+Mobile Safari iOS 14+
+Chrome Android 90+
+
+14. Testing Scenarios
+
+Test on real devices (iPhone, iPad, MacBook)
+Verify glass effects work on all browsers
+Check font rendering on Windows vs Mac
+Test with slow network speeds
+Validate form interactions on touch devices
+Ensure animations respect prefers-reduced-motion
+
+15. Example Component Implementation
+Create this Hero component as a reference for code style:
+jsx// Hero.jsx
+import { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
+
+export default function Hero() {
+  const [isVisible, setIsVisible] = useState(false);
+  
+  useEffect(() => {
+    setIsVisible(true);
+  }, []);
+  
+  return (
+    <section className="hero-apple relative overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 bg-gradient-to-b from-apple-gray-50 to-white -z-10" />
+      
+      {/* Content container */}
+      <div className="container-apple text-center">
+        <motion.h1 
+          className="text-display-lg md:text-display-xl font-semibold tracking-tight"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: isVisible ? 1 : 0, y: isVisible ? 0 : 20 }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+        >
+          <span className="text-gradient-apple">Beautifully</span> Crafted
+          <br />Design System
+        </motion.h1>
+        
+        <motion.p 
+          className="text-body-lg text-apple-gray-500 mt-apple-lg max-w-[720px] mx-auto"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: isVisible ? 1 : 0, y: isVisible ? 0 : 20 }}
+          transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
+        >
+          Experience the perfect harmony of form and function with our 
+          meticulously crafted components inspired by Apple's design philosophy.
+        </motion.p>
+        
+        <motion.div 
+          className="flex flex-col sm:flex-row gap-apple-md justify-center mt-apple-2xl"
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: isVisible ? 1 : 0, scale: isVisible ? 1 : 0.95 }}
+          transition={{ duration: 0.6, delay: 0.4, ease: "easeOut" }}
+        >
+          <button className="btn-apple-primary">
+            Get Started
+          </button>
+          <button className="btn-apple-ghost">
+            View Documentation
+          </button>
+        </motion.div>
+      </div>
+      
+      {/* Decorative elements */}
+      <div className="absolute -bottom-px left-0 right-0 h-px bg-gradient-to-r from-transparent via-apple-gray-200 to-transparent" />
+    </section>
+  );
+}
+Success Criteria
+Your implementation will be considered successful when:
+
+The design feels premium and polished like Apple's website
+Typography is crisp and hierarchical
+Spacing is consistent and generous
+Animations are smooth and purposeful
+The interface works flawlessly across all devices
+Loading performance is optimized
+Accessibility standards are met
+Code is clean, maintainable, and well-documented
+
+Remember: Less is more. Focus on perfecting the fundamentals rather than adding unnecessary complexity. Every pixel should have a purpose.

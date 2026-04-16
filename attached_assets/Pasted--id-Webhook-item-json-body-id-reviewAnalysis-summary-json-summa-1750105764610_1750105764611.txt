@@ -1,0 +1,51 @@
+{
+  "id":{{ $('Webhook').item.json.body.id }} ,
+  "reviewAnalysis": {
+    "summary": "{{ $json.summary.total_reviews }} reviews analyzed with {{ $json.summary.avg_rating }}/5 rating from {{ $json.summary.date_range }}",
+    "date_range": "{{ $json.summary.date_range }}",
+    "top_buy_reasons": "{{ $json.top_buy_reasons }}",
+    "top_positives": "{{ $json.top_positives }}",
+    "top_issues": "{{ $json.top_issues }}",
+    "usage_insights": "{{ $json.usage_insights }}",
+    "action_items": "{{ $json.action_items }}"
+  },
+  "rawReviews": {
+    "totalReviewsCollected": "{{ $json.totalReviewsCollected }}",
+    "reviewsUsedForAnalysis": "{{ $json.reviewsUsedForAnalysis }}",
+    "ratings": "{{ $json.ratings }}",
+    "averageRating": "{{ $json.averageRating }}",
+    "verifiedPurchases": "{{ $json.verifiedPurchases }}",
+    "reviews": "{{ $json.reviews }}"
+  },
+  "deepResearch": {
+    "purchase_barriers": "{{ $json.top_issues }}",
+    "top_customer_questions": "Based on {{ $json.summary.questions_analyzed }} questions analyzed",
+    "marketing_opportunities": "{{ $json.top_buy_reasons }}",
+    "priority_actions": "{{ $json.action_items }}"
+  },
+  "demographics": {
+    "primary_customer": {
+      "profile": "Kitchen enthusiasts who cook with garlic regularly",
+      "pain_points": "Difficulty pressing garlic efficiently",
+      "characteristics": "Values durability and ease of use"
+    },
+    "secondary_customers": ["Home cooks", "Professional chefs"],
+    "key_insights": "{{ $json.top_positives }}",
+    "marketing_focus": "{{ $json.top_buy_reasons }}"
+  },
+  "contentPlan": {
+    "strategy_focus": {
+      "main_message": "Heavy-duty garlic press with easy cleanup",
+      "key_benefits": "{{ $json.top_buy_reasons }}"
+    }
+  },
+  "rufusAnalysis": {
+    "summary": {
+      "accuracy_score": "{{ $json.summary.rufus_accuracy }}",
+      "common_issues": "{{ $json.summary.critical_issues }} critical issues found",
+      "questions_analyzed": "{{ $json.summary.questions_analyzed }}"
+    },
+    "key_patterns": "{{ $json.top_issues }}",
+    "rufus_errors": []
+  }
+}

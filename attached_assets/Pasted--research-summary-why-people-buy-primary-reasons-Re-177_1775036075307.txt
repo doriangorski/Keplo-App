@@ -1,0 +1,86 @@
+[
+  {
+    "research_summary": {
+      "why_people_buy": {
+        "primary_reasons": [
+          "Replace degrading plastic butter dish with durable ceramic alternative",
+          "Need large capacity butter storage for multiple sticks or European butter blocks",
+          "Want butter that stays spreadable at room temperature without hardening"
+        ],
+        "emotional_drivers": [
+          "Frustration with hard butter tearing soft bread during meals",
+          "Desire for elegant kitchen aesthetics that complement home decor",
+          "Trust in Priority Chef brand based on previous positive experiences"
+        ],
+        "decision_factors": [
+          "Ceramic material perceived as safer and more durable than plastic",
+          "Large size accommodates various butter stick types (East Coast, West Coast, European)",
+          "Airtight bamboo seal promises freshness and prevents spoilage"
+        ]
+      },
+      "how_they_use": {
+        "primary_use_cases": [
+          "Daily countertop storage for room temperature spreadable butter",
+          "Refrigerator storage when not needed at room temperature",
+          "Multi-purpose storage for cream cheese, pates, and small snacks"
+        ],
+        "usage_contexts": [
+          "Kitchen countertop for easy breakfast and dinner access",
+          "Dining room table during meals and entertaining"
+        ],
+        "application_methods": [
+          "Store butter sticks directly in ceramic base with bamboo lid sealed",
+          "Clean ceramic base in dishwasher, hand-wash bamboo lid separately"
+        ]
+      },
+      "main_purchase_barriers": [
+        {
+          "barrier": "Lid seal reliability - customers report lid popping up and not staying airtight",
+          "impact": "Critical",
+          "evidence": "35+ reviews mention lid doesn't close properly, seal falls off"
+        },
+        {
+          "barrier": "Size uncertainty - unclear if it fits European butter or large butter blocks",
+          "impact": "High",
+          "evidence": "Multiple reviews state 'won't hold large cube of butter' despite 'extra-large' claims"
+        },
+        {
+          "barrier": "Material confusion - description conflicts between ceramic lid vs bamboo lid",
+          "impact": "High",
+          "evidence": "Product description mentions both materials causing trust issues"
+        }
+      ],
+      "content_priorities": [
+        {
+          "priority": 1,
+          "focus": "Seal reliability and airtight functionality",
+          "content_type": "Video demonstration of lid closure and seal mechanism"
+        },
+        {
+          "priority": 2,
+          "focus": "Exact dimensions and butter capacity with visual comparisons",
+          "content_type": "Infographic showing butter stick compatibility with measurements"
+        },
+        {
+          "priority": 3,
+          "focus": "Material clarity and safety certifications",
+          "content_type": "Detailed product specifications with close-up images of materials"
+        }
+      ],
+      "how_to_wow": [
+        {
+          "strategy": "Freshness guarantee",
+          "execution": "Offer 30-day freshness promise - if butter doesn't stay fresh for 2+ weeks, full refund"
+        },
+        {
+          "strategy": "Size confidence program",
+          "execution": "Include butter compatibility chart with exact measurements and free returns if size doesn't fit customer's butter type"
+        },
+        {
+          "strategy": "Premium unboxing experience",
+          "execution": "Include care instruction card, felt pad for countertop protection, and recipe cards for butter-based spreads"
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,126 @@
+[
+  {
+    "competitiveThreats": [
+      {
+        "product": "GORILLA GRIP Press Set",
+        "threat": "Market leader with strong brand trust",
+        "severity": "High"
+      },
+      {
+        "product": "Zulay Kitchen Premium",
+        "threat": "Higher revenue & #1 BSR ranking",
+        "severity": "High"
+      },
+      {
+        "product": "5-in-1 Stainless Steel",
+        "threat": "Complete kit with multiple tools",
+        "severity": "Medium"
+      }
+    ],
+    "marketOpportunities": [
+      {
+        "opportunity": "Better ergonomic design",
+        "impact": "High",
+        "rationale": "Most presses require excessive force"
+      },
+      {
+        "opportunity": "Improved cleaning system",
+        "impact": "High",
+        "rationale": "Top complaint across all competitors"
+      },
+      {
+        "opportunity": "Handle durability fix",
+        "impact": "Medium",
+        "rationale": "Common breakage point for users"
+      }
+    ],
+    "products": [
+      {
+        "id": "B07N7KFHVH",
+        "asin": "B07N7KFHVH",
+        "title": "Zulay Kitchen Premium Garlic Press Set - Rust Proof & Dishwasher Safe Professional Garlic Mincer Tool - Easy-Squeeze, Easy-Clean with Soft, Ergonomic Handle - Silicone Garlic Peeler & Brush (Silver)",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/41HDgv9KNTL.jpg",
+        "price": "$8.99",
+        "rating": 4.5,
+        "revenue": "$2,128",
+        "marketPosition": "#1 Position",
+        "keyStrength": "Highest revenue & BSR ranking",
+        "mainWeakness": "Durability issues after months",
+        "isOriginal": false
+      },
+      {
+        "id": "B08WHLDMNX",
+        "asin": "B08WHLDMNX",
+        "title": "No Peeling Required Garlic Press Stainless Steel with Detachable Handle for Fine Mincing-Premium Garlic Mincer Tool, Rust-Proof, Easy to Clean, Dishwasher Safe Garlic Crusher with Lifetime Replacement",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61WE8ysD-sL.jpg",
+        "price": "$29.99",
+        "rating": 4.5,
+        "revenue": "$1,914",
+        "marketPosition": "#2 Position",
+        "keyStrength": "No-peel design & premium build",
+        "mainWeakness": "Two-piece design falls apart",
+        "isOriginal": false
+      },
+      {
+        "id": "B00HHLNRVE",
+        "asin": "B00HHLNRVE",
+        "title": "ORBLUE Garlic Press Stainless Steel - Premium Professional Grade Garlic Mincer, Crusher & Peeler Set - Easy Clean, Dishwasher Safe & Rust-proof",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/71AETJbxGTL.jpg",
+        "price": "$14.99",
+        "rating": 4.5,
+        "revenue": "$924",
+        "marketPosition": "#3 Position",
+        "keyStrength": "Professional grade reputation",
+        "mainWeakness": "Requires excessive force to use",
+        "isOriginal": false
+      },
+      {
+        "id": "B0DG3SL8ZN",
+        "asin": "B0DG3SL8ZN",
+        "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty Mincer Tool, Easily Mince and Crush Garlics, Ginger, Nuts, Seeds, Large Ergonomic Handle, Peeler Included for Peeling Cloves, Kitchen Gadgets, Black",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/517d9gDMgyL.jpg",
+        "price": "$12.89",
+        "rating": 4.7,
+        "revenue": "$792",
+        "marketPosition": "#4 Position",
+        "keyStrength": "Strong brand & highest rating",
+        "mainWeakness": "Handle breaks during use",
+        "isOriginal": true
+      },
+      {
+        "id": "B0B4NK47L4",
+        "asin": "B0B4NK47L4",
+        "title": "HiramWare Garlic Press, Premium Rust Proof Kitchen Garlic Mincer Crusher Squeezer with Ergonomic handle, Ginger Crusher with Good Grip, Easy to Clean, Dishwasher Safe",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61NrYABhXyL.jpg",
+        "price": "$6.99",
+        "rating": 4.6,
+        "revenue": "$198",
+        "marketPosition": "#5 Position",
+        "keyStrength": "Budget-friendly price point",
+        "mainWeakness": "Hard to squeeze & clean",
+        "isOriginal": false
+      },
+      {
+        "id": "B0F2H7LY3Z",
+        "asin": "B0F2H7LY3Z",
+        "title": "5-in-1 Stainless Steel Garlic Press Set with Jumbo Chamber & Mincer - Heavy Duty Rustproof Garlic Crusher with Ergonomic Handle, Dishwasher Safe, Easy Squeeze Design for Ginger, Nuts, Herbs",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61+cTpok7gL.jpg",
+        "price": "$7.89",
+        "rating": 4.6,
+        "revenue": "$91",
+        "marketPosition": "#6 Position",
+        "keyStrength": "Complete 5-piece toolkit",
+        "mainWeakness": "Feels cheap construction",
+        "isOriginal": false
+      }
+    ],
+    "success": true,
+    "debugInfo": {
+      "originalLength": 4435,
+      "processedLength": 4435,
+      "hadMarkdown": false,
+      "repairAttempts": 1
+    },
+    "processed_at": "2025-08-05T14:46:54.375Z"
+  }
+]

@@ -1,0 +1,70 @@
+Here's a message for your backend team:
+
+Backend Update Required: Product Image Data in Sequential Analysis Processing
+Hi team,
+We're updating the n8n workflow to send analyses sequentially (7 separate requests instead of 1 large request) to fix the data loss issues. As part of this update, we need to include product image data with each request for UI display purposes.
+What's Changing:
+Each analysis request will now include a productInfo object containing:
+json{
+  "requestId": "1eito4WoDiB97dSm7720L",
+  "analysisType": "reviewAnalysis",
+  "analysisNumber": 1,
+  "totalAnalyses": 7,
+  "data": { /* analysis data */ },
+  "productInfo": {
+    "asin": "B098WNQ44M",
+    "title": "Premium Garlic Press - Stainless Steel",
+    "imageUrl": "https://m.media-amazon.com/images/I/71abc123.jpg",
+    "marketplace": "us"
+  }
+}
+Backend Changes Needed:
+
+Update the webhook endpoint /api/webhook/processed to accept the new productInfo field:
+
+javascript// Extract productInfo from request body
+const { 
+  requestId, 
+  analysisType, 
+  analysisNumber, 
+  totalAnalyses, 
+  data,
+  productInfo  // NEW FIELD
+} = req.body;
+
+Store product info with each analysis part:
+
+javascript// When storing analysis parts
+await storeAnalysisPart(requestId, {
+  analysisType,
+  analysisNumber,
+  data,
+  productInfo,  // Include this
+  receivedAt: new Date()
+});
+
+Include in final aggregation when all 7 parts are complete:
+
+javascript// When assembling complete analysis
+const completeAnalysis = {
+  requestId,
+  productInfo: parts[0].productInfo,  // Same for all parts
+  analyses: {
+    reviewAnalysis: parts[0].data,
+    demographics: parts[1].data,
+    // ... etc
+  }
+};
+Benefits:
+
+UI can display product image while analyses are processing
+Each webhook callback includes context about which product is being analyzed
+Better progress tracking with product title visible
+No need for additional API calls to get product info
+
+Testing:
+The n8n workflow will send a test sequence. Please verify:
+
+All 7 requests include the productInfo object
+Product image URL is correctly stored
+UI can access and display the image

@@ -1,0 +1,847 @@
+ Design Brief Dashboard user data: Object
+ 🔌 WebSocket Manager: Connecting to: wss://keploscraper.com/ws
+ 📍 Current hostname: keploscraper.com
+ 🏢 Is Replit domain: false
+ 🌐 Is production domain: true
+ 🔍 Auto-generate effect check: Object
+ 📝 WebSocket Manager: Subscribing handler with ID: component-479onc09j-brief-1682
+ 📝 WebSocket Manager: Subscribing handler with ID: component-479onc09j-revision-1682
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ ✅ WebSocket Manager: Connected
+ 🔐 WebSocket Manager: Sending authentication for user: 42850877
+ 📨 WebSocket Manager: auth_success
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ 📨 WebSocket Manager: auth_success
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ Design Brief Dashboard user data: Object
+ 📊 BRIEF DATA DEBUG: Object
+ 🔍 ADMIN ACCESS DEBUG - Elements received: Array(13)
+ 🔍 ADMIN ACCESS DEBUG - Brief received: Object
+ Design Brief Dashboard user data: Object
+ 🔄 Loading revision data from localStorage: Object
+ 💾 Auto-saving revision data: Object
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Hero V5: Setting up WebSocket subscription for element 21255
+ 📝 WebSocket Manager: Subscribing handler with ID: component-s1vqjhzqd-hero-generator-21255
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+ 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Listing V5: Setting up WebSocket subscription for element 21257
+ 📝 WebSocket Manager: Subscribing handler with ID: component-5zpguv9my-listing-generator-21257
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+ 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Listing V5: Setting up WebSocket subscription for element 21256
+ 📝 WebSocket Manager: Subscribing handler with ID: component-sfqzxlvix-listing-generator-21256
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+ 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Listing V5: Setting up WebSocket subscription for element 21258
+ 📝 WebSocket Manager: Subscribing handler with ID: component-elqyf54ak-listing-generator-21258
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+ 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Listing V5: Setting up WebSocket subscription for element 21263
+ 📝 WebSocket Manager: Subscribing handler with ID: component-mkrs2mazb-listing-generator-21263
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+ 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+ ♻️ WebSocket: Reusing existing connection for user: 42850877
+ 🔔 Listing V5: Setting up WebSocket subscription for element 21264
+ 📝 WebSocket Manager: Subscribing handler with ID: component-iy17a644l-listing-generator-21264
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 Listing V5: Setting up WebSocket subscription for element 21265
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-v07vy5ke5-listing-generator-21265
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21266
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-iiyj18g6t-aplus-generator-21266
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21267
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0x7uw6qs5-aplus-generator-21267
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21259
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ul7py1ob0-aplus-generator-21259
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21260
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lm84jwnfk-aplus-generator-21260
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21261
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-vnta680ky-aplus-generator-21261
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:920 🔔 A+ V5: Setting up WebSocket subscription for element 21262
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ft5jm4otz-aplus-generator-21262
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 ♻️ WebSocket: Reusing existing connection for user: 42850877
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-r8nyuge7t-comment-panel-new-1682
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-r8nyuge7t-comment-panel-status-1682
+index-CXjlpFOD.js:925 🔍 Auto-generate effect check: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21257
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21257
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21256
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21256
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🏷️ V5 Hero Generator: Loaded metadata for 12 images
+index-CXjlpFOD.js:920 🖼️ V5 Hero Generator: API returned 12 images for element 21255
+index-CXjlpFOD.js:885 📋 No persistent state found for hero 21255
+index-CXjlpFOD.js:920 ✅ V5 Hero Generator: Found 12 images without active generation - clearing any stuck states
+index-CXjlpFOD.js:920 📥 V5 Hero Generator: Updating images 0 -> 12
+index-CXjlpFOD.js:920 🖼️ Hero Optimiser: Auto-selecting latest generated image
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21259
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21259
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21263
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21263
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21265
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21265
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21262
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21262
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21266
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21266
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21258
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21258
+index-CXjlpFOD.js:920 🖼️ V5 Listing Generator: API returned 0 images for element 21264
+index-CXjlpFOD.js:885 📋 No persistent state found for listing 21264
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 📥 V5 Listing Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21261
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21261
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21267
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21267
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:920 🖼️ V5 A+ Generator: API returned 0 images for element 21260
+index-CXjlpFOD.js:885 📋 No persistent state found for aplus 21260
+index-CXjlpFOD.js:920 📥 V5 A+ Generator: Updating images 0 -> 0
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:792 Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+(anonymous) @ index-CXjlpFOD.js:792
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:48 📦 Returning cached response for /api/brief-elements/21255/direction-history
+index-CXjlpFOD.js:48 📦 Returning cached response for /api/brief-elements/21255/direction-history
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:925 📊 BRIEF DATA DEBUG: Object
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Elements received: Array(13)
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Brief received: Object
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 🔍 Auto-generate effect check: Object
+index-CXjlpFOD.js:925 📊 BRIEF DATA DEBUG: Object
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Elements received: Array(13)
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Brief received: Object
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 🔍 Auto-generate effect check: Object
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:48 📦 Returning cached response for /api/brief-elements/21255/direction-history
+index-CXjlpFOD.js:48 📦 Returning cached response for /api/brief-elements/21255/direction-history
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+/api/preview-image/generate:1  Failed to load resource: the server responded with a status of 500 ()
+index-CXjlpFOD.js:1219 Preview generation failed for idea 3: Error: 500: {"success":false,"message":"Failed to generate preview image","error":"{\"error\":{\"code\":404,\"message\":\"models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"}
+    at bC (index-CXjlpFOD.js:48:52296)
+    at async m (index-CXjlpFOD.js:48:53184)
+    at async index-CXjlpFOD.js:920:115504
+console.error @ index-CXjlpFOD.js:1219
+/api/preview-image/generate:1  Failed to load resource: the server responded with a status of 500 ()
+/api/preview-image/generate:1  Failed to load resource: the server responded with a status of 500 ()
+index-CXjlpFOD.js:1219 Preview generation failed for idea 2: Error: 500: {"success":false,"message":"Failed to generate preview image","error":"{\"error\":{\"code\":404,\"message\":\"models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"}
+    at bC (index-CXjlpFOD.js:48:52296)
+    at async m (index-CXjlpFOD.js:48:53184)
+    at async index-CXjlpFOD.js:920:115504
+console.error @ index-CXjlpFOD.js:1219
+index-CXjlpFOD.js:1219 Preview generation failed for idea 1: Error: 500: {"success":false,"message":"Failed to generate preview image","error":"{\"error\":{\"code\":404,\"message\":\"models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"}
+    at bC (index-CXjlpFOD.js:48:52296)
+    at async m (index-CXjlpFOD.js:48:53184)
+    at async index-CXjlpFOD.js:920:115504
+console.error @ index-CXjlpFOD.js:1219
+/api/preview-image/generate:1  Failed to load resource: the server responded with a status of 500 ()
+index-CXjlpFOD.js:1219 Preview generation failed for idea 5: Error: 500: {"success":false,"message":"Failed to generate preview image","error":"{\"error\":{\"code\":404,\"message\":\"models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"}
+    at bC (index-CXjlpFOD.js:48:52296)
+    at async m (index-CXjlpFOD.js:48:53184)
+    at async index-CXjlpFOD.js:920:115504
+console.error @ index-CXjlpFOD.js:1219
+index-CXjlpFOD.js:925 📊 BRIEF DATA DEBUG: Object
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Elements received: Array(13)
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Brief received: Object
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 🔍 Auto-generate effect check: Object
+/api/preview-image/generate:1  Failed to load resource: the server responded with a status of 500 ()
+index-CXjlpFOD.js:1219 Preview generation failed for idea 4: Error: 500: {"success":false,"message":"Failed to generate preview image","error":"{\"error\":{\"code\":404,\"message\":\"models/gemini-2.0-flash-preview-image-generation is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.\",\"status\":\"NOT_FOUND\"}}"}
+    at bC (index-CXjlpFOD.js:48:52296)
+    at async m (index-CXjlpFOD.js:48:53184)
+    at async index-CXjlpFOD.js:920:115504
+console.error @ index-CXjlpFOD.js:1219
+index-CXjlpFOD.js:925 📊 BRIEF DATA DEBUG: Object
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Elements received: Array(13)
+index-CXjlpFOD.js:925 🔍 ADMIN ACCESS DEBUG - Brief received: Object
+index-CXjlpFOD.js:925 Design Brief Dashboard user data: Object
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 🗑️ WebSocket Manager: Unsubscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-niaqa1s7j-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-8ezlgiheo-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ng07hldio-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-lnn254v8v-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-ycgb6vy14-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-cxjh7fk3u-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-u461i3cuw-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-0fsp37aek-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-qbmfbcoi2-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-abkeqc3k6-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-gidllbemm-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-3vl7u31rq-brief-1682-direction-restored
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-updated
+index-CXjlpFOD.js:841 📝 WebSocket Manager: Subscribing handler with ID: component-j1iioqvdk-brief-1682-direction-restored
+index-CXjlpFOD.js:925 🔍 Auto-generate effect check: Object
+index-CXjlpFOD.js:841 💓 WebSocket Manager: Heartbeat ping sent
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+index-CXjlpFOD.js:920 🔥 Hero V5: WebSocket message received for element 21255: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21257: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21256: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21258: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21263: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21264: Object
+index-CXjlpFOD.js:920 🔥 Listing V5: WebSocket message received for element 21265: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21266: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21267: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21259: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21260: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21261: Object
+index-CXjlpFOD.js:920 🔥 A+ V5: WebSocket message received for element 21262: Object
+ 💓 WebSocket Manager: Heartbeat ping sent
+ 🔥 Hero V5: WebSocket message received for element 21255: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21255, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21257: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21257, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21256: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21256, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21258: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21258, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21263: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21263, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21264: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21264, componentElementIdType: 'number', …}
+ 🔥 Listing V5: WebSocket message received for element 21265: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21265, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21266: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21266, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21267: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21267, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21259: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21259, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21260: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21260, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21261: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21261, componentElementIdType: 'number', …}
+ 🔥 A+ V5: WebSocket message received for element 21262: {type: 'pong', messageElementId: undefined, messageElementIdType: 'undefined', componentElementId: 21262, componentElementIdType: 'number', …}

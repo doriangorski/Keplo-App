@@ -1,0 +1,52 @@
+ANALYSIS 1208 - WEBHOOK & API USAGE SUMMARY
+=============================================
+
+## Basic Details
+- Analysis ID: 1208
+- ASIN: B00027ZMDG (Scotch Masking Tape, 6 Rolls)
+- Webhook ID: k6Pf0sPjRu_uarBZbD0nK
+- Status: completed
+- Processing Time: ~8.5 minutes (16:29:04 - 16:37:44)
+- Marketplace: US
+
+## Webhooks & APIs Used
+
+### 1. PRIMARY N8N WEBHOOK
+- **Webhook URL**: https://keplo.app.n8n.cloud/webhook/e12344db-9351-47e0-ae69-58ee0b627979
+- **Purpose**: Main analysis processing workflow
+- **Callback URL**: Production callback URL for result delivery
+- **Response Format**: Comprehensive analysis with separate analysis types
+
+### 2. DATA STRUCTURE RECEIVED
+Based on logs showing "hasSeparateTypes: true", Analysis 1208 used:
+- **Separate Analysis Types Format** (not unified reviewAnalysis format)
+- **Individual Analysis Components**:
+  - positiveMentions ✓
+  - negativeMentions ✓  
+  - usagePatterns ✓
+  - buyerIntent ✓
+
+### 3. PROCESSING ENDPOINTS USED
+- `/api/analyses` (POST) - Analysis creation
+- `/api/webhook/processed` (POST) - N8N result delivery
+- `/api/analyses/1208` (GET) - Individual analysis access
+
+### 4. DATA TRANSFORMATION APPLIED
+Log shows: "Processing review analysis data - hasReviewAnalysis: undefined, hasSeparateTypes: true"
+- **Universal data normalization** applied
+- **Separate types transformed** into unified structure
+- **All sections preserved** during transformation
+
+## Key Technical Details
+- Uses **HTTPS callback URLs** in production
+- Processes **100 customer reviews** with comprehensive analysis
+- Contains **comprehensive buyer intent, usage patterns, positive/negative analysis**
+- Successfully completed without timeout (within 8.5 minutes vs 15-minute limit)
+- Used **robust authentication** and **data structure normalization**
+
+## Comparison to Other Analyses
+- Analysis 1211: Uses same webhook system but different data validation
+- Analysis 1214: Currently processing with same webhook endpoint
+- Analysis 1208: **Reference implementation** showing successful completion
+
+This analysis demonstrates the fully operational webhook system with comprehensive data delivery.

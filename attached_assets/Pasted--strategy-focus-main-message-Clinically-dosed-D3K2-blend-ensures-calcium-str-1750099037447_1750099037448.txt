@@ -1,0 +1,166 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Clinically-dosed D3K2 blend ensures calcium strengthens bones, not arteries",
+      "top_3_benefits": [
+        "Directs calcium to bones instead of arteries",
+        "Both MK4 & MK7 forms for complete K2 benefits",
+        "Easy-to-swallow softgels with no aftertaste"
+      ],
+      "addresses_concerns": [
+        "Stomach upset - take with food guidance",
+        "Allergen information clearly stated",
+        "2-month supply value clarification"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Product bottle on white background",
+        "requirements": "Pure white, no text, packaging visible"
+      },
+      {
+        "image": 2,
+        "title": "Why You Need K2 With D3",
+        "type": "Feature",
+        "visual": "Split screen showing calcium flow: left side shows calcium in arteries (red X), right side shows calcium in bones (green check)",
+        "text_overlay": {
+          "headline": "K2 Directs Calcium Properly",
+          "points": [
+            "WITHOUT K2: Calcium → Arteries",
+            "WITH K2: Calcium → Bones",
+            "Prevents Arterial Calcification"
+          ]
+        },
+        "addresses": "Top purchase reason - K2 prevents calcium buildup in arteries"
+      },
+      {
+        "image": 3,
+        "title": "Complete K2 Formula",
+        "type": "Feature",
+        "visual": "Two capsule icons showing MK4 (500mcg) and MK7 (100mcg) with benefits listed",
+        "text_overlay": {
+          "headline": "Both Forms of K2",
+          "points": [
+            "MK4: Fast Acting",
+            "MK7: Long Lasting",
+            "Superior to Single Form"
+          ]
+        },
+        "addresses": "Differentiator - complete K2 formula vs competitors"
+      },
+      {
+        "image": 4,
+        "title": "2 Month Supply Value",
+        "type": "Size",
+        "visual": "Calendar showing 60 days marked with single softgel shown actual size",
+        "text_overlay": {
+          "headline": "60 Softgels = 2 Months",
+          "points": [
+            "Just 1 Daily",
+            "Easy to Swallow",
+            "Take With Food"
+          ]
+        },
+        "addresses": "Value clarity and stomach upset prevention"
+      },
+      {
+        "image": 5,
+        "title": "Third Party Tested",
+        "type": "Feature",
+        "visual": "Lab testing icons with California facility badge",
+        "text_overlay": {
+          "headline": "Verified Pure & Potent",
+          "points": [
+            "3rd Party Tested",
+            "cGMP Certified",
+            "Made in California"
+          ]
+        },
+        "addresses": "Trust and quality assurance"
+      },
+      {
+        "image": 6,
+        "title": "Allergen Information",
+        "type": "Feature",
+        "visual": "Clear allergen-free badges in grid format",
+        "text_overlay": {
+          "headline": "Allergen-Free Formula",
+          "points": [
+            "No Soy or Dairy",
+            "No Eggs or Nuts",
+            "No Wheat or Shellfish",
+            "Contains Gelatin"
+          ]
+        },
+        "addresses": "Critical allergen information gap"
+      },
+      {
+        "image": 7,
+        "title": "Daily Routine",
+        "type": "Lifestyle",
+        "visual": "Hand holding small softgel next to breakfast plate",
+        "text_overlay": {
+          "headline": "Simple Daily Routine",
+          "points": [
+            "With Breakfast",
+            "No Taste",
+            "Feel the Energy"
+          ]
+        },
+        "addresses": "Usage clarity and energy benefit"
+      }
+    ],
+    "bullets": [
+      {
+        "bullet": 1,
+        "text": "COMPLETE D3+K2 SYNERGY: 5000 IU D3 plus 600mcg K2 (MK4+MK7) directs calcium to bones, not arteries - includes Vitamin A for enhanced absorption (60 softgels = 2 month supply)",
+        "targets": "Primary benefit and value clarity",
+        "keyword": "vitamin d3 k2"
+      },
+      {
+        "bullet": 2,
+        "text": "BOTH FORMS OF K2: Superior formula with 500mcg MK4 (fast-acting) plus 100mcg MK7 (long-lasting) - more complete than single-form competitors, all bioavailable TRANS forms",
+        "targets": "Key differentiator",
+        "keyword": "vitamin k2 mk4 mk7"
+      },
+      {
+        "bullet": 3,
+        "text": "BONE & HEART SUPPORT: Helps transport calcium into bones while preventing arterial calcification - supports strong bones, healthy heart, and immune function with easy-to-swallow softgels",
+        "targets": "Core health benefits",
+        "keyword": "calcium absorption"
+      },
+      {
+        "bullet": 4,
+        "text": "3RD PARTY TESTED PURITY: Every batch tested for potency and contaminants in cGMP certified California facility - Non-GMO, no artificial colors or preservatives (take with food for best results)",
+        "targets": "Quality assurance and usage",
+        "keyword": "third party tested"
+      },
+      {
+        "bullet": 5,
+        "text": "ALLERGEN-FREE FORMULA: Free from soy, dairy, eggs, nuts, wheat, shellfish, and fish - gluten-free gelatin softgels with coconut MCT oil for enhanced absorption, no taste or aftertaste",
+        "targets": "Allergen concerns",
+        "keyword": "allergen free"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "The Missing Link in Your Calcium Health",
+        "content": "Visual demonstration showing how D3 helps absorb calcium, but without K2, it can accumulate in arteries. Show clear before/after arterial health visualization with scientific backing."
+      },
+      "module_2": {
+        "type": "Comparison",
+        "headline": "Why Both MK4 and MK7 Matter",
+        "content": "Compare single K2 supplements to complete formula. Show timeline: MK4 works in hours, MK7 lasts days. Include dosage comparison chart showing InnovixLabs superior 600mcg total K2."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

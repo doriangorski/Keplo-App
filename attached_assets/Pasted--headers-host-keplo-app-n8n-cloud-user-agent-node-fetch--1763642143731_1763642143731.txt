@@ -1,0 +1,79 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "node-fetch",
+      "content-length": "3062",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "2600:1900:0:2d04::1000",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "US",
+      "cf-ray": "9a167a1b721f617e-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "x-forwarded-for": "2600:1900:0:2d04::1000, 172.69.6.181",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-7d7xg",
+      "x-is-trusted": "yes",
+      "x-real-ip": "2600:1900:0:2d04::1000"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "conversationId": "ea0c2ba7-9678-4390-824d-4451ff044a99",
+      "userId": "42850877",
+      "messageId": "89d4c6bb-f520-4ffd-8be3-d6d9663c6370",
+      "currentMessage": "just main image",
+      "attachments": [],
+      "conversationHistory": [
+        {
+          "role": "user",
+          "content": "yes",
+          "timestamp": "2025-11-20T08:11:00.311Z"
+        },
+        {
+          "role": "assistant",
+          "content": "To update your content plan effectively, here are key strategic recommendations based on current competitive analysis and priority plans:\n\n1. Emphasize the unique \"Designed for Women\" X-shape fit as the core differentiator in titles, bullet points, and visual content to capture your target audience more distinctly from unisex and male-targeted competitors.\n\n2. Adjust product pricing messaging or promotions in your content to address identified price sensitivity, highlighting value and premium comfort to justify price.\n\n3. For the main image and listing images, ensure the product fills 85-90% of the frame on a pure white background with no text overlays, focusing on clear visibility of the unique fit and comfort features. Subtle enhancements like a natural shadow or quality badge can improve CTR.\n\n4. Strengthen A+ content modules with detailed explanations of fit benefits, customer testimonials praising comfort, and clear calls to action that reinforce Empower’s specialized design focus.\n\n5. Prioritize immediate fixes that address image clarity, mobile optimization, and product feature callouts as quick wins with high impact.\n\nWould you like me to draft a detailed updated content plan incorporating these points with clear recommendations for each image and content module?",
+          "timestamp": "2025-11-20T08:11:07.837Z"
+        },
+        {
+          "role": "user",
+          "content": "yes",
+          "timestamp": "2025-11-20T08:11:12.349Z"
+        },
+        {
+          "role": "assistant",
+          "content": "To ensure I update your content plan correctly, could you please confirm if you want the update specifically for the main image (hero-1), or if you want a separate content plan update for multiple listing images or A+ content modules? Also, please clarify if you want me to update the creative brief for an image or create a textual content plan document. This will help me provide the precise update you need.",
+          "timestamp": "2025-11-20T08:11:23.039Z"
+        },
+        {
+          "role": "user",
+          "content": "just main image",
+          "timestamp": "2025-11-20T08:11:30.134Z"
+        }
+      ],
+      "briefId": 1181,
+      "analysisId": 2861,
+      "webhookId": "5MU0TWqcUYXOHjokizFLD",
+      "productImageUrl": "https://m.media-amazon.com/images/I/41vAfKdfPVL.jpg",
+      "originalProductImageUrl": null,
+      "SERP": "Activated",
+      "serpContext": {
+        "productTitle": "Empower Weighted Walking Vest for Women with Reflective Strips – Fixed 8lbs, Adjustable 4-10lbs (4 in1) or Adjustable10-16lbs (4 in 1), Strengthen Muscles, Boost Bone Health, and Burn More Calories for Workout",
+        "searchQuery": "Empower Weighted Walking",
+        "productCount": 8,
+        "productAsin": "B00O50TR7S",
+        "selectedImage": "https://keploreplit.s3.eu-north-1.amazonaws.com/images/hero_14797_brief1181_Empower_Weighted_Walking_Vest__1763562385734.png"
+      },
+      "callbackUrl": "https://keploscraper.com/api/webhook/chat-response",
+      "timestamp": "2025-11-20T08:11:30.426Z"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/chat-assistant-v1",
+    "executionMode": "production"
+  }
+]

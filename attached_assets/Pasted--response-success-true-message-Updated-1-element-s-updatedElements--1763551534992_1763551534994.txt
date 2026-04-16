@@ -1,0 +1,29 @@
+
+[
+{
+"response": 
+[
+{
+"success": 
+true,
+"message": 
+"Updated 1 element(s)",
+"updatedElements": 
+[
+{
+"id": 
+14797,
+"type": 
+"hero",
+"newDirection": 
+"PRIMARY BENEFIT: Instantly communicates the weighted vest's exceptional durability and robust construction, assuring female users of its long-term reliability and investment value for their fitness journey.\n\nCOMPOSITION: The weighted vest should be positioned with a strong, confident stance, perhaps slightly angled (e.g., 25-degree rotation) to showcase its sturdy materials and reinforced stitching. It should appear substantial and well-built without looking bulky. Center the vest, ensuring it fills 85-90% of the frame. A pure white background (#FFFFFF) is mandatory. A slightly deeper, yet still soft and consistent, shadow will add a sense of weight and quality.\n\nVISUAL STYLE: High-quality, robust product photography. Use strong, even studio lighting that highlights material textures, reinforced seams, and any heavy-duty components. The image should be exceptionally sharp, conveying industrial-grade construction and meticulous craftsmanship. The overall aesthetic should be one of reliability, strength, and premium quality.\n\nTECHNICAL: Minimum 2000x2000 pixels, JPEG at 85% quality. Aspect ratio must be 1:1. Maintain a 10% safety zone. No text overlays, logos, or graphics. The vest must be the only item in the image.\n\nCOLOR: Accurate color representation of the vest, with a moderate increase in contrast (5%) to emphasize texture and material strength. The white background must be pure and free from any color cast. Metallic elements should have a subtle, high-quality sheen.\n\nAMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of frame, no text/overlays, and the product shown alone. The slightly enhanced, compliant shadow is the only permissible stylistic element to convey durability and quality."
+}
+],
+"briefId": 
+1181,
+"target": 
+"hero-1"
+}
+]
+}
+]

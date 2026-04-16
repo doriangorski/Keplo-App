@@ -1,0 +1,129 @@
+[
+  {
+    "success": true,
+    "data": {
+      "product_defects": [
+        {
+          "defect": "Stopped working shortly after purchase",
+          "mention_count": 7,
+          "severity": "Critical",
+          "frequency": "Occasional",
+          "example_quote": "Stopped working a year and two months after I bought it",
+          "review_ids": [
+            "R39WI3BKIU475R",
+            "RMYQ0Y1FLCP51",
+            "RHAQXXCFTGMAP",
+            "RSY3D8FX06E0M",
+            "R1421ESHV1ZOOH",
+            "R54W4ZV7OS6D3",
+            "ROBWQM7YV12E1"
+          ]
+        },
+        {
+          "defect": "Attachment falls off easily",
+          "mention_count": 6,
+          "severity": "Major",
+          "frequency": "Occasional",
+          "example_quote": "Good blow dryer but comb attachment falls off easily",
+          "review_ids": [
+            "RDGXACYNBYIWL",
+            "R20SZPE1Q8FQ29",
+            "R2JO2BP7KZUOFW",
+            "R14AMOV7KPYSQV",
+            "RDWEBQWPHCVPR",
+            "R1K87BYZ51IHMB"
+          ]
+        },
+        {
+          "defect": "Produces excessive noise",
+          "mention_count": 2,
+          "severity": "Minor",
+          "frequency": "Rare",
+          "example_quote": "This worked nicely for about a year and now it makes the most ear piercing noise",
+          "review_ids": [
+            "RHAQXXCFTGMAP",
+            "RC0BYJO3BZ4JV"
+          ]
+        }
+      ],
+      "unmet_expectations": [
+        {
+          "expectation": "Expected better quality for the price",
+          "disappointment_level": "High",
+          "mention_count": 1,
+          "example_quote": "Most expensive hair dryer I've ever bought and it only made it one year",
+          "review_ids": [
+            "RHAQXXCFTGMAP"
+          ]
+        }
+      ],
+      "usage_failures": [
+        {
+          "failure_scenario": "Blower fails to start",
+          "mention_count": 4,
+          "impact": "Prevents Use",
+          "example_quote": "I love this Hair Dryer I would have given it a 5 but it has started messing up when you turn it on nothing happens",
+          "review_ids": [
+            "R1421ESHV1ZOOH",
+            "R3S4LY5LQBFFCA",
+            "ROBWQM7YV12E1",
+            "R2GCOQLA5KA9K2"
+          ]
+        },
+        {
+          "failure_scenario": "Unpredictable temperature changes",
+          "mention_count": 1,
+          "impact": "Limits Function",
+          "example_quote": "I was extremely disappointed with my blow dryer, as it would not change temperature",
+          "review_ids": [
+            "R273GBBPB4W54Y"
+          ]
+        }
+      ],
+      "value_concerns": [
+        {
+          "concern": "Poor quality relative to price",
+          "mention_count": 4,
+          "price_sensitivity": "High",
+          "example_quote": "Better buy a regular hair dryer that will last you years",
+          "review_ids": [
+            "R39WI3BKIU475R",
+            "RMYQ0Y1FLCP51",
+            "RHAQXXCFTGMAP",
+            "R386G25S7FWAF2"
+          ]
+        }
+      ],
+      "competitor_comparisons": [],
+      "critical_action_items": {
+        "immediate_fixes_needed": [
+          "Improve attachment stability",
+          "Reduce noise levels in design",
+          "Ensure reliability in electronics to prevent early failure"
+        ],
+        "quality_control_focus": "Attachment mechanisms, electronic components, noise control",
+        "customer_service_alerts": [
+          "Product failure support",
+          "Warranty service improvements",
+          "Customer communication regarding defects"
+        ],
+        "listing_corrections": [
+          "Clarify warranties and support offerings prominently in the product description"
+        ]
+      }
+    },
+    "analysis_type": "negative_mentions",
+    "processed_at": "2025-07-22T12:15:29.182Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "product_defects",
+        "unmet_expectations",
+        "usage_failures",
+        "value_concerns",
+        "competitor_comparisons",
+        "critical_action_items"
+      ]
+    }
+  }
+]

@@ -1,0 +1,28 @@
+[
+{
+"response": 
+[
+{
+"success": 
+true,
+"message": 
+"Updated 1 element(s)",
+"updatedElements": 
+[
+{
+"id": 
+14797,
+"type": 
+"hero",
+"newDirection": 
+"PRIMARY BENEFIT: Emphasize the weighted vest's unique X-shape design, highlighting its comfortable, curve-fitting, and non-constricting fit specifically for women, which allows for unhindered movement and confidence during any workout. COMPOSITION: The weighted vest should be positioned to clearly showcase its distinctive X-shape design, perhaps with a slight, gentle curve or subtle angle (e.g., 10-15 degree rotation) to hint at its anatomical fit for a female body. If present, the \"EMPOWER\" branding should be visible but not overly dominant. Subtly visible reflective strips can also be incorporated as a secondary detail. It must be perfectly centered and fill 85-90% of the frame, set against a pure white background (#FFFFFF). A soft, even shadow directly beneath the vest will provide a sense of slight depth without distraction. VISUAL STYLE: Clean, modern product photography that emphasizes the elegant design and high-quality material. Use soft, even studio lighting that meticulously highlights the contours of the X-shape and the fine texture of the neoprene fabric. The image should be exceptionally sharp and clear, conveying meticulous attention to detail in its construction and design. TECHNICAL: Minimum resolution of 2000x2000 pixels, JPEG at 85% quality. The aspect ratio must be strictly 1:1. Maintain a 10% safety zone from all edges of the frame. Absolutely no text overlays, additional logos, or any graphics beyond the product's inherent branding. The vest must be the only item visible in the image. COLOR: Ensure accurate color representation of the vest, with a moderate increase in contrast (3-5%) to clearly define the X-shape and fabric texture. The pure white background must be unblemished and free from any color cast. Any reflective strips should have a subtle, authentic glint. AMAZON COMPLIANCE: Strict adherence to Amazon's main image requirements: pure white background (#FFFFFF), product fills 85-90% of the frame, no text/overlays, and the product must be shown in complete isolation. A subtle, integrated shadow is the only permissible stylistic enhancement to convey form."
+}
+],
+"briefId": 
+1181,
+"target": 
+"hero-1"
+}
+]
+}
+]

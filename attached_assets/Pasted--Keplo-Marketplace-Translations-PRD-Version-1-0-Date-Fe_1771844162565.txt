@@ -1,0 +1,773 @@
+# Keplo — Marketplace Translations PRD
+
+**Version:** 1.0  
+**Date:** February 23, 2026  
+**Platform:** Replit (React 18 + Express.js + PostgreSQL/Neon + Drizzle ORM)  
+**Implementation Target:** Replit Agent
+
+---
+
+## Overview
+
+- **Vision**: Let Amazon sellers translate their completed Creative Brief into any supported marketplace language using AI-powered contextual translation, without leaving the analysis page.
+- **Target Users**: Existing Keplo users who have completed a product analysis and want to expand their listings to international Amazon marketplaces (DE, FR, IT, ES, etc.).
+- **Problem**: Sellers invest tokens and time creating optimized Creative Briefs with image text, bullets, and A+ content. When expanding internationally, they must manually translate or start from scratch — losing the strategic intent behind the original conversion-optimized copy.
+- **Success Metric**: 30%+ of users who complete an analysis also purchase at least one marketplace translation within 60 days of launch.
+
+---
+
+## User Stories
+
+### US-1: Translate Creative Brief
+As a seller with a completed Creative Brief, I want to translate specific sections to another marketplace's language so that I can launch my listing internationally without recreating the entire analysis.
+
+### US-2: Choose sections to translate
+As a seller, I want to select which parts of my Creative Brief get translated (image text overlays, bullets, A+ content, strategy focus) so that I only translate what I need.
+
+### US-3: Switch between language versions
+As a seller, I want to toggle between my original and translated Creative Brief using a dropdown so that I can compare versions without navigating away.
+
+### US-4: Edit translated content
+As a seller, I want to edit any translated text field inline after generation so that I can fine-tune wording for local market nuances.
+
+### US-5: View cost before confirming
+As a seller, I want to see the credit cost (10 credits) and confirm before translation starts so that I don't accidentally spend credits.
+
+### US-6: Add more marketplace translations
+As a seller who already translated to one marketplace, I want to easily add translations to additional marketplaces from the same brief.
+
+---
+
+## Acceptance Criteria
+
+### US-1: Translate Creative Brief
+- Given a completed analysis with Content Plan data (status = "completed")
+- When the user clicks the "Translate to Marketplace" card inside the Creative Brief section
+- Then a modal opens with marketplace selection
+- And after completing the 3-step flow, a translated version is generated and accessible via a language dropdown
+
+### US-2: Section Selection
+- Given the translation modal is on step 2
+- When the user sees checkboxes for each translatable section
+- Then they can select/deselect: Image Text Overlays, Bullet Points, A+ Content, Strategy Focus
+- And all 4 sections are checked by default
+- And at least 1 section must remain checked (prevent empty submission)
+- And the "Continue" button shows the count of selected sections
+
+### US-3: Language Switcher
+- Given a user has the original + one or more translated versions
+- When they click the language dropdown next to the "Creative Brief" section title
+- Then a dropdown shows: "🇺🇸 US (Original)" and each completed translation with flag + code (e.g., "🇩🇪 DE — German")
+- And switching updates ALL translatable content on the page without a page reload (client-side state switch)
+- And pending translations appear disabled with a spinner icon and text "Translating..."
+
+### US-4: Inline Editing
+- Given a translated Creative Brief is displayed (activeLang !== "us")
+- When the user clicks on any translated text field (headline, bullet point, etc.)
+- Then the field becomes an editable input
+- And pressing Enter or clicking away saves the edit
+- And the edit is persisted via PATCH API call
+- And a small "edited" badge appears on modified fields
+- And a "Reset to AI translation" option is available per field
+
+### US-5: Cost Confirmation
+- Given the user has selected a marketplace and sections in the modal
+- When they reach step 3 (confirmation)
+- Then the modal shows: target marketplace with flag, number of sections selected, cost (10 credits), current credit balance, and balance after deduction
+- And clicking "Translate for 10 Credits" triggers the translation
+- And if user credits < 10, the CTA button text changes to "Buy Credits (Need 10)" and clicking it navigates to the token purchase page
+- And translation only starts after explicit click on the confirm button
+
+### US-6: Add More Translations
+- Given the user already has 1+ completed translations
+- When they view the Creative Brief section
+- Then the translate card becomes a compact status row showing badges for each completed translation (e.g., "🇩🇪 DE ✓") plus an "+ Add Marketplace" button
+- And clicking "+ Add Marketplace" opens the same 3-step modal
+- And already-translated marketplaces appear disabled in the marketplace grid with a "✓ Translated" badge
+
+---
+
+## Technical Specifications
+
+### Stack (Existing)
+- **Frontend**: React 18 + TypeScript + TanStack Query + Tailwind CSS + shadcn/ui + Wouter
+- **Backend**: Node.js + Express.js + TypeScript + Drizzle ORM
+- **Database**: PostgreSQL on Neon
+- **Auth**: Replit Auth (OpenID Connect) via Passport.js
+- **Payments**: Existing credit/token system (no new Stripe integration)
+- **Translation Engine**: Claude API (claude-sonnet-4-5-20250929) via n8n workflow
+- **Webhooks**: n8n → Keplo callback pattern (same as existing analysis workflow)
+
+### Data Model
+
+#### New Table: `marketplace_translations`
+
+```sql
+CREATE TABLE marketplace_translations (
+  id SERIAL PRIMARY KEY,
+  analysis_id INTEGER NOT NULL REFERENCES analyses(id) ON DELETE CASCADE,
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  source_marketplace VARCHAR(5) NOT NULL,
+  target_marketplace VARCHAR(5) NOT NULL,
+  target_language VARCHAR(30) NOT NULL,
+  sections_translated TEXT[] NOT NULL,
+  translated_content JSONB NOT NULL DEFAULT '{}',
+  user_edits JSONB NOT NULL DEFAULT '{}',
+  credits_charged INTEGER NOT NULL DEFAULT 10,
+  status VARCHAR(20) NOT NULL DEFAULT 'pending',
+  created_at TIMESTAMP NOT NULL DEFAULT NOW(),
+  completed_at TIMESTAMP,
+  UNIQUE(analysis_id, target_marketplace)
+);
+
+CREATE INDEX idx_translations_analysis ON marketplace_translations(analysis_id);
+CREATE INDEX idx_translations_user ON marketplace_translations(user_id);
+CREATE INDEX idx_translations_status ON marketplace_translations(status);
+```
+
+#### Drizzle Schema Definition
+
+```typescript
+import { pgTable, serial, integer, varchar, text, jsonb, timestamp, unique, index } from 'drizzle-orm/pg-core';
+
+export const marketplaceTranslations = pgTable('marketplace_translations', {
+  id: serial('id').primaryKey(),
+  analysisId: integer('analysis_id').notNull().references(() => analyses.id, { onDelete: 'cascade' }),
+  userId: integer('user_id').notNull().references(() => users.id),
+  sourceMarketplace: varchar('source_marketplace', { length: 5 }).notNull(),
+  targetMarketplace: varchar('target_marketplace', { length: 5 }).notNull(),
+  targetLanguage: varchar('target_language', { length: 30 }).notNull(),
+  sectionsTranslated: text('sections_translated').array().notNull(),
+  translatedContent: jsonb('translated_content').notNull().default({}),
+  userEdits: jsonb('user_edits').notNull().default({}),
+  creditsCharged: integer('credits_charged').notNull().default(10),
+  status: varchar('status', { length: 20 }).notNull().default('pending'),
+  createdAt: timestamp('created_at').notNull().defaultNow(),
+  completedAt: timestamp('completed_at'),
+}, (table) => ({
+  uniqueAnalysisMarketplace: unique().on(table.analysisId, table.targetMarketplace),
+  analysisIdx: index('idx_translations_analysis').on(table.analysisId),
+  userIdx: index('idx_translations_user').on(table.userId),
+  statusIdx: index('idx_translations_status').on(table.status),
+}));
+```
+
+#### `translated_content` JSONB Structure
+
+```json
+{
+  "strategy_focus": {
+    "main_message": "translated string",
+    "top_3_benefits": ["translated", "translated", "translated"],
+    "addresses_concerns": ["translated", "translated"]
+  },
+  "listing_images": [
+    {
+      "image": 1,
+      "type": "Main",
+      "content": "translated string",
+      "text_overlay": null
+    },
+    {
+      "image": 2,
+      "title": "translated string",
+      "type": "Feature",
+      "visual": "translated string",
+      "text_overlay": {
+        "headline": "translated string",
+        "points": ["translated", "translated"]
+      }
+    }
+  ],
+  "bullets": [
+    {
+      "bullet": 1,
+      "text": "translated string",
+      "keyword": "translated keyword"
+    }
+  ],
+  "aplus_focus": {
+    "module_1": {
+      "type": "Hero",
+      "headline": "translated string",
+      "content": "translated string"
+    }
+  }
+}
+```
+
+#### `user_edits` JSONB Structure
+
+User edits are stored as a flat key-value overlay. Keys use dot-notation paths into `translated_content`. When rendering, the frontend applies `user_edits` on top of `translated_content`.
+
+```json
+{
+  "listing_images.1.text_overlay.headline": "User-typed override",
+  "bullets.0.text": "User-typed override"
+}
+```
+
+This pattern means:
+- The AI translation is never mutated
+- Individual fields can be "reset" by deleting the key from `user_edits`
+- Re-translating can show which fields the user previously customized
+
+### Marketplace Configuration
+
+Create a shared config file used by both frontend and backend:
+
+```typescript
+// shared/marketplace-config.ts
+
+export const MARKETPLACE_CONFIG = {
+  us: { language: "English (US)", locale: "en-US", flag: "🇺🇸", expansion: 0, notes: null },
+  uk: { language: "English (UK)", locale: "en-GB", flag: "🇬🇧", expansion: 0, notes: "Spelling and terminology differences only" },
+  de: { language: "German", locale: "de-DE", flag: "🇩🇪", expansion: 30, notes: "Compound words cause significant text expansion" },
+  fr: { language: "French", locale: "fr-FR", flag: "🇫🇷", expansion: 20, notes: null },
+  it: { language: "Italian", locale: "it-IT", flag: "🇮🇹", expansion: 15, notes: null },
+  es: { language: "Spanish (Spain)", locale: "es-ES", flag: "🇪🇸", expansion: 15, notes: "European Spanish" },
+  mx: { language: "Spanish (Mexico)", locale: "es-MX", flag: "🇲🇽", expansion: 15, notes: "Latin American Spanish" },
+  nl: { language: "Dutch", locale: "nl-NL", flag: "🇳🇱", expansion: 10, notes: null },
+  se: { language: "Swedish", locale: "sv-SE", flag: "🇸🇪", expansion: 10, notes: null },
+  pl: { language: "Polish", locale: "pl-PL", flag: "🇵🇱", expansion: 15, notes: null },
+  br: { language: "Portuguese (Brazil)", locale: "pt-BR", flag: "🇧🇷", expansion: 15, notes: null },
+  ca: { language: "French (Canada)", locale: "fr-CA", flag: "🇨🇦", expansion: 20, notes: "Canadian French dialect" },
+  ae: { language: "Arabic", locale: "ar-AE", flag: "🇦🇪", expansion: -10, notes: "⚠️ RTL text — image layouts may need mirroring" },
+  sa: { language: "Arabic", locale: "ar-SA", flag: "🇸🇦", expansion: -10, notes: "⚠️ RTL text — image layouts may need mirroring" },
+  eg: { language: "Arabic", locale: "ar-EG", flag: "🇪🇬", expansion: -10, notes: "⚠️ RTL text — image layouts may need mirroring" },
+  jp: { language: "Japanese", locale: "ja-JP", flag: "🇯🇵", expansion: -20, notes: "⚠️ Character-based script affects text sizing in images" },
+  tr: { language: "Turkish", locale: "tr-TR", flag: "🇹🇷", expansion: 10, notes: null },
+  au: { language: "English (AU)", locale: "en-AU", flag: "🇦🇺", expansion: 0, notes: "Minimal differences from US English" },
+  sg: { language: "English (SG)", locale: "en-SG", flag: "🇸🇬", expansion: 0, notes: "Minimal differences" },
+  in: { language: "English (India)", locale: "en-IN", flag: "🇮🇳", expansion: 0, notes: "Minimal differences" },
+} as const;
+
+export type MarketplaceCode = keyof typeof MARKETPLACE_CONFIG;
+
+export const TRANSLATABLE_SECTIONS = [
+  { key: "listing_images", label: "Image Text Overlays", description: "Headlines & bullet points on images 2-7" },
+  { key: "bullets", label: "Bullet Points", description: "5 listing bullets with keywords" },
+  { key: "aplus_focus", label: "A+ Content", description: "Module headlines and body copy" },
+  { key: "strategy_focus", label: "Strategy Focus", description: "Main message and benefit summary" },
+] as const;
+
+export const TRANSLATION_COST_CREDITS = 10;
+```
+
+### API Endpoints
+
+All endpoints require authenticated user session. All endpoints verify the analysis belongs to the authenticated user.
+
+#### POST /api/analyses/:analysisId/translations
+
+Creates a new marketplace translation. Deducts credits immediately. Triggers n8n webhook.
+
+**Request:**
+```json
+{
+  "targetMarketplace": "de",
+  "sections": ["listing_images", "bullets", "aplus_focus", "strategy_focus"]
+}
+```
+
+**Validation:**
+- `analysisId` must exist, belong to user, and have status "completed"
+- `targetMarketplace` must be a valid key in MARKETPLACE_CONFIG (not "us")
+- `sections` must be a non-empty array containing only valid keys from TRANSLATABLE_SECTIONS
+- User must have >= 10 credits
+- No existing translation for this analysisId + targetMarketplace with status "pending" or "processing" (return 409)
+
+**Success Response (201):**
+```json
+{
+  "id": 42,
+  "analysisId": 123,
+  "targetMarketplace": "de",
+  "targetLanguage": "German",
+  "sectionsTranslated": ["listing_images", "bullets", "aplus_focus", "strategy_focus"],
+  "status": "processing",
+  "creditsCharged": 10,
+  "createdAt": "2026-02-23T14:30:00Z"
+}
+```
+
+**Error Responses:**
+- 402: `{ "error": "insufficient_credits", "required": 10, "current": 3 }`
+- 404: Analysis not found or not owned by user
+- 409: `{ "error": "translation_in_progress", "message": "A translation to DE is already processing" }`
+- 409: `{ "error": "translation_exists", "existingId": 41, "message": "A translation to DE already exists. Do you want to replace it?" }`
+- 422: Invalid sections or marketplace code
+
+**Backend Logic (pseudocode):**
+```
+1. Validate analysisId exists, belongs to user, status = "completed"
+2. Validate targetMarketplace is valid and not "us"
+3. Validate sections array is non-empty, all valid keys
+4. Check for existing translation for this analysis + marketplace:
+   - If status = "pending" or "processing" → return 409 (in progress)
+   - If status = "completed" or "failed" → delete existing record (allow re-translation)
+5. Check user.tokens >= 10 → if not, return 402
+6. BEGIN TRANSACTION:
+   a. Deduct 10 credits from user.tokens
+   b. Create marketplace_translations record with status = "processing"
+   c. COMMIT
+7. Extract Content Plan data from analysis.results.contentPlan
+8. POST webhook to n8n with translation payload
+9. Return 201 with translation record
+```
+
+#### GET /api/analyses/:analysisId/translations
+
+Lists all translations for an analysis.
+
+**Response (200):**
+```json
+{
+  "translations": [
+    {
+      "id": 42,
+      "targetMarketplace": "de",
+      "targetLanguage": "German",
+      "status": "completed",
+      "sectionsTranslated": ["listing_images", "bullets", "aplus_focus", "strategy_focus"],
+      "createdAt": "2026-02-23T14:30:00Z",
+      "completedAt": "2026-02-23T14:31:15Z"
+    }
+  ]
+}
+```
+
+#### GET /api/analyses/:analysisId/translations/:translationId
+
+Returns full translated content for rendering.
+
+**Response (200):**
+```json
+{
+  "id": 42,
+  "targetMarketplace": "de",
+  "targetLanguage": "German",
+  "status": "completed",
+  "sectionsTranslated": ["listing_images", "bullets", "aplus_focus", "strategy_focus"],
+  "translatedContent": {},
+  "userEdits": {},
+  "createdAt": "2026-02-23T14:30:00Z",
+  "completedAt": "2026-02-23T14:31:15Z"
+}
+```
+
+#### PATCH /api/analyses/:analysisId/translations/:translationId
+
+Saves user edits to translated fields. Merges into `user_edits` JSONB column.
+
+**Request:**
+```json
+{
+  "fieldPath": "listing_images.1.text_overlay.headline",
+  "value": "Benutzer-editierte Überschrift"
+}
+```
+
+To reset a field (revert to AI translation):
+```json
+{
+  "fieldPath": "listing_images.1.text_overlay.headline",
+  "value": null
+}
+```
+
+**Response (200):**
+```json
+{
+  "updated": true,
+  "fieldPath": "listing_images.1.text_overlay.headline"
+}
+```
+
+#### DELETE /api/analyses/:analysisId/translations/:translationId
+
+Deletes a marketplace translation. Does NOT refund credits.
+
+**Response (204):** No content.
+
+#### POST /api/webhook/translation-complete
+
+Called by n8n when translation finishes. Not authenticated via session — verify by checking the translation record exists and status is "processing".
+
+**Request (from n8n):**
+```json
+{
+  "translationId": 42,
+  "analysisId": 123,
+  "status": "completed",
+  "translatedContent": {}
+}
+```
+
+**On failure from n8n:**
+```json
+{
+  "translationId": 42,
+  "analysisId": 123,
+  "status": "failed",
+  "error": "Translation timed out"
+}
+```
+
+**Backend Logic for failures:**
+```
+1. Set translation status = "failed"
+2. Refund 10 credits to user.tokens
+3. Log error for monitoring
+```
+
+### N8N Translation Workflow
+
+**Webhook URL:** New n8n workflow with POST webhook trigger.
+
+**Payload sent from Keplo to n8n:**
+```json
+{
+  "translationId": 42,
+  "analysisId": 123,
+  "sourceMarketplace": "us",
+  "targetMarketplace": "de",
+  "targetLanguage": "German",
+  "targetLocale": "de-DE",
+  "textExpansion": 30,
+  "sectionsToTranslate": ["listing_images", "bullets", "aplus_focus", "strategy_focus"],
+  "sourceContent": {
+    "strategy_focus": {},
+    "listing_images": [],
+    "bullets": [],
+    "aplus_focus": {}
+  },
+  "productContext": {
+    "title": "Original product title",
+    "category": "Product category",
+    "asin": "B01BUTVP80"
+  },
+  "callbackUrl": "https://keploscraper.com/api/webhook/translation-complete"
+}
+```
+
+**N8N Workflow Steps:**
+1. Webhook receives payload
+2. Code node extracts sections to translate and builds Claude prompt
+3. Claude (claude-sonnet-4-5-20250929) translates content with Amazon-optimized prompt
+4. Code node parses and validates JSON response (same fallback parsing pattern as Product Analysis workflow)
+5. HTTP Request node POSTs result to callbackUrl
+
+**Claude Translation Prompt Requirements:**
+- Translate for Amazon conversion copy — persuasive, not literal
+- Preserve JSON structure exactly (same keys, same nesting)
+- Respect character limits: image headlines ≤ 7 words, image bullet points ≤ 5 words, listing bullets ≤ 150 characters
+- Adapt keywords to local search behavior (not direct keyword translation)
+- Flag text expansion: if any translated field exceeds original length by >40%, add a `_warning` sibling key
+- For English-to-English (UK, AU, SG, IN): adjust spelling, terminology, and local expressions only
+- Output valid JSON only — no markdown, no explanations
+
+**Model:** claude-sonnet-4-5-20250929 (cost-effective for translation; Opus not needed)
+
+---
+
+## UI/UX Specification
+
+### Component 1: Translate Card (Inside Creative Brief)
+
+**Location:** Inside the Creative Brief section content area, directly below the section title and above the first content block (Strategy Focus).
+
+**State A — No translations exist:**
+
+Full-width card with indigo-tinted background:
+- Left side: Globe icon (🌐) + title "Translate to Marketplace" + subtitle "Translate your creative brief to any Amazon marketplace · 10 credits"
+- Right side: "Translate →" button (solid indigo background)
+- Card background: `rgba(99,102,241,0.03)` with `1px solid rgba(99,102,241,0.1)` border
+- Entire card is clickable and opens the translation modal
+
+**State B — Translations exist:**
+
+Compact row replacing the full card:
+- Left side: Globe icon (🌐) + "Translations:" label + badge chips for each completed translation (e.g., "🇩🇪 DE ✓" with indigo background)
+- Right side: "+ Add Marketplace" button (outlined style)
+- Pending translations show as spinner badges: "🇫🇷 FR ⏳"
+- Clicking "+ Add Marketplace" opens the modal with already-translated marketplaces disabled
+
+### Component 2: Language Dropdown
+
+**Location:** Inline next to the "📝 Creative Brief" section title. Only renders when at least 1 translation exists (any status).
+
+**Appearance:** Small dropdown button showing current flag + marketplace code (e.g., "🇺🇸 US"). Background: `#13152a`, border: `1px solid #2a2d42`.
+
+**Dropdown items:**
+- "🇺🇸 US — Original" (always first, always available)
+- "🇩🇪 DE — German" (completed translations, clickable)
+- "🇫🇷 FR — Translating..." (pending, disabled with spinner)
+- Active item shows a checkmark on the right
+
+**Behavior:** Switching language updates a React state (`activeLang`). All Creative Brief content components read this state and render either original or translated data. No API call on switch — translated data is fetched once on page load and cached via TanStack Query.
+
+### Component 3: Translation Modal
+
+**Trigger:** Click on Translate card or "+ Add Marketplace" button.
+
+**3 modal dots** in the top-right of the header indicate progress (filled = completed/current step).
+
+**Step 1 — Select Marketplace:**
+- Grid of marketplace cards, 3 columns
+- Each card shows: flag (large), marketplace code (bold), language name (muted)
+- Clicking a card selects it (indigo border highlight)
+- Already-translated marketplaces are visually disabled with "✓ Translated" overlay
+- "Continue with 🇩🇪 DE →" button at bottom (disabled until selection made)
+
+**Step 2 — Select Sections:**
+- Header shows selected marketplace with flag: "🇩🇪 DE — German"
+- 4 checkbox items, one per translatable section
+- Each checkbox shows: section name (bold) + description (muted)
+- All checked by default
+- Unchecking the last checkbox is prevented (at least 1 required)
+- "Continue (4 sections) →" button at bottom
+
+**Step 3 — Confirm:**
+- Summary card with dark background showing:
+  - Target: 🇩🇪 DE — German
+  - Sections: 4 selected
+  - Cost: 10 credits (large, indigo)
+  - Balance after: "47 → 37 credits" (green)
+- "Cancel" button (left, ghost)
+- "Translate for 10 Credits ✨" button (right, solid indigo)
+- If insufficient credits: button becomes "Buy Credits (Need 10)" with link to /tokens page
+
+**On confirm:** Modal closes immediately. Processing banner appears inline.
+
+### Component 4: Processing Banner
+
+**Location:** Inside Creative Brief, replaces the translate card position.
+
+**Appearance:** Indigo-tinted bar with spinning loader + "Translating to 🇩🇪 German..." text + "Usually takes 30-60 seconds · You can keep browsing" subtitle.
+
+**Polling:** TanStack Query polls `GET /api/analyses/:id/translations/:tid` every 5 seconds. Stops when status changes from "processing" to "completed" or "failed".
+
+**On completion:** Banner transitions to a green success message: "✅ German translation complete — switch to DE using the dropdown above to view it"
+
+**On failure:** Banner transitions to red error: "❌ Translation failed — your 10 credits have been refunded. Try again?" with a retry button.
+
+### Component 5: Translated Content Indicators
+
+When `activeLang !== "us"`:
+- All translated content blocks get a left border: `3px solid rgba(99,102,241,0.5)`
+- Small "TRANSLATED" badges appear in card headers (indigo, 8px font, uppercase)
+- Text fields become click-to-edit with dashed border on hover
+- Bullet points with >25% text expansion show warning badges: "⚠️ +32%" (yellow)
+
+### Component 6: Inline Edit
+
+**Trigger:** Click on any translated text field.
+
+**Behavior:**
+- Field transforms into a text input pre-filled with current value (user edit if exists, else AI translation)
+- Press Enter or click outside → saves via PATCH API
+- Small "edited" badge appears in green next to modified fields
+- A "↩ Reset" button appears on hover for edited fields → sends PATCH with `value: null` to remove the user edit
+
+### Component 7: RTL / Script Warning Banners
+
+For Arabic (ae, sa, eg) and Japanese (jp) translations, show a persistent info banner at the top of the translated content:
+
+- Arabic: "⚠️ Arabic uses right-to-left text. Image layouts may need to be mirrored by your designer."
+- Japanese: "⚠️ Japanese characters affect text sizing. Verify image text fits before sending to production."
+
+Banner style: subtle yellow/amber background with left border.
+
+---
+
+## Frontend Data Flow
+
+### Page Load
+```
+1. GET /api/analyses/:id → returns analysis with Content Plan in results
+2. GET /api/analyses/:id/translations → returns all translations for this analysis
+3. For each completed translation: data is cached in TanStack Query
+4. If any translation has status "processing": start polling every 5 seconds
+```
+
+### Language Switch (No API call)
+```
+1. User clicks language dropdown → selects "DE"
+2. React state: setActiveLang("de")
+3. All Creative Brief components re-render:
+   - Read from translations cache for "de"
+   - Apply user_edits overlay on top of translatedContent
+   - Show translated indicators (borders, badges)
+4. If translation data not yet in cache: fetch GET /translations/:id
+```
+
+### Inline Edit Save
+```
+1. User edits a field → onBlur/Enter triggers save
+2. PATCH /api/analyses/:id/translations/:tid with fieldPath + value
+3. Optimistic update in TanStack Query cache
+4. On error: revert to previous value, show toast error
+```
+
+---
+
+## Constraints
+
+- **Performance**: Translation webhook response from n8n must complete within 120 seconds. Frontend polls every 5 seconds with 3-minute timeout before showing "Translation is taking longer than expected. We'll email you when it's ready."
+- **Credit validation**: Backend MUST verify credit balance and deduct BEFORE triggering n8n webhook. Credits are deducted immediately on request creation, refunded only on failure.
+- **Data integrity**: Original Content Plan in `analyses.results` is NEVER modified. Translations are separate records. User edits are stored in a `user_edits` overlay, not by modifying `translated_content`.
+- **Concurrency**: If user triggers same marketplace translation while one is processing, return 409 Conflict. Do NOT allow duplicate in-progress translations.
+- **Character limits**: Claude prompt must enforce: image headlines ≤ 7 words, image bullet points ≤ 5 words, listing bullets ≤ 150 characters. Same limits as original Content Plan.
+- **Marketplace uniqueness**: One translation per marketplace per analysis. Re-translating a marketplace that already has a completed translation requires user confirmation (handled in modal), then deletes the old record and creates a new one.
+- **Security**: All translation endpoints verify `analysis.userId === session.userId`. The webhook callback endpoint verifies translation record exists with status "processing".
+
+---
+
+## Non-Goals (Explicit Scope Exclusions)
+
+- Do NOT translate Review Analysis, Raw Reviews, Priority Actions, Deep Research, or Demographics sections — only Creative Brief / Content Plan content
+- Do NOT implement batch/multi-marketplace translation — one marketplace at a time, one modal flow per translation
+- Do NOT implement image file manipulation or re-rendering — this translates TEXT content only. Users apply text changes to their images separately (via their designer or image tools)
+- Do NOT build a translation memory, glossary, or term database
+- Do NOT implement marketplace-specific keyword research with search volume data — translated keywords are AI-suggested approximations
+- Do NOT add new Stripe products, pricing tiers, or subscription changes — uses existing credit system at 10 credits per translation
+- Do NOT implement translation for the Main Images platform — Product Intelligence only
+- Do NOT implement PDF export of translated briefs
+- Do NOT implement version history for translations — re-translating overwrites the previous version
+- Do NOT implement real-time collaborative editing of translations
+- Do NOT implement auto-detection of source language — source is always the analysis marketplace
+
+---
+
+## Implementation Phases
+
+### Phase 1: Database & Backend Foundation
+**Prerequisites:** None  
+**Deliverables:**
+- `marketplace_translations` table created with Drizzle schema and migration
+- `MARKETPLACE_CONFIG` and `TRANSLATABLE_SECTIONS` shared config file
+- Credit deduction logic: verify balance → deduct in transaction → create record
+- All 5 API endpoints implemented:
+  - POST /api/analyses/:analysisId/translations (create + deduct credits + trigger n8n)
+  - GET /api/analyses/:analysisId/translations (list)
+  - GET /api/analyses/:analysisId/translations/:translationId (detail)
+  - PATCH /api/analyses/:analysisId/translations/:translationId (user edits)
+  - DELETE /api/analyses/:analysisId/translations/:translationId
+- POST /api/webhook/translation-complete (callback from n8n, with credit refund on failure)
+- Input validation on all endpoints (marketplace codes, section keys, credit checks)
+
+**Acceptance:** Can create, list, read, update, and delete translation records via curl. Credits deduct correctly on creation. Insufficient credits returns 402. Duplicate in-progress returns 409. Callback endpoint updates status and stores content.
+
+### Phase 2: N8N Translation Workflow
+**Prerequisites:** Phase 1 complete (callback endpoint working)  
+**Deliverables:**
+- New n8n workflow: POST webhook trigger → Code node (build Claude prompt) → Claude Sonnet API call → Code node (JSON parse with fallback) → HTTP POST to callback URL
+- Claude prompt optimized for Amazon marketplace translation with character limits and conversion copy style
+- JSON parsing with same multi-layer fallback strategy as Product Analysis workflow (standard parse → syntax repair → aggressive extraction)
+- Error handling: on Claude failure or timeout, POST callback with status "failed"
+- Test with at least 3 marketplaces: DE (German), FR (French), UK (English-UK)
+
+**Acceptance:** Sending a test webhook payload to n8n returns correctly structured translated JSON to the callback URL within 120 seconds. The translated content preserves the exact JSON schema of the original Content Plan. Failed translations trigger callback with status "failed". Credits are refunded on failure.
+
+### Phase 3: Frontend — Translation Card & Modal
+**Prerequisites:** Phase 1 complete (APIs working)  
+**Deliverables:**
+- Translate card component (State A: full card, State B: compact row with badges)
+- 3-step translation modal (marketplace grid → section checkboxes → confirmation)
+- Credit balance check in confirmation step with insufficient-credit redirect
+- Marketplace grid with disabled state for already-translated marketplaces
+- Re-translation confirmation dialog ("This will replace your existing German translation")
+- API integration: POST to create translation on confirm
+- Loading state after confirmation (modal closes, processing banner appears)
+
+**Acceptance:** User can open modal from the translate card, select DE, pick sections, see cost, and confirm. Modal closes. POST request fires. Card transitions to processing state. Insufficient credits shows "Buy Credits" CTA. Already-translated marketplaces appear disabled.
+
+### Phase 4: Frontend — Language Switcher & Content Rendering
+**Prerequisites:** Phase 2 and Phase 3 complete  
+**Deliverables:**
+- Language dropdown component with flag + code, positioned next to section title
+- TanStack Query: fetch translations on page load, cache, poll processing ones
+- Content switching: all Creative Brief components read `activeLang` state
+- Apply `user_edits` overlay when rendering translated content
+- Translated content indicators: blue left-borders, "TRANSLATED" badges
+- Processing banner with polling (5s interval, 3min timeout)
+- Success banner on completion, error banner on failure with retry
+- RTL/Japanese warning banners for applicable marketplaces
+
+**Acceptance:** User can switch between US and DE via dropdown. All content updates instantly without reload. Polling transitions from processing → completed. Success/error states render correctly. Blue borders and badges appear on translated content.
+
+### Phase 5: Frontend — Inline Editing & Polish
+**Prerequisites:** Phase 4 complete  
+**Deliverables:**
+- Click-to-edit on translated text fields (input appears, Enter/blur saves)
+- PATCH API call on edit with optimistic TanStack Query cache update
+- "edited" badge on modified fields
+- "↩ Reset" button on hover for edited fields (PATCH with null value)
+- Text expansion warning badges (⚠️ +N%) on fields where translated text > 125% of original length
+- Empty state when no translations exist (just the translate card)
+- Error toast on failed API calls
+- Mobile responsive: modal fills screen on small viewports, cards stack vertically
+
+**Acceptance:** User can click a translated headline, type new text, press Enter. Edit persists on page refresh. Reset reverts to AI translation. Warning badges appear on expanded text. Full happy path works end-to-end from translate card → modal → processing → switch language → edit → reset.
+
+---
+
+## Error Handling Matrix
+
+| Scenario | Backend Response | Frontend Behavior |
+|---|---|---|
+| Insufficient credits | 402 with current/required | Modal shows "Buy Credits (Need 10)" button |
+| Analysis not found | 404 | Toast: "Analysis not found" |
+| Translation already processing | 409 with "in_progress" | Toast: "Translation to DE is already in progress" |
+| Translation already exists | 409 with "exists" | Show confirmation dialog: "Replace existing?" |
+| N8N webhook timeout (>120s) | n/a (polling timeout) | Banner: "Taking longer than expected. We'll notify you." |
+| N8N returns failure | Callback sets status=failed, refunds credits | Banner: "Translation failed. 10 credits refunded. Try again?" |
+| User edit PATCH fails | 500 | Revert optimistic update, toast: "Failed to save edit" |
+| Invalid marketplace code | 422 | Should not happen (UI constrains selection) |
+| Invalid section keys | 422 | Should not happen (UI constrains selection) |
+
+---
+
+## Analytics Events
+
+Track these events for product analytics:
+
+| Event | Properties | Purpose |
+|---|---|---|
+| `translation_modal_opened` | analysisId, existingTranslationCount | Measure interest |
+| `translation_marketplace_selected` | marketplace, language | Track popular targets |
+| `translation_sections_selected` | sections[], sectionCount | Track section preferences |
+| `translation_confirmed` | analysisId, marketplace, sectionCount, creditsBefore | Conversion tracking |
+| `translation_completed` | translationId, marketplace, durationSeconds | Performance monitoring |
+| `translation_failed` | translationId, marketplace, error | Error monitoring |
+| `translation_language_switched` | fromLang, toLang | Usage patterns |
+| `translation_field_edited` | translationId, fieldPath | Edit rate tracking |
+| `translation_field_reset` | translationId, fieldPath | Reset rate tracking |
+
+---
+
+## Success Metrics
+
+| Metric | Target | Measurement |
+|---|---|---|
+| Translation adoption rate | ≥30% of analysis users | translations_created / analyses_completed (30-day rolling) |
+| Top target marketplaces | Track top 5 | COUNT GROUP BY target_marketplace |
+| Translation completion rate | ≥95% | completed / (completed + failed) |
+| Edit rate | <40% of fields edited | COUNT(user_edits keys) / COUNT(translated fields) |
+| Credits revenue from translations | Track monthly | SUM(credits_charged) × credit_price |
+| Time to translate | <90 seconds median | MEDIAN(completed_at - created_at) |
+| Modal completion rate | ≥70% | translation_confirmed / translation_modal_opened |
+
+---
+
+## Future Enhancements (V2+)
+
+- Batch translation: translate to multiple marketplaces at once with discounted rate
+- Marketplace keyword research: integrate SellerApp data for target marketplace search volume
+- Translation memory: store approved translations for brand consistency across products
+- PDF export: downloadable translated Creative Briefs
+- Image preview mockup: visual preview of images with translated text overlays
+- Auto-suggest: recommend relevant marketplaces based on product category
+- Main Images integration: request translated image versions from designers
+- Translation comparison view: side-by-side original vs translated

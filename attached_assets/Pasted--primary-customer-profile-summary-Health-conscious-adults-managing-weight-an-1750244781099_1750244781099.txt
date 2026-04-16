@@ -1,0 +1,73 @@
+[
+  {
+    "primary_customer": {
+      "profile_summary": "Health-conscious adults managing weight and blood sugar through keto/low-carb diets",
+      "demographics": {
+        "age": "35-44",
+        "gender_skew": "Female",
+        "income": "$50k-$100k",
+        "location": "Suburban",
+        "family": "Parents"
+      },
+      "psychographics": {
+        "lifestyle": "Busy professionals balancing health goals with family responsibilities",
+        "core_values": [
+          "Natural health solutions",
+          "Long-term wellness",
+          "Convenience without compromise"
+        ],
+        "pain_points": [
+          "Difficulty losing stubborn weight",
+          "Energy crashes and cravings",
+          "Digestive issues from supplements"
+        ]
+      },
+      "buying_behavior": {
+        "purchase_driver": "Need",
+        "research_style": "Moderate",
+        "price_sensitivity": "Medium",
+        "loyalty": "Repeat"
+      }
+    },
+    "secondary_customers": [
+      {
+        "segment": "Pre-diabetic middle-aged adults",
+        "key_difference": "Medical necessity focus over weight loss",
+        "percentage": 25
+      },
+      {
+        "segment": "Fitness enthusiasts optimizing metabolism",
+        "key_difference": "Performance-driven rather than health-concerned",
+        "percentage": 15
+      }
+    ],
+    "key_insights": {
+      "primary_motivation": "Finally achieve sustainable weight loss without harsh side effects",
+      "biggest_concern": "Will this actually work or is it another failed supplement?",
+      "decision_trigger": "Gentle on stomach claim combined with multiple benefits",
+      "ideal_message": "The only berberine that helps you lose weight without the upset stomach"
+    },
+    "marketing_focus": {
+      "target_emotions": [
+        "Hope for breakthrough",
+        "Relief from frustration",
+        "Confidence in choice"
+      ],
+      "value_props": [
+        "No stomach upset like pills",
+        "Multiple benefits in one gummy",
+        "Supports keto lifestyle naturally"
+      ],
+      "channels": [
+        "Facebook groups (keto/health)",
+        "Health blog partnerships",
+        "Instagram wellness influencers"
+      ],
+      "avoid": [
+        "Medical claims",
+        "Extreme weight loss promises",
+        "Complicated science jargon"
+      ]
+    }
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Complete creative development station that grows with your child from ages 3-12",
+      "top_3_benefits": [
+        "Premium wooden easel with dual magnetic surfaces and 100+ art accessories",
+        "Height adjusts from 32-52 inches to grow with child for years of use",
+        "No-tools assembly and folds flat for easy storage"
+      ],
+      "addresses_concerns": [
+        "Quality and durability of materials",
+        "Ease of setup and storage",
+        "Value across multiple age groups"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "45-degree angle product shot on pure white background, minimal accessories displayed in storage, height adjustment visible",
+        "requirements": "Pure white background (#ffffff), center-weighted composition, professional lighting"
+      },
+      {
+        "image": 2,
+        "title": "Premium Features",
+        "type": "Feature Overview",
+        "visual": "Labeled diagram highlighting premium materials and features",
+        "text_overlay": {
+          "headline": "Premium Creative Station",
+          "points": [
+            "New Zealand Pine Construction",
+            "Dual Magnetic Boards",
+            "Built-in Storage Solutions"
+          ]
+        },
+        "addresses": "Quality and durability concerns"
+      },
+      {
+        "image": 3,
+        "title": "Growth Stages",
+        "type": "Demonstration",
+        "visual": "Side-by-side height comparison with age indicators",
+        "text_overlay": {
+          "headline": "Grows With Your Child",
+          "points": [
+            "32\" for ages 3-5",
+            "42\" for ages 6-8",
+            "52\" for ages 9-12"
+          ]
+        },
+        "addresses": "Long-term value concerns"
+      },
+      {
+        "image": 4,
+        "title": "Space Efficiency",
+        "type": "Usage",
+        "visual": "Three-panel folding demonstration",
+        "text_overlay": {
+          "headline": "Smart Storage Design",
+          "points": [
+            "Folds to 4\" flat",
+            "One-touch folding system",
+            "Compact storage solution"
+          ]
+        },
+        "addresses": "Space management concerns"
+      },
+      {
+        "image": 5,
+        "title": "Safety Features",
+        "type": "Feature Detail",
+        "visual": "Close-up of safety features",
+        "text_overlay": {
+          "headline": "Child-Safe Design",
+          "points": [
+            "Anti-tip base design",
+            "Rounded wooden edges",
+            "Non-toxic materials"
+          ]
+        },
+        "addresses": "Safety concerns"
+      },
+      {
+        "image": 6,
+        "title": "Complete Bundle",
+        "type": "Package Contents",
+        "visual": "Organized display of included items",
+        "text_overlay": {
+          "headline": "100+ Premium Items",
+          "points": [
+            "Art supplies included",
+            "Educational magnetics",
+            "Storage solutions"
+          ]
+        },
+        "addresses": "Value proposition"
+      },
+      {
+        "image": 7,
+        "title": "Quick Assembly",
+        "type": "Demonstration",
+        "visual": "Step-by-step assembly process",
+        "text_overlay": {
+          "headline": "Easy 10-Minute Setup",
+          "points": [
+            "Tool-free assembly",
+            "Clear instructions",
+            "Ready to create"
+          ]
+        },
+        "addresses": "Setup complexity concerns"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "Inspire Creativity at Every Age",
+        "subheadline": "Premium wooden art station with 100+ accessories for ages 3-12",
+        "content": "Built with premium New Zealand Pine, this complete creative station features both magnetic whiteboard and chalkboard surfaces, plus a paper roll for endless artistic possibilities. Adjustable height design grows with your child while maintaining perfect stability.",
+        "visual_direction": "Dynamic lifestyle image showing multiple children of different ages using the easel, with accessories organized around base",
+        "addresses": "Quality and long-term value proposition"
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Three Creative Surfaces in One Space-Saving Design",
+        "subheadline": "Magnetic whiteboard, chalkboard, and paper roll with integrated storage",
+        "content": "Dual-sided design maximizes creative options while built-in storage keeps supplies organized. Folds to just 4 inches deep when not in use. Premium materials ensure stability and safety during any activity.",
+        "visual_direction": "Three-panel showcase of each surface type with storage solutions visible",
+        "addresses": "Space efficiency and versatility"
+      },
+      "module_3": {
+        "type": "Gallery",
+        "headline": "Everything Needed for Artistic Expression",
+        "subheadline": "Premium 100+ piece accessory set included",
+        "content": "Complete art bundle features non-toxic paints, premium brushes, dust-free chalk, magnetic letters and numbers, paper roll, and art apron. Each accessory carefully selected for safety and durability.",
+        "visual_direction": "Organized gallery showcase of all included accessories with quality highlights",
+        "addresses": "Accessory quality and completeness"
+      },
+      "module_4": {
+        "type": "Process",
+        "headline": "Ready in Minutes, Built to Last",
+        "subheadline": "Simple assembly, maximum stability",
+        "content": "Tool-free assembly takes just minutes with clear instructions. Sturdy base design prevents tipping while smooth-finished edges ensure safe play. Premium wood construction supports up to 150 lbs.",
+        "visual_direction": "Simple 3-step assembly visualization with stability features highlighted",
+        "addresses": "Assembly and safety concerns"
+      },
+      "module_5": {
+        "type": "Comparison",
+        "headline": "Adjusts to Every Growth Stage",
+        "subheadline": "Perfect height from toddler to pre-teen",
+        "content": "Height adjusts from 32\" to 52\" to match your child's growth. Activities evolve from basic drawing to complex art projects, maintaining engagement through all developmental stages.",
+        "visual_direction": "Height comparison chart showing age-appropriate activities",
+        "addresses": "Long-term value and adaptability"
+      },
+      "module_6": {
+        "type": "FAQ",
+        "headline": "Care & Usage Guide",
+        "subheadline": "Maximum value from your creative station",
+        "content": "Expert tips for surface cleaning, paper roll replacement, paint storage, and activity suggestions for different age groups. Clear guidance for maintaining your easel in perfect condition.",
+        "visual_direction": "Illustrated care instructions and age-appropriate activity suggestions",
+        "addresses": "Maintenance and usage optimization"
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

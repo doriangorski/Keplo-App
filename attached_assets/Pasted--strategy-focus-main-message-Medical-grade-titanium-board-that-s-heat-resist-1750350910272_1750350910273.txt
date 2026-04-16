@@ -1,0 +1,183 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "Medical-grade titanium board that's heat-resistant and non-slip for safer food prep",
+      "top_3_benefits": [
+        "Heat-resistant to 400°F",
+        "99.9% antibacterial titanium",
+        "Non-slip safety design"
+      ],
+      "addresses_concerns": [
+        "Heat damage fears",
+        "Confusion about sides",
+        "Slipping safety",
+        "Mobile visibility"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Product on white background",
+        "requirements": "Pure white, no text, packaging visible"
+      },
+      {
+        "image": 2,
+        "title": "Heat & Safety Features",
+        "type": "Feature",
+        "visual": "Board with hot pot being placed, side labels visible",
+        "text_overlay": {
+          "headline": "HEAT-SAFE TO 400°F",
+          "points": [
+            "TITANIUM=MEAT",
+            "WHEAT=VEGGIES",
+            "NON-SLIP BASE"
+          ]
+        },
+        "addresses": "Top 3 purchase blockers"
+      },
+      {
+        "image": 3,
+        "title": "Antibacterial Benefits",
+        "type": "Comparison",
+        "visual": "Split screen: bacteria on wood vs clean titanium",
+        "text_overlay": {
+          "headline": "99.9% ANTIBACTERIAL",
+          "points": [
+            "NO GROOVES",
+            "NO ODORS",
+            "NO BACTERIA"
+          ]
+        },
+        "addresses": "Health and hygiene concerns"
+      },
+      {
+        "image": 4,
+        "title": "Size Demonstration",
+        "type": "Size",
+        "visual": "Board with whole chicken, hands for scale",
+        "text_overlay": {
+          "headline": "LARGE 16×11 SIZE",
+          "points": [
+            "FITS WHOLE CHICKEN",
+            "200ML JUICE GROOVE"
+          ]
+        },
+        "addresses": "Size questions and capacity"
+      },
+      {
+        "image": 5,
+        "title": "Easy Care",
+        "type": "Feature",
+        "visual": "Board in dishwasher, sparkling clean",
+        "text_overlay": {
+          "headline": "DISHWASHER SAFE",
+          "points": [
+            "NO SCRUBBING",
+            "DRIES FAST",
+            "STAYS NEW"
+          ]
+        },
+        "addresses": "Maintenance concerns"
+      },
+      {
+        "image": 6,
+        "title": "2-in-1 Design",
+        "type": "Lifestyle",
+        "visual": "Split view: meat on titanium, veggies on wheat",
+        "text_overlay": {
+          "headline": "ONE BOARD TWO SIDES",
+          "points": [
+            "SAVES SPACE",
+            "PREVENTS CROSS-CONTAMINATION"
+          ]
+        },
+        "addresses": "Double-sided functionality"
+      },
+      {
+        "image": 7,
+        "title": "Kitchen Integration",
+        "type": "Lifestyle",
+        "visual": "Board hanging in modern kitchen, family cooking",
+        "text_overlay": {
+          "headline": "PROFESSIONAL GRADE",
+          "points": [
+            "LIGHTWEIGHT",
+            "HANGS EASILY"
+          ]
+        },
+        "addresses": "Premium positioning"
+      }
+    ],
+    "bullets": [
+      {
+        "bullet": 1,
+        "text": "HEAT-RESISTANT TO 400°F - Unlike plastic boards that warp, our titanium surface withstands hot pots and pans without damage, maintaining its shape for lifetime durability",
+        "targets": "Heat damage concern",
+        "keyword": "titanium cutting board"
+      },
+      {
+        "bullet": 2,
+        "text": "NON-SLIP SAFETY DESIGN - Secure grip base prevents dangerous sliding while cutting; 99.9% pure titanium side eliminates bacteria in ways traditional boards can't",
+        "targets": "Safety and hygiene",
+        "keyword": "cutting boards for kitchen"
+      },
+      {
+        "bullet": 3,
+        "text": "CLEAR SIDE SEPARATION - Titanium side for raw meat/fish, wheat straw side for vegetables/fruits; built-in juice groove holds 200ml to prevent counter spills",
+        "targets": "Cross-contamination confusion",
+        "keyword": "double sided"
+      },
+      {
+        "bullet": 4,
+        "text": "DISHWASHER SAFE & ODOR-FREE - Both sides clean easily without scrubbing; non-porous titanium surface never absorbs odors or stains like wood or plastic",
+        "targets": "Easy maintenance",
+        "keyword": "dishwasher safe"
+      },
+      {
+        "bullet": 5,
+        "text": "LARGE 16×11 WORKSPACE - Generous cutting area fits whole chickens and meal prep; lightweight design with hanging hole saves kitchen space when not in use",
+        "targets": "Size and storage",
+        "keyword": "large size"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Hero",
+        "headline": "The Only Cutting Board That Protects Your Family",
+        "content": "Medical-grade titanium surface eliminates 99.9% of bacteria without harsh chemicals. Heat-resistant to 400°F with non-slip base for safer food preparation."
+      },
+      "module_2": {
+        "type": "Comparison",
+        "headline": "Why Titanium Beats Traditional Materials",
+        "content": "Compare titanium vs wood/plastic/bamboo on bacteria resistance, heat tolerance, knife protection, and durability. Show clear winner across all categories."
+      },
+      "module_3": {
+        "type": "Features",
+        "headline": "Dual-Surface Design Prevents Cross-Contamination",
+        "content": "Visual guide showing titanium side for raw proteins, wheat straw side for produce. Include proper usage instructions to fix confusion."
+      },
+      "module_4": {
+        "type": "Features",
+        "headline": "Built for Busy Kitchens",
+        "content": "Showcase 200ml juice groove, garlic grinding zone, dishwasher cleaning, and hanging storage. Emphasize time-saving design elements."
+      },
+      "module_5": {
+        "type": "Features",
+        "headline": "Laboratory-Tested Safety Standards",
+        "content": "Display certifications, purity tests, and food-grade materials. Address authenticity concerns with scientific backing."
+      },
+      "module_6": {
+        "type": "Hero",
+        "headline": "Join Thousands of Health-Conscious Home Chefs",
+        "content": "Lifestyle imagery of families cooking safely. Emphasize investment in family health and premium kitchen tools that last."
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

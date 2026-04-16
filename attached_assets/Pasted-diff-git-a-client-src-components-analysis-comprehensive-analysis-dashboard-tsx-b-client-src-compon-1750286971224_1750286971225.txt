@@ -1,0 +1,209 @@
+diff --git a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+index 2d0d655248cd740d757ffe7263826c72476155be..a3639aea01ee18f92f71355554fbb58ab03b144f 100644
+--- a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
++++ b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+@@ -1,31 +1,32 @@
+ import { useState } from "react";
+ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+ import { Badge } from "@/components/ui/badge";
+ import { Button } from "@/components/ui/button";
+-import { ChevronDown, ChevronUp, Star, Copy, CheckCircle, AlertTriangle, TrendingUp, Users, Target, Lightbulb, Search, Zap, Clock, Bug } from "lucide-react";
++import { ChevronDown, ChevronUp, Star, Copy, CheckCircle, AlertTriangle, TrendingUp, Users, Target, Lightbulb, Search, Zap, Clock, Bug, BarChart3 } from "lucide-react";
++import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer } from 'recharts';
+ import { useToast } from "@/hooks/use-toast";
+ import { AnalysisChatbot } from "./analysis-chatbot";
+ import { ErrorReportModal } from "@/components/ui/error-report-modal";
+ import { useAuth } from "@/hooks/useAuth";
+ 
+ interface ComprehensiveAnalysisDashboardProps {
+   analysis: any;
+ }
+ 
+ export function ComprehensiveAnalysisDashboard({ analysis }: ComprehensiveAnalysisDashboardProps) {
+   const { toast } = useToast();
+   const { user } = useAuth();
+   const [expandedReviews, setExpandedReviews] = useState(false);
+   const [errorReportModalOpen, setErrorReportModalOpen] = useState(false);
+   
+   const isAiClubMember = user?.isAiClubMember || false;
+ 
+   // Parse results safely
+   let results: any = {};
+   try {
+     results = typeof analysis.results === 'string' ? JSON.parse(analysis.results) : analysis.results || {};
+   } catch (error) {
+     console.error("Failed to parse analysis results:", error);
+     results = {};
+   }
+diff --git a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+index 2d0d655248cd740d757ffe7263826c72476155be..a3639aea01ee18f92f71355554fbb58ab03b144f 100644
+--- a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
++++ b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+@@ -54,50 +55,58 @@ export function ComprehensiveAnalysisDashboard({ analysis }: ComprehensiveAnalys
+       if (Object.keys(section).some(key => ['summary', 'reviews', 'mustFix', 'quickWins', 'marketAnalysis', 'contentStrategy', 'primaryCustomer', 'rufusAccuracy'].includes(key))) {
+         return true;
+       }
+       
+       return Object.values(section).some(value => {
+         if (Array.isArray(value)) return value.length > 0;
+         if (typeof value === 'string') return value.trim().length > 0;
+         if (typeof value === 'number') return value >= 0; // Allow 0 values
+         return value !== null && value !== undefined;
+       });
+     }
+     return true;
+   };
+ 
+   // Extract available sections
+   const sections = {
+     reviewAnalysis: results.reviewAnalysis || {},
+     rawReviews: results.rawReviews || {},
+     priorityActions: results.priorityActions || {},
+     deepResearch: results.deepResearch || {},
+     contentPlan: results.contentPlan || {},
+     demographics: results.demographics || {},
+     rufusAnalysis: results.rufusAnalysis || {}
+   };
+ 
++  const ratingDistribution =
++    safeGet(sections.reviewAnalysis, 'rating_distribution') ||
++    safeGet(sections.reviewAnalysis, 'ratingDistribution') ||
++    {};
++  const ratingDistributionData = Object.entries(ratingDistribution)
++    .map(([rating, count]) => ({ rating: Number(rating), count: Number(count) }))
++    .sort((a, b) => a.rating - b.rating);
++
+   // Determine which tabs to show
+   const availableTabs = Object.entries(sections)
+     .filter(([key, data]) => hasData(data))
+     .map(([key]) => key);
+ 
+   console.log("Available tabs with data:", availableTabs);
+ 
+   const copyToClipboard = async (text: string, description: string) => {
+     await navigator.clipboard.writeText(text);
+     toast({
+       title: "Copied!",
+       description: `${description} copied to clipboard`,
+     });
+   };
+ 
+   return (
+     <div className="space-y-6">
+       {/* Analysis Header */}
+       <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+         <div className="flex items-center gap-3">
+           {productImageUrl && (
+             <img
+               src={productImageUrl}
+               alt={productTitle || analysis.asin}
+               className="w-16 h-16 rounded-lg object-cover border"
+diff --git a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+index 2d0d655248cd740d757ffe7263826c72476155be..a3639aea01ee18f92f71355554fbb58ab03b144f 100644
+--- a/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
++++ b/client/src/components/analysis/comprehensive-analysis-dashboard.tsx
+@@ -163,82 +172,102 @@ export function ComprehensiveAnalysisDashboard({ analysis }: ComprehensiveAnalys
+             <TabsTrigger value="contentPlan" className="text-xs md:text-sm px-2 py-2">
+               <Lightbulb className="w-4 h-4 mr-1" />
+               Content Plan
+             </TabsTrigger>
+           )}
+           {availableTabs.includes('demographics') && (
+             <TabsTrigger value="demographics" className="text-xs md:text-sm px-2 py-2">
+               <Users className="w-4 h-4 mr-1" />
+               Demographics
+             </TabsTrigger>
+           )}
+           {availableTabs.includes('rufusAnalysis') && (
+             <TabsTrigger value="rufusAnalysis" className="text-xs md:text-sm px-2 py-2">
+               Rufus Analysis
+             </TabsTrigger>
+           )}
+           {isAiClubMember && availableTabs.length > 0 && (
+             <TabsTrigger value="chat" className="text-xs md:text-sm px-2 py-2">Ask AI</TabsTrigger>
+           )}
+         </TabsList>
+ 
+         {/* Review Analysis Tab */}
+         {availableTabs.includes('reviewAnalysis') && (
+           <TabsContent value="reviewAnalysis" className="space-y-6">
+             {/* Summary Stats */}
+-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
++            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+               <Card>
+                 <CardHeader>
+                   <CardTitle className="flex items-center gap-2">
+                     <Star className="w-5 h-5" />
+                     Review Summary
+                   </CardTitle>
+                 </CardHeader>
+                 <CardContent>
+                   <div className="space-y-3">
+                     <div className="flex justify-between items-center">
+                       <span>Average Rating:</span>
+                       <Badge variant="outline" className="text-lg">
+                         {safeGet(sections.reviewAnalysis, 'summary.avg_rating', 'N/A')} ⭐
+                       </Badge>
+                     </div>
+                     <div className="flex justify-between items-center">
+                       <span>Total Reviews:</span>
+                       <Badge variant="outline">
+                         {safeGet(sections.reviewAnalysis, 'summary.total_reviews', 0)}
+                       </Badge>
+                     </div>
+                     <div className="flex justify-between items-center">
+                       <span>Date Range:</span>
+                       <Badge variant="outline">
+                         {safeGet(sections.reviewAnalysis, 'summary.date_range', 'N/A')}
+                       </Badge>
+                     </div>
+                   </div>
+                 </CardContent>
+               </Card>
+ 
++              {/* Rating Distribution */}
++              <Card>
++                <CardHeader>
++                  <CardTitle className="flex items-center gap-2">
++                    <BarChart3 className="w-5 h-5" />
++                    Rating Distribution
++                  </CardTitle>
++                </CardHeader>
++                <CardContent className="h-56">
++                  <ResponsiveContainer width="100%" height="100%">
++                    <BarChart data={ratingDistributionData} margin={{ left: 4, right: 4 }}>
++                      <XAxis dataKey="rating" tickLine={false} axisLine={false} />
++                      <YAxis allowDecimals={false} tickLine={false} axisLine={false} />
++                      <Tooltip cursor={{ fill: 'var(--muted)' }} />
++                      <Bar dataKey="count" fill="#facc15" />
++                    </BarChart>
++                  </ResponsiveContainer>
++                </CardContent>
++              </Card>
++
+               {/* Action Items */}
+               <Card>
+                 <CardHeader>
+                   <CardTitle className="flex items-center gap-2">
+                     <Target className="w-5 h-5 text-blue-500" />
+                     Must Fix
+                   </CardTitle>
+                 </CardHeader>
+                 <CardContent>
+                   <div className="p-4 bg-red-50 dark:bg-red-900/20 rounded-lg border-l-4 border-red-500">
+                     <p className="font-semibold text-sm text-red-800 dark:text-red-200">
+                       {safeGet(sections.reviewAnalysis, 'action_items.must_fix', 'No critical issues identified')}
+                     </p>
+                   </div>
+                   
+                   <div className="mt-4">
+                     <h4 className="font-medium mb-2">Quick Wins:</h4>
+                     <div className="space-y-1">
+                       {safeGet(sections.reviewAnalysis, 'action_items.quick_wins', []).map((win: string, idx: number) => (
+                         <div key={idx} className="p-2 bg-green-50 dark:bg-green-900/20 rounded text-sm">
+                           • {win}
+                         </div>
+                       ))}
+                     </div>
+                   </div>

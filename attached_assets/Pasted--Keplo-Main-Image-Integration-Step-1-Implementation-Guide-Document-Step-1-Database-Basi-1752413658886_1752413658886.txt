@@ -1,0 +1,305 @@
+# Keplo Main Image Integration - Step 1 Implementation Guide
+
+**Document:** Step 1 - Database & Basic Setup  
+**Platform:** Replit App Integration  
+**Date:** July 13, 2025  
+**Version:** 1.0
+
+-----
+
+## Overview
+
+This guide walks you through Step 1 of integrating the Main Image Platform into your existing Keplo AI app. This step focuses on database setup and basic infrastructure.
+
+-----
+
+## Step 1: Database Schema Extension
+
+### 1.1 Create New Database Tables
+
+Add these tables to your existing PostgreSQL database:
+
+```sql
+-- Image Subscriptions Table
+CREATE TABLE image_subscriptions (
+  id SERIAL PRIMARY KEY,
+  user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+  plan_type VARCHAR(20) NOT NULL CHECK (plan_type IN ('starter', 'growth', 'scale')),
+  status VARCHAR(20) DEFAULT 'active' CHECK (status IN ('active', 'cancelled', 'past_due')),
+  stripe_subscription_id VARCHAR(255) UNIQUE,
+  monthly_price INTEGER NOT NULL, -- in cents
+  products_included INTEGER NOT NULL,
+  images_per_month INTEGER NOT NULL,
+  current_period_start TIMESTAMP,
+  current_period_end TIMESTAMP,
+  created_at TIMESTAMP DEFAULT NOW(),
+  updated_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Image Projects Table  
+CREATE TABLE image_projects (
+  id SERIAL PRIMARY KEY,
+  subscription_id INTEGER REFERENCES image_subscriptions(id) ON DELETE CASCADE,
+  product_name VARCHAR(255) NOT NULL,
+  product_asin VARCHAR(20),
+  status VARCHAR(50) DEFAULT 'awaiting_assets' 
+    CHECK (status IN ('awaiting_assets', 'brief_creation', 'in_design', 'client_review', 'delivered')),
+  project_month VARCHAR(7) NOT NULL, -- Format: YYYY-MM
+  images_requested INTEGER DEFAULT 2,
+  images_delivered INTEGER DEFAULT 0,
+  created_at TIMESTAMP DEFAULT NOW(),
+  updated_at TIMESTAMP DEFAULT NOW()
+);
+
+-- Project Assets Table
+CREATE TABLE project_assets (
+  id SERIAL PRIMARY KEY,
+  project_id INTEGER REFERENCES image_projects(id) ON DELETE CASCADE,
+  file_name VARCHAR(255) NOT NULL,
+  file_path VARCHAR(500) NOT NULL,
+  file_type VARCHAR(10) NOT NULL CHECK (file_type IN ('logo', 'product', 'background', 'delivered')),
+  file_size INTEGER,
+  uploaded_at TIMESTAMP DEFAULT NOW()
+);
+```
+
+### 1.2 Update Existing Users Table
+
+```sql
+-- Add image subscription tracking to users
+ALTER TABLE users ADD COLUMN has_image_subscription BOOLEAN DEFAULT FALSE;
+ALTER TABLE users ADD COLUMN image_onboarding_completed BOOLEAN DEFAULT FALSE;
+```
+
+### 1.3 Create Database Indexes
+
+```sql
+-- Performance indexes
+CREATE INDEX idx_image_subscriptions_user_id ON image_subscriptions(user_id);
+CREATE INDEX idx_image_subscriptions_status ON image_subscriptions(status);
+CREATE INDEX idx_image_projects_subscription_id ON image_projects(subscription_id);
+CREATE INDEX idx_image_projects_status ON image_projects(status);
+CREATE INDEX idx_project_assets_project_id ON project_assets(project_id);
+```
+
+-----
+
+## Step 2: Update Drizzle Schema
+
+### 2.1 Add to `server/db/schema.ts`
+
+```typescript
+// Add after existing tables
+export const imageSubscriptions = pgTable('image_subscriptions', {
+  id: serial('id').primaryKey(),
+  userId: integer('user_id').references(() => users.id, { onDelete: 'cascade' }).notNull(),
+  planType: varchar('plan_type', { length: 20 }).notNull(),
+  status: varchar('status', { length: 20 }).default('active').notNull(),
+  stripeSubscriptionId: varchar('stripe_subscription_id', { length: 255 }),
+  monthlyPrice: integer('monthly_price').notNull(), // in cents
+  productsIncluded: integer('products_included').notNull(),
+  imagesPerMonth: integer('images_per_month').notNull(),
+  currentPeriodStart: timestamp('current_period_start'),
+  currentPeriodEnd: timestamp('current_period_end'),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+  updatedAt: timestamp('updated_at').defaultNow().notNull(),
+});
+
+export const imageProjects = pgTable('image_projects', {
+  id: serial('id').primaryKey(),
+  subscriptionId: integer('subscription_id').references(() => imageSubscriptions.id, { onDelete: 'cascade' }).notNull(),
+  productName: varchar('product_name', { length: 255 }).notNull(),
+  productAsin: varchar('product_asin', { length: 20 }),
+  status: varchar('status', { length: 50 }).default('awaiting_assets').notNull(),
+  projectMonth: varchar('project_month', { length: 7 }).notNull(),
+  imagesRequested: integer('images_requested').default(2).notNull(),
+  imagesDelivered: integer('images_delivered').default(0).notNull(),
+  createdAt: timestamp('created_at').defaultNow().notNull(),
+  updatedAt: timestamp('updated_at').defaultNow().notNull(),
+});
+
+export const projectAssets = pgTable('project_assets', {
+  id: serial('id').primaryKey(),
+  projectId: integer('project_id').references(() => imageProjects.id, { onDelete: 'cascade' }).notNull(),
+  fileName: varchar('file_name', { length: 255 }).notNull(),
+  filePath: varchar('file_path', { length: 500 }).notNull(),
+  fileType: varchar('file_type', { length: 10 }).notNull(),
+  fileSize: integer('file_size'),
+  uploadedAt: timestamp('uploaded_at').defaultNow().notNull(),
+});
+
+// Update users table
+export const users = pgTable('users', {
+  // ... existing fields ...
+  hasImageSubscription: boolean('has_image_subscription').default(false),
+  imageOnboardingCompleted: boolean('image_onboarding_completed').default(false),
+});
+```
+
+-----
+
+## Step 3: Update Navigation
+
+### 3.1 Add to Main Navigation (`src/components/Navigation.tsx`)
+
+```typescript
+// Add new navigation items
+const navigationItems = [
+  { name: 'Product Intelligence', href: '/dashboard', icon: ChartBarIcon },
+  { name: 'Main Images', href: '/images', icon: PhotoIcon }, // NEW
+  // ... existing items
+];
+
+// Add conditional rendering for image subscription users
+{user?.hasImageSubscription && (
+  <NavigationItem href="/images" icon={PhotoIcon}>
+    Main Images
+  </NavigationItem>
+)}
+```
+
+-----
+
+## Step 4: Basic Routing Setup
+
+### 4.1 Add Routes (`src/App.tsx`)
+
+```typescript
+// Add new routes
+import ImageDashboard from './pages/ImageDashboard';
+import ImageOnboarding from './pages/ImageOnboarding';
+
+// In your routing configuration
+<Route path="/images" component={ImageDashboard} />
+<Route path="/images/onboarding" component={ImageOnboarding} />
+```
+
+### 4.2 Create Placeholder Components
+
+Create these files in `src/pages/`:
+
+**ImageDashboard.tsx:**
+
+```typescript
+export default function ImageDashboard() {
+  return (
+    <div className="p-6">
+      <h1 className="text-2xl font-bold">Main Images Dashboard</h1>
+      <p>Coming soon - Step 2 implementation</p>
+    </div>
+  );
+}
+```
+
+**ImageOnboarding.tsx:**
+
+```typescript
+export default function ImageOnboarding() {
+  return (
+    <div className="p-6">
+      <h1 className="text-2xl font-bold">Image Service Setup</h1>
+      <p>Onboarding flow - Step 3 implementation</p>
+    </div>
+  );
+}
+```
+
+-----
+
+## Step 5: Environment Variables
+
+### 5.1 Add to `.env` file
+
+```bash
+# Image service configuration
+IMAGE_SERVICE_ENABLED=true
+IMAGE_UPLOAD_MAX_SIZE=52428800  # 50MB
+IMAGE_STORAGE_BUCKET=keplo-image-assets
+```
+
+-----
+
+## Step 6: Test Database Migration
+
+### 6.1 Run Migration Test
+
+```bash
+# Connect to your database and run the SQL commands
+npm run db:push  # If using Drizzle push
+```
+
+### 6.2 Verify Tables Created
+
+```sql
+-- Check tables exist
+\dt image_*
+\d image_subscriptions
+\d image_projects  
+\d project_assets
+```
+
+-----
+
+## Step 7: Basic API Endpoints
+
+### 7.1 Create `server/routes/images.ts`
+
+```typescript
+import { Router } from 'express';
+import { requireAuth } from '../middleware/auth';
+
+const router = Router();
+
+// Get user's image subscription
+router.get('/subscription', requireAuth, async (req, res) => {
+  // Placeholder - implement in Step 2
+  res.json({ hasSubscription: false });
+});
+
+export default router;
+```
+
+### 7.2 Add to main server (`server/index.ts`)
+
+```typescript
+import imageRoutes from './routes/images';
+app.use('/api/images', imageRoutes);
+```
+
+-----
+
+## Verification Checklist
+
+- [ ] Database tables created successfully
+- [ ] Drizzle schema updated
+- [ ] Navigation shows new “Main Images” option
+- [ ] Routes are accessible (placeholder pages load)
+- [ ] Environment variables added
+- [ ] No console errors in browser
+- [ ] Database connection still works for existing features
+
+-----
+
+## Next Steps
+
+After completing Step 1:
+
+1. **Step 2:** Implement subscription management with Stripe
+1. **Step 3:** Build onboarding flow
+1. **Step 4:** Add project management features
+1. **Step 5:** File upload system
+
+-----
+
+**⚠️ Important Notes:**
+
+- Backup your database before running migrations
+- Test on development environment first
+- Keep existing features working during integration
+- All new features start as placeholders in Step 1
+
+-----
+
+**Estimated Time:** 2-3 hours  
+**Complexity:** Low (Database setup and basic routing)  
+**Dependencies:** None (uses existing infrastructure)

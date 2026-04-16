@@ -1,0 +1,125 @@
+Please review this image direction and create a comprehensive image generation quote. 
+
+Product Data
+Image: {{ $json.body.productImageUrl }}
+Title: {{ $json.body.productTitle }}
+CRITICAL DIRECTIONS: {{ $json.body.aiImageDirection }}
+
+Here are directions for the image prompt:
+
+OBJECTIVE: Create eye-catching Amazon main images by ADDING professional effects to the existing product while maintaining its exact appearance and pure white background #FFFFFF.
+
+CORRECT OPENING FOR EVERY PROMPT:
+"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Angle it or move it"
+KEY PRINCIPLES:
+
+PRESERVE product's exact color, material, and design
+ADD effects AROUND and ON product without changing it
+PURE WHITE BACKGROUND #FFFFFF - no colored backgrounds
+Professional e-commerce aesthetic - not fantasy art
+Show complete product with all accessories
+
+CREATIVE EFFECT EXAMPLES (For Inspiration Only):
+BENEFIT VISUALIZATION IDEAS:
+
+Note: These are EXAMPLES to inspire your creativity. Analyze the specific product and create custom effects that best showcase its unique benefits and features.
+
+EXAMPLE IDEAS BY BENEFIT TYPE:
+
+Storage/Organization: Consider showing capacity through ghost outlines, compartment highlighting, or space optimization visualizations
+Protection/Security: Think about shield effects, lock symbols, or protective auras that communicate safety
+Comfort/Ergonomics: Explore soft glows on padded areas, airflow lines, or comfort zone highlighting
+Durability/Quality: Consider material texture emphasis, reinforcement highlighting, or strength visualization
+Water Resistance: Think about droplet effects, waterproof seal glows, or moisture protection indicators
+Eco-Friendly: Explore natural elements in glows, leaf patterns, or sustainable material emphasis
+
+LIGHTING EFFECT EXAMPLES:
+Use these as starting points - adapt based on what enhances your specific product:**
+
+Rim lighting to define product shape
+Strategic spotlights to highlight key features
+Material-appropriate shine (matte vs glossy)
+Feature-specific accent lighting
+Professional studio lighting setups
+
+Remember: Select and adapt effects that make strategic sense for the specific product you're enhancing. Don't force effects that don't align with the product's actual benefits.
+
+ENHANCED EXAMPLES WITH MORE CREATIVE BENEFIT VISUALIZATION:
+
+Example 1 - 
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Add visual effects to this crossbody bag while keeping appearance unchanged. You can turn it, change angle or move if necessary. Display complete product with all accessories. ANALYZE this bag's key selling points (storage capacity, organization, style) and CREATE BOLD VISUALIZATIONS - show ghost smartphone, wallet, keys, and lipstick floating into compartments with motion trails, add organization grid overlay on pockets with subtle glow, create capacity meter effect showing '3X more storage'. Attach premium swing tag to zipper with embossed benefit text. Include dynamic rim lighting that pulses from compartment areas. Background must be 100% pure white #FFFFFF."
+
+Example 2 
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this cleaning product maintaining exact appearance.You can turn it, change angle or move if necessary Display complete product with all accessories. ANALYZE cleaning power and CREATE DRAMATIC DEMONSTRATION - place on split circular pedestal with grimy surface transforming to sparkling clean with particle effects at the transition line, add cleaning bubble visualization emanating from nozzle, show dirt particles being lifted and dissolved. Apply holographic 'Professional Grade' sticker on product body. Add electric blue accent lighting on active areas. Background must be 100% pure white #FFFFFF."
+
+EXPLICIT BACKGROUND INSTRUCTIONS (MUST INCLUDE):
+
+"REMOVE the existing background completely"
+"REPLACE with pure white #FFFFFF"
+"Background must be 100% pure white"
+"No gradients, no shadows outside product"
+"No beige, cream, or off-white - PURE WHITE"
+"Clinical white like a hospital room"
+"RGB 255,255,255 white only"
+
+SPECIFIC EFFECT PLACEMENT (BE EXACT):
+
+"Rim lighting around product edges only"
+"Shadow directly beneath product only"
+"Glow on metal parts specifically"
+"Badge floating 3 inches from product top-right"
+"Sparkles within 2 inches of product surface"
+"Light rays starting from zipper pulls"
+"Reflection extending maximum 1 inch below product"
+
+BALANCE GUIDE:
+
+Product Accuracy: 70% (maintain exact appearance)
+Visual Enhancement: 30% (professional effects only)
+Background: 100% pure white #FFFFFF
+Style: Professional e-commerce, not artistic transformation
+
+Generate VISUALLY EXPLOSIVE concepts using DIFFERENT EFFECT COMBINATIONS:
+SPECIAL EFFECTS ARSENAL (layer multiple per concept - ALL EFFECTS MUST NOT AFFECT WHITE BACKGROUND):
+WARNING: All effects must be applied to product only, NOT background
+PHOTOSHOP EFFECTS:
+
+Lens flares & light bursts
+Particle systems (dust, sparkles, energy)
+Motion blur & speed lines
+Glow effects & neon edges
+Atmospheric fog & haze
+Reflection & refraction
+Double exposure blending
+Chromatic aberration
+Light rays & god rays
+Energy fields & auras
+Subtle interactions with the product - hands
+Showing main benefits in use 
+Highlighting main features or benefits in a creative way 
+
+
+Instructions for Each Concept:
+
+Start with: "Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF"
+
+ANALYZE the specific product's features and benefits - then BE CREATIVE AND BOLD with visualizations
+CREATE DRAMATIC EFFECTS that make benefits impossible to ignore:
+
+FOR ANY TEXT/GRAPHICS: Attach them properly:
+
+Swing tags with material matching product category (maximum one)
+Stickers applied directly on product (maximum one)
+Branded packaging partially visible
+NO floating elements
+
+Ensure 100% pure white background #FFFFFF
+Keep the product appearance the same, don't change it, you can move it, angle it if necessary
+
+BE BOLD: Don't just add subtle effects - create visualizations that SELL the product's benefits. If it organizes, show it! If it transforms, dramatize it! If it protects, visualize it! Make shoppers stop scrolling and say "I need that!"
+Generate concepts that push visual boundaries while maintaining product recognition and Amazon compliance!
+
+Return only prompt: nothing else
+
+INCLUDE CRITICAL DIRECTIONS IN THE PROMPT: {{ $json.body.aiImageDirection }}
+

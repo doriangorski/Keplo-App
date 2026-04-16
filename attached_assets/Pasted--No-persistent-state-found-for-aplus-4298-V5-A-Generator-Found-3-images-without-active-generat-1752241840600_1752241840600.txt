@@ -1,0 +1,50 @@
+📋 No persistent state found for aplus 4298
+✅ V5 A+ Generator: Found 3 images without active generation - clearing any stuck states
+📥 V5 A+ Generator: Updating images 0 -> 3
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+✅ WebSocket connected
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+✅ WebSocket connected
+📨 WebSocket message received: 
+Object {type: "auth_success", message: "WebSocket connection authenticated"}
+Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+Promise timed out.
+Unhandled promise rejection suppressed: 
+a {}
+🔓 Admin override enabled - allowing concurrent generations
+🚀 Started listing generation for element 4307 (1 images) [ADMIN]
+Listing image edit error: 
+ReferenceError {}
+column: 21
+line: 328
+message: "Can't find variable: startPolling"
+sourceURL: "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/components/brief/listing-image-generator-v5.tsx"
+stack: "@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/components/brief/listing-image-generator-v5.tsx:328:21"
+[[Prototype]]: Object
+
+Design Brief Dashboard user data: 
+Object {id: "42850877", email: "dorian@keplo.com", firstName: "Dorian", lastName: "Gorski", profileImageUrl: null, …}
+FloatingAIAssistant rendered: 
+Object {briefId: 355, isAIClubMember: true}

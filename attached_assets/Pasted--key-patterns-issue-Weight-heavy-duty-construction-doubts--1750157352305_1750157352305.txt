@@ -1,0 +1,156 @@
+[
+  {
+    "key_patterns": [
+      {
+        "issue": "Weight/heavy-duty construction doubts",
+        "found_in": [
+          "Rufus",
+          "Reviews"
+        ],
+        "impact": "Critical",
+        "frequency": 32
+      },
+      {
+        "issue": "Cleaning difficulty concerns",
+        "found_in": [
+          "Rufus",
+          "Reviews",
+          "FAQs"
+        ],
+        "impact": "High",
+        "frequency": 33
+      },
+      {
+        "issue": "Uncertainty about included cleaning brush",
+        "found_in": [
+          "Rufus"
+        ],
+        "impact": "High",
+        "frequency": 7
+      },
+      {
+        "issue": "Small garlic chamber size",
+        "found_in": [
+          "Reviews"
+        ],
+        "impact": "Critical",
+        "frequency": 12
+      },
+      {
+        "issue": "Unclear differentiation from standard presses",
+        "found_in": [
+          "FAQs",
+          "Rufus"
+        ],
+        "impact": "High",
+        "frequency": 8
+      }
+    ],
+    "top_5_improvements": [
+      {
+        "rank": 1,
+        "title": "Add Weight & Chamber Size to Title",
+        "impact_score": 9.5,
+        "problem": {
+          "what": "Buyers doubt heavy-duty claims and fear small chamber",
+          "why_matters": "32 buyers specifically want weight confirmation before purchase",
+          "evidence": "28 positive reviews mention heavy construction as buy reason"
+        },
+        "solution": {
+          "action": "Update title with specific weight and size",
+          "where": "Title",
+          "content": "1.2lb Heavy Duty Garlic Press - 37 Studs, XL Chamber Fits 3 Cloves"
+        },
+        "expected_result": "10-15% conversion increase from weight/size clarity"
+      },
+      {
+        "rank": 2,
+        "title": "Create 30-Second Clean Demo Badge",
+        "impact_score": 8.5,
+        "problem": {
+          "what": "33 mentions of cleaning concerns across all data",
+          "why_matters": "Top negative review issue preventing purchases",
+          "evidence": "15 negative reviews specifically about cleaning difficulty"
+        },
+        "solution": {
+          "action": "Add cleaning demo callout with timer",
+          "where": "Image 3",
+          "content": "30-SEC CLEAN ⏱️ Rinse & Done - See Demo"
+        },
+        "expected_result": "Address #1 purchase barrier directly on mobile view"
+      },
+      {
+        "rank": 3,
+        "title": "Highlight Included Brush Prominently",
+        "impact_score": 7.5,
+        "problem": {
+          "what": "Buyers unsure if cleaning brush is included",
+          "why_matters": "Direct Rufus question blocking immediate purchases",
+          "evidence": "Brush mentioned in reviews as positive but not visible in images"
+        },
+        "solution": {
+          "action": "Add brush inclusion badge",
+          "where": "Image 2",
+          "content": "✓ CLEANING BRUSH INCLUDED (Value $5)"
+        },
+        "expected_result": "Remove purchase uncertainty for price-conscious buyers"
+      },
+      {
+        "rank": 4,
+        "title": "Add 37-Stud Efficiency Comparison",
+        "impact_score": 7,
+        "problem": {
+          "what": "Unclear why 37 studs matter vs standard 20",
+          "why_matters": "Missing key differentiation from $10 alternatives",
+          "evidence": "FAQs show confusion about price vs standard presses"
+        },
+        "solution": {
+          "action": "Create visual comparison overlay",
+          "where": "Image 4",
+          "content": "37 vs 20 STUDS = 40% More Garlic Per Press"
+        },
+        "expected_result": "Justify premium price with clear efficiency benefit"
+      },
+      {
+        "rank": 5,
+        "title": "Showcase Multi-Use Capabilities",
+        "impact_score": 6.5,
+        "problem": {
+          "what": "Multi-use feature buried, missing value prop",
+          "why_matters": "Rufus shows buyers want versatility confirmation",
+          "evidence": "6 FAQs about ginger/herb capability"
+        },
+        "solution": {
+          "action": "Update first bullet with specific uses",
+          "where": "Bullet 1",
+          "content": "CRUSHES: Garlic (Peeled & Unpeeled), Ginger, Herbs, Nuts - One Tool"
+        },
+        "expected_result": "Increase perceived value with versatility messaging"
+      }
+    ],
+    "quick_wins": [
+      {
+        "fix": "Add '& Brush' to end of current title",
+        "location": "Title",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Change Bullet 2 to 'Fits 3 Large Cloves - XL Chamber Design'",
+        "location": "Bullet 2",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Add 'Dishwasher Safe' icon to Image 1",
+        "location": "Image 1",
+        "effort": "Hours"
+      }
+    ],
+    "implementation_order": [
+      "Update title with weight & chamber size (5 min)",
+      "Edit bullets 1 & 2 with specific benefits (5 min)",
+      "Add cleaning brush badge to Image 2 (30 min)",
+      "Create 30-sec clean callout for Image 3 (1 hour)",
+      "Design stud comparison overlay for Image 4 (2 hours)"
+    ]
+  }
+]

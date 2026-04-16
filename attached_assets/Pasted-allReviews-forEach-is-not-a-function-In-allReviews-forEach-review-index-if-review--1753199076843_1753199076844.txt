@@ -1,0 +1,37 @@
+allReviews.forEach is not a function. (In 'allReviews.forEach((review, index) => {
+      if (review.id) {
+        reviewIndex2.set(review.id, { ...review, index });
+      }
+    })', 'allReviews.forEach' is undefined)
+The above error occurred in the <ComprehensiveReviewAnalysisEnhanced> component:
+
+ComprehensiveReviewAnalysisEnhanced@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/components/analysis/comprehensive-review-analysis-enhanced.tsx:29:71
+div
+div
+div
+ComprehensiveAnalysisDashboard@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/components/analysis/comprehensive-analysis-dashboard.tsx:32:58
+div
+div
+Analysis@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/pages/analysis.tsx:34:27
+Route@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js:324:27
+Switch@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/wouter.js:380:27
+Router@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/App.tsx:51:55
+TooltipProviderProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/chunk-OXZDJRWN.js:38:42
+TooltipProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@radix-ui_react-tooltip.js:68:43
+QueryClientProvider@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@fs/home/runner/workspace/node_modules/.vite/deps/@tanstack_react-query.js:2805:9
+App
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries.
+allReviews.forEach is not a function. (In 'allReviews.forEach((review, index) => {
+      if (review.id) {
+        reviewIndex2.set(review.id, { ...review, index });
+      }
+    })', 'allReviews.forEach' is undefined)
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+t@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12639
+value@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32772
+@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34410
+wrappedCallback@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/src/main.tsx:216:30

@@ -1,0 +1,55 @@
+ANALYSIS 1214 - WEBHOOK & API USAGE SUMMARY
+=============================================
+
+## Basic Details
+- Analysis ID: 1214
+- ASIN: B078VZB3Y5 (Different product from 1208)
+- Webhook ID: -B3XIVO9bbZh2TkT70b6u
+- Status: timeout (originally processing, then timed out)
+- Processing Time: ~10 minutes before timeout (17:30:06 - 17:40:33)
+- Marketplace: US
+
+## Webhooks & APIs Used
+
+### 1. PRIMARY N8N WEBHOOK
+- **Webhook URL**: https://keplo.app.n8n.cloud/webhook/e12344db-9351-47e0-ae69-58ee0b627979
+- **Purpose**: Main analysis processing workflow  
+- **Callback URL**: Production HTTPS callback for result delivery
+- **N8N Response**: {"message":"Workflow was started"} ✓
+
+### 2. DATA STRUCTURE RECEIVED
+Analysis 1214 received **placeholder/incomplete data**:
+- **Format**: Basic summary format (not comprehensive analysis)
+- **Content**: Generic placeholders like "Quality", "N/A", "General use"
+- **Analysis Results**: Mostly empty arrays and minimal data
+
+### 3. PROCESSING ENDPOINTS USED
+- `/api/analyses` (POST) - Analysis creation
+- `/api/webhook/processed` (POST) - N8N attempted result delivery
+- Timeout processing automatically triggered after 15 minutes
+
+### 4. TIMEOUT BEHAVIOR
+- **Created**: 17:30:06
+- **Timed Out**: 17:40:33 (after ~10 minutes, but system shows 15.1min)
+- **Reason**: N8N workflow started but never completed comprehensive analysis
+- **Result**: Received only placeholder data, then system timeout triggered
+
+## Key Issues with 1214
+1. **Incomplete N8N Processing**: Workflow started but didn't complete full analysis
+2. **Placeholder Data**: Only received generic summary instead of comprehensive analysis
+3. **Callback Delivery Issue**: N8N may have had trouble delivering complete results
+4. **Timeout Triggered**: System automatically failed after 15-minute limit
+
+## Comparison to Analysis 1208
+- **1208**: Completed successfully with comprehensive separate analysis types
+- **1214**: Started but received only placeholder data, then timed out
+- **Same Webhook**: Both used identical N8N webhook endpoint
+- **Different Outcome**: 1208 got full data, 1214 got placeholders
+
+## Technical Analysis
+- **N8N Accepts Request**: ✓ Workflow started message received
+- **Data Processing**: ❌ Only placeholder data returned
+- **Callback URL**: ✓ Correctly formatted HTTPS production URL
+- **Timeout Handling**: ✓ System properly failed and refunded after timeout
+
+This demonstrates that while the webhook system connects properly, N8N processing can be incomplete, resulting in placeholder data rather than comprehensive analysis.

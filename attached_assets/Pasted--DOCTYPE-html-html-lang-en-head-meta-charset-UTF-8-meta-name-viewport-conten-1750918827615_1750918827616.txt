@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Responsive Buttons</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #2b2d42;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white p-6">
+    <div class="max-w-6xl mx-auto">
+        <h1 class="text-3xl font-bold text-yellow-400 mb-8">Tailwind CSS Button Solutions</h1>
+
+```
+    <!-- Solution 1: Responsive Flex with Min Width -->
+    <div class="bg-slate-800 rounded-lg p-6 mb-8">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">Solution 1: Responsive Flex Layout</h2>
+        <p class="text-gray-300 mb-4">Best for your use case - maintains button text visibility</p>
+        
+        <div class="flex flex-wrap gap-2 md:gap-3">
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           whitespace-nowrap min-w-[80px] md:min-w-[100px] 
+                           flex-1 md:flex-initial
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                1 Image
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           whitespace-nowrap min-w-[80px] md:min-w-[100px] 
+                           flex-1 md:flex-initial
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                3 Images
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           whitespace-nowrap min-w-[80px] md:min-w-[100px] 
+                           flex-1 md:flex-initial
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                5 Images
+            </button>
+        </div>
+        
+        <div class="mt-4 bg-slate-900 rounded p-4">
+            <code class="text-green-400 text-sm">
+                class="flex flex-wrap gap-2 md:gap-3"<br>
+                // Button classes:<br>
+                class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;whitespace-nowrap min-w-[80px] md:min-w-[100px]<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;flex-1 md:flex-initial text-sm md:text-base"
+            </code>
+        </div>
+    </div>
+
+    <!-- Solution 2: Grid Layout -->
+    <div class="bg-slate-800 rounded-lg p-6 mb-8">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">Solution 2: Responsive Grid</h2>
+        <p class="text-gray-300 mb-4">Equal width buttons that stack on mobile</p>
+        
+        <div class="grid grid-cols-3 gap-2 md:gap-3">
+            <button class="bg-yellow-400 text-slate-900 px-3 py-2 md:px-4 md:py-3 rounded-lg font-semibold 
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                1 Image
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-3 py-2 md:px-4 md:py-3 rounded-lg font-semibold 
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                3 Images
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-3 py-2 md:px-4 md:py-3 rounded-lg font-semibold 
+                           text-sm md:text-base
+                           hover:bg-yellow-300 transition-all">
+                5 Images
+            </button>
+        </div>
+        
+        <div class="mt-4 bg-slate-900 rounded p-4">
+            <code class="text-green-400 text-sm">
+                class="grid grid-cols-3 gap-2 md:gap-3"
+            </code>
+        </div>
+    </div>
+
+    <!-- Solution 3: Stack on Small Screens -->
+    <div class="bg-slate-800 rounded-lg p-6 mb-8">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">Solution 3: Mobile Stack</h2>
+        <p class="text-gray-300 mb-4">Full width on mobile, inline on larger screens</p>
+        
+        <div class="flex flex-col sm:flex-row gap-2 sm:gap-3">
+            <button class="bg-yellow-400 text-slate-900 px-4 py-3 rounded-lg font-semibold 
+                           w-full sm:w-auto sm:min-w-[100px]
+                           hover:bg-yellow-300 transition-all">
+                1 Image
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-3 rounded-lg font-semibold 
+                           w-full sm:w-auto sm:min-w-[100px]
+                           hover:bg-yellow-300 transition-all">
+                3 Images
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-3 rounded-lg font-semibold 
+                           w-full sm:w-auto sm:min-w-[100px]
+                           hover:bg-yellow-300 transition-all">
+                5 Images
+            </button>
+        </div>
+        
+        <div class="mt-4 bg-slate-900 rounded p-4">
+            <code class="text-green-400 text-sm">
+                class="flex flex-col sm:flex-row gap-2 sm:gap-3"<br>
+                // Button classes:<br>
+                class="bg-yellow-400 text-slate-900 px-4 py-3 rounded-lg font-semibold<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;w-full sm:w-auto sm:min-w-[100px]"
+            </code>
+        </div>
+    </div>
+
+    <!-- Solution 4: Abbreviated Text -->
+    <div class="bg-slate-800 rounded-lg p-6 mb-8">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">Solution 4: Responsive Text</h2>
+        <p class="text-gray-300 mb-4">Show abbreviated text on mobile</p>
+        
+        <div class="flex gap-2 md:gap-3">
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           hover:bg-yellow-300 transition-all">
+                <span class="hidden sm:inline">1 Image</span>
+                <span class="sm:hidden">1 Img</span>
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           hover:bg-yellow-300 transition-all">
+                <span class="hidden sm:inline">3 Images</span>
+                <span class="sm:hidden">3 Img</span>
+            </button>
+            <button class="bg-yellow-400 text-slate-900 px-4 py-2 md:px-6 md:py-3 rounded-lg font-semibold 
+                           hover:bg-yellow-300 transition-all">
+                <span class="hidden sm:inline">5 Images</span>
+                <span class="sm:hidden">5 Img</span>
+            </button>
+        </div>
+        
+        <div class="mt-4 bg-slate-900 rounded p-4">
+            <code class="text-green-400 text-sm">
+                &lt;span class="hidden sm:inline"&gt;1 Image&lt;/span&gt;<br>
+                &lt;span class="sm:hidden"&gt;1 Img&lt;/span&gt;
+            </code>
+        </div>
+    </div>
+
+    <!-- Recommended Complete Solution -->
+    <div class="bg-blue-900 rounded-lg p-6 mb-8">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">✨ Recommended Solution for Your App</h2>
+        <p class="text-gray-300 mb-4">Combines best practices for optimal mobile experience</p>
+        
+        <div class="bg-slate-800 rounded-lg p-4">
+            <pre class="text-green-400 text-sm overflow-x-auto"><code>&lt;!-- Container --&gt;
+```
+
+<div class=“flex flex-wrap gap-2 sm:gap-3 lg:gap-4”>
+
+<!– Button Component –>
+<button class=”
+bg-yellow-400 text-slate-900
+px-3 py-2 sm:px-4 sm:py-2.5 lg:px-6 lg:py-3
+rounded-lg font-semibold
+text-sm sm:text-base
+whitespace-nowrap
+min-w-[70px] sm:min-w-[90px] lg:min-w-[110px]
+flex-1 sm:flex-initial
+max-w-[150px] sm:max-w-none
+hover:bg-yellow-300
+active:bg-yellow-500
+transition-all duration-200
+focus:outline-none focus:ring-2 focus:ring-yellow-600 focus:ring-offset-2 focus:ring-offset-slate-900
+“>
+1 Image
+</button>
+
+<!– Repeat for other buttons –>
+
+</div>
+
+<!– Alternative: For very small screens (below 400px) –>
+<div class=“grid grid-cols-1 xs:grid-cols-3 gap-2”>
+<button class=”…”>1 Image</button>
+<button class=”…”>3 Images</button>
+<button class=”…”>5 Images</button>
+</div></code></pre>
+</div>
+</div>
+
+```
+    <!-- Key Tailwind Classes Explained -->
+    <div class="bg-slate-800 rounded-lg p-6">
+        <h2 class="text-xl font-semibold text-yellow-400 mb-4">Key Tailwind Classes Explained</h2>
+        <div class="space-y-3 text-sm">
+            <div class="flex gap-3">
+                <code class="text-blue-400 font-mono">whitespace-nowrap</code>
+                <span class="text-gray-300">Prevents text from wrapping to next line</span>
+            </div>
+            <div class="flex gap-3">
+                <code class="text-blue-400 font-mono">min-w-[80px]</code>
+                <span class="text-gray-300">Sets minimum width to prevent text cutoff</span>
+            </div>
+            <div class="flex gap-3">
+                <code class="text-blue-400 font-mono">flex-1 md:flex-initial</code>
+                <span class="text-gray-300">Grows on mobile, fixed size on desktop</span>
+            </div>
+            <div class="flex gap-3">
+                <code class="text-blue-400 font-mono">text-sm md:text-base</code>
+                <span class="text-gray-300">Responsive font sizing</span>
+            </div>
+            <div class="flex gap-3">
+                <code class="text-blue-400 font-mono">px-4 py-2 md:px-6 md:py-3</code>
+                <span class="text-gray-300">Responsive padding</span>
+            </div>
+        </div>
+    </div>
+</div>
+```
+
+</body>
+</html>

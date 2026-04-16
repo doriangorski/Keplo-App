@@ -1,0 +1,326 @@
+# Keplo Academy — Webhook Integration Guide
+
+> Manage Conversion Club memberships from any external app (Stan Store, Zapier, Make, n8n, custom apps).
+
+**Base URL:** `https://keplo-academy.com`
+
+---
+
+## Overview
+
+Keplo Academy uses webhooks to let external apps add or remove Conversion Club members automatically. When someone purchases or cancels a subscription in your payment platform, you send a simple HTTP request to Keplo Academy, and the member's access is updated instantly.
+
+**No API keys or authentication required** — just send a JSON body with the member's email.
+
+---
+
+## Endpoints
+
+### 1. Add a Conversion Club Member
+
+Grants full access to all Keplo Academy content.
+
+```
+POST https://keplo-academy.com/api/webhooks/conversion-club
+```
+
+**Headers:**
+```
+Content-Type: application/json
+```
+
+**Body:**
+```json
+{
+  "email": "customer@example.com"
+}
+```
+
+**What happens:**
+- If the user already has a Keplo Academy account → they get full Conversion Club access immediately
+- If the user hasn't signed up yet → their email is saved to a pending list, and they'll automatically get full access when they register
+
+**Success Response (user exists):**
+```json
+{
+  "success": true,
+  "message": "Conversion Club membership processed",
+  "userId": "12345678",
+  "email": "customer@example.com",
+  "tokens": 100
+}
+```
+
+**Success Response (user not yet registered):**
+```json
+{
+  "success": true,
+  "message": "Conversion Club membership queued - user will be tagged when they register",
+  "email": "customer@example.com",
+  "tokens": 100
+}
+```
+
+**Error Response (missing email):**
+```json
+{
+  "success": false,
+  "message": "Email is required"
+}
+```
+
+---
+
+### 2. Remove a Conversion Club Member
+
+Revokes Conversion Club access. The user falls back to trial mode (or expired trial).
+
+```
+POST https://keplo-academy.com/api/webhooks/conversion-club/remove
+```
+
+**Headers:**
+```
+Content-Type: application/json
+```
+
+**Body:**
+```json
+{
+  "email": "customer@example.com"
+}
+```
+
+**What happens:**
+- If the user has an account → their Conversion Club tag is removed, access is revoked
+- If the user hasn't registered → they're removed from the pending list so they won't get access when they sign up
+
+**Success Response (user exists):**
+```json
+{
+  "success": true,
+  "message": "Conversion Club membership removed",
+  "userId": "12345678",
+  "email": "customer@example.com"
+}
+```
+
+**Success Response (user not registered):**
+```json
+{
+  "success": true,
+  "message": "Conversion Club membership removed (user not registered)",
+  "email": "customer@example.com"
+}
+```
+
+---
+
+### 3. Bulk CSV Sync (Admin Panel Only)
+
+For bulk syncing all members at once, use the CSV upload in the Keplo Academy admin panel.
+
+```
+POST https://keplo-academy.com/api/admin/conversion-club-sync
+```
+
+> This endpoint requires admin authentication (logged in as admin). Use it through the admin panel UI, not via external apps.
+
+**How it works:**
+1. Export your customer CSV from Stan Store (or similar platform)
+2. Log into Keplo Academy as admin
+3. Go to the Admin panel
+4. Upload the CSV file
+5. Members with Active Subscriptions >= 1 are added; cancelled members are removed
+
+**Required CSV columns:**
+- `Email` — the customer's email address
+- `Active Subscriptions Count` — number of active subscriptions (1+ = active member)
+- `Full Name` (optional) — customer's name
+
+---
+
+## Integration Examples
+
+### Zapier
+
+**Trigger: New purchase in Stan Store (or Stripe, Gumroad, etc.)**
+
+1. Create a new Zap
+2. **Trigger:** Choose your payment platform → "New Sale" or "New Subscription"
+3. **Action:** Choose "Webhooks by Zapier" → "POST"
+4. Configure:
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club`
+   - **Payload Type:** JSON
+   - **Data:** `email` → map to the customer's email from your trigger
+5. Test & turn on
+
+**Trigger: Subscription cancelled**
+
+1. Create another Zap
+2. **Trigger:** Choose your payment platform → "Cancelled Subscription"
+3. **Action:** Choose "Webhooks by Zapier" → "POST"
+4. Configure:
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club/remove`
+   - **Payload Type:** JSON
+   - **Data:** `email` → map to the customer's email
+5. Test & turn on
+
+---
+
+### Make (Integromat)
+
+**Add member on purchase:**
+
+1. Create a new Scenario
+2. **Trigger:** Your payment platform → watch for new sales
+3. **Action:** HTTP → Make a Request
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club`
+   - **Method:** POST
+   - **Headers:** `Content-Type: application/json`
+   - **Body:** `{"email": "{{customer_email}}"}`
+
+**Remove member on cancellation:**
+
+1. **Trigger:** Your payment platform → watch for cancellations
+2. **Action:** HTTP → Make a Request
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club/remove`
+   - **Method:** POST
+   - **Headers:** `Content-Type: application/json`
+   - **Body:** `{"email": "{{customer_email}}"}`
+
+---
+
+### n8n
+
+**Add member workflow:**
+
+1. **Trigger Node:** Webhook from your payment platform (or HTTP Request trigger)
+2. **HTTP Request Node:**
+   - **Method:** POST
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club`
+   - **Body Content Type:** JSON
+   - **Body:** `{"email": "{{ $json.email }}"}`
+
+**Remove member workflow:**
+
+1. **Trigger Node:** Webhook for cancellation events
+2. **HTTP Request Node:**
+   - **Method:** POST
+   - **URL:** `https://keplo-academy.com/api/webhooks/conversion-club/remove`
+   - **Body Content Type:** JSON
+   - **Body:** `{"email": "{{ $json.email }}"}`
+
+---
+
+### cURL (Command Line / Testing)
+
+**Add a member:**
+```bash
+curl -X POST https://keplo-academy.com/api/webhooks/conversion-club \
+  -H "Content-Type: application/json" \
+  -d '{"email": "test@example.com"}'
+```
+
+**Remove a member:**
+```bash
+curl -X POST https://keplo-academy.com/api/webhooks/conversion-club/remove \
+  -H "Content-Type: application/json" \
+  -d '{"email": "test@example.com"}'
+```
+
+---
+
+### Python
+
+```python
+import requests
+
+# Add a member
+response = requests.post(
+    "https://keplo-academy.com/api/webhooks/conversion-club",
+    json={"email": "customer@example.com"}
+)
+print(response.json())
+
+# Remove a member
+response = requests.post(
+    "https://keplo-academy.com/api/webhooks/conversion-club/remove",
+    json={"email": "customer@example.com"}
+)
+print(response.json())
+```
+
+---
+
+### JavaScript / Node.js
+
+```javascript
+// Add a member
+const response = await fetch("https://keplo-academy.com/api/webhooks/conversion-club", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ email: "customer@example.com" })
+});
+const data = await response.json();
+console.log(data);
+
+// Remove a member
+const removeResponse = await fetch("https://keplo-academy.com/api/webhooks/conversion-club/remove", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ email: "customer@example.com" })
+});
+console.log(await removeResponse.json());
+```
+
+---
+
+## Access Levels
+
+| User Type | What They See |
+|-----------|--------------|
+| **Conversion Club Member** | All tabs: Resources, Course, Claude MCP, Amazon ADS MCP, Playground |
+| **Trial User (3 days)** | Claude MCP + Amazon ADS MCP tabs only |
+| **Expired Trial** | Paywall — must subscribe to continue |
+
+---
+
+## Membership Check Order
+
+When a user logs in, Keplo Academy checks membership in this order:
+
+1. **conversion_club_members table** — populated by CSV sync from admin panel
+2. **pending_conversion_club table** — populated by webhook (add endpoint)
+3. **User tags** — `conversion_club` tag on the user's account (set by webhook when user exists)
+
+If any of these checks pass, the user gets full Conversion Club access.
+
+---
+
+## Troubleshooting
+
+| Issue | Solution |
+|-------|----------|
+| Member added but still sees trial | They may need to refresh the page or log out and back in |
+| Webhook returns 500 error | Check the email format is valid and the request body is valid JSON |
+| CSV sync shows 0 added | Make sure the CSV has `Email` and `Active Subscriptions Count` columns |
+| Member removed but still has access | Clear their browser cache or have them log out and back in |
+
+---
+
+## Quick Reference
+
+```
+BASE URL:     https://keplo-academy.com
+
+ADD MEMBER:   POST /api/webhooks/conversion-club
+              Body: { "email": "user@example.com" }
+
+REMOVE:       POST /api/webhooks/conversion-club/remove
+              Body: { "email": "user@example.com" }
+
+CSV SYNC:     Admin Panel → Upload CSV (admin login required)
+
+No auth headers needed for webhook endpoints.
+```

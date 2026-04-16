@@ -1,0 +1,118 @@
+[
+  {
+    "summary": {
+      "total_reviews": 100,
+      "avg_rating": 3.98,
+      "date_range": "06/24 - 06/25"
+    },
+    "top_buy_reasons": [
+      {
+        "reason": "Blood sugar/metabolism support",
+        "count": 18,
+        "example": "I got this to help reduce my sister's A1C levels"
+      },
+      {
+        "reason": "Gummy form vs pills/liquid",
+        "count": 15,
+        "example": "looking for a sugar-free alternative to traditional apple cider vinegar"
+      },
+      {
+        "reason": "Sugar-free formula",
+        "count": 14,
+        "example": "Love that they're sugar-free and packed with good stuff"
+      },
+      {
+        "reason": "Weight loss support",
+        "count": 8,
+        "example": "I started these for weight loss and I'm liking them!"
+      },
+      {
+        "reason": "Digestive health",
+        "count": 7,
+        "example": "They've helped with my digestion and energy levels"
+      }
+    ],
+    "top_positives": [
+      {
+        "feature": "Effectiveness",
+        "count": 25,
+        "impact": "High"
+      },
+      {
+        "feature": "Good taste (when fresh)",
+        "count": 20,
+        "impact": "Medium"
+      },
+      {
+        "feature": "Easy to take/convenient",
+        "count": 18,
+        "impact": "High"
+      },
+      {
+        "feature": "Gentle on stomach",
+        "count": 12,
+        "impact": "Medium"
+      },
+      {
+        "feature": "Energy boost",
+        "count": 10,
+        "impact": "Medium"
+      }
+    ],
+    "top_issues": [
+      {
+        "problem": "Formula change - bitter taste",
+        "count": 22,
+        "severity": "Critical",
+        "example": "New formula is SO bitter and has a horrible taste"
+      },
+      {
+        "problem": "Old/expired appearance",
+        "count": 8,
+        "severity": "Major",
+        "example": "all white like moldy...they smell awful"
+      },
+      {
+        "problem": "Melted/stuck together",
+        "count": 5,
+        "severity": "Major",
+        "example": "arrived sort of melted together"
+      },
+      {
+        "problem": "Inconsistent quality",
+        "count": 4,
+        "severity": "Major",
+        "example": "My first order gummies looked nothing like these"
+      },
+      {
+        "problem": "Contains maltitol (blood sugar spikes)",
+        "count": 2,
+        "severity": "Critical",
+        "example": "put MALTITOL in this new formula which causes insulin spikes!"
+      }
+    ],
+    "usage_insights": [
+      {
+        "use_case": "Daily supplement routine",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "With meals for blood sugar control",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Part of keto/fasting lifestyle",
+        "frequency": "Daily"
+      }
+    ],
+    "action_items": {
+      "must_fix": "Revert formula change - bitter taste driving returns",
+      "quick_wins": [
+        "Add heat protection during shipping",
+        "Update product images to match current formula",
+        "Add expiration date visibility"
+      ],
+      "highlight_in_listing": "Sugar-free gummy form - easier than pills/liquid"
+    }
+  }
+]

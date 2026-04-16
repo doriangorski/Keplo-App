@@ -1,0 +1,76 @@
+[
+  {
+    "summary": {
+      "questions_analyzed": 3,
+      "critical_issues": 2,
+      "rufus_accuracy": "Low"
+    },
+    "rufus_errors": [
+      {
+        "question": "Does this vitamin B12 supplement have a flavor?",
+        "issue": "Rufus cannot answer - no flavor info in listing",
+        "severity": "Critical",
+        "fix": "Add 'Unflavored' or specific flavor to title/bullets"
+      },
+      {
+        "question": "Does this come with a dropper?",
+        "issue": "Dropper mentioned in bullets but not clearly confirmed",
+        "severity": "High",
+        "fix": "Add 'Includes Dropper' to title and show in images"
+      }
+    ],
+    "missing_info": [
+      {
+        "customer_asks": "Flavor profile",
+        "gap": "No flavor description anywhere in listing",
+        "add_to": "Title",
+        "content": "Unflavored or Natural Berry (specify actual)"
+      },
+      {
+        "customer_asks": "Dropper inclusion",
+        "gap": "'Under tongue dropper' unclear if included",
+        "add_to": "Images",
+        "content": "Show bottle with dropper in main image"
+      }
+    ],
+    "quick_fixes": {
+      "title_adds": [
+        "Unflavored",
+        "with Dropper"
+      ],
+      "bullet_updates": [
+        {
+          "bullet": 3,
+          "add": "Includes calibrated dropper for precise 1mL dosing"
+        }
+      ],
+      "image_text": [
+        {
+          "image": 2,
+          "overlay": "Includes Glass Dropper"
+        },
+        {
+          "image": 3,
+          "overlay": "Unflavored Formula"
+        }
+      ]
+    },
+    "top_actions": [
+      {
+        "do": "Add flavor info to title as 'Unflavored'",
+        "why": "Critical customer question Rufus can't answer",
+        "impact": "High"
+      },
+      {
+        "do": "Show dropper in main product image",
+        "why": "Customers unsure if dropper included",
+        "impact": "High"
+      },
+      {
+        "do": "Update bullet 3 to confirm dropper inclusion",
+        "why": "Current text ambiguous about what's in box",
+        "impact": "Medium"
+      }
+    ]
+  }
+]

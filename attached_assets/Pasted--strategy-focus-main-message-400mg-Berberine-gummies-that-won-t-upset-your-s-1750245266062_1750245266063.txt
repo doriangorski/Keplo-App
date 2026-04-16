@@ -1,0 +1,171 @@
+[
+  {
+    "strategy_focus": {
+      "main_message": "400mg Berberine gummies that won't upset your stomach - finally achieve your weight goals without the side effects",
+      "top_3_benefits": [
+        "No stomach upset like pills - gentle watermelon gummies",
+        "Sugar-free formula supports keto lifestyle",
+        "Visible results in 4-8 weeks with daily use"
+      ],
+      "addresses_concerns": [
+        "Formula taste issues",
+        "Dosage clarity",
+        "Allergen information"
+      ]
+    },
+    "listing_images": [
+      {
+        "image": 1,
+        "type": "Main",
+        "content": "Product bottle on white background",
+        "requirements": "Pure white, no text, packaging visible"
+      },
+      {
+        "image": 2,
+        "title": "Powerful 400mg Berberine Formula",
+        "type": "Feature",
+        "visual": "Large bottle with ingredient callouts pointing to key components",
+        "text_overlay": {
+          "headline": "400mg BERBERINE COMPLEX",
+          "points": [
+            "1000mg Total Berberine HCI",
+            "2000mg Ceylon Cinnamon",
+            "Plus Milk Thistle + ACV",
+            "60 Gummies = 30 Days"
+          ]
+        },
+        "addresses": "Dosage uncertainty and value questions"
+      },
+      {
+        "image": 3,
+        "title": "Sugar-Free Keto Friendly",
+        "type": "Feature",
+        "visual": "Gummy close-up with nutrition facts highlight",
+        "text_overlay": {
+          "headline": "PERFECT FOR KETO",
+          "points": [
+            "0g Sugar",
+            "5 Calories Only",
+            "No Maltitol",
+            "Gentle on Stomach"
+          ]
+        },
+        "addresses": "Formula concerns and keto compliance"
+      },
+      {
+        "image": 4,
+        "title": "Allergen-Free Promise",
+        "type": "Feature",
+        "visual": "Badge-style graphic with allergen icons crossed out",
+        "text_overlay": {
+          "headline": "ALLERGEN-FREE FORMULA",
+          "points": [
+            "Gluten-Free",
+            "Vegan & Non-GMO",
+            "Soy-Free",
+            "Dairy-Free"
+          ]
+        },
+        "addresses": "Dietary restrictions and allergen concerns"
+      },
+      {
+        "image": 5,
+        "title": "Real Size Reference",
+        "type": "Size",
+        "visual": "Hand holding bottle next to 2 gummies",
+        "text_overlay": {
+          "headline": "ACTUAL SIZE",
+          "points": [
+            "2 Gummies Daily",
+            "Easy to Chew",
+            "Watermelon Flavor",
+            "Travel-Friendly"
+          ]
+        },
+        "addresses": "Size expectations and usage clarity"
+      },
+      {
+        "image": 6,
+        "title": "Morning Routine Simple",
+        "type": "Lifestyle",
+        "visual": "Woman taking gummies with morning coffee",
+        "text_overlay": {
+          "headline": "FITS YOUR ROUTINE",
+          "points": [
+            "Take with Breakfast",
+            "No Upset Stomach",
+            "Energy All Day",
+            "Results in 30 Days"
+          ]
+        },
+        "addresses": "Usage context and gentle stomach claims"
+      },
+      {
+        "image": 7,
+        "title": "USA Made Quality",
+        "type": "Feature",
+        "visual": "GMP facility badges and USA flag with bottle",
+        "text_overlay": {
+          "headline": "MADE IN USA",
+          "points": [
+            "GMP Certified",
+            "3rd Party Tested",
+            "Original Formula",
+            "Quality Guaranteed"
+          ]
+        },
+        "addresses": "Quality concerns and formula consistency"
+      }
+    ],
+    "bullets": [
+      {
+        "bullet": 1,
+        "text": "ALLERGEN-FREE BERBERINE: Gluten-Free, Vegan, Non-GMO, Soy-Free formula - 400mg berberine per serving for metabolism support without dietary concerns",
+        "targets": "Allergen concerns and dosage clarity",
+        "keyword": "berberine 400mg"
+      },
+      {
+        "bullet": 2,
+        "text": "NO STOMACH UPSET: Unlike berberine pills that cause nausea, our gentle watermelon gummies support gut health while activating fat-burning AMPK",
+        "targets": "Common berberine side effects",
+        "keyword": "berberine gummies"
+      },
+      {
+        "bullet": 3,
+        "text": "SUGAR-FREE KETO SUPPORT: 0g sugar, 5 calories - Perfect for keto diet with Ceylon Cinnamon to control cravings and support healthy blood sugar already in normal range",
+        "targets": "Keto dieters and sugar concerns",
+        "keyword": "sugar free berberine"
+      },
+      {
+        "bullet": 4,
+        "text": "60 GUMMIES = 30 DAY SUPPLY: Take 2 delicious gummies daily with breakfast - Made in USA GMP facility, 3rd party tested for purity and potency",
+        "targets": "Value and quality assurance",
+        "keyword": "berberine supplement"
+      },
+      {
+        "bullet": 5,
+        "text": "4-IN-1 COMPLEX: Berberine HCl (1000mg) + Ceylon Cinnamon (2000mg) + Milk Thistle (1000mg) + ACV (200mg) for metabolism, liver support, and energy",
+        "targets": "Complete formula benefits",
+        "keyword": "berberine complex"
+      }
+    ],
+    "aplus_focus": {
+      "module_1": {
+        "type": "Comparison",
+        "headline": "Why Choose Berberine Gummies Over Pills?",
+        "content": "Side-by-side comparison showing gummies vs pills - highlighting no stomach upset, better absorption, easier to take, and sugar-free formula benefits"
+      },
+      "module_2": {
+        "type": "Features",
+        "headline": "Your 30-Day Transformation Journey",
+        "content": "Timeline graphic showing Week 1: More energy, Week 2: Less cravings, Week 3: Better digestion, Week 4: Visible results - with usage instructions"
+      }
+    },
+    "compliance": {
+      "no_reviews": true,
+      "no_warranties": true,
+      "no_prices": true,
+      "amazon_compliant": true
+    }
+  }
+]

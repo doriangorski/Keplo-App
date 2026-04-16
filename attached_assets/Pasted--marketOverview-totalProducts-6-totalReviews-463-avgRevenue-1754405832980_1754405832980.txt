@@ -1,0 +1,188 @@
+[
+  {
+    "marketOverview": {
+      "totalProducts": 6,
+      "totalReviews": 463,
+      "avgRevenue": 1119,
+      "avgRating": "4.4",
+      "avgPrice": "$12.96",
+      "topComplaint": "Handle breaks/snaps during use",
+      "topOpportunity": "Better durability needed"
+    },
+    "revenueLeaders": [
+      {
+        "name": "Zulay Kitchen Premium Garlic Press",
+        "revenue": 2128,
+        "rating": 4.5,
+        "price": "$8.99",
+        "position": 1,
+        "isOriginal": false
+      },
+      {
+        "name": "No Peeling Required Garlic Press",
+        "revenue": 1914,
+        "rating": 4.5,
+        "price": "$29.99",
+        "position": 2,
+        "isOriginal": false
+      },
+      {
+        "name": "ORBLUE Garlic Press Stainless Steel",
+        "revenue": 924,
+        "rating": 4.5,
+        "price": "$14.99",
+        "position": 3,
+        "isOriginal": false
+      },
+      {
+        "name": "GORILLA GRIP Garlic Press Set",
+        "revenue": 792,
+        "rating": 4.7,
+        "price": "$12.89",
+        "position": 4,
+        "isOriginal": true
+      },
+      {
+        "name": "HiramWare Garlic Press Premium",
+        "revenue": 198,
+        "rating": 4.6,
+        "price": "$6.99",
+        "position": 5,
+        "isOriginal": false
+      },
+      {
+        "name": "5-in-1 Stainless Steel Garlic Press",
+        "revenue": 91,
+        "rating": 4.6,
+        "price": "$7.89",
+        "position": 6,
+        "isOriginal": false
+      }
+    ],
+    "keyInsights": [
+      "Handle durability is critical success factor",
+      "Easy cleaning drives purchase decisions across",
+      "Multi-clove capacity increasingly demanded by"
+    ],
+    "competitiveThreats": [
+      {
+        "product": "Zulay Kitchen Premium",
+        "threat": "Lower price with similar functionality",
+        "severity": "High"
+      },
+      {
+        "product": "5-in-1 Stainless Steel",
+        "threat": "Removable basket for easier cleaning",
+        "severity": "Medium"
+      },
+      {
+        "product": "ORBLUE Garlic Press",
+        "threat": "Established brand with proven durability",
+        "severity": "Medium"
+      }
+    ],
+    "marketOpportunities": [
+      {
+        "opportunity": "Reinforced handle construction",
+        "impact": "High",
+        "rationale": "Handle breakage is #1 complaint across brands"
+      },
+      {
+        "opportunity": "Modular cleaning system",
+        "impact": "High",
+        "rationale": "Easy cleaning is top desired feature"
+      },
+      {
+        "opportunity": "Jumbo capacity positioning",
+        "impact": "Medium",
+        "rationale": "Users want multi-clove processing capability"
+      }
+    ],
+    "products": [
+      {
+        "id": "1",
+        "asin": "B0DG3SL8ZN",
+        "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty Mincer Tool, Easily Mince and Crush Garlics, Ginger, Nuts, Seeds, Large Ergonomic Handle, Peeler Included for Peeling Cloves, Kitchen Gadgets, Black",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/517d9gDMgyL.jpg",
+        "price": "$12.89",
+        "rating": 4.7,
+        "revenue": "$792",
+        "marketPosition": "#1 Leader",
+        "keyStrength": "Complete set with peeler",
+        "mainWeakness": "Handle durability issues",
+        "isOriginal": true
+      },
+      {
+        "id": "2",
+        "asin": "B07N7KFHVH",
+        "title": "Zulay Kitchen Premium Garlic Press Set - Rust Proof & Dishwasher Safe Professional Garlic Mincer Tool - Easy-Squeeze, Easy-Clean with Soft, Ergonomic Handle - Silicone Garlic Peeler & Brush (Silver)",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/41HDgv9KNTL.jpg",
+        "price": "$8.99",
+        "rating": 4.5,
+        "revenue": "$2,128",
+        "marketPosition": "#1 Leader",
+        "keyStrength": "Affordable with good quality",
+        "mainWeakness": "Breaks after few months",
+        "isOriginal": false
+      },
+      {
+        "id": "3",
+        "asin": "B0F2H7LY3Z",
+        "title": "5-in-1 Stainless Steel Garlic Press Set with Jumbo Chamber & Mincer - Heavy Duty Rustproof Garlic Crusher with Ergonomic Handle, Dishwasher Safe, Easy Squeeze Design for Ginger, Nuts, Herbs",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61+cTpok7gL.jpg",
+        "price": "$7.89",
+        "rating": 4.6,
+        "revenue": "$91",
+        "marketPosition": "#23 Player",
+        "keyStrength": "Easy clean removable basket",
+        "mainWeakness": "Feels cheap construction",
+        "isOriginal": false
+      },
+      {
+        "id": "4",
+        "asin": "B00HHLNRVE",
+        "title": "ORBLUE Garlic Press Stainless Steel - Premium Professional Grade Garlic Mincer, Crusher & Peeler Set - Easy Clean, Dishwasher Safe & Rust-proof",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/71AETJbxGTL.jpg",
+        "price": "$14.99",
+        "rating": 4.5,
+        "revenue": "$924",
+        "marketPosition": "#8 Player",
+        "keyStrength": "Professional grade quality",
+        "mainWeakness": "Handle coating peels off",
+        "isOriginal": false
+      },
+      {
+        "id": "5",
+        "asin": "B0B4NK47L4",
+        "title": "HiramWare Garlic Press, Premium Rust Proof Kitchen Garlic Mincer Crusher Squeezer with Ergonomic handle, Ginger Crusher with Good Grip, Easy to Clean, Dishwasher Safe",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61NrYABhXyL.jpg",
+        "price": "$6.99",
+        "rating": 4.6,
+        "revenue": "$198",
+        "marketPosition": "#11 Player",
+        "keyStrength": "Affordable and easy clean",
+        "mainWeakness": "Parts arrive broken",
+        "isOriginal": false
+      },
+      {
+        "id": "6",
+        "asin": "B08WHLDMNX",
+        "title": "No Peeling Required Garlic Press Stainless Steel with Detachable Handle for Fine Mincing-Premium Garlic Mincer Tool, Rust-Proof, Easy to Clean, Dishwasher Safe Garlic Crusher with Lifetime Replacement",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61WE8ysD-sL.jpg",
+        "price": "$29.99",
+        "rating": 4.5,
+        "revenue": "$1,914",
+        "marketPosition": "#9 Player",
+        "keyStrength": "Detachable easy clean design",
+        "mainWeakness": "Two-piece falls apart",
+        "isOriginal": false
+      }
+    ],
+    "meta": {
+      "generated_at": "2025-08-05T14:57:04.803Z",
+      "total_products": 6,
+      "sources": 3
+    },
+    "success": true
+  }
+]

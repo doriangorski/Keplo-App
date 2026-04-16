@@ -1,0 +1,113 @@
+[
+  {
+    "summary": {
+      "total_reviews": 100,
+      "avg_rating": 4.06,
+      "date_range": "01/25 - 06/25"
+    },
+    "top_buy_reasons": [
+      {
+        "reason": "Heavy duty/durable construction",
+        "count": 28,
+        "example": "Heavy duty garlic press. We use garlic alot...has been a life saver"
+      },
+      {
+        "reason": "Easy to use and clean",
+        "count": 21,
+        "example": "Easy to use and clean"
+      },
+      {
+        "reason": "Works well/effective pressing",
+        "count": 19,
+        "example": "Works great and easy to clean"
+      },
+      {
+        "reason": "Good value for money",
+        "count": 8,
+        "example": "Worth the money love them"
+      }
+    ],
+    "top_positives": [
+      {
+        "feature": "Sturdy/heavy duty build",
+        "count": 28,
+        "impact": "High"
+      },
+      {
+        "feature": "Easy to clean",
+        "count": 21,
+        "impact": "High"
+      },
+      {
+        "feature": "Effective garlic pressing",
+        "count": 19,
+        "impact": "High"
+      },
+      {
+        "feature": "Comfortable grip/handle",
+        "count": 7,
+        "impact": "Medium"
+      },
+      {
+        "feature": "No need to peel garlic",
+        "count": 4,
+        "impact": "Medium"
+      }
+    ],
+    "top_issues": [
+      {
+        "problem": "Handle parts fall off/break",
+        "count": 6,
+        "severity": "Major",
+        "example": "black trim pieces of the handle are cheap and fall out"
+      },
+      {
+        "problem": "Difficult to clean thoroughly",
+        "count": 9,
+        "severity": "Minor",
+        "example": "Hard to clean. It gets stuck in the crevices"
+      },
+      {
+        "problem": "Cup too small for large cloves",
+        "count": 7,
+        "severity": "Major",
+        "example": "My cloves of garlic don't fit into the cup"
+      },
+      {
+        "problem": "Requires significant hand strength",
+        "count": 6,
+        "severity": "Major",
+        "example": "have to squeeze really hard to get it all through"
+      },
+      {
+        "problem": "Dishwasher causes rust/discoloration",
+        "count": 4,
+        "severity": "Major",
+        "example": "It is not dishwasher safe...started peeling/coming off"
+      }
+    ],
+    "usage_insights": [
+      {
+        "use_case": "Daily cooking with garlic",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Pressing unpeeled garlic cloves",
+        "frequency": "Weekly"
+      },
+      {
+        "use_case": "Mincing garlic for recipes",
+        "frequency": "Weekly"
+      }
+    ],
+    "action_items": {
+      "must_fix": "Secure handle trim pieces to prevent falling off",
+      "quick_wins": [
+        "Increase cup diameter for larger cloves",
+        "Add cleaning brush to package",
+        "Update care instructions - hand wash only"
+      ],
+      "highlight_in_listing": "Heavy duty all-metal construction that lasts"
+    }
+  }
+]

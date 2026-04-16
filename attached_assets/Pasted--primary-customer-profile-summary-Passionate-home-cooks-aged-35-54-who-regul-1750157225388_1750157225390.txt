@@ -1,0 +1,78 @@
+[
+  {
+    "primary_customer": {
+      "profile_summary": "Passionate home cooks aged 35-54 who regularly prepare fresh meals and value quality kitchen tools",
+      "demographics": {
+        "age": "35-44",
+        "gender_skew": "Female",
+        "income": "$50k-$100k",
+        "location": "Suburban",
+        "family": "Parents"
+      },
+      "psychographics": {
+        "lifestyle": "Health-conscious meal preppers who cook 5+ times weekly",
+        "core_values": [
+          "Fresh ingredients",
+          "Kitchen efficiency",
+          "Family meals"
+        ],
+        "pain_points": [
+          "Garlic smell on hands",
+          "Weak presses that break",
+          "Difficult cleanup"
+        ]
+      },
+      "buying_behavior": {
+        "purchase_driver": "Need",
+        "research_style": "Moderate",
+        "price_sensitivity": "Medium",
+        "loyalty": "Repeat"
+      }
+    },
+    "secondary_customers": [
+      {
+        "segment": "Young professionals (25-34)",
+        "key_difference": "Cook less frequently but want premium tools for occasional use",
+        "percentage": 20
+      },
+      {
+        "segment": "Gift buyers",
+        "key_difference": "Focus on presentation and brand reputation over personal use",
+        "percentage": 15
+      },
+      {
+        "segment": "Senior cooks (65+)",
+        "key_difference": "Need ergonomic design due to arthritis/grip strength issues",
+        "percentage": 10
+      }
+    ],
+    "key_insights": {
+      "primary_motivation": "Eliminate tedious garlic prep while keeping hands odor-free",
+      "biggest_concern": "Will it actually be easy to clean and last longer than cheap alternatives",
+      "decision_trigger": "Previous garlic press broke or reading about dishwasher-safe feature",
+      "ideal_message": "Professional-grade garlic press that actually works and cleans in seconds"
+    },
+    "marketing_focus": {
+      "target_emotions": [
+        "Frustration with current tools",
+        "Pride in cooking",
+        "Time-saving relief"
+      ],
+      "value_props": [
+        "37 studs for maximum extraction",
+        "Dishwasher safe convenience",
+        "Heavy-duty zinc construction"
+      ],
+      "channels": [
+        "Amazon reviews",
+        "Food blogs",
+        "Facebook cooking groups"
+      ],
+      "avoid": [
+        "Overly technical language",
+        "Cheap/budget positioning",
+        "Generic kitchen tool messaging"
+      ]
+    }
+  }
+]

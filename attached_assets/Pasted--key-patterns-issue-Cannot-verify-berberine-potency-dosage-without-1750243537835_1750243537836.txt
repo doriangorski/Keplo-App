@@ -1,0 +1,157 @@
+[
+  {
+    "key_patterns": [
+      {
+        "issue": "Cannot verify berberine potency/dosage without clicking",
+        "found_in": [
+          "Rufus",
+          "Reviews",
+          "Deep Research"
+        ],
+        "impact": "Critical",
+        "frequency": 27
+      },
+      {
+        "issue": "Unclear about allergens/dietary restrictions",
+        "found_in": [
+          "Rufus",
+          "Deep Research"
+        ],
+        "impact": "High",
+        "frequency": 8
+      },
+      {
+        "issue": "Formula change causing bitter taste complaints",
+        "found_in": [
+          "Reviews"
+        ],
+        "impact": "Critical",
+        "frequency": 15
+      },
+      {
+        "issue": "Text too small on mobile for ingredient details",
+        "found_in": [
+          "Images",
+          "Rufus"
+        ],
+        "impact": "High",
+        "frequency": 5
+      },
+      {
+        "issue": "Skepticism about gentle stomach claims",
+        "found_in": [
+          "Deep Research",
+          "Reviews"
+        ],
+        "impact": "High",
+        "frequency": 9
+      }
+    ],
+    "top_5_improvements": [
+      {
+        "rank": 1,
+        "title": "Add Dosage to Title Start",
+        "impact_score": 9.5,
+        "problem": {
+          "what": "Buyers can't see 400mg berberine dose without clicking",
+          "why_matters": "Potency is #1 purchase decision factor for berberine",
+          "evidence": "27 mentions across Rufus gaps and customer questions"
+        },
+        "solution": {
+          "action": "Update title to start with dosage",
+          "where": "Title",
+          "content": "400mg Berberine Complex Gummies - Sugar-Free Keto"
+        },
+        "expected_result": "10-15% conversion increase from clarity"
+      },
+      {
+        "rank": 2,
+        "title": "Formula Change Warning Badge",
+        "impact_score": 8.5,
+        "problem": {
+          "what": "New formula tastes bitter, causing negative reviews",
+          "why_matters": "15 critical complaints destroying trust",
+          "evidence": "Top negative in reviews with 'horrible taste' mentions"
+        },
+        "solution": {
+          "action": "Add formula status badge to main image",
+          "where": "Image 1",
+          "content": "Original Sweet Formula - Not Bitter"
+        },
+        "expected_result": "Prevent 5-10% abandonment from formula fears"
+      },
+      {
+        "rank": 3,
+        "title": "Allergen-Free Badge System",
+        "impact_score": 8,
+        "problem": {
+          "what": "No visible allergen or dietary info",
+          "why_matters": "Allergy-conscious buyers abandon without safety data",
+          "evidence": "Rufus gap shows 8 impact score for allergen concerns"
+        },
+        "solution": {
+          "action": "Add diet badges to first bullet point",
+          "where": "Bullet 1",
+          "content": "ALLERGEN-FREE: Gluten-Free, Vegan, Non-GMO, Soy-Free"
+        },
+        "expected_result": "3-5% conversion gain from safety assurance"
+      },
+      {
+        "rank": 4,
+        "title": "Mobile-Friendly Dosage Callout",
+        "impact_score": 7.5,
+        "problem": {
+          "what": "Ingredient amounts too small to read on mobile",
+          "why_matters": "70% shop on mobile, can't see 1000mg dose claim",
+          "evidence": "Image 2 text unreadable on mobile per analysis"
+        },
+        "solution": {
+          "action": "Enlarge dosage text on ingredient image",
+          "where": "Image 2",
+          "content": "1000mg BERBERINE (large text) + Support Blend"
+        },
+        "expected_result": "Mobile conversion up 5% from readability"
+      },
+      {
+        "rank": 5,
+        "title": "Gentle Stomach Proof Point",
+        "impact_score": 7,
+        "problem": {
+          "what": "Skepticism about 'no stomach upset' claims",
+          "why_matters": "#1 berberine side effect blocks purchases",
+          "evidence": "9 reviews confirm gentle + deep research barrier"
+        },
+        "solution": {
+          "action": "Add stomach comfort badge to main image",
+          "where": "Image 1",
+          "content": "Gentle Gummies - No Stomach Upset"
+        },
+        "expected_result": "Address top berberine concern for 5% lift"
+      }
+    ],
+    "quick_wins": [
+      {
+        "fix": "Add '400mg' to title start",
+        "location": "Title",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Update Bullet 1 with allergen info",
+        "location": "Bullet 1",
+        "effort": "Minutes"
+      },
+      {
+        "fix": "Add '60 Gummies = 30 Days' to title",
+        "location": "Title",
+        "effort": "Minutes"
+      }
+    ],
+    "implementation_order": [
+      "Update title with 400mg dosage (5 min fix)",
+      "Add allergen-free text to Bullet 1 (5 min fix)",
+      "Create formula badge for Image 1 (30 min design)",
+      "Enlarge dosage text on Image 2 (30 min design)",
+      "Test gentle stomach messaging placement (1 hour)"
+    ]
+  }
+]

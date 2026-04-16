@@ -1,0 +1,54 @@
+[
+  {
+    "headers": {
+      "host": "n8n.keplo.dev",
+      "user-agent": "node-fetch",
+      "content-length": "3248",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "cdn-loop": "cloudflare; loops=1",
+      "cf-connecting-ip": "35.209.167.159",
+      "cf-ipcountry": "US",
+      "cf-ray": "9e4118356875771e-ORD",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-warp-tag-id": "9284d930-6612-4ac7-abe3-8ea8a69b16c5",
+      "connection": "keep-alive",
+      "content-type": "application/json",
+      "x-forwarded-for": "35.209.167.159",
+      "x-forwarded-proto": "https"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "aiImageDirection": "LISTING IMAGE 3: Usage Context - ANALYSIS SYNC\n\nSTRATEGY FROM ANALYSIS: Real-world application\n\n\nVISUAL DIRECTION:\nLifestyle shot demonstrating practical use for target customers. Show product in action.\n\n\nMESSAGING FOCUS:\n• Primary message: quality and performance\n\n• Target insight: primary customer segment\n\n• Address concern: customer satisfaction\n\n\nCOMPOSITION: Professional product photography with clear benefit communication and trust-building elements.\n\n[BRAND GUIDELINES: Fonts: Montserrat, Open Sans. Style: Modern. Colors - Primary: #F56E2B, Secondary: #1A1A1A, Accent: #2F9CF1. Additional Notes: The brand emphasizes a modern, clean, and trustworthy image, focused on the efficacy and natural origins of its ingredients. The design is bold and direct, clearly communicating key product benefits and specifications (e.g., 3-in-1, extract ratio, dosage). The 'Made in USA' flag reinforces quality and reliability, appealing to consumers looking for effective, natural health solutions..]",
+      "imageUrl": "",
+      "elementType": "listing_image",
+      "elementId": 24627,
+      "briefId": 1941,
+      "productTitle": "3 in 1 Uric Acid Flush Cleanse – Tart Cherry Extract with Turmeric & Celery Seed Supplement Purge - Feet and Joint Support - 60 Veggie Capsules",
+      "asin": "B07RGYZYWV",
+      "marketplace": "us",
+      "productImageUrl": "https://m.media-amazon.com/images/I/71AApz7g4fL.jpg",
+      "operationType": "improve",
+      "callbackUrl": "https://keploscraper.com/api/webhook/processed",
+      "brandGuidelines": {
+        "fonts": [
+          "Montserrat",
+          "Open Sans"
+        ],
+        "brandingStyle": "Modern",
+        "colors": {
+          "accent": "#2F9CF1",
+          "primary": "#F56E2B",
+          "secondary": "#1A1A1A"
+        },
+        "logoUrl": null,
+        "guidelineFileUrl": null,
+        "notes": "The brand emphasizes a modern, clean, and trustworthy image, focused on the efficacy and natural origins of its ingredients. The design is bold and direct, clearly communicating key product benefits and specifications (e.g., 3-in-1, extract ratio, dosage). The 'Made in USA' flag reinforces quality and reliability, appealing to consumers looking for effective, natural health solutions.\n\nPhotography Direction:\nLighting: Bright, clean, and even studio lighting with minimal harsh shadows to highlight product details and packaging textures.\nComposition: Product-centric, with the bottle prominently featured. Contextual ingredients (tart cherry, turmeric, celery) and capsules should be artfully arranged in the foreground or background to reinforce naturalness and product form, without cluttering the main subject. Maintain clear visibility of all label information.\nStyling: Utilize fresh, vibrant, and natural elements for ingredients. Surfaces should be clean and smooth, enhancing the product's professional and modern appeal. Avoid excessive props or distracting elements.\nMood: Trustworthy, Efficacious, Natural\nAlways include: Full product bottle with visible label,Key ingredients (e.g., tart cherries, turmeric root, celery),Product capsules, prominant display of 'Made in USA' badge, 50:1 extract, and dosage claims.\nAvoid: Dark or low-light photography,Cluttered or busy backgrounds unrelated to the product's benefits,Inconsistent color grading or blurry images,Lifestyle shots that obscure product details or branding."
+      },
+      "customImages": []
+    },
+    "webhookUrl": "http://localhost:5678/webhook/d0875df0-61ad-4cf3-b55e-447909a7cbd0",
+    "executionMode": "production"
+  }
+]

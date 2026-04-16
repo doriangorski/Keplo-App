@@ -1,0 +1,179 @@
+[
+  {
+    "marketOverview": {
+      "totalProducts": 6,
+      "totalReviews": 533,
+      "avgRevenue": 1155,
+      "avgRating": "4.5",
+      "avgPrice": "$13.12",
+      "topComplaint": "Product breaks/deforms after few months of use",
+      "topOpportunity": "Durable construction with lifetime warranty positioning"
+    },
+    "revenueLeaders": [
+      {
+        "name": "Zulay Kitchen Premium Garlic Press Set",
+        "revenue": 2128,
+        "rating": 4.5,
+        "price": "$8.99",
+        "position": 1,
+        "isOriginal": false
+      },
+      {
+        "name": "No Peeling Required Garlic Press Stainless Steel",
+        "revenue": 1914,
+        "rating": 4.5,
+        "price": "$29.99",
+        "position": 2,
+        "isOriginal": false
+      },
+      {
+        "name": "ORBLUE Garlic Press Stainless Steel",
+        "revenue": 924,
+        "rating": 4.5,
+        "price": "$14.99",
+        "position": 3,
+        "isOriginal": false
+      },
+      {
+        "name": "GORILLA GRIP Garlic Press and Peel Set",
+        "revenue": 792,
+        "rating": 4.7,
+        "price": "$12.89",
+        "position": 4,
+        "isOriginal": true
+      },
+      {
+        "name": "HiramWare Garlic Press",
+        "revenue": 198,
+        "rating": 4.6,
+        "price": "$6.99",
+        "position": 5,
+        "isOriginal": false
+      },
+      {
+        "name": "5-in-1 Stainless Steel Garlic Press Set",
+        "revenue": 91,
+        "rating": 4.6,
+        "price": "$7.89",
+        "position": 6,
+        "isOriginal": false
+      }
+    ],
+    "keyInsights": [
+      "Premium pricing ($30) viable with unique features like no-peel design",
+      "Mid-market sweet spot at $9-15 drives highest revenue volumes",
+      "Durability issues plague 40% of products after 6-12 months usage",
+      "Easy cleaning is #1 purchase driver across all price segments",
+      "Market leader generates 4.5x revenue of bottom performer"
+    ],
+    "competitiveThreats": [
+      {
+        "product": "Zulay Kitchen Premium",
+        "threat": "Market leader with 2.7x your revenue at lower price",
+        "severity": "High"
+      },
+      {
+        "product": "No Peeling Required",
+        "threat": "Premium positioning with unique no-peel technology",
+        "severity": "High"
+      },
+      {
+        "product": "ORBLUE Garlic Press",
+        "threat": "Strong brand recognition and established market presence",
+        "severity": "Medium"
+      }
+    ],
+    "marketOpportunities": [
+      {
+        "opportunity": "Lifetime durability guarantee positioning",
+        "impact": "High",
+        "rationale": "Durability is top complaint across 40% of competitor products"
+      },
+      {
+        "opportunity": "Ergonomic design for arthritis sufferers",
+        "impact": "Medium",
+        "rationale": "Multiple reviews cite hand strength issues with current options"
+      },
+      {
+        "opportunity": "Professional chef/restaurant segment",
+        "impact": "Medium",
+        "rationale": "Heavy-duty construction gap in commercial-grade products"
+      }
+    ],
+    "products": [
+      {
+        "id": "product_1",
+        "asin": "B07N7KFHVH",
+        "title": "Zulay Kitchen Premium Garlic Press Set - Rust Proof & Dishwasher Safe Professional Garlic Mincer Tool - Easy-Squeeze, Easy-Clean with Soft, Ergonomic Handle - Silicone Garlic Peeler & Brush (Silver)",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/41HDgv9KNTL.jpg",
+        "price": "$8.99",
+        "rating": 4.5,
+        "revenue": "$2,128",
+        "marketPosition": "#1 Revenue Leader",
+        "keyStrength": "Market leader with aggressive pricing strategy",
+        "mainWeakness": "Durability issues after extended use",
+        "isOriginal": false
+      },
+      {
+        "id": "product_2",
+        "asin": "B08WHLDMNX",
+        "title": "No Peeling Required Garlic Press Stainless Steel with Detachable Handle for Fine Mincing-Premium Garlic Mincer Tool, Rust-Proof, Easy to Clean, Dishwasher Safe Garlic Crusher with Lifetime Replacement",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61WE8ysD-sL.jpg",
+        "price": "$29.99",
+        "rating": 4.5,
+        "revenue": "$1,914",
+        "marketPosition": "#2 Revenue Leader",
+        "keyStrength": "Premium no-peel technology with lifetime warranty",
+        "mainWeakness": "Two-piece design falls apart during use",
+        "isOriginal": false
+      },
+      {
+        "id": "product_3",
+        "asin": "B00HHLNRVE",
+        "title": "ORBLUE Garlic Press Stainless Steel - Premium Professional Grade Garlic Mincer, Crusher & Peeler Set - Easy Clean, Dishwasher Safe & Rust-proof",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/71AETJbxGTL.jpg",
+        "price": "$14.99",
+        "rating": 4.5,
+        "revenue": "$924",
+        "marketPosition": "Top Performer",
+        "keyStrength": "Established brand with professional positioning",
+        "mainWeakness": "Requires excessive force to operate effectively",
+        "isOriginal": false
+      },
+      {
+        "id": "product_4",
+        "asin": "B0DG3SL8ZN",
+        "title": "GORILLA GRIP Garlic Press and Peel Set, Heavy Duty Mincer Tool, Easily Mince and Crush Garlics, Ginger, Nuts, Seeds, Large Ergonomic Handle, Peeler Included for Peeling Cloves, Kitchen Gadgets, Black",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/517d9gDMgyL.jpg",
+        "price": "$12.89",
+        "rating": 4.7,
+        "revenue": "$792",
+        "marketPosition": "Market Player",
+        "keyStrength": "Highest rating with ergonomic design focus",
+        "mainWeakness": "Handle breaks/snaps during regular use",
+        "isOriginal": true
+      },
+      {
+        "id": "product_5",
+        "asin": "B0B4NK47L4",
+        "title": "HiramWare Garlic Press, Premium Rust Proof Kitchen Garlic Mincer Crusher Squeezer with Ergonomic handle, Ginger Crusher with Good Grip, Easy to Clean, Dishwasher Safe",
+        "mainImageUrl": "https://m.media-amazon.com/images/I/61NrYABhXyL.jpg",
+        "price": "$6.99",
+        "rating": 4.6,
+        "revenue": "$198",
+        "marketPosition": "Market Player",
+        "keyStrength": "Lowest price point with solid quality rating",
+        "mainWeakness": "Limited market penetration and brand recognition",
+        "isOriginal": false
+      }
+    ],
+    "success": true,
+    "debugInfo": {
+      "originalLength": 6048,
+      "processedLength": 6040,
+      "hadMarkdown": true,
+      "repairAttempts": 3
+    },
+    "processed_at": "2025-08-05T14:46:54.354Z"
+  }
+]

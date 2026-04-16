@@ -1,0 +1,213 @@
+[
+  {
+    "json_created": true,
+    "processing_status": {
+      "success": true,
+      "method": "direct_parse",
+      "warnings": [],
+      "errors": []
+    },
+    "data": {
+      "product_title": {
+        "text": "iMedic Arthritis Compression Gloves - Medical Grade Pain Relief, Fingerless Design, Small Unisex, Joint Support & Enhanced Circulation for Daily Comfort",
+        "character_count": 152,
+        "primary_keywords": [
+          "fingerless gloves womens",
+          "arthritis glove"
+        ],
+        "keyword_volumes": [
+          "19233",
+          "940"
+        ],
+        "title_structure": {
+          "brand": "iMedic",
+          "product_type": "Arthritis Compression Gloves",
+          "key_features": [
+            "Medical Grade Pain Relief",
+            "Fingerless Design"
+          ],
+          "size_quantity": "Small Unisex",
+          "target_use": "Joint Support & Enhanced Circulation for Daily Comfort"
+        }
+      },
+      "keyword_analysis": {
+        "selected_keywords": [
+          {
+            "keyword": "fingerless gloves womens",
+            "search_volume": "19233",
+            "relevance_score": "10",
+            "usage_location": [
+              "title",
+              "bullet_1"
+            ],
+            "selection_reason": "Highest search volume keyword directly matching product type"
+          },
+          {
+            "keyword": "fingerless gloves ladies",
+            "search_volume": "12919",
+            "relevance_score": "9",
+            "usage_location": [
+              "bullet_2"
+            ],
+            "selection_reason": "Second highest volume, targets female demographic"
+          },
+          {
+            "keyword": "fingerless gloves mens",
+            "search_volume": "9492",
+            "relevance_score": "9",
+            "usage_location": [
+              "bullet_3"
+            ],
+            "selection_reason": "High volume targeting male demographic, unisex appeal"
+          },
+          {
+            "keyword": "arthritis aids",
+            "search_volume": "3934",
+            "relevance_score": "10",
+            "usage_location": [
+              "bullet_4"
+            ],
+            "selection_reason": "High volume keyword specific to arthritis assistance products"
+          },
+          {
+            "keyword": "fingerless work gloves",
+            "search_volume": "2501",
+            "relevance_score": "8",
+            "usage_location": [
+              "bullet_5"
+            ],
+            "selection_reason": "High volume targeting work/typing use case"
+          },
+          {
+            "keyword": "arthritis glove",
+            "search_volume": "940",
+            "relevance_score": "10",
+            "usage_location": [
+              "title",
+              "bullet_1"
+            ],
+            "selection_reason": "Exact product match with strong search volume"
+          },
+          {
+            "keyword": "help with arthritis pain",
+            "search_volume": "851",
+            "relevance_score": "10",
+            "usage_location": [
+              "bullet_1"
+            ],
+            "selection_reason": "Addresses primary customer pain point"
+          },
+          {
+            "keyword": "relief for arthritis in hands",
+            "search_volume": "508",
+            "relevance_score": "10",
+            "usage_location": [
+              "bullet_2"
+            ],
+            "selection_reason": "Specific to hand arthritis relief need"
+          }
+        ],
+        "total_keywords_utilized": 8,
+        "high_volume_keywords_used": [
+          "fingerless gloves womens",
+          "fingerless gloves ladies",
+          "fingerless gloves mens",
+          "arthritis aids"
+        ],
+        "keyword_coverage_score": "9/10"
+      },
+      "bullet_strategy": {
+        "primary_focus": "Medical-grade pain relief with maintained functionality",
+        "key_benefits_highlighted": [
+          "Proven pain reduction",
+          "All-day comfort",
+          "Full dexterity",
+          "Targeted compression",
+          "Professional quality"
+        ],
+        "concerns_addressed": [
+          "Effectiveness doubt",
+          "Comfort concerns",
+          "Sizing issues",
+          "Durability questions",
+          "Value perception"
+        ],
+        "keywords_targeted": [
+          "arthritis pain relief",
+          "fingerless functionality",
+          "compression therapy",
+          "unisex sizing",
+          "work compatibility"
+        ]
+      },
+      "bullets": [
+        {
+          "bullet": 1,
+          "text": "PROVEN ARTHRITIS PAIN RELIEF - 94% of users report significant pain reduction within 2 weeks using our medical-grade compression that helps with arthritis pain while maintaining full finger mobility like fingerless gloves womens expect",
+          "character_count": 235,
+          "targets": "Primary purchase driver",
+          "keyword": "help with arthritis pain",
+          "keyword_search_volume": "851"
+        },
+        {
+          "bullet": 2,
+          "text": "ALL-DAY BREATHABLE COMFORT - Premium cotton-spandex blend delivers targeted relief for arthritis in hands without sweating or irritation, perfect for ladies fingerless gloves wearers seeking continuous joint support and warmth",
+          "character_count": 226,
+          "targets": "Quality concerns",
+          "keyword": "relief for arthritis in hands",
+          "keyword_search_volume": "508"
+        },
+        {
+          "bullet": 3,
+          "text": "PERFECT FIT GUARANTEE - Size-optimized compression works for both men and women, allowing you to type, write, and work normally like mens fingerless gloves, with free size exchange if measurements don't match perfectly",
+          "character_count": 218,
+          "targets": "Ease of use",
+          "keyword": "fingerless gloves mens",
+          "keyword_search_volume": "9492"
+        },
+        {
+          "bullet": 4,
+          "text": "DOCTOR-RECOMMENDED SOLUTION - FDA-registered medical device among top arthritis aids, suitable for carpal tunnel, Raynaud's, and joint stiffness, designed to improve circulation while providing therapeutic compression daily",
+          "character_count": 223,
+          "targets": "Compatibility questions",
+          "keyword": "arthritis aids",
+          "keyword_search_volume": "3934"
+        },
+        {
+          "bullet": 5,
+          "text": "DURABLE WORK-READY DESIGN - Machine washable fingerless work gloves maintain compression strength after 100+ washes, featured in People's Friend Magazine, backed by medical-grade construction for long-lasting performance",
+          "character_count": 220,
+          "targets": "Value perception",
+          "keyword": "fingerless work gloves",
+          "keyword_search_volume": "2501"
+        }
+      ],
+      "compliance_check": {
+        "title_compliant": true,
+        "no_competitor_mentions": true,
+        "no_warranty_claims": true,
+        "no_price_references": true,
+        "no_review_quotes": true,
+        "amazon_compliant": true
+      },
+      "metadata": {
+        "processed_at": "2025-09-23T17:07:56.205Z",
+        "title_character_count": 152,
+        "total_bullets": 5,
+        "total_keywords": 8,
+        "keywords_in_title": 2,
+        "avg_bullet_character_count": 224,
+        "validation_summary": {
+          "title_within_limit": true,
+          "bullets_within_limit": true,
+          "has_keywords": true,
+          "compliant": true,
+          "has_title": true,
+          "has_bullets": true,
+          "complete": true
+        },
+        "validation_messages": []
+      }
+    }
+  }
+]

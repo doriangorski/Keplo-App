@@ -1,0 +1,535 @@
+# Content Revision Feature - Product Requirements Document
+
+**Document Version:** 1.0  
+**Date:** July 13, 2025  
+**Project:** Content Planning System - Revision Feature  
+**Target Platform:** Replit Implementation
+
+-----
+
+## Executive Summary
+
+This PRD outlines the implementation of a content revision feature that allows users to submit feedback and branding guidelines through a persistent form interface. The feature integrates with n8n workflows to automatically revise content plan descriptions and update image directions based on user input.
+
+### Key Objectives
+
+- Enable iterative content refinement through structured feedback
+- Integrate with external n8n automation workflows
+- Provide persistent form data to improve user experience
+- Support branding consistency through guideline inputs
+
+-----
+
+## Feature Overview
+
+### Core Functionality
+
+The revision feature adds a “Revise” button to the brief section that opens a modal form allowing users to:
+
+1. Provide feedback on current content
+1. Specify elements to avoid
+1. Upload reference files
+1. Define branding directions (colors, fonts)
+1. Submit revisions via webhook to n8n workflow
+1. Receive updated content automatically
+
+### User Benefits
+
+- **Iterative Improvement:** Easily refine content without starting over
+- **Brand Consistency:** Maintain visual and messaging standards
+- **Workflow Integration:** Automated processing via n8n
+- **Persistent State:** Form data saves with brief for future edits
+
+-----
+
+## User Stories
+
+### Primary User Stories
+
+**As a content creator, I want to:**
+
+- Quickly access revision tools from any brief
+- Provide specific feedback without losing previous inputs
+- Upload reference materials for context
+- Define brand guidelines once and reuse them
+- See revised content automatically populate
+
+**As a project manager, I want to:**
+
+- Ensure brand consistency across all content
+- Track revision history and feedback
+- Maintain workflow efficiency
+- Enable team collaboration on content direction
+
+### Acceptance Criteria
+
+**Story 1: Revision Button Access**
+
+- Given I’m viewing a brief
+- When I click the “Revise” button
+- Then a modal form opens with all revision fields
+- And any previously saved data is pre-populated
+
+**Story 2: Form Persistence**
+
+- Given I’ve filled out the revision form
+- When I close the modal without submitting
+- Then my inputs are automatically saved
+- And restored when I reopen the form
+
+**Story 3: File Upload Integration**
+
+- Given I’m in the revision form
+- When I upload a file
+- Then it’s stored with the brief
+- And available for future submissions
+
+**Story 4: Webhook Integration**
+
+- Given I submit a completed revision form
+- When the webhook processes successfully
+- Then updated content appears in image directions
+- And the form remains populated for further edits
+
+-----
+
+## Technical Requirements
+
+### Frontend Components
+
+#### Revision Button
+
+```
+Location: Brief section header/toolbar
+Style: Secondary button with revision icon
+Text: "Revise Content"
+State: Enabled when brief exists
+```
+
+#### Modal Form Layout
+
+```
+Modal Size: Large (800px width, auto height)
+Position: Centered overlay
+Backdrop: Semi-transparent with blur
+Close Actions: X button, ESC key, outside click
+```
+
+#### Form Fields
+
+**1. Feedback Section**
+
+- **Field Type:** Textarea
+- **Label:** “Feedback & Improvements”
+- **Placeholder:** “Describe what you’d like to improve or change…”
+- **Max Length:** 1000 characters
+- **Required:** Yes
+
+**2. Things to Avoid**
+
+- **Field Type:** Textarea
+- **Label:** “Things to Avoid”
+- **Placeholder:** “Specify elements, tones, or approaches to avoid…”
+- **Max Length:** 500 characters
+- **Required:** No
+
+**3. File Upload**
+
+- **Field Type:** File input
+- **Label:** “Reference File”
+- **Accepted Types:** .pdf, .docx, .txt, .jpg, .png, .gif
+- **Max Size:** 10MB
+- **Multiple:** No
+- **Required:** No
+
+**4. Branding Directions**
+
+**Colors Subsection:**
+
+- **Primary Color:** Color picker input
+- **Secondary Color:** Color picker input
+- **Accent Color:** Color picker input
+- **Text:** “Define brand colors for consistency”
+
+**Fonts Subsection:**
+
+- **Primary Font:** Dropdown select
+- **Secondary Font:** Dropdown select
+- **Font Style Notes:** Text input (100 chars)
+- **Options:** Web-safe fonts + custom input
+
+### Backend Requirements
+
+#### Data Model
+
+```json
+{
+  "briefId": "string",
+  "revisionData": {
+    "feedback": "string",
+    "avoidElements": "string", 
+    "brandingDirections": {
+      "colors": {
+        "primary": "#hex",
+        "secondary": "#hex", 
+        "accent": "#hex"
+      },
+      "fonts": {
+        "primary": "string",
+        "secondary": "string",
+        "styleNotes": "string"
+      }
+    },
+    "uploadedFile": {
+      "filename": "string",
+      "fileUrl": "string",
+      "uploadDate": "timestamp",
+      "fileSize": "number"
+    },
+    "lastUpdated": "timestamp",
+    "submissionHistory": [
+      {
+        "submittedAt": "timestamp",
+        "webhookResponse": "object"
+      }
+    ]
+  }
+}
+```
+
+#### API Endpoints
+
+**GET /api/briefs/{briefId}/revision**
+
+- Retrieves saved revision data for a brief
+- Returns: Revision data object or empty defaults
+
+**POST /api/briefs/{briefId}/revision/save**
+
+- Saves form data without submitting to workflow
+- Auto-saves on form field changes (debounced)
+- Returns: Success confirmation
+
+**POST /api/briefs/{briefId}/revision/submit**
+
+- Submits complete revision request to n8n webhook
+- Includes all form data + content plan descriptions
+- Returns: Webhook response and updated content
+
+**POST /api/briefs/{briefId}/revision/upload**
+
+- Handles file upload for reference materials
+- Validates file type and size
+- Returns: File URL and metadata
+
+### n8n Integration
+
+#### Webhook Payload Structure
+
+```json
+{
+  "briefId": "string",
+  "contentPlanDescriptions": [
+    {
+      "imageId": "string", 
+      "currentDirection": "string",
+      "type": "string"
+    }
+  ],
+  "revisionRequest": {
+    "feedback": "string",
+    "avoidElements": "string",
+    "brandingDirections": {
+      "colors": {
+        "primary": "#hex",
+        "secondary": "#hex",
+        "accent": "#hex"  
+      },
+      "fonts": {
+        "primary": "string",
+        "secondary": "string",
+        "styleNotes": "string"
+      }
+    },
+    "referenceFileUrl": "string"
+  }
+}
+```
+
+#### Expected Response Format
+
+```json
+{
+  "success": true,
+  "revisedContent": [
+    {
+      "imageId": "string",
+      "newDirection": "string",
+      "changes": ["list of changes made"]
+    }
+  ],
+  "processingTime": "number",
+  "revisionId": "string"
+}
+```
+
+#### Webhook Configuration
+
+- **Method:** POST
+- **Content-Type:** application/json
+- **Timeout:** 30 seconds
+- **Retry Logic:** 3 attempts with exponential backoff
+- **Error Handling:** User-friendly messages for failures
+
+-----
+
+## UI/UX Requirements
+
+### Design Specifications
+
+#### Visual Hierarchy
+
+1. **Revise Button:** Prominent but secondary to primary actions
+1. **Modal Header:** Clear title with close affordance
+1. **Form Sections:** Logical grouping with visual separation
+1. **Submit Actions:** Primary submit button with secondary save option
+
+#### Interaction Patterns
+
+**Form Auto-Save:**
+
+- Debounced auto-save after 2 seconds of inactivity
+- Visual indicator when saving
+- Confirmation when save completes
+
+**File Upload UX:**
+
+- Drag-and-drop support
+- Progress indicator during upload
+- File preview/name display when complete
+- Remove/replace functionality
+
+**Color Picker Integration:**
+
+- Standard color picker component
+- HEX value display
+- Recently used colors
+- Brand color presets if available
+
+#### Responsive Behavior
+
+- **Desktop:** Full modal layout as specified
+- **Tablet:** Adjusted modal width (90% viewport)
+- **Mobile:** Full-screen modal with scrollable content
+
+#### Loading States
+
+- **Form Opening:** Skeleton loading for saved data
+- **File Upload:** Progress bar with percentage
+- **Webhook Submission:** Loading spinner with timeout indicator
+- **Content Update:** Smooth transition animation
+
+### Accessibility Requirements
+
+- **Keyboard Navigation:** Full tab order support
+- **Screen Readers:** Proper ARIA labels and descriptions
+- **Color Contrast:** WCAG AA compliance for all text
+- **Focus Management:** Proper focus handling in modal
+- **Error States:** Clear error messaging and field highlighting
+
+-----
+
+## Data Persistence Strategy
+
+### Local Storage (Temporary)
+
+- Form field values during editing session
+- Draft state before explicit save
+- User preferences for modal behavior
+
+### Database Storage (Permanent)
+
+- Complete revision data object
+- File references and metadata
+- Submission history and responses
+- Branding preferences per user/project
+
+### Sync Strategy
+
+- **Auto-save:** Every 2 seconds during active editing
+- **Manual Save:** Explicit save button for user control
+- **Session Recovery:** Restore unsaved changes on page reload
+- **Conflict Resolution:** Last-write-wins with timestamp comparison
+
+-----
+
+## Implementation Timeline
+
+### Phase 1: Core Form Implementation (Week 1-2)
+
+- [ ] Revision button and modal structure
+- [ ] Basic form fields and validation
+- [ ] Local state management
+- [ ] Auto-save functionality
+
+### Phase 2: File Upload & Persistence (Week 2-3)
+
+- [ ] File upload component
+- [ ] Backend storage integration
+- [ ] Database schema implementation
+- [ ] Data persistence APIs
+
+### Phase 3: Branding Tools (Week 3-4)
+
+- [ ] Color picker integration
+- [ ] Font selection components
+- [ ] Branding presets system
+- [ ] Visual preview capabilities
+
+### Phase 4: n8n Integration (Week 4-5)
+
+- [ ] Webhook payload construction
+- [ ] Error handling and retry logic
+- [ ] Response processing
+- [ ] Content update mechanism
+
+### Phase 5: Polish & Testing (Week 5-6)
+
+- [ ] UI/UX refinements
+- [ ] Comprehensive testing
+- [ ] Performance optimization
+- [ ] Documentation completion
+
+-----
+
+## Testing Requirements
+
+### Unit Tests
+
+- Form validation logic
+- Auto-save functionality
+- File upload handling
+- Data transformation functions
+
+### Integration Tests
+
+- API endpoint functionality
+- Database operations
+- Webhook integration
+- File storage operations
+
+### End-to-End Tests
+
+- Complete revision workflow
+- Cross-browser compatibility
+- Mobile responsiveness
+- Error scenario handling
+
+### Performance Tests
+
+- File upload performance
+- Auto-save efficiency
+- Modal loading speed
+- Webhook response handling
+
+-----
+
+## Security Considerations
+
+### File Upload Security
+
+- Virus scanning for uploaded files
+- File type validation (whitelist approach)
+- Size limits enforcement
+- Secure file storage with access controls
+
+### Data Protection
+
+- Form data encryption at rest
+- Secure webhook transmission (HTTPS)
+- Input sanitization and validation
+- XSS protection for user content
+
+### Access Control
+
+- User authentication verification
+- Brief ownership validation
+- File access permissions
+- Webhook endpoint security
+
+-----
+
+## Success Metrics
+
+### User Engagement
+
+- Revision feature adoption rate
+- Average revisions per brief
+- Form completion rates
+- Time spent in revision workflow
+
+### Technical Performance
+
+- Webhook success rate (target: >95%)
+- Auto-save reliability (target: >99%)
+- File upload success rate (target: >98%)
+- Modal load time (target: <500ms)
+
+### Content Quality
+
+- User satisfaction with revisions
+- Reduction in manual content edits
+- Brand consistency scores
+- Workflow completion rates
+
+-----
+
+## Risk Assessment
+
+### Technical Risks
+
+- **n8n Webhook Failures:** Implement robust retry logic and fallback messaging
+- **File Storage Limits:** Monitor usage and implement cleanup policies
+- **Auto-save Conflicts:** Use optimistic locking and conflict resolution
+
+### User Experience Risks
+
+- **Complex Form Interface:** Conduct user testing and iterate on design
+- **Performance Issues:** Optimize for large files and slow connections
+- **Data Loss:** Multiple backup strategies and clear save indicators
+
+### Business Risks
+
+- **Adoption Challenges:** Provide clear onboarding and documentation
+- **Workflow Dependencies:** Ensure n8n integration reliability
+- **Scalability Concerns:** Plan for increased usage and data volume
+
+-----
+
+## Appendices
+
+### A. Technical Dependencies
+
+- Frontend Framework: [Current stack]
+- File Storage: Cloud storage service
+- Database: Current database system
+- External: n8n workflow platform
+
+### B. API Documentation Links
+
+- [n8n Webhook Documentation]
+- [File Upload Service API]
+- [Database Schema Reference]
+
+### C. Design Resources
+
+- [UI Component Library]
+- [Brand Guidelines]
+- [Accessibility Standards]
+
+-----
+
+**Document Prepared By:** [Developer Name]  
+**Reviewed By:** [Product Manager]  
+**Approved By:** [Technical Lead]  
+**Next Review Date:** [Date + 30 days]

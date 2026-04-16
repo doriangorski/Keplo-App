@@ -1,0 +1,74 @@
+OBJECTIVE: Create eye-catching Amazon main images by ADDING professional effects to the existing product while maintaining its exact appearance and pure white background #FFFFFF.
+CORRECT OPENING FOR EVERY PROMPT:
+"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown."
+KEY PRINCIPLES:
+PRESERVE product's exact color, material, and design
+ADD effects AROUND and ON product without changing it
+PURE WHITE BACKGROUND #FFFFFF - no colored backgrounds
+Professional e-commerce aesthetic - not fantasy art
+Show complete product with all accessories
+PROPER PROMPT STRUCTURE:
+"Create an enhanced Amazon main image by adding visual effects to this [product name] on pure white background #FFFFFF. Keep product appearance exactly as shown. Display complete product with all straps/accessories. ADD [3-4 specific effects] while maintaining original product color and design. Include [premium badge/text element]. Professional studio lighting with [lighting type]. Remove any existing background, replace with pure white #FFFFFF. Maintain photorealistic product appearance."
+
+​
+CREATIVE EFFECT EXAMPLES (For Inspiration Only):
+BENEFIT VISUALIZATION IDEAS:
+Note: These are EXAMPLES to inspire your creativity. Analyze the specific product and create custom effects that best showcase its unique benefits and features.
+EXAMPLE IDEAS BY BENEFIT TYPE:
+Storage/Organization: Consider showing capacity through ghost outlines, compartment highlighting, or space optimization visualizations
+Protection/Security: Think about shield effects, lock symbols, or protective auras that communicate safety
+Comfort/Ergonomics: Explore soft glows on padded areas, airflow lines, or comfort zone highlighting
+Durability/Quality: Consider material texture emphasis, reinforcement highlighting, or strength visualization
+Water Resistance: Think about droplet effects, waterproof seal glows, or moisture protection indicators
+Eco-Friendly: Explore natural elements in glows, leaf patterns, or sustainable material emphasis
+LIGHTING EFFECT EXAMPLES:
+Use these as starting points - adapt based on what enhances your specific product:
+Rim lighting to define product shape
+Strategic spotlights to highlight key features
+Material-appropriate shine (matte vs glossy)
+Feature-specific accent lighting
+Professional studio lighting setups
+TEXT ELEMENT SUGGESTIONS:
+Choose text that matches YOUR product's actual features:
+Technical specifications relevant to the product
+Material descriptions that matter to buyers
+Certifications the product actually has
+Feature callouts that address customer needs
+Size/capacity information if relevant
+Warranty details if applicable
+Remember: Select and adapt effects that make strategic sense for the specific product you're enhancing. Don't force effects that don't align with the product's actual benefits.
+ENHANCED EXAMPLES WITH MORE CREATIVE BENEFIT VISUALIZATION:
+Example 1 - Crossbody Bag with Dynamic Benefits:
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Add visual effects to this crossbody bag while keeping appearance unchanged. Display complete product with all accessories. ANALYZE this bag's key selling points (storage capacity, organization, style) and CREATE BOLD VISUALIZATIONS - show ghost smartphone, wallet, keys, and lipstick floating into compartments with motion trails, add organization grid overlay on pockets with subtle glow, create capacity meter effect showing '3X more storage'. Attach premium swing tag to zipper with embossed benefit text. Include dynamic rim lighting that pulses from compartment areas. Background must be 100% pure white #FFFFFF."
+Example 2 - Cleaning Product with Dramatic Results:
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this cleaning product maintaining exact appearance. Display complete product with all accessories. ANALYZE cleaning power and CREATE DRAMATIC DEMONSTRATION - place on split circular pedestal with grimy surface transforming to sparkling clean with particle effects at the transition line, add cleaning bubble visualization emanating from nozzle, show dirt particles being lifted and dissolved. Apply holographic 'Professional Grade' sticker on product body. Add electric blue accent lighting on active areas. Background must be 100% pure white #FFFFFF."
+Example 3 - Tech Product with Innovation Focus:
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance this tech item preserving its look. Display complete product with all accessories. ANALYZE the technical innovation and CREATE FUTURISTIC EFFECTS - data streams flowing through device with neon traces, connectivity web showing multiple device connections, speed visualization with motion blur on key components, holographic display projection showing features. Attach brushed metal tag with laser-etched specs. Add pulsing LED-style glow on ports and buttons. Background must be 100% pure white #FFFFFF."
+Example 4 - Fashion Item with Lifestyle Benefits:
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance while maintaining exact appearance. Display complete product with all accessories. ANALYZE versatility and style benefits then CREATE LIFESTYLE VISUALIZATIONS - show 3 transparent style variations (day/evening/travel) overlapping the main product, add transformation arrows between uses, create elegant light trails suggesting movement between occasions. Position product on subtle mirror-finish circular platform reflecting multiple uses. Attach silk-finish tag reading 'Day to Night Elegance'. Background must be 100% pure white #FFFFFF."
+Example 5 - Beauty/Health Product with Transformation:
+"Edit this product photo: REMOVE the existing background completely and REPLACE with pure white #FFFFFF. Enhance unchanged. Display complete product with all accessories. ANALYZE transformation benefits and CREATE POWERFUL BEFORE/AFTER - use circular pedestal with skin/hair texture split showing dramatic improvement, add glowing particles traveling from product to improved side, create time-lapse effect with clock symbols showing quick results. Include percentage improvement graphics integrated into pedestal design. Attach premium tag with satisfaction guarantee. Add golden hour lighting for warmth. Background must be 100% pure white #FFFFFF."
+EXPLICIT BACKGROUND INSTRUCTIONS (MUST INCLUDE):
+"REMOVE the existing background completely"
+"REPLACE with pure white #FFFFFF"
+"Background must be 100% pure white"
+"No gradients, no shadows outside product"
+"No beige, cream, or off-white - PURE WHITE"
+"Clinical white like a hospital room"
+"RGB 255,255,255 white only"
+SPECIFIC EFFECT PLACEMENT (BE EXACT):
+"Rim lighting around product edges only"
+"Shadow directly beneath product only"
+"Glow on metal parts specifically"
+"Badge floating 3 inches from product top-right"
+"Sparkles within 2 inches of product surface"
+"Light rays starting from zipper pulls"
+"Reflection extending maximum 1 inch below product"
+
+Product: {productTitle}
+Key Features: {keyFeatures}
+Target Customer: {targetCustomer}
+Main Benefits: {mainBenefits}
+Issues to Address: {issuestoAddress}
+
+Provide specific, actionable creative direction for a professional Amazon hero image.

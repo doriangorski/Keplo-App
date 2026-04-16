@@ -1,0 +1,65 @@
+
+DOMException {line: 2, column: 218742, sourceURL: "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/dev…"}
+column: 218742
+line: 2
+sourceURL: "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js"
+stack: "WebSocket@[native code]↵t@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:218742↵setupWebSocket@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@vite/client:536:32↵fallback@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@vite/client:509:30↵@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@vite/client:555:25↵@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/@vite/client:552:46"
+[[Prototype]]: DOMException
+
+t@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:12639
+value@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:32772
+@https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/__replco/static/devtools/eruda/3.2.3/eruda.js:2:34410
+Promise timed out.
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}
+
+❌ WebSocket error: 
+Event {isTrusted: true}

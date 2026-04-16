@@ -1,0 +1,108 @@
+[
+  {
+    "summary": {
+      "total_reviews": 100,
+      "avg_rating": 4.06,
+      "date_range": "01/25 - 06/25"
+    },
+    "top_buy_reasons": [
+      {
+        "reason": "Heavy duty/durable construction",
+        "count": 28,
+        "example": "Heavy duty, easy to use and clean, good price"
+      },
+      {
+        "reason": "Easy to use and clean",
+        "count": 25,
+        "example": "Easy to use and clean"
+      },
+      {
+        "reason": "Value for money",
+        "count": 12,
+        "example": "Worth the money love them"
+      },
+      {
+        "reason": "Works effectively",
+        "count": 11,
+        "example": "Works well and does the job"
+      }
+    ],
+    "top_positives": [
+      {
+        "feature": "Build quality/weight",
+        "count": 32,
+        "impact": "High"
+      },
+      {
+        "feature": "Easy cleaning",
+        "count": 18,
+        "impact": "Medium"
+      },
+      {
+        "feature": "Pressing effectiveness",
+        "count": 17,
+        "impact": "High"
+      },
+      {
+        "feature": "No peeling needed",
+        "count": 3,
+        "impact": "Medium"
+      }
+    ],
+    "top_issues": [
+      {
+        "problem": "Handle parts fall out/break",
+        "count": 8,
+        "severity": "Major",
+        "example": "black trim pieces of the handle are cheap and fall out"
+      },
+      {
+        "problem": "Small cup size for cloves",
+        "count": 7,
+        "severity": "Major",
+        "example": "had to cut up the big cloves to fit"
+      },
+      {
+        "problem": "Hard to clean/garlic sticks",
+        "count": 15,
+        "severity": "Minor",
+        "example": "you can't just rinse under water"
+      },
+      {
+        "problem": "Requires significant strength",
+        "count": 6,
+        "severity": "Major",
+        "example": "you have to squeeze really hard"
+      },
+      {
+        "problem": "Paint/coating peeling off",
+        "count": 5,
+        "severity": "Major",
+        "example": "The paint is coming off, not so good"
+      }
+    ],
+    "usage_insights": [
+      {
+        "use_case": "Daily cooking with garlic",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Multiple cloves at once",
+        "frequency": "Daily"
+      },
+      {
+        "use_case": "Alternative uses (playdough/limes)",
+        "frequency": "Occasional"
+      }
+    ],
+    "action_items": {
+      "must_fix": "Handle durability - parts falling out",
+      "quick_wins": [
+        "Increase cup size for larger cloves",
+        "Include cleaning brush/tool",
+        "Better coating that won't peel"
+      ],
+      "highlight_in_listing": "Heavy duty construction that lasts"
+    }
+  }
+]

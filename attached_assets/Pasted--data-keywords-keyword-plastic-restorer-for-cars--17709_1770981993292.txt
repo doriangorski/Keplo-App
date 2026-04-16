@@ -1,0 +1,5457 @@
+[
+  {
+    "data": {
+      "keywords": [
+        {
+          "keyword": "plastic restorer for cars",
+          "searchVolume": 6503,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 18,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "solution finish black trim restorer",
+          "searchVolume": 5156,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": 26,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "exoforma black trim restorer",
+          "searchVolume": 4293,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": 21,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "plastic restorer",
+          "searchVolume": 3920,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "car plastic restorer black",
+          "searchVolume": 3806,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "back to black plastic restorer",
+          "searchVolume": 3532,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 19,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "restaurador de plásticos para auto",
+          "searchVolume": 2861,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "trim restorer",
+          "searchVolume": 2412,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 4,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "black plastic restorer",
+          "searchVolume": 1945,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "blazon black trim restorer",
+          "searchVolume": 1710,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 15,
+            "B00FJIT9BO": 20,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black trim restorer automotive",
+          "searchVolume": 1641,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": 14,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "plastic trim restorer",
+          "searchVolume": 1620,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "car plastic restorer",
+          "searchVolume": 1601,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 23,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "trim restorer automotive",
+          "searchVolume": 1496,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 5,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "car trim restorer",
+          "searchVolume": 1405,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "cerakote plastic restorer",
+          "searchVolume": 1192,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": 15,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 14
+          }
+        },
+        {
+          "keyword": "black plastic restorer for vehicles",
+          "searchVolume": 1171,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "back to black trim and plastic restorer",
+          "searchVolume": 1064,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "car black trim restorer",
+          "searchVolume": 992,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "car guys plastic restorer",
+          "searchVolume": 825,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 15,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "meguiars ultimate black plastic restorer",
+          "searchVolume": 755,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 36,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "trim coat",
+          "searchVolume": 716,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 40,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "auto plastic restorer black",
+          "searchVolume": 699,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic restorer spray",
+          "searchVolume": 629,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 34,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "black restorer for cars plastic and trims",
+          "searchVolume": 623,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "black plastic car trim restorer",
+          "searchVolume": 612,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "rubber restorer",
+          "searchVolume": 574,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 39,
+            "B00FJIT9BO": 2,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "meguiars black plastic restorer",
+          "searchVolume": 541,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 24,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "atv plastic restorer",
+          "searchVolume": 536,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": 23,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "ultimate black plastic restorer",
+          "searchVolume": 533,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 20,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "trim restore",
+          "searchVolume": 498,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 4,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "plastic restore",
+          "searchVolume": 477,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 27,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "meguiar's ultimate black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 34,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "adams black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 11,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "armor all outlast trim & plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "auto black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "auto plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "auto trim restorer black",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best black car trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best black plastic car trim restore",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 11,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best black plastic trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 26,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best plastic car trim restore",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 15,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best plastic restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black car plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black car trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 2
+          }
+        },
+        {
+          "keyword": "black magic plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": 19,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black plastic & trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "black plastic trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "black plastic auto trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 19,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black plastic trim restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "black restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "black to black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 22,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "black trim and plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "car black plastic trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "car exterior plastic restorer black",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "car plastic restore",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "car plastic trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 22,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "car rubber trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 23,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "chemical guys black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 25,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "chemical guys trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": 34,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "expforma black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "faded plastic restore",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 24,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "faded plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 21,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "garage bulls plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 29,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "garage bulls plastic restorer & hydrophobic trim coating",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 14
+          }
+        },
+        {
+          "keyword": "garagebulls plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": 20,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "jeep black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 30,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "jeep fender restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "jeep plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "meguiars ultimate black plastic restore",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 21,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "permanently restore plastic trim",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "plastic bumper restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "plastic car restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic car trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic renew",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 18,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "plastic renew for cars",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 19,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic restoration",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic restoration for car",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "plastic restorer & hydrophobic trim coating",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "plastic restorer for cars exterior",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "plastic trim restorer automotive",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "renovador de plástico para carro",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 18,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "restaurador de plastico",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "restore plastic on car exterior",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 27,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "solution finish black plastic & vinyl restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "trim cleaner for car",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 42,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 23
+          }
+        },
+        {
+          "keyword": "vehicle plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "vinyl restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": 2,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "vinyl restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 22,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "wipe new plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 27,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "automotive plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "car trim restorer black",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "best plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 11,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "plastic shine restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 36,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "car black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "auto trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "trim coat plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "restore black plastic trim on vehicle",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "wipe new trim restorer",
+          "searchVolume": 250,
+          "relevancy": 1,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": 45,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "cerakote trim restorer",
+          "searchVolume": 8432,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": 11,
+            "B00FJIT9BO": 118,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": 28
+          }
+        },
+        {
+          "keyword": "black trim restorer",
+          "searchVolume": 7488,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 4,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "solution finish",
+          "searchVolume": 3740,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "legendary gloss dressing",
+          "searchVolume": 3107,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 38,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 33
+          }
+        },
+        {
+          "keyword": "trim shine",
+          "searchVolume": 2649,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 23,
+            "B006NZRAFE": 65,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 21,
+            "B0BW16S3NQ": 31
+          }
+        },
+        {
+          "keyword": "cerakote trim coat",
+          "searchVolume": 2406,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": 45,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 16,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "black line car care",
+          "searchVolume": 1746,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 37,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 41,
+            "B071FRWWRF": 30,
+            "B0BW16S3NQ": 26
+          }
+        },
+        {
+          "keyword": "car plastic interior scratch remover",
+          "searchVolume": 1605,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 26
+          }
+        },
+        {
+          "keyword": "ceracoat trim restorer",
+          "searchVolume": 797,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "faded car paint restorer",
+          "searchVolume": 795,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 17,
+            "B006NZRAFE": 34,
+            "B00FJIT9BO": 139,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "restaurador de plasticos auto",
+          "searchVolume": 718,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "solution finish trim restorer",
+          "searchVolume": 646,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": 83,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "car interior paint for plastic",
+          "searchVolume": 583,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 28,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "interior plastic restorer",
+          "searchVolume": 482,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "cerakote plastic trim restorer",
+          "searchVolume": 463,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "mothers back to black trim and plastic restorer",
+          "searchVolume": 458,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "solutions finish black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "automotive plastic care products",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "back to black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 4,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "black bumper restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 12,
+            "B00FJIT9BO": 91,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "black car paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 40,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "black magic tire trim plastic dressing",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "black paint for plastic car trim",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "black paint restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 31,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 12,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "black plastic dye",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 13,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "black shine tire and trim coating",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "black trim restore",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 2
+          }
+        },
+        {
+          "keyword": "black trim restorer kit",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 2
+          }
+        },
+        {
+          "keyword": "bumper black restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "bumper restore black",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 125,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "car care products exterior",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 34
+          }
+        },
+        {
+          "keyword": "car finish restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 12,
+            "B006NZRAFE": 22,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "car interior plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 69,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "car interior plastic scratch remover",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "car interior plastic scratch repair",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "car interior restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 78,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "car plastic plating refurbishing agent",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "car plastic trim scratch remover",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "car rubber seal restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "car shine restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 45
+          }
+        },
+        {
+          "keyword": "car trim cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "car trim paint",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": 37,
+            "B00FJIT9BO": 133,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "carguys plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "cerakote black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "cerakote trim restore",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": 38,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "cerecoat trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": 8,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "citrino restaurador de plastico y llantas",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "dashboard restorer for car interior",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 2,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "exforma black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 77,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "exoform black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "garage bulls plastic restore",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "interior car plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 57,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "lithium car care trim cubes",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "meguiars black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 21,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "mother's back to black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 19,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "mothers black to black restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 26,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "paint restorer for vehicles",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 29,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "permanent black plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 4,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "pintura para plásticos de carro",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 29,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "plastic ceramic coating for cars",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 27,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 32
+          }
+        },
+        {
+          "keyword": "plastic clarify",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 28,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "plastic cleaner for cars",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 31
+          }
+        },
+        {
+          "keyword": "plastic dye black",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 14,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 15,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "plastic protector for cars",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "plastic shine for car",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 80,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "removedor de plasticos auto",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "restaurador de partes negras para carro",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 10,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "restaurador de plastico para autos",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "rv decal restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 31,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 30
+          }
+        },
+        {
+          "keyword": "shima detailer trim recovery",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "solution finish black trim restore",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "solutions finish trim restorer black",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "that black stuff trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "trim coat restoration kit",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": 29,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "trim restorer black",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": 46,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "vinyl restorer and protectant",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 47,
+            "B00FJIT9BO": 2,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "vinyl shutter restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 20,
+            "B006NZRAFE": 34,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 32
+          }
+        },
+        {
+          "keyword": "vrt vinyl rubber trim dressing interior exterior",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 18,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "car plastic cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 45
+          }
+        },
+        {
+          "keyword": "hidratador de plasticos de carro",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "trim shine for car",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "carpro dlux",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 16,
+            "B00FJIT9BO": 40,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "turtle wax trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "gx-3 plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 12,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "chemical guys black on black",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "cerakote black trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.8,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": 13,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "shiny car stuff",
+          "searchVolume": 12761,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 80,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 45
+          }
+        },
+        {
+          "keyword": "car paint restorer",
+          "searchVolume": 3597,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 17,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": 42
+          }
+        },
+        {
+          "keyword": "exoforma",
+          "searchVolume": 3369,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 24,
+            "B071FRWWRF": 23,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "car care products",
+          "searchVolume": 2648,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 19,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 89,
+            "B071FRWWRF": 35,
+            "B0BW16S3NQ": 45
+          }
+        },
+        {
+          "keyword": "carpro perl",
+          "searchVolume": 2581,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 73,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "legendary car care",
+          "searchVolume": 1506,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 17,
+            "B071FRWWRF": 16,
+            "B0BW16S3NQ": 29
+          }
+        },
+        {
+          "keyword": "shiny car stuff paint restorer",
+          "searchVolume": 1439,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": 110,
+            "B00FJIT9BO": 50,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "nu finish",
+          "searchVolume": 1316,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 23,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 16,
+            "B0BW16S3NQ": 35
+          }
+        },
+        {
+          "keyword": "car restoration",
+          "searchVolume": 1219,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "plastic dye",
+          "searchVolume": 1116,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": 78,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "stoner car care trim shine",
+          "searchVolume": 960,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 17,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 33,
+            "B071FRWWRF": 23,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior scratch remover",
+          "searchVolume": 921,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 44,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "black car polish",
+          "searchVolume": 851,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 39,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "paint restorer car sun damaged",
+          "searchVolume": 788,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 16,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "vrp vinyl, rubber, plastic shine and protectant",
+          "searchVolume": 752,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 16,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior polish",
+          "searchVolume": 720,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 36,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "bumper paint",
+          "searchVolume": 627,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 18,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "trim cleaner",
+          "searchVolume": 625,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 34,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 38
+          }
+        },
+        {
+          "keyword": "meguiars plastic x",
+          "searchVolume": 568,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 40
+          }
+        },
+        {
+          "keyword": "crystal coating plastic restorer",
+          "searchVolume": 561,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "black on black chemical guys",
+          "searchVolume": 560,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastic scratch repair",
+          "searchVolume": 553,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 45,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "meguiars plastic restorer",
+          "searchVolume": 532,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 51
+          }
+        },
+        {
+          "keyword": "sun damage car paint restorer",
+          "searchVolume": 519,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "cerakote trim",
+          "searchVolume": 509,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 22,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "plastic shine",
+          "searchVolume": 483,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": 130,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 58
+          }
+        },
+        {
+          "keyword": "black car wax to hide scratches",
+          "searchVolume": 480,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 26,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 27
+          }
+        },
+        {
+          "keyword": "solution finish￼",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiar's ultimate black",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 21
+          }
+        },
+        {
+          "keyword": "3d trim care",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 18,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 17,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "alpha trim gel",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 11,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "atv faded plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": 55,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "auto paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "back to black metal restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 28,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "best car paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": 47,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 28
+          }
+        },
+        {
+          "keyword": "black polish for car",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": 14
+          }
+        },
+        {
+          "keyword": "blackline blackout trim & tire dressing",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "car faded paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": 95,
+            "B00FJIT9BO": 78,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 20
+          }
+        },
+        {
+          "keyword": "car maintenance wax interior",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 21,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 25,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car paint fade restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "car paint restorer from sun damage",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 12,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 31,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "car plastic bumper scratch remover",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 20
+          }
+        },
+        {
+          "keyword": "car plastic scratch remover",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 2,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 34,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 56
+          }
+        },
+        {
+          "keyword": "car rubber seal protectant",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "car shine exterior",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 22,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 35,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car vinyl cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "ceramic trim restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 130,
+            "B00FJIT9BO": 89,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "chemical guys vinyl rubber and plastic",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 44,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 12,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "crystal shine plastic restorer coating",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": 43,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "deals on trucks right now",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 37,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 22,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "faded paint restorer car",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "forever black bumper & trim",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 17,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 15,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "legendary gloss dressing plastic trim",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 28
+          }
+        },
+        {
+          "keyword": "meguiars back to black",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "meguiars plastic polish",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 41
+          }
+        },
+        {
+          "keyword": "meguiars plastix",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 16,
+            "B0BW16S3NQ": 21
+          }
+        },
+        {
+          "keyword": "paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "plast x",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 7,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "plastic bumper scratch remover",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "plastic bumper scratch repair kit",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "plastic bumper scuff remover",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "plastic car interior scratch repair kit",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "plastic ceramic coating",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 62
+          }
+        },
+        {
+          "keyword": "plastic ceramic coating for car trim",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 23
+          }
+        },
+        {
+          "keyword": "plastic clarify for cars",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 14,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "plastic cleaner and polish",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 37,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 125
+          }
+        },
+        {
+          "keyword": "restaurador de pintura de carro",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 31,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 26,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "restaurador de rayones para autos",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 12,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "restore oxidized car paint",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 25,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 20
+          }
+        },
+        {
+          "keyword": "rubber care",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "rubber conditioner automotive",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "shima trim recovery",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "shinycarstuff",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 19,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 30
+          }
+        },
+        {
+          "keyword": "silicona para carro interior brillo y olor",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 27
+          }
+        },
+        {
+          "keyword": "silicrem para carro",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 14
+          }
+        },
+        {
+          "keyword": "sun faded paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "that black stuff",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": 6,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "tire and trim gel",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "tire and trim gel chemical guys",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "ultimate black",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": 27,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "ultimate paint restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": 26
+          }
+        },
+        {
+          "keyword": "vinyl siding restorer",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 30,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 22,
+            "B071FRWWRF": 18,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vrt",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "gummifix",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 37,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "shine car stuff",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": 32
+          }
+        },
+        {
+          "keyword": "gummi pflege stift",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "sticky dash fix",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "sun faded paint restorer car",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "chemical guys vrp vinyl, rubber, plastic shine and protectant",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 45,
+            "B006NZRAFE": 87,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "clear coat restorer for cars",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 20,
+            "B006NZRAFE": 135,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 30,
+            "B0BW16S3NQ": 42
+          }
+        },
+        {
+          "keyword": "rubber renew",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastix",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 17,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "shiny car stuff amazon",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 27,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 10
+          }
+        },
+        {
+          "keyword": "ceramic trim coat restoration kit",
+          "searchVolume": 250,
+          "relevancy": 0.6,
+          "asinRanks": {
+            "B0055PD1H4": 22,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "detailing supplies",
+          "searchVolume": 22161,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 38,
+            "B071FRWWRF": 36,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "auto detailing supplies",
+          "searchVolume": 10626,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 29,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 69,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastic polish",
+          "searchVolume": 7417,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 26,
+            "B006NZRAFE": 113,
+            "B00FJIT9BO": 96,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 143
+          }
+        },
+        {
+          "keyword": "exoforma tire shine",
+          "searchVolume": 6641,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 22,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 12
+          }
+        },
+        {
+          "keyword": "back to black",
+          "searchVolume": 5239,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "gloss dressing",
+          "searchVolume": 3940,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "gloss dressing for plastic",
+          "searchVolume": 3517,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 47,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 138
+          }
+        },
+        {
+          "keyword": "plastic scratch remover",
+          "searchVolume": 2907,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 39,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 115,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "chemical guys vrp",
+          "searchVolume": 2720,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vrp chemical guy",
+          "searchVolume": 2546,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 19,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "crystal coating",
+          "searchVolume": 2347,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 44,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "crystal coating for car plastic parts",
+          "searchVolume": 2336,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 70,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 65
+          }
+        },
+        {
+          "keyword": "plastic cleaner",
+          "searchVolume": 2334,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 92,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car tire shine",
+          "searchVolume": 2318,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 21,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "legendary car care gloss dressing",
+          "searchVolume": 2292,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 66
+          }
+        },
+        {
+          "keyword": "vrp",
+          "searchVolume": 1976,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "gummi pflege",
+          "searchVolume": 1926,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 18,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior care products",
+          "searchVolume": 1885,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 40,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": 77
+          }
+        },
+        {
+          "keyword": "car detailing products",
+          "searchVolume": 1562,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 38,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 73,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "amorol para llantas de carros",
+          "searchVolume": 1395,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 39
+          }
+        },
+        {
+          "keyword": "mothers back to black",
+          "searchVolume": 1368,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "shine supply",
+          "searchVolume": 1352,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 29,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 25,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "poppy's patina",
+          "searchVolume": 1339,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 26,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "tire black",
+          "searchVolume": 1309,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "rubber rejuvenator",
+          "searchVolume": 1262,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 92,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "cerakote ceramic trim coat",
+          "searchVolume": 1260,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 36,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 43,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "clear coat restorer",
+          "searchVolume": 1259,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 24,
+            "B006NZRAFE": 139,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 13,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastic polish scratch remover",
+          "searchVolume": 1258,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 92,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 96
+          }
+        },
+        {
+          "keyword": "black forever car shop",
+          "searchVolume": 1255,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "gloss dressing for floor mats",
+          "searchVolume": 1194,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 21,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car guys",
+          "searchVolume": 1154,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "stoner trim shine",
+          "searchVolume": 1139,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 17,
+            "B0BW16S3NQ": 38
+          }
+        },
+        {
+          "keyword": "meguiars hyper dressing",
+          "searchVolume": 1086,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 22,
+            "B006NZRAFE": 67,
+            "B00FJIT9BO": 23,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 77
+          }
+        },
+        {
+          "keyword": "gloss dressing for car",
+          "searchVolume": 1078,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "rubber conditioner",
+          "searchVolume": 995,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 96,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "auto cleaning supplies",
+          "searchVolume": 940,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 41,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 132,
+            "B071FRWWRF": 24,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vinyl conditioner",
+          "searchVolume": 924,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 85,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 31,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "auto cleaning",
+          "searchVolume": 919,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 92,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 88,
+            "B071FRWWRF": 31,
+            "B0BW16S3NQ": 42
+          }
+        },
+        {
+          "keyword": "trim shine spray",
+          "searchVolume": 897,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 26,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior shine",
+          "searchVolume": 844,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 100,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "ceramic trim coat",
+          "searchVolume": 840,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 14,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "exforma wet tire dressing",
+          "searchVolume": 819,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "black plastic paint",
+          "searchVolume": 816,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 31
+          }
+        },
+        {
+          "keyword": "car interior protectant",
+          "searchVolume": 800,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 32,
+            "B071FRWWRF": 38,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "super cut",
+          "searchVolume": 782,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "perma tire shine",
+          "searchVolume": 756,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "rubber seal conditioner",
+          "searchVolume": 751,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 19,
+            "B071FRWWRF": 31,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "automotive detailing supplies",
+          "searchVolume": 749,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 35,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 62,
+            "B071FRWWRF": 13,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiars ultimate black",
+          "searchVolume": 724,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 46
+          }
+        },
+        {
+          "keyword": "car guys tire shine",
+          "searchVolume": 699,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "trim black",
+          "searchVolume": 692,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "vonix",
+          "searchVolume": 652,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 39,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "interior dressing for car detailing",
+          "searchVolume": 645,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 3,
+            "B071FRWWRF": 30,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiar’s plastx",
+          "searchVolume": 606,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "limpiar carro por dentro",
+          "searchVolume": 597,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 42,
+            "B071FRWWRF": 32,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior dressing",
+          "searchVolume": 590,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 41,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car clear coat restorer",
+          "searchVolume": 589,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 11,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 41,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior shine",
+          "searchVolume": 585,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 84,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 26,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "rubber cleaner",
+          "searchVolume": 565,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 14,
+            "B071FRWWRF": 23,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "nufinish",
+          "searchVolume": 557,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 22,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "rubber mat cleaner for car",
+          "searchVolume": 556,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "productos para limpiar carros",
+          "searchVolume": 530,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 29,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 94,
+            "B071FRWWRF": 36,
+            "B0BW16S3NQ": 75
+          }
+        },
+        {
+          "keyword": "cerakote ceramic trim coat kit",
+          "searchVolume": 521,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 67,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": 40
+          }
+        },
+        {
+          "keyword": "black car",
+          "searchVolume": 510,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 1,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 21
+          }
+        },
+        {
+          "keyword": "mxl one car cleaner",
+          "searchVolume": 510,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": 41
+          }
+        },
+        {
+          "keyword": "dura-coating",
+          "searchVolume": 484,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 45,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 20,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "bumper scratch repair kit",
+          "searchVolume": 482,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 26
+          }
+        },
+        {
+          "keyword": "trim and bumper paint",
+          "searchVolume": 481,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 16
+          }
+        },
+        {
+          "keyword": "black stuff",
+          "searchVolume": 477,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 24,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 52,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "interior car shine",
+          "searchVolume": 472,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 105,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 14,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vrp chemical guys",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 21,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "poppys patina",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 26,
+            "B0BW16S3NQ": 18
+          }
+        },
+        {
+          "keyword": "amorol para interior de autos",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 26,
+            "B071FRWWRF": 21,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "automotive cleaning supplies",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 37,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 69,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "best car wax for black cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 35,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 39,
+            "B0BW16S3NQ": 138
+          }
+        },
+        {
+          "keyword": "black bumper paint",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "black car scratch fixer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 13,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "black interior car paint",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 18,
+            "B006NZRAFE": 105,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 20
+          }
+        },
+        {
+          "keyword": "black jean restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 45,
+            "B006NZRAFE": 40,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "black metal restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 17,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "black paint polish for cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 18,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 26
+          }
+        },
+        {
+          "keyword": "blackout tire shine",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 14,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 13
+          }
+        },
+        {
+          "keyword": "bumper paint black",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": 47,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "car bumper scuff remover",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "car care products interior",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 38,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 59,
+            "B071FRWWRF": 15,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car dressing",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior conditioner",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior scuff remover",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car interior shine and protector",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 60,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car mat cleaner and restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 59,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": 23,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car shine interior",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 91,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car sun damage repair",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 4,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 11
+          }
+        },
+        {
+          "keyword": "car vinyl cleaner and protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "celurex black car polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 10,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "chemical guys black",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 105,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 17,
+            "B0BW16S3NQ": 89
+          }
+        },
+        {
+          "keyword": "chemical guys black car care kit",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 29,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "chemical guys p4",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 35
+          }
+        },
+        {
+          "keyword": "chemical guys trim cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 13,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "chemical guys vpr",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "clearcoat restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 18,
+            "B006NZRAFE": 119,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 45,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "dash board cleaner for cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 45,
+            "B071FRWWRF": 25,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "dashboard shine for car interior",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 132,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 6,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "double black car detailing",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 34,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 42,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "dura-dressing tire kit",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 10,
+            "B071FRWWRF": 45,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "exoforma wet tire dressing 32oz",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "faded paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": 66,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 46,
+            "B0BW16S3NQ": 27
+          }
+        },
+        {
+          "keyword": "garage bulls",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "garagebulls",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "garagebulls america",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 5,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "gummi pflege rubber care",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": 15,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "gyeon trim",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 9,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 7
+          }
+        },
+        {
+          "keyword": "interior car conditioner",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 16,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior car paint",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 42,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 58,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior car protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 33,
+            "B071FRWWRF": 25,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior scratch repair",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 6,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "margrey car products",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "mcguires",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 8,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 29,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiars supreme shine protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 44
+          }
+        },
+        {
+          "keyword": "mothers back-to-black",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 5,
+            "B0BW16S3NQ": 19
+          }
+        },
+        {
+          "keyword": "permashine tire coating",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 7,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 8
+          }
+        },
+        {
+          "keyword": "plastic for car",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 16,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 46,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastic cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 31,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 33,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "plastic x",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": 9
+          }
+        },
+        {
+          "keyword": "proje alpha trim gel",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "qifor plastic clarify",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 18,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "restaurax",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 3
+          }
+        },
+        {
+          "keyword": "restore a finish colors",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 42,
+            "B006NZRAFE": 19,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "rubber protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 9,
+            "B071FRWWRF": 19,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "shine juice",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 24
+          }
+        },
+        {
+          "keyword": "shine supply detailing products",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 21,
+            "B071FRWWRF": 19,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "shinny car stuff",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 20,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": 46
+          }
+        },
+        {
+          "keyword": "silicona para carro",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "solution finish black",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 1,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 4
+          }
+        },
+        {
+          "keyword": "supremo clean mx",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 17
+          }
+        },
+        {
+          "keyword": "supremoclean",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 3,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "tire conditioner to prevent dry rot",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 11,
+            "B071FRWWRF": 28,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "tokyo mart car restoring spray",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": 5
+          }
+        },
+        {
+          "keyword": "trim clean wax and oil remover",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 4,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "truck detailing",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 31,
+            "B071FRWWRF": 12,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "truck detailing supplies",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 36,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "tyre shine for cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": 24,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "ultimate paint restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 7,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 25
+          }
+        },
+        {
+          "keyword": "vehicle detailing supplies",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 95,
+            "B071FRWWRF": 23,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vintex car products",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 22
+          }
+        },
+        {
+          "keyword": "vinyl cleaner and protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 29,
+            "B071FRWWRF": 32,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vinyl wrap cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 32,
+            "B071FRWWRF": 28,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vinyl wrap cleaner for cars",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 28,
+            "B071FRWWRF": 15,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vrp vinyl, rubber, plastic protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "wet tire dressing exoforma",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 15
+          }
+        },
+        {
+          "keyword": "rubber floor mat cleaner for car",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 34,
+            "B071FRWWRF": 10,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "saker crystal coat reviver",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": 6
+          }
+        },
+        {
+          "keyword": "vinyl protectant",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 8,
+            "B071FRWWRF": 42,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "black paint polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 16,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 45
+          }
+        },
+        {
+          "keyword": "jet seal chemical guys",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 12,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 35
+          }
+        },
+        {
+          "keyword": "vpr chemical guys",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 9,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "hyper dressing from meguiar's",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": 37,
+            "B00FJIT9BO": 6,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "chemical guys tire and trim gel",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 1,
+            "B071FRWWRF": 3,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "perl carpro",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 15,
+            "B071FRWWRF": 11,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "vintex darker",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": null,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": 13,
+            "B071FRWWRF": null,
+            "B0BW16S3NQ": 1
+          }
+        },
+        {
+          "keyword": "automotive clear coat restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 16,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 28,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "automotive detailing",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 36,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car cleaning supplies exterior",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 15,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 19,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car dashboard polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 1,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "car detailing stuff",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 24,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 32,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "clear plastic restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 18,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 7,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "deep clean car polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 25,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 14,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "double black interior cleaner",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 44,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 21,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "interior car polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 9,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "jeep soft top window restorer",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 37,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 4,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "limlex car polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 38,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 2,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiar's plastx clear plastic cleaner & polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 3,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "meguiars plastx clear plastic cleaner & polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 5,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 8,
+            "B0BW16S3NQ": null
+          }
+        },
+        {
+          "keyword": "new finish car polish",
+          "searchVolume": 250,
+          "relevancy": 0.4,
+          "asinRanks": {
+            "B0055PD1H4": 22,
+            "B006NZRAFE": null,
+            "B00FJIT9BO": null,
+            "B071FRWWRF": 29,
+            "B0BW16S3NQ": null
+          }
+        }
+      ],
+      "latestResearchDate": "2026-02-13T11:19:37.131Z"
+    }
+  }
+]

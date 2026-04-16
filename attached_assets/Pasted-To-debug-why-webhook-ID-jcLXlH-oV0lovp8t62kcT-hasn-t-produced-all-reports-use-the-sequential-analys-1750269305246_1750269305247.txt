@@ -1,0 +1,77 @@
+To debug why webhook ID jcLXlH-oV0lovp8t62kcT hasn’t produced all reports, use the sequential analysis debug endpoints. The available routes are defined in server/routes.ts:
+
+// Debug endpoint to check sequential processor storage
+app.get('/api/debug/sequential-storage', async (req: any, res) => {
+  const storageContents = SequentialAnalysisProcessor.getStorageContents();
+  res.json({
+    success: true,
+    storageContents,
+    totalActiveAnalyses: Object.keys(storageContents).length
+  });
+});
+
+// DEBUG: Get status of sequential analysis
+app.get('/api/webhook/sequential/status/:requestId', (req, res) => {
+  const status = SequentialAnalysisProcessor.getAnalysisStatus(req.params.requestId);
+  res.json(status || { error: 'Analysis not found' });
+});
+
+The integration guide highlights using these endpoints for troubleshooting:
+
+## Testing
+Use the debug endpoint to check analysis status:
+`GET /api/webhook/sequential/status/{requestId}`
+
+SequentialAnalysisProcessor.checkIfAnalysisComplete logs how many parts have been received and determines completion when all parts arrive or when enough loops accumulate with 30 seconds of inactivity:
+
+static checkIfAnalysisComplete(requestId: string): boolean {
+  const analysis = analysisStorage.get(requestId);
+  if (!analysis) return false;
+
+  const receivedCount = Object.keys(analysis.parts).length;
+  const isComplete = receivedCount === analysis.totalExpected;
+
+  const timeSinceLastActivity = Date.now() - analysis.lastActivity.getTime();
+  const hasSignificantData = analysis.loops.length >= 7; // Expected 7 analysis types
+  const loopComplete = timeSinceLastActivity > 30000 && hasSignificantData;
+
+  console.log(`Analysis ${requestId}: ${receivedCount}/${analysis.totalExpected} parts received.`);
+  console.log(`Loops: ${analysis.loops.length}, Time since last: ${timeSinceLastActivity}ms`);
+  console.log(`Complete: ${isComplete}, Loop Complete: ${loopComplete}`);
+
+  return isComplete || loopComplete;
+}
+
+N8NDataMonitor.validateN8NData checks whether all required sections are present, reporting any missing portions:
+
+export class N8NDataMonitor {
+  private static requiredSections = [
+    'reviewAnalysis',
+    'rawReviews',
+    'contentPlan',
+    'demographics',
+    'deepResearch',
+    'rufusAnalysis'
+  ];
+
+  static validateN8NData(data: any): DataIntegrityReport {
+    const report: DataIntegrityReport = {
+      analysisId: 0,
+      timestamp: new Date().toISOString(),
+      integrityScore: 0,
+      sectionsPresent: [],
+      missingData: [],
+      reviewMetrics: { provided: 0, claimed: 0, completeness: 0 },
+      recommendations: [],
+      requiresAttention: false
+    };
+
+    if (!data || typeof data !== 'object') {
+      report.missingData.push('Invalid data structure');
+      report.requiresAttention = true;
+      return report;
+    }
+    ...
+}
+
+Use the endpoints /api/debug/sequential-storage and /api/webhook/sequential/status/jcLXlH-oV0lovp8t62kcT to see which analysis parts were stored and whether the loop-count timeout triggered completion. If the data monitor reports missing sections, that indicates why certain reports did not populate correctly.

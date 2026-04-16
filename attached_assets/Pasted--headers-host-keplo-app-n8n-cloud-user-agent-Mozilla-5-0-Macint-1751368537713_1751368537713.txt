@@ -1,0 +1,64 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "1935",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.253.213",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "958571aba63590c5-VIE",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev",
+      "referer": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.253.213, 104.23.162.168",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-s7rlk",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.253.213"
+    },
+    "params": {},
+    "query": {},
+    "body": [
+      {
+        "headers": {
+          "content-type": "application/json"
+        },
+        "params": {},
+        "query": {},
+        "body": {
+          "elementId": 3014,
+          "elementTitle": "Your Dog Deserves Comfort",
+          "productTitle": "Dog Urinary Tract Supplement, Cranberry Supplement for Dog Urinary Tract, Bladder Support, Kidney Support, 200 Chews Natural Cranberry Support for Dogs",
+          "asin": "B0DYHYBCYK",
+          "aiImageDirection": "A+ CONTENT MODULE 1 - Hero\n\nYour Dog Deserves Comfort\n\nShow before/after lifestyle images of dogs. Left: dog looking uncomfortable. Right: happy dog playing. Include text about bladder control improvements\n\nCONTENT PLAN SYNC:\n• Module Number: 1\n• Module Type: Hero\n• Original Structure: aplus_focus.module_1\n\nVISUAL DIRECTION:\nShow before/after lifestyle images of dogs. Left: dog looking uncomfortable. Right: happy dog playing. Include text about bladder control improvements\n\nMODULE SPECIFICATIONS:\n• Module Type: Hero\n• Position: Module 1\n• Content: Show before/after lifestyle images of dogs. Left: dog looking uncomfortable. Right: happy dog playing. Include text about bladder control improvements\n• Purpose: Drive conversion through strategic A+ content layout\n\nDESIGN GUIDELINES:\n• Follow Amazon A+ content standards\n• Consistent with content plan structure\n• Mobile-optimized responsive design\n• Clear visual hierarchy and readability\n\nTARGET: Convert customers with professional A+ layout matching content plan specifications",
+          "productImageUrl": "https://m.media-amazon.com/images/I/71qcBCtneWL.jpg",
+          "elementType": "aplus_module",
+          "briefId": 254,
+          "briefID": 254,
+          "batchIndex": 1,
+          "batchSize": 1,
+          "expectedImageId": "img_3014_1751368091369_ywrj9vbk8",
+          "webhookUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/image-completed",
+          "executionMode": "production",
+          "marketplace": "us"
+        },
+        "webhookUrl": "https://keplo.app.n8n.cloud/webhook/51f470a3-dee6-4fb7-89c8-bbc76aa3dd8b",
+        "executionMode": "production"
+      }
+    ],
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/51f470a3-dee6-4fb7-89c8-bbc76aa3dd8b",
+    "executionMode": "production"
+  }
+]

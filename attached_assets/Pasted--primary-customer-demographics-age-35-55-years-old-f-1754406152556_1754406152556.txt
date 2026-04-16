@@ -1,0 +1,84 @@
+[
+  {
+    "primary_customer": {
+      "demographics": {
+        "age": "35-55 years old",
+        "family": "Families and couples who cook regularly",
+        "income": "Middle income ($40-80K household)",
+        "location": "Suburban US, kitchen-focused homes",
+        "gender_skew": "Slight female skew (60-65%)"
+      },
+      "psychographics": {
+        "lifestyle": "Home cooking enthusiasts, meal preppers",
+        "core_values": [
+          "convenience",
+          "quality",
+          "efficiency"
+        ],
+        "pain_points": [
+          "time-consuming prep",
+          "messy cleanup",
+          "tool durability"
+        ]
+      },
+      "buying_behavior": {
+        "loyalty": "Feature-focused, not brand loyal",
+        "research_style": "Review-heavy, comparison shoppers",
+        "purchase_driver": "Ease of cleaning and time savings",
+        "price_sensitivity": "Value-conscious, willing to pay for quality"
+      },
+      "profile_summary": "Busy home cooks aged 35-55 who prioritize kitchen efficiency and are willing to invest in quality tools that save time and simplify meal preparation. They research thoroughly before purchasing and value easy-to-clean, durable products that enhance their cooking experience."
+    },
+    "key_insights": {
+      "ideal_message": "Professional-grade durability meets effortless cleanup",
+      "biggest_concern": "Handle breaking after short-term use",
+      "decision_trigger": "Easy cleaning with removable parts",
+      "primary_motivation": "Time-saving convenience for daily cooking"
+    },
+    "marketing_focus": {
+      "avoid": [
+        "Cheapest price claims",
+        "Complex feature lists",
+        "Flimsy construction"
+      ],
+      "channels": [
+        "Kitchen influencers",
+        "Recipe content",
+        "Social cooking groups"
+      ],
+      "value_props": [
+        "Dishwasher safe cleanup",
+        "No-peel garlic pressing",
+        "Heavy-duty construction"
+      ],
+      "target_emotions": [
+        "Cooking confidence",
+        "Kitchen efficiency",
+        "Quality investment"
+      ]
+    },
+    "secondary_customers": [
+      {
+        "segment": "Gift buyers",
+        "percentage": 20,
+        "key_difference": "Focus on presentation and giftability"
+      },
+      {
+        "segment": "Arthritis sufferers",
+        "percentage": 15,
+        "key_difference": "Need ergonomic design and minimal force"
+      },
+      {
+        "segment": "Professional cooks",
+        "percentage": 10,
+        "key_difference": "Require commercial-grade durability"
+      }
+    ],
+    "meta": {
+      "generated_at": "2025-08-05T15:02:17.226Z",
+      "analysis_type": "comprehensive_demographics",
+      "version": "1.0"
+    },
+    "success": true
+  }
+]

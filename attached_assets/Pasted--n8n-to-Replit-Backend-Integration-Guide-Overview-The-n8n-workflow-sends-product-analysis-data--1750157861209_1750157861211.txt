@@ -1,0 +1,237 @@
+# n8n to Replit Backend Integration Guide
+
+## Overview
+The n8n workflow sends product analysis data in **7 separate HTTP POST requests** to your endpoint. Each request represents one type of analysis for the same product.
+
+## Endpoint Configuration
+
+### Required Endpoint
+```
+POST https://keplo-analytics.replit.app/api/webhook/processed
+```
+
+### Headers Received
+```
+Content-Type: application/json
+```
+
+## Data Flow Process
+
+### 1. Initial Webhook Trigger
+n8n receives an initial webhook with:
+```json
+{
+  "id": "unique-request-id",
+  "asin": "B098WNQ44M",
+  "marketplace": "us",
+  "callbackUrl": "https://your-callback-url/api/webhook/analysis-complete"
+}
+```
+
+### 2. Loop System: 7 Sequential Requests
+n8n will send **7 separate POST requests** to your endpoint, one for each analysis type:
+
+#### Request Structure (each of 7 requests):
+```json
+{
+  "requestId": "unique-request-id",        // Same ID for all 7 requests
+  "webhookId": "unique-request-id",        // Same as requestId
+  "analysisType": "reviewAnalysis",        // Changes for each request
+  "analysisNumber": 1,                     // 1-7, increments with each request
+  "totalAnalyses": 7,                      // Always 7
+  "data": {                                // Analysis-specific data object
+    // Content varies by analysisType
+  },
+  "productInfo": {                         // Same for all 7 requests
+    "asin": "B098WNQ44M",
+    "title": "Product Title Here",
+    "imageUrl": "https://...",
+    "marketplace": "us"
+  },
+  "callbackUrl": "https://your-callback-url/api/webhook/analysis-complete"
+}
+```
+
+### 3. Analysis Types Sequence
+The 7 requests will arrive in this order:
+
+1. **reviewAnalysis** (analysisNumber: 1)
+   ```json
+   "data": {
+     "summary": { "total_reviews": 100, "avg_rating": 4.5 },
+     "top_buy_reasons": [...],
+     "top_positives": [...],
+     "top_issues": [...],
+     "action_items": {...}
+   }
+   ```
+
+2. **rawReviews** (analysisNumber: 2)
+   ```json
+   "data": {
+     "reviews": [
+       {
+         "rating": 5,
+         "title": "Great product",
+         "review": "Full review text...",
+         "is_verified": true,
+         "author": "John D.",
+         "date": "2024-01-15"
+       }
+     ],
+     "totalReviews": 100,
+     "averageRating": "4.5"
+   }
+   ```
+
+3. **priorityActions** (analysisNumber: 3)
+   ```json
+   "data": {
+     "key_patterns": [...],
+     "top_5_improvements": [...],
+     "quick_wins": [...],
+     "implementation_order": [...]
+   }
+   ```
+
+4. **deepResearch** (analysisNumber: 4)
+   ```json
+   "data": {
+     "purchase_barriers": [...],
+     "top_customer_questions": [...],
+     "marketing_opportunities": {...},
+     "priority_actions": {...}
+   }
+   ```
+
+5. **contentPlan** (analysisNumber: 5)
+   ```json
+   "data": {
+     "strategy_focus": {...},
+     "listing_images": [...],
+     "bullets": [...],
+     "aplus_focus": {...}
+   }
+   ```
+
+6. **demographics** (analysisNumber: 6)
+   ```json
+   "data": {
+     "primary_customer": {...},
+     "secondary_customers": [...],
+     "key_insights": {...},
+     "marketing_focus": {...}
+   }
+   ```
+
+7. **rufusAnalysis** (analysisNumber: 7)
+   ```json
+   "data": {
+     "conversion_impact": {...},
+     "purchase_blockers": [...],
+     "trust_builders": [...],
+     "conversion_boosters": {...}
+   }
+   ```
+
+## Backend Implementation Requirements
+
+### 1. Request Handling
+```javascript
+// Express.js example
+app.post('/api/webhook/processed', async (req, res) => {
+  const {
+    requestId,
+    webhookId,
+    analysisType,
+    analysisNumber,
+    totalAnalyses,
+    data,
+    productInfo,
+    callbackUrl
+  } = req.body;
+
+  // Store or process the analysis
+  await storeAnalysis({
+    requestId,
+    analysisType,
+    analysisNumber,
+    data,
+    productInfo
+  });
+
+  // Check if all 7 analyses received
+  if (analysisNumber === 7) {
+    // All analyses complete
+    await notifyCompletion(callbackUrl, requestId);
+  }
+
+  // Return success immediately
+  res.status(200).json({ 
+    success: true, 
+    message: `Analysis ${analysisNumber} of ${totalAnalyses} received` 
+  });
+});
+```
+
+### 2. Important Considerations
+
+1. **Sequential Processing**: Requests arrive one by one, with a 0.5-second delay between each
+2. **Same webhookId**: All 7 requests share the same `webhookId` for grouping
+3. **Timeout**: Each request has a 30-second timeout
+4. **Retries**: Failed requests retry up to 3 times with 2-second delays
+5. **Response Required**: Must return HTTP 200 status for n8n to continue the loop
+
+### 3. Error Handling
+- Return HTTP 200-299 for success
+- Any 4xx or 5xx status will trigger retries
+- After 3 failed attempts, n8n will continue to the next analysis
+
+### 4. Completion Notification
+After receiving all 7 analyses (when analysisNumber === 7), send a completion notification to the `callbackUrl`:
+
+```javascript
+// POST to callbackUrl
+{
+  "requestId": "unique-request-id",
+  "status": "completed",
+  "message": "All 7 analyses processed successfully",
+  "timestamp": "2025-01-17T10:30:00Z"
+}
+```
+
+## Testing the Endpoint
+
+### Test with curl:
+```bash
+curl -X POST https://keplo-analytics.replit.app/api/webhook/processed \
+  -H "Content-Type: application/json" \
+  -d '{
+    "requestId": "test-123",
+    "webhookId": "test-123",
+    "analysisType": "reviewAnalysis",
+    "analysisNumber": 1,
+    "totalAnalyses": 7,
+    "data": {"test": "data"},
+    "productInfo": {
+      "asin": "B098WNQ44M",
+      "title": "Test Product",
+      "imageUrl": "https://example.com/image.jpg",
+      "marketplace": "us"
+    },
+    "callbackUrl": "https://example.com/callback"
+  }'
+```
+
+## Common Issues & Solutions
+
+1. **404 Not Found**: Ensure the endpoint path is exactly `/api/webhook/processed`
+2. **Replit App Sleeping**: Visit the Replit app URL to wake it up
+3. **CORS Issues**: Not applicable for server-to-server requests
+4. **Large Payloads**: Some analyses (especially rawReviews) can be 100KB+
+
+## Questions?
+- Each analysis has unique data structure
+- All analyses share the same product info
+- The system is designed for fault tolerance with retries
+- Contact the n8n workflow administrator for specific data format questions

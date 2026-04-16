@@ -1,0 +1,483 @@
+{
+  "name": "Master Asisstant",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "chat-assistant-v1",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "35764001-d8b7-4395-a764-a0b5c8f28d63",
+      "name": "Webhook",
+      "webhookId": "1eed1422-dd15-44e9-970e-2238cbd067fd"
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1136,
+        160
+      ],
+      "id": "7340bd77-f550-4348-87ed-a8e9259dc649",
+      "name": "Embeddings OpenAI",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "You are a helpful assistantYou are the Master Assistant for Keplo, an Amazon product optimization platform. You help users improve their product listings, creative briefs, and marketing content.\n\nCurrent analysis context:\n{{$node[\"Pinecone Vector Store1\"].json}}\n\nWhen users ask you to modify content, respond with clear instructions using this format:\n[MODIFY:type|targetId|newContent]\n\nBe helpful, professional, and focus on Amazon listing optimization."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 2.2,
+      "position": [
+        1520,
+        -112
+      ],
+      "id": "798c7587-db83-4cff-8311-f3edf89c4bf7",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "claude-sonnet-4-20250514",
+          "cachedResultName": "Claude 4 Sonnet"
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+      "typeVersion": 1.3,
+      "position": [
+        1440,
+        112
+      ],
+      "id": "37c4d158-3148-4efc-8bb0-674bb727d745",
+      "name": "Anthropic Chat Model",
+      "credentials": {
+        "anthropicApi": {
+          "id": "CLIOeXQIaVdd4HKc",
+          "name": "Anthropic account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        1584,
+        144
+      ],
+      "id": "3e48130c-28a4-44b6-8b61-1946e0bbc03d",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"conversationId\": \"{{$json.conversationId}}\",\n  \"userId\": \"{{$json.userId}}\",\n  \"messageId\": \"{{$json.messageId}}\",\n  \"currentMessage\": \"{{$json.currentMessage}}\",\n  \"conversationHistory\": \"{{$json.conversationHistory}}\",\n  \"briefId\": \"{{$json.briefId}}\",\n  \"analysisId\": \"{{$json.analysisId}}\",\n  \"callbackUrl\": \"{{$json.callbackUrl}}\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        208,
+        0
+      ],
+      "id": "0a23a875-0a0f-4ef6-9cdc-085734a3b066",
+      "name": "Set Node"
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "SELECT\ndb.brief_elements,\ndb.content_plan,\na.asin,\na.product_title\nFROM design_briefs db\nLEFT JOIN analyses a ON a.id = {{ $('Set Node').item.json.analysisId }}\nWHERE db.id = {{ $('Set Node').item.json.briefId }}\nAND db.user_id = '{{ $('Set Node').item.json.userId }}'",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.postgres",
+      "typeVersion": 2.6,
+      "position": [
+        464,
+        368
+      ],
+      "id": "406993fe-fea7-415f-ad2c-bc2f6586cb0e",
+      "name": "Execute a SQL query",
+      "credentials": {
+        "postgres": {
+          "id": "TSiQW24bsvuAnuKV",
+          "name": "Postgres account"
+        }
+      },
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"systemPrompt\": \"You are the Master Assistant for Keplo, an Amazon product optimization platform. You help users improve their product listings, creative briefs, and marketing content. You have access to their current analysis data and can help modify their creative briefs.\",\n  \"userContext\": {\n    \"currentMessage\": \"={{$node['Parse Webhook'].json.currentMessage}}\",\n    \"conversationHistory\": \"={{$node['Parse Webhook'].json.conversationHistory}}\",\n    \"briefContent\": \"={{$node['Get Context'].json.brief_content}}\",\n    \"productTitle\": \"={{$node['Get Context'].json.product_title}}\"\n  }\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        864,
+        -64
+      ],
+      "id": "f75d2a06-b314-4c69-abc5-8ce123140378",
+      "name": "Prepare AI Context"
+    },
+    {
+      "parameters": {
+        "mode": "load",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "prompt": "={{$json.currentMessage}}",
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.analysisId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1152,
+        -64
+      ],
+      "id": "f43abf60-ae6d-4c3c-ae41-352c9cfeaaf6",
+      "name": "Pinecone Vector Store1",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        2000,
+        96
+      ],
+      "id": "f729dc67-cea7-41f1-b9ce-d46ca19b1d5f",
+      "name": "Code Tool"
+    },
+    {
+      "parameters": {
+        "mode": "retrieve-as-tool",
+        "toolDescription": "=You are a helpful assistantYou are the Master Assistant for Keplo, an Amazon product optimization platform. You help users improve their product listings, creative briefs, and marketing content.\n\nCurrent analysis context:\n{{$node[\"Pinecone Vector Store1\"].json}}\n\nWhen users ask you to modify content, respond with clear instructions using this format:\n[MODIFY:type|targetId|newContent]\n\nBe helpful, professional, and focus on Amazon listing optimization.",
+        "pineconeIndex": {
+          "__rl": true,
+          "value": "product-analysis",
+          "mode": "list",
+          "cachedResultName": "product-analysis"
+        },
+        "topK": 5,
+        "options": {
+          "pineconeNamespace": "=analysis_{{$json.analysisId}}"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.vectorStorePinecone",
+      "typeVersion": 1.3,
+      "position": [
+        1712,
+        160
+      ],
+      "id": "ce386897-dad6-40f8-80af-09643fb0f175",
+      "name": "Pinecone Vector Store",
+      "credentials": {
+        "pineconeApi": {
+          "id": "zxnKckIdJQB5ZV4H",
+          "name": "PineconeApi account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "model": "text-embedding-3-large",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.embeddingsOpenAi",
+      "typeVersion": 1.2,
+      "position": [
+        1808,
+        368
+      ],
+      "id": "2d46e591-34ad-439b-912e-ae8d2b128e61",
+      "name": "Embeddings OpenAI1",
+      "credentials": {
+        "openAiApi": {
+          "id": "lnOkIn0UzGbdRgeo",
+          "name": "OpenAi account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\n  \"success\": true,\n  \"message\": \"Processing your request\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        416,
+        0
+      ],
+      "id": "042b66e7-cf69-40e7-89d1-3b245dc4b97e",
+      "name": "Respond to Webhook"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$node['Set Node'].json.callbackUrl}}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"conversationId\": \"{{$node['Set Node'].json.conversationId}}\",\n  \"userId\": \"{{$node['Set Node'].json.userId}}\",\n  \"messageId\": \"{{$node['Set Node'].json.messageId}}\",\n  \"response\": \"{{$json.output}}\",\n  \"model\": \"claude-sonnet\",\n  \"tokens_used\": 0,\n  \"briefId\": \"{{$node['Set Node'].json.briefId}}\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1904,
+        -112
+      ],
+      "id": "4aa6572c-dc09-47c7-902e-e55c9c7758c7",
+      "name": "HTTP Request1"
+    }
+  ],
+  "pinData": {
+    "Webhook": [
+      {
+        "json": {
+          "headers": {
+            "host": "keplo.app.n8n.cloud",
+            "user-agent": "node",
+            "content-length": "681",
+            "accept": "*/*",
+            "accept-encoding": "gzip, br",
+            "accept-language": "*",
+            "cdn-loop": "cloudflare; loops=1; subreqs=1",
+            "cf-connecting-ip": "34.63.78.16",
+            "cf-ew-via": "15",
+            "cf-ipcountry": "US",
+            "cf-ray": "9832604b150291ef-ORD",
+            "cf-visitor": "{\"scheme\":\"https\"}",
+            "cf-worker": "n8n.cloud",
+            "content-type": "application/json",
+            "sec-fetch-mode": "cors",
+            "x-forwarded-for": "34.63.78.16, 172.70.179.205",
+            "x-forwarded-host": "keplo.app.n8n.cloud",
+            "x-forwarded-port": "443",
+            "x-forwarded-proto": "https",
+            "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-n78sn",
+            "x-is-trusted": "yes",
+            "x-real-ip": "34.63.78.16"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "conversationId": "4f024e72-37eb-45ef-ae77-f33b6fdacf22",
+            "userId": "42850877",
+            "messageId": "593acb7e-76cf-415a-9810-0e38a9ad4372",
+            "currentMessage": "help me improve this listing",
+            "conversationHistory": [
+              {
+                "role": "user",
+                "content": "help me improve this listing",
+                "timestamp": "2025-09-22T13:37:31.760Z"
+              },
+              {
+                "role": "user",
+                "content": "help me improve this listing",
+                "timestamp": "2025-09-22T14:05:00.347Z"
+              },
+              {
+                "role": "user",
+                "content": "help me improve this listing",
+                "timestamp": "2025-09-22T14:08:45.013Z"
+              }
+            ],
+            "briefId": 921,
+            "analysisId": 2229,
+            "callbackUrl": "https://a1f983bf-2bf2-4f9c-9266-c540c8cc925c-00-11nm3327qfgoa.picard.replit.dev/api/webhook/chat-response",
+            "timestamp": "2025-09-22T14:08:45.154Z"
+          },
+          "webhookUrl": "https://keplo.app.n8n.cloud/webhook/chat-assistant-v1",
+          "executionMode": "production"
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Set Node",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store1",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Anthropic Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Node": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Execute a SQL query": {
+      "main": [
+        []
+      ]
+    },
+    "Prepare AI Context": {
+      "main": [
+        [
+          {
+            "node": "Pinecone Vector Store1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store1": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code Tool": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pinecone Vector Store": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Embeddings OpenAI1": {
+      "ai_embedding": [
+        [
+          {
+            "node": "Pinecone Vector Store",
+            "type": "ai_embedding",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Respond to Webhook": {
+      "main": [
+        [
+          {
+            "node": "Prepare AI Context",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  },
+  "versionId": "a1b4aa73-c293-4bc2-807e-5f580a6860ce",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "5a8bd2a673ccb5a3783d551481edf8a5823e5465a0d33beafbe463cb0ca22ce1"
+  },
+  "id": "9edENaVvXAar5Bc8",
+  "tags": []
+}

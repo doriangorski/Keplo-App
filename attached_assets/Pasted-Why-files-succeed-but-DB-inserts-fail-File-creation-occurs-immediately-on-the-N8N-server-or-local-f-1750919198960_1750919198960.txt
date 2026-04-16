@@ -1,0 +1,26 @@
+Why files succeed but DB inserts fail
+
+File creation occurs immediately on the N8N server or local file system, so it rarely encounters connectivity issues. Database operations, however, depend on the Postgres connection via drizzle/neon. If the connection pool is exhausted, credentials are wrong, or a foreign key constraint fails, the insert simply throws an error—no record is written even though the file is already saved. Because the upload handler is independent of the database call, you can end up with images saved in /uploads/ while the brief record never makes it into the database.
+
+Transaction rollback
+
+Wrapping related operations in a single transaction ensures that either all records are created or none are. With Postgres you can use await db.transaction(async tx => { ... }) to insert the design brief and any child brief_elements rows together. If any step fails—such as a missing parent record or a foreign key error—the transaction rolls back, so the corresponding image files can be deleted or never saved in the first place.
+
+Synchronization pattern
+
+A typical pattern is:
+	1.	Begin transaction
+	2.	Create design_briefs row
+	3.	Create each brief_elements row referencing that ID
+	4.	Commit the transaction
+	5.	Only after commit succeeds, move or keep the uploaded files
+
+This guarantees you never have orphaned rows or orphaned files. If step 2 or 3 fails, the transaction rolls back and you can discard the uploaded files.
+
+Avoiding foreign key issues
+
+Make sure the parent design_briefs record exists before inserting brief_elements. In a transaction, insert the parent row first, capture its ID, then insert the child elements using that same transaction context. Deferred constraints in Postgres can also help—by marking the foreign key as DEFERRABLE INITIALLY DEFERRED, the database checks the constraint only at commit time, which simplifies multi‑step inserts.
+
+Summary
+
+Database failures can occur independently of file writes because file I/O and DB operations are not atomic in the current code. Use database transactions around your brief and element inserts, and only keep files when the transaction commits successfully. Additionally, verifying connection pool limits and constraint definitions will help avoid missing brief records and foreign key violations in production.

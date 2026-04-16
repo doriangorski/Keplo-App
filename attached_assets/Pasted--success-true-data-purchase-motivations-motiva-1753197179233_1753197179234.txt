@@ -1,0 +1,88 @@
+[
+  {
+    "success": true,
+    "data": {
+      "purchase_motivations": [
+        {
+          "motivation": "Saving time during food prep",
+          "mention_count": 23,
+          "urgency_level": "High",
+          "decision_impact": "Primary",
+          "example_quote": "It helps a lot to save time",
+          "review_ids": [
+            "RSI6YRGYLL62A",
+            "R2QB5V5FVJ1T8I",
+            "R3J6IE3BN7FO6N",
+            "R32BM1ODO0S8K1"
+          ]
+        }
+      ],
+      "decision_factors": [
+        {
+          "factor": "Ease of use",
+          "mention_count": 15,
+          "influence_strength": "Strong",
+          "factor_type": "Feature",
+          "example_quote": "Very easy to use",
+          "review_ids": [
+            "R37XHUM6EP7BAW",
+            "R1F3EJT49QFNJP",
+            "RUJ7TR6HKD3CB"
+          ]
+        }
+      ],
+      "problem_solving": [
+        {
+          "problem": "Need to chop vegetables quickly",
+          "mention_count": 18,
+          "problem_severity": "Important",
+          "solution_fit": "Good",
+          "example_quote": "Really helps with food prep",
+          "review_ids": [
+            "R1SN8URUI2G3QX",
+            "R1MXLHI5MIZLCN",
+            "R1UOP63KSICI4O",
+            "RG1S6OI9F0WX0"
+          ]
+        }
+      ],
+      "research_behavior": [],
+      "competitive_considerations": [
+        {
+          "comparison_factor": "Model comparison",
+          "mention_count": 1,
+          "competitive_advantage": "Better design and quality",
+          "mentioned_alternatives": [
+            "different model"
+          ],
+          "example_quote": "Used to have a different model before",
+          "review_ids": [
+            "R1QKR34YWR5Q5D"
+          ]
+        }
+      ],
+      "buyer_personas": [],
+      "purchase_intelligence": {
+        "top_purchase_driver": "Saving time during food prep",
+        "most_influential_factor": "Ease of use",
+        "primary_problem_solved": "Need to chop vegetables quickly",
+        "typical_buyer_profile": "Home cooks seeking efficiency",
+        "competitive_differentiator": "Better design compared to previous models"
+      }
+    },
+    "analysis_type": "buyer_intent",
+    "processed_at": "2025-07-22T14:54:17.653Z",
+    "validation": {
+      "structure_valid": true,
+      "keys_found": [
+        "purchase_motivations",
+        "decision_factors",
+        "problem_solving",
+        "research_behavior",
+        "competitive_considerations",
+        "buyer_personas",
+        "purchase_intelligence"
+      ]
+    }
+  }
+]

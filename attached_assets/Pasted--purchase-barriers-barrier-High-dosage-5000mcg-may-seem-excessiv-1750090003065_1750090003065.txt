@@ -1,0 +1,133 @@
+[
+  {
+    "purchase_barriers": [
+      {
+        "barrier": "High dosage (5000mcg) may seem excessive or unsafe",
+        "type": "Risk",
+        "impact": "High",
+        "solution": "Emphasize safety, doctor-recommended dosage for deficiency correction"
+      },
+      {
+        "barrier": "Unclear why sublingual is better than pills",
+        "type": "Need",
+        "impact": "High",
+        "solution": "Show absorption rate comparison chart - sublingual vs oral"
+      },
+      {
+        "barrier": "Unknown brand compared to Nature Made or Jarrow",
+        "type": "Trust",
+        "impact": "Medium",
+        "solution": "Highlight third-party testing, certifications, and customer reviews"
+      },
+      {
+        "barrier": "Price comparison with standard B12 pills",
+        "type": "Price",
+        "impact": "Medium",
+        "solution": "Calculate cost per absorbed mcg, not just per dose"
+      },
+      {
+        "barrier": "Unsure about taste of citrus liquid drops",
+        "type": "Practical",
+        "impact": "Low",
+        "solution": "Offer taste guarantee or highlight pleasant flavor reviews"
+      }
+    ],
+    "top_customer_questions": [
+      {
+        "question": "Is 5000mcg safe to take daily?",
+        "category": "Usage",
+        "answer_focus": "Water-soluble vitamin, excess safely excreted, common therapeutic dose"
+      },
+      {
+        "question": "How long does one bottle last?",
+        "category": "Product",
+        "answer_focus": "60 servings = 2-month supply with daily use"
+      },
+      {
+        "question": "What's the difference between methylcobalamin and cyanocobalamin?",
+        "category": "Comparison",
+        "answer_focus": "Methylcobalamin is active form, better absorbed, no conversion needed"
+      },
+      {
+        "question": "Will this help with my fatigue and brain fog?",
+        "category": "Product",
+        "answer_focus": "B12 supports energy metabolism and cognitive function when deficient"
+      },
+      {
+        "question": "How do I know if I'm B12 deficient?",
+        "category": "Usage",
+        "answer_focus": "Common in vegans, over 50, digestive issues - simple blood test confirms"
+      },
+      {
+        "question": "Can I take this with other vitamins?",
+        "category": "Usage",
+        "answer_focus": "Yes, B12 is water-soluble and safe with most supplements"
+      }
+    ],
+    "marketing_opportunities": {
+      "quick_wins": [
+        {
+          "tactic": "Add before/after energy level testimonials to listing images",
+          "channel": "Listing",
+          "expected_impact": "15-20% conversion increase from social proof"
+        },
+        {
+          "tactic": "Create 'B12 Deficiency Quiz' lead magnet",
+          "channel": "Email",
+          "expected_impact": "Capture high-intent buyers, 30% email conversion"
+        },
+        {
+          "tactic": "Comparison chart: Sublingual vs Pills absorption rates",
+          "channel": "Listing",
+          "expected_impact": "Address #2 purchase barrier, justify premium price"
+        },
+        {
+          "tactic": "Partner with vegan influencers for authentic reviews",
+          "channel": "Social",
+          "expected_impact": "Reach core audience, build brand trust"
+        }
+      ],
+      "content_ideas": [
+        {
+          "type": "Video",
+          "topic": "Doctor explains: Why vegans need 5000mcg B12",
+          "target_stage": "Consideration"
+        },
+        {
+          "type": "Comparison",
+          "topic": "Methylcobalamin vs Cyanocobalamin: Which B12 is best?",
+          "target_stage": "Decision"
+        },
+        {
+          "type": "Guide",
+          "topic": "5 Signs You're B12 Deficient (With Self-Test)",
+          "target_stage": "Awareness"
+        },
+        {
+          "type": "Blog",
+          "topic": "Why Sublingual B12 Beats Pills: The Science",
+          "target_stage": "Consideration"
+        }
+      ],
+      "psychological_triggers": [
+        {
+          "trigger": "Authority",
+          "application": "Feature doctor or nutritionist explaining high-dose safety"
+        },
+        {
+          "trigger": "Social Proof",
+          "application": "Show vegan community adoption rates and testimonials"
+        },
+        {
+          "trigger": "Urgency",
+          "application": "B12 deficiency compounds daily - start recovery now"
+        }
+      ]
+    },
+    "priority_actions": {
+      "address_first": "Create visual showing 5000mcg safety and necessity for deficiency",
+      "biggest_opportunity": "Target undiagnosed B12 deficient vegans with symptom-based marketing",
+      "competitive_edge": "Methylcobalamin + sublingual + vegan = triple advantage over competitors"
+    }
+  }
+]

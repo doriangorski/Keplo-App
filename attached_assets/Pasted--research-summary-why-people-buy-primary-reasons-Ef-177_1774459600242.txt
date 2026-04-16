@@ -1,0 +1,69 @@
+[
+  {
+    "research_summary": {
+      "why_people_buy": {
+        "primary_reasons": [
+          "Effective detangling for curly/coily hair",
+          "Pain-free brushing for children",
+          "Gentle on wet hair without breakage"
+        ],
+        "emotional_drivers": [
+          "Frustration with painful hair care routines",
+          "Desire for easier morning routines",
+          "Hope for manageable curly hair"
+        ],
+        "decision_factors": [
+          "Positive online reviews",
+          "Rose gold aesthetic appeal",
+          "Lightweight ergonomic design"
+        ]
+      },
+      "how_they_use": {
+        "primary_use_cases": [
+          "Detangling wet hair with conditioner",
+          "Daily brushing routine",
+          "Styling curly hair for definition"
+        ],
+        "usage_contexts": [
+          "Post-shower detangling",
+          "Morning hair routine"
+        ],
+        "application_methods": [
+          "Gentle sectioning through wet hair",
+          "Use with leave-in conditioner or detangling spray"
+        ]
+      },
+      "content_priorities": [
+        {
+          "priority": 1,
+          "focus": "4c hair effectiveness proof",
+          "content_type": "Video demonstrations with real customer results"
+        },
+        {
+          "priority": 2,
+          "focus": "Durability assurance",
+          "content_type": "Guarantee messaging and construction details"
+        },
+        {
+          "priority": 3,
+          "focus": "Wet hair safety mechanism",
+          "content_type": "Educational content on 3-tier bristle technology"
+        }
+      ],
+      "how_to_wow": [
+        {
+          "strategy": "Hair type guarantee",
+          "execution": "Offer specific 30-day trial for each curl pattern (2c-4c) with full refund if ineffective"
+        },
+        {
+          "strategy": "Before/after social proof",
+          "execution": "Create user-generated content campaign showing real detangling transformations on different hair types"
+        },
+        {
+          "strategy": "Kids-focused marketing",
+          "execution": "Partner with pediatric hair stylists to demonstrate pain-free brushing techniques for tender-headed children"
+        }
+      ]
+    }
+  }
+]

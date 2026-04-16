@@ -1,0 +1,73 @@
+[
+  {
+    "product_category": "garlic press",
+    "primary_demographic": {
+      "name": "Quality-Focused Home Cooks",
+      "percentage": "55%",
+      "characteristics": [
+        "experience_level: Experienced users who have tried multiple garlic presses",
+        "age_range: 35-55 years old",
+        "income: Middle-class with willingness to invest in quality kitchen tools",
+        "key_trait: Prioritizes durability and effectiveness over lowest price"
+      ],
+      "top_motivations": [
+        "Easy to clean and use (frequency: 54)",
+        "Superior quality and durability compared to previous garlic presses (frequency: 50)",
+        "Time-saving alternative to chopping garlic by hand (frequency: 47)"
+      ],
+      "evidence_count": 218
+    },
+    "secondary_demographic": {
+      "name": "Convenience-Seeking Time-Savers",
+      "percentage": "30%",
+      "characteristics": [
+        "experience_level: Mixed skill levels seeking kitchen efficiency",
+        "age_range: 25-45 years old",
+        "income: Budget-conscious but value time savings",
+        "key_trait: Prioritizes speed and convenience in meal preparation"
+      ],
+      "top_motivations": [
+        "Minces the garlic effortlessly (frequency: 39)",
+        "Easy cleaning with dishwasher or under faucet (frequency: 32)",
+        "Makes garlic prep easier/saves time vs mincing by hand (frequency: 22)"
+      ],
+      "evidence_count": 145
+    },
+    "tertiary_demographic": {
+      "name": "Budget-Conscious Kitchen Upgraders",
+      "percentage": "15%",
+      "characteristics": [
+        "experience_level: First-time garlic press buyers or replacing broken units",
+        "age_range: 20-40 years old",
+        "income: Price-sensitive, seeking good value for money",
+        "key_trait: Willing to compromise on premium features for affordability"
+      ],
+      "top_motivations": [
+        "Very economical...very well made and works great (frequency: 11)",
+        "Large capacity/jumbo chamber holds multiple cloves (frequency: 16)",
+        "Eliminates the need to peel garlic before pressing (frequency: 18)"
+      ],
+      "evidence_count": 67
+    },
+    "demographic_insights": [
+      "83% of the market (5 of 6 products) is budget-focused, indicating price sensitivity is crucial despite quality concerns",
+      "High health consciousness across 50% of products suggests customers view fresh garlic preparation as part of healthy cooking habits",
+      "Repeat customers show strong brand loyalty after finding a quality product that works, as evidenced by 'After 3 tries with other products' language"
+    ],
+    "market_positioning": {
+      "premium_segment": "17% willing to pay $29.99+ for stainless steel construction and no-peel functionality",
+      "mainstream_segment": "67% focused on $12-15 range seeking balance of quality and affordability",
+      "budget_segment": "16% extremely price-sensitive at $6-8 range, accepting quality compromises for lowest price"
+    },
+    "key_pain_points": [
+      "Durability issues - products breaking or falling apart after few months (frequency: 23)",
+      "Cleaning difficulties - garlic residue stuck in holes and hard to remove (frequency: 18)",
+      "Excessive force required - too difficult to squeeze, especially for users with limited grip strength (frequency: 19)"
+    ],
+    "opportunity_gaps": [
+      "Ergonomic designs for users with limited grip strength - multiple products mention women and elderly struggling with force requirements",
+      "Self-cleaning or easy-clean mechanisms - cleaning is the #1 desired feature across all demographics but still a major complaint",
+      "Durable budget options - clear demand for affordable garlic presses that don't break within months of use"
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "headers": {
+      "host": "keplo.app.n8n.cloud",
+      "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.3 Safari/605.1.15",
+      "content-length": "1801",
+      "accept": "*/*",
+      "accept-encoding": "gzip, br",
+      "accept-language": "en-GB,en;q=0.9",
+      "cdn-loop": "cloudflare; loops=1; subreqs=1",
+      "cf-connecting-ip": "31.61.253.213",
+      "cf-ew-via": "15",
+      "cf-ipcountry": "PL",
+      "cf-ray": "95848042f2a25b73-VIE",
+      "cf-visitor": "{\"scheme\":\"https\"}",
+      "cf-worker": "n8n.cloud",
+      "content-type": "application/json",
+      "origin": "https://keploscraper.com",
+      "referer": "https://keploscraper.com/",
+      "sec-fetch-dest": "empty",
+      "sec-fetch-mode": "cors",
+      "sec-fetch-site": "cross-site",
+      "x-forwarded-for": "31.61.253.213, 141.101.105.46",
+      "x-forwarded-host": "keplo.app.n8n.cloud",
+      "x-forwarded-port": "443",
+      "x-forwarded-proto": "https",
+      "x-forwarded-server": "traefik-prod-users-gwc-33-6b64989c5-s7rlk",
+      "x-is-trusted": "yes",
+      "x-real-ip": "31.61.253.213"
+    },
+    "params": {},
+    "query": {},
+    "body": {
+      "elementId": 2835,
+      "elementTitle": "Hero Image",
+      "productTitle": "American Lifetime 【New 2025 Dementia Clock Large Digital Clock for Seniors, Large Display with Custom Alarms, Clock with Day & Date for Elderly, Clear Big Numbers Font Digital Clock White",
+      "asin": "B019G79V1Q",
+      "aiImageDirection": "HERO IMAGE DIRECTION - CONTENT PLAN SYNC:\nProfessional hero image for American Lifetime 【New 2025 Dementia Clock Large Digital Clock for Seniors, Large Display with Custom Alarms, Clock with Day & Date for Elderly, Clear Big Numbers Font Digital Clock White\n\nCONTENT PLAN SPECIFICATIONS:\nPrimary customer value: For elderly/dementia patients\nMain message: Peace of mind for families with battery backup that never loses time\n\n\nVISUAL DIRECTION:\nCreate premium hero image emphasizing \"Peace of mind for families with battery backup that never loses time\". Professional studio lighting with clean background positioning product at dynamic angle.\n\nPRODUCT FOCUS:\n• Primary benefit: For elderly/dementia patients\n• Secondary benefit: Easy to read display\n• Target appeal: quality-conscious consumers\n• Quality emphasis and craftsmanship details\n\nCOMPOSITION GUIDELINES:\n• Product prominence with strategic messaging space\n• Professional lighting and clean background\n• High-resolution detail showcasing quality\n• Trust-building elements and quality indicators\n\nBRAND POSITIONING: Peace of mind for families with battery backup that never loses time",
+      "productImageUrl": "https://m.media-amazon.com/images/I/71KvhQqHJ5L.jpg",
+      "elementType": "hero",
+      "briefId": 241,
+      "briefID": 241,
+      "batchIndex": 5,
+      "batchSize": 5,
+      "expectedImageId": "img_2835_1751358203228_5adljookn",
+      "webhookUrl": "https://keploscraper.com/api/webhook/image-completed",
+      "executionMode": "production",
+      "marketplace": "us"
+    },
+    "webhookUrl": "https://keplo.app.n8n.cloud/webhook/39018867-94f1-499c-a8b7-8dfdcbc9ffad",
+    "executionMode": "production"
+  }
+]

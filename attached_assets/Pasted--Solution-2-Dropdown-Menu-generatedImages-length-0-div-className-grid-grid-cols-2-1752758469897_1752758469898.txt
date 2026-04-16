@@ -1,0 +1,79 @@
+{/* Solution 2: Dropdown Menu */}
+{generatedImages.length > 0 ? (
+  <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 p-4 max-w-6xl mx-auto">
+    {generatedImages.map((imageUrl, index) => (
+      <div 
+        key={index} 
+        className="bg-[#2a2a2a] rounded-lg p-3 flex flex-col gap-2 hover:shadow-lg transition-all duration-200"
+      >
+        {/* Image Container */}
+        <div className="aspect-square w-full rounded-lg overflow-hidden bg-gray-100">
+          <img
+            src={imageUrl}
+            alt={`Listing Image ${index + 1}`}
+            className="w-full h-full object-cover object-center"
+            loading="lazy"
+          />
+        </div>
+        
+        {/* Title and Menu */}
+        <div className="flex items-center justify-between">
+          <h4 className="text-sm font-medium text-white">
+            Listing Image {index + 1}
+          </h4>
+          
+          {/* Dropdown Menu Button */}
+          <div className="relative">
+            <button
+              onClick={() => toggleMenu(index)}
+              className="w-8 h-8 bg-[#ffd700] hover:bg-[#ffed4a] text-[#1a1a1a] rounded-full flex items-center justify-center transition-all duration-200"
+              title="Actions"
+            >
+              <MoreVertical className="w-4 h-4" />
+            </button>
+            
+            {/* Dropdown Menu */}
+            {openMenu === index && (
+              <div className="absolute right-0 top-10 bg-white rounded-lg shadow-lg py-1 z-10 min-w-[120px]">
+                <button
+                  onClick={() => {downloadImage(imageUrl, index); setOpenMenu(null);}}
+                  className="w-full px-3 py-2 text-left text-sm text-gray-700 hover:bg-gray-100 flex items-center gap-2"
+                >
+                  <Download className="w-4 h-4" />
+                  Download
+                </button>
+                <button
+                  onClick={() => {setZoomedImage(imageUrl); setOpenMenu(null);}}
+                  className="w-full px-3 py-2 text-left text-sm text-gray-700 hover:bg-gray-100 flex items-center gap-2"
+                >
+                  <ZoomIn className="w-4 h-4" />
+                  View
+                </button>
+                <button
+                  onClick={() => {openEditDialog(imageUrl); setOpenMenu(null);}}
+                  className="w-full px-3 py-2 text-left text-sm text-blue-600 hover:bg-gray-100 flex items-center gap-2"
+                >
+                  <Edit className="w-4 h-4" />
+                  Edit
+                </button>
+                <button
+                  onClick={() => {removeImage(imageUrl); setOpenMenu(null);}}
+                  className="w-full px-3 py-2 text-left text-sm text-red-600 hover:bg-gray-100 flex items-center gap-2"
+                >
+                  <X className="w-4 h-4" />
+                  Remove
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+) : (
+  <div className="text-center py-8 border-2 border-dashed border-gray-300 dark:border-gray-600 rounded-lg">
+    <AlertCircle className="w-8 h-8 mx-auto mb-2 text-gray-400" />
+    <p className="text-gray-500 dark:text-gray-400">No listing images generated yet</p>
+    <p className="text-sm text-gray-400 dark:text-gray-500">Click "Generate" to create your first listing image</p>
+  </div>
+)}

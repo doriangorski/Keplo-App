@@ -1,0 +1,222 @@
+{
+  "timestamp": "2025-10-03T11:07:04.433Z",
+  "mode": "DRY_RUN",
+  "statistics": {
+    "totalUsersScanned": 476,
+    "zapierUsersIdentified": 33,
+    "zapierUsersWithContent": 24,
+    "zapierUsersWithoutContent": 9,
+    "alreadyMigratedUsers": 0,
+    "regularUsers": 443
+  },
+  "contentSummary": {
+    "totalAnalyses": 187,
+    "totalBriefs": 120,
+    "totalPurchases": 4,
+    "totalContentItems": 307
+  },
+  "issues": {
+    "duplicateEmails": 0,
+    "usersWithoutEmail": 0
+  },
+  "zapierUsersList": [
+    {
+      "id": "1750342183322",
+      "email": "direct-test@example.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1755027186540",
+      "email": "morrissued@gmail.com",
+      "hasContent": true,
+      "contentCount": 2
+    },
+    {
+      "id": "1751691730149",
+      "email": "test-webhook@example.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1753838542706",
+      "email": "merissa@savvyandsorted.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1753111211865",
+      "email": "saurabh@gravitiq.com",
+      "hasContent": true,
+      "contentCount": 40
+    },
+    {
+      "id": "1753347571307",
+      "email": "jakob@sl2group.com",
+      "hasContent": true,
+      "contentCount": 12
+    },
+    {
+      "id": "1757072908487",
+      "email": "paul@handpickedhut.co.uk",
+      "hasContent": true,
+      "contentCount": 14
+    },
+    {
+      "id": "1753289977949",
+      "email": "ben@summitcreekpartners.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1751834951346",
+      "email": "jordan@happyinnovations.com",
+      "hasContent": true,
+      "contentCount": 6
+    },
+    {
+      "id": "1753289861551",
+      "email": "razvan.sionca@gmail.com",
+      "hasContent": true,
+      "contentCount": 14
+    },
+    {
+      "id": "1756253279002",
+      "email": "salomonstroh@gmail.com",
+      "hasContent": true,
+      "contentCount": 2
+    },
+    {
+      "id": "1755135129150",
+      "email": "eddie@amplifyecomm.com",
+      "hasContent": true,
+      "contentCount": 2
+    },
+    {
+      "id": "1751435110305",
+      "email": "selcuk@klarandco.com",
+      "hasContent": true,
+      "contentCount": 4
+    },
+    {
+      "id": "1751032475591",
+      "email": "mathias@luckyegg.co",
+      "hasContent": true,
+      "contentCount": 9
+    },
+    {
+      "id": "1753539097294",
+      "email": "silviutrisca93@gmail.com",
+      "hasContent": true,
+      "contentCount": 22
+    },
+    {
+      "id": "1751980115420",
+      "email": "ryan@theamazonwhisperer.com",
+      "hasContent": true,
+      "contentCount": 6
+    },
+    {
+      "id": "1751908941853",
+      "email": "hello@shoplotuslinen.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1751918801110",
+      "email": "kris@k9warehouse.com",
+      "hasContent": true,
+      "contentCount": 4
+    },
+    {
+      "id": "1752107550512",
+      "email": "jof.inspiratek@gmail.com",
+      "hasContent": true,
+      "contentCount": 41
+    },
+    {
+      "id": "1752674542249",
+      "email": "paul.sheriffs@handpickedhut.co.uk",
+      "hasContent": true,
+      "contentCount": 6
+    },
+    {
+      "id": "1752792149217",
+      "email": "ben@benkoeck.com",
+      "hasContent": true,
+      "contentCount": 13
+    },
+    {
+      "id": "1755886834146",
+      "email": "nicola@prodigy-media.com",
+      "hasContent": true,
+      "contentCount": 15
+    },
+    {
+      "id": "1754782542603",
+      "email": "sports.medica@gmail.com",
+      "hasContent": true,
+      "contentCount": 11
+    },
+    {
+      "id": "1755703571548",
+      "email": "sml.basilio@gmail.com",
+      "hasContent": true,
+      "contentCount": 2
+    },
+    {
+      "id": "1750343057588",
+      "email": "margalliot@gmail.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1757419935280",
+      "email": "info@calzette.co.uk",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1758183150461",
+      "email": "robjames.kent@gmail.com",
+      "hasContent": true,
+      "contentCount": 2
+    },
+    {
+      "id": "1753095247251",
+      "email": "nikhil@rustictown.com",
+      "hasContent": true,
+      "contentCount": 31
+    },
+    {
+      "id": "1757434669330",
+      "email": "saud.sal33m@gmail.com",
+      "hasContent": true,
+      "contentCount": 9
+    },
+    {
+      "id": "1759420510951",
+      "email": "sanchit@californiadesignden.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1757493602713",
+      "email": "ktools2020@gmail.com",
+      "hasContent": false,
+      "contentCount": 0
+    },
+    {
+      "id": "1755191324692",
+      "email": "josh@homespunllc.com",
+      "hasContent": true,
+      "contentCount": 27
+    },
+    {
+      "id": "1753424393053",
+      "email": "ignacio@thesmithfund.com",
+      "hasContent": true,
+      "contentCount": 13
+    }
+  ]
+}

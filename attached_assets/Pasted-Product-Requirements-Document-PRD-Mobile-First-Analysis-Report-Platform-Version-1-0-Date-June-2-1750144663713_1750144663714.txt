@@ -1,0 +1,489 @@
+Product Requirements Document (PRD)
+Mobile-First Analysis Report Platform
+Version 1.0 | Date: June 2025
+
+1. Executive Summary
+1.1 Purpose
+Develop a mobile-optimized web application to display comprehensive product analysis reports generated from Amazon product data. The platform will present 7 distinct analysis types in an intuitive, mobile-friendly interface.
+1.2 Key Objectives
+
+Create responsive report pages optimized for mobile devices (320px - 768px)
+Display complex analysis data in digestible, scannable formats
+Enable quick navigation between analysis sections
+Provide actionable insights at a glance
+Support offline viewing of loaded reports
+
+1.3 Success Metrics
+
+90% of content readable without horizontal scrolling on mobile
+< 3 second initial load time on 4G networks
+< 1 second navigation between sections
+95% user task completion rate
+
+
+2. User Stories
+Primary User: E-commerce Seller
+
+As a seller, I want to view my product analysis on my phone while in meetings
+As a seller, I want to quickly find critical issues affecting my conversions
+As a seller, I want to share specific insights with my team
+As a seller, I want to track implementation progress of recommendations
+
+Secondary User: Marketing Manager
+
+As a marketer, I want to extract key customer insights for campaigns
+As a marketer, I want to understand customer demographics on-the-go
+
+
+3. Functional Requirements
+3.1 Report Structure
+┌─────────────────────────────────┐
+│      Header & Navigation        │
+├─────────────────────────────────┤
+│      Executive Summary          │
+├─────────────────────────────────┤
+│   1. Review Analysis           │
+│   2. Customer Demographics     │
+│   3. Deep Research            │
+│   4. Image Analysis           │
+│   5. Rufus AI Analysis        │
+│   6. Priority Actions         │
+│   7. Content Strategy         │
+├─────────────────────────────────┤
+│      Export & Share Options    │
+└─────────────────────────────────┘
+3.2 Core Features
+3.2.1 Progressive Disclosure
+
+Collapsed sections by default
+Tap to expand analysis details
+Visual indicators for section importance
+
+3.2.2 Smart Navigation
+
+Sticky navigation bar
+Jump-to-section menu
+Progress indicator showing current position
+
+3.2.3 Data Visualization
+
+Mobile-optimized charts
+Swipeable data cards
+Color-coded severity indicators
+
+
+4. Detailed Analysis Sections
+4.1 Review Analysis Section
+Display Requirements
+javascript{
+  "layout": "card-based",
+  "sections": [
+    {
+      "title": "Review Summary",
+      "type": "metrics-card",
+      "content": {
+        "totalReviews": "large-number",
+        "averageRating": "star-display",
+        "dateRange": "subtitle"
+      }
+    },
+    {
+      "title": "Why Customers Buy",
+      "type": "ranked-list",
+      "items": "max-5",
+      "display": "progress-bars"
+    },
+    {
+      "title": "Top Issues",
+      "type": "alert-cards",
+      "priority": "severity-based",
+      "colors": {
+        "Critical": "#FF4444",
+        "Major": "#FF8800",
+        "Minor": "#FFB700"
+      }
+    }
+  ]
+}
+Mobile UI Specifications
+
+Summary Card: Full width, prominent display
+Buy Reasons: Horizontal bar chart with percentages
+Issues: Swipeable cards with severity badges
+Examples: Expandable quotes with "..." truncation
+
+4.2 Customer Demographics Section
+Display Requirements
+javascript{
+  "layout": "visual-infographic",
+  "sections": [
+    {
+      "title": "Primary Customer",
+      "type": "persona-card",
+      "elements": [
+        "avatar-icon",
+        "demographic-badges",
+        "psychographic-tags"
+      ]
+    },
+    {
+      "title": "Customer Segments",
+      "type": "pie-chart",
+      "interaction": "tap-for-details"
+    },
+    {
+      "title": "Marketing Focus",
+      "type": "action-cards",
+      "swipeable": true
+    }
+  ]
+}
+Mobile UI Specifications
+
+Persona Card: Visual representation with icons
+Segment Chart: Touch-interactive pie chart
+Value Props: Bullet points with icons
+Channels: Badge-style display
+
+4.3 Deep Research Section
+Display Requirements
+javascript{
+  "layout": "accordion-style",
+  "sections": [
+    {
+      "title": "Purchase Barriers",
+      "type": "expandable-list",
+      "defaultState": "first-expanded",
+      "indicators": "impact-level"
+    },
+    {
+      "title": "Top Questions",
+      "type": "faq-cards",
+      "display": "q-and-a-format"
+    },
+    {
+      "title": "Quick Wins",
+      "type": "action-items",
+      "priority": "effort-based"
+    }
+  ]
+}
+4.4 Image Analysis Section
+Display Requirements
+javascript{
+  "layout": "gallery-view",
+  "features": [
+    {
+      "title": "Image Gallery",
+      "type": "swipeable-carousel",
+      "thumbnails": "dots-indicator"
+    },
+    {
+      "title": "Mobile Readability",
+      "type": "status-badges",
+      "colors": {
+        "Good": "#00AA00",
+        "Needs Work": "#FF8800",
+        "Poor": "#FF4444"
+      }
+    },
+    {
+      "title": "Improvements",
+      "type": "numbered-list",
+      "interaction": "tap-to-expand"
+    }
+  ]
+}
+4.5 Rufus AI Analysis Section
+Display Requirements
+javascript{
+  "layout": "diagnostic-report",
+  "sections": [
+    {
+      "title": "Accuracy Score",
+      "type": "gauge-chart",
+      "display": "semi-circle"
+    },
+    {
+      "title": "Critical Errors",
+      "type": "error-cards",
+      "styling": "warning-style"
+    },
+    {
+      "title": "Quick Fixes",
+      "type": "checklist",
+      "interaction": "checkable-items"
+    }
+  ]
+}
+4.6 Priority Actions Section
+Display Requirements
+javascript{
+  "layout": "ranked-actions",
+  "features": [
+    {
+      "title": "Top 5 Improvements",
+      "type": "numbered-cards",
+      "display": "impact-score-prominent"
+    },
+    {
+      "title": "Implementation Plan",
+      "type": "timeline-view",
+      "orientation": "vertical"
+    }
+  ]
+}
+4.7 Content Strategy Section
+Display Requirements
+javascript{
+  "layout": "visual-guide",
+  "sections": [
+    {
+      "title": "Image Recommendations",
+      "type": "image-mockups",
+      "display": "before-after-style"
+    },
+    {
+      "title": "Bullet Points",
+      "type": "copywriting-templates",
+      "feature": "copy-button"
+    },
+    {
+      "title": "A+ Content",
+      "type": "module-previews",
+      "interaction": "expandable"
+    }
+  ]
+}
+
+5. Technical Specifications
+5.1 Frontend Architecture
+javascript// Technology Stack
+{
+  "framework": "React/Next.js",
+  "styling": "Tailwind CSS",
+  "state": "Context API/Zustand",
+  "animations": "Framer Motion",
+  "charts": "Recharts/Victory Native"
+}
+5.2 Component Structure
+jsx// Main Report Component
+<ReportContainer>
+  <StickyHeader />
+  <ExecutiveSummary />
+  <NavigationMenu />
+  
+  <AnalysisSection id="review-analysis">
+    <SectionHeader />
+    <CollapsibleContent>
+      <DataCards />
+      <Charts />
+      <ActionItems />
+    </CollapsibleContent>
+  </AnalysisSection>
+  
+  {/* Repeat for all 7 sections */}
+  
+  <FloatingActionButton />
+  <ShareModal />
+</ReportContainer>
+5.3 Responsive Breakpoints
+css/* Mobile First Approach */
+/* Base: 320px - 480px (Small phones) */
+/* Medium: 481px - 768px (Large phones) */
+/* Large: 769px - 1024px (Tablets) */
+/* XL: 1025px+ (Desktop) */
+
+.container {
+  padding: 16px;
+  max-width: 100%;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 24px;
+    max-width: 768px;
+    margin: 0 auto;
+  }
+}
+5.4 Performance Requirements
+javascript// Performance Budgets
+{
+  "initialLoad": {
+    "html": "< 14KB",
+    "css": "< 50KB", 
+    "js": "< 200KB",
+    "totalTime": "< 3s on 4G"
+  },
+  "interactions": {
+    "sectionToggle": "< 100ms",
+    "navigation": "< 50ms",
+    "chartRender": "< 300ms"
+  },
+  "caching": {
+    "strategy": "service-worker",
+    "offlineSupport": true
+  }
+}
+
+6. UI/UX Design Specifications
+6.1 Mobile Design Principles
+Touch Targets
+
+Minimum 44x44px for all interactive elements
+8px minimum spacing between targets
+Larger targets for primary actions (56px height)
+
+Typography
+css/* Mobile Typography Scale */
+.heading-1 { font-size: 24px; line-height: 32px; }
+.heading-2 { font-size: 20px; line-height: 28px; }
+.heading-3 { font-size: 18px; line-height: 24px; }
+.body { font-size: 16px; line-height: 24px; }
+.caption { font-size: 14px; line-height: 20px; }
+Color System
+javascriptconst colors = {
+  // Status Colors
+  critical: '#DC2626',
+  warning: '#F59E0B', 
+  success: '#10B981',
+  info: '#3B82F6',
+  
+  // UI Colors
+  primary: '#6366F1',
+  secondary: '#8B5CF6',
+  background: '#FFFFFF',
+  surface: '#F3F4F6',
+  text: {
+    primary: '#111827',
+    secondary: '#6B7280',
+    disabled: '#D1D5DB'
+  }
+};
+6.2 Navigation Patterns
+Bottom Navigation
+jsx<BottomNav>
+  <NavItem icon="summary" label="Summary" />
+  <NavItem icon="sections" label="Sections" />
+  <NavItem icon="actions" label="Actions" />
+  <NavItem icon="share" label="Share" />
+</BottomNav>
+Section Navigation
+
+Collapsible accordion pattern
+Progress indicators
+Smooth scroll with offset for sticky header
+
+6.3 Data Visualization
+Mobile-Optimized Charts
+
+Bar Charts: Horizontal orientation for better labels
+Pie Charts: Touch to reveal percentages
+Progress Bars: With inline values
+Gauge Charts: Simple semi-circle design
+
+
+7. Data Structure & API
+7.1 Report Data Model
+typescriptinterface AnalysisReport {
+  id: string;
+  requestId: string;
+  generatedAt: Date;
+  product: {
+    asin: string;
+    title: string;
+    marketplace: string;
+  };
+  analyses: {
+    reviewAnalysis: ReviewAnalysisData;
+    demographics: DemographicsData;
+    deepResearch: DeepResearchData;
+    imageAnalysis: ImageAnalysisData;
+    rufusAnalysis: RufusAnalysisData;
+    priorities: PrioritiesData;
+    contentPlan: ContentPlanData;
+  };
+}
+7.2 API Endpoints
+javascript// Report Retrieval
+GET /api/reports/:reportId
+Response: Complete AnalysisReport object
+
+// Section Data
+GET /api/reports/:reportId/section/:sectionName
+Response: Specific analysis section data
+
+// Export Options
+GET /api/reports/:reportId/export?format=pdf|csv|json
+Response: Formatted report file
+
+8. Accessibility Requirements
+8.1 WCAG 2.1 AA Compliance
+
+Color contrast ratio: 4.5:1 minimum
+Focus indicators for all interactive elements
+Screen reader announcements for state changes
+Semantic HTML structure
+
+8.2 Mobile Accessibility
+
+Pinch-to-zoom enabled
+Landscape orientation support
+Voice control compatibility
+Reduced motion options
+
+
+9. Testing Requirements
+9.1 Device Testing Matrix
+
+iOS: iPhone SE, iPhone 12, iPhone 14 Pro
+Android: Samsung Galaxy S21, Pixel 6
+Tablets: iPad Mini, iPad Pro, Samsung Tab
+
+9.2 Performance Testing
+
+Lighthouse scores > 90 for mobile
+Core Web Vitals compliance
+Network condition testing (3G, 4G, WiFi)
+
+9.3 User Testing Scenarios
+
+Find top customer complaint in < 30 seconds
+Navigate between all sections
+Share specific insight
+Complete action item checklist
+
+
+10. Launch Requirements
+10.1 MVP Features (Phase 1)
+
+All 7 analysis sections
+Basic navigation
+Mobile-optimized display
+Share via URL
+
+10.2 Phase 2 Features
+
+PDF export
+Offline support
+Push notifications for updates
+Collaborative annotations
+
+10.3 Success Criteria
+
+80% mobile usage
+< 5% bounce rate
+Average session > 5 minutes
+90% positive user feedback
+
+
+11. Appendix
+11.1 Example Mobile Mockups
+[Include wireframes/mockups here]
+11.2 Technical Dependencies
+
+React 18+
+Next.js 14+
+Tailwind CSS 3+
+Chart.js/Recharts
+Progressive Web App support
